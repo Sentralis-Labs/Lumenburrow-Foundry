@@ -533,6 +533,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [City Maintenance Vehicles](../../showcase/streetcare-v0.1.0-contact-sheet.png) | [Models](../../portable/streetcare) | [Guide](../../docs/STREETCARE.md) |
 | [Courtroom Furniture](../../showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](../../portable/oakcircuit) | [Guide](../../docs/OAKCIRCUIT.md) |
 | [Courtyard Laundry Equipment](../../showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](../../portable/linenwake) | [Guide](../../docs/LINENWAKE.md) |
+| [Dental Treatment Room](../../showcase/dental-v0.1.0-contact-sheet.png) | [Models](../../portable/dental) | [Guide](../../docs/DENTAL.md) |
 | [Dolphin Fountain Plaza](../../showcase/foamcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/foamcourt) | [Guide](../../docs/FOAMCOURT.md) |
 | [Drain Maintenance Tools](../../showcase/latchtail-v0.1.0-contact-sheet.png) | [Models](../../portable/latchtail) | [Guide](../../docs/LATCHTAIL.md) |
 | [Elevated Water Channel](../../showcase/turnwell-v0.1.0-contact-sheet.png) | [Models](../../portable/turnwell) | [Guide](../../docs/TURNWELL.md) |
@@ -551,7 +552,9 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Mountain Rescue Hut](../../showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cragwatch) | [Guide](../../docs/CRAGWATCH.md) |
 | [Municipal Service Yard](../../showcase/bayworks-v0.1.0-contact-sheet.png) | [Models](../../portable/bayworks) | [Guide](../../docs/BAYWORKS.md) |
 | [Natural History Gallery](../../showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](../../portable/stratavault) | [Guide](../../docs/STRATAVAULT.md) |
+| [Optician Examination Room](../../showcase/eyeclinic-v0.1.0-contact-sheet.png) | [Models](../../portable/eyeclinic) | [Guide](../../docs/EYECLINIC.md) |
 | [Outside Broadcast Equipment](../../showcase/uplinkvan-v0.1.0-contact-sheet.png) | [Models](../../portable/uplinkvan) | [Guide](../../docs/UPLINKVAN.md) |
+| [Physiotherapy Gym Equipment](../../showcase/physiogym-v0.1.0-contact-sheet.png) | [Models](../../portable/physiogym) | [Guide](../../docs/PHYSIOGYM.md) |
 | [Pigeon Post Equipment](../../showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](../../portable/quillrun) | [Guide](../../docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](../../showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](../../portable/dovespire) | [Guide](../../docs/DOVESPIRE.md) |
 | [Prehistoric Specimen Mounts](../../showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](../../portable/bonemount) | [Guide](../../docs/BONEMOUNT.md) |
@@ -569,6 +572,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Urban Rooftop Utilities](../../showcase/skyrail-v0.1.0-contact-sheet.png) | [Models](../../portable/skyrail) | [Guide](../../docs/SKYRAIL.md) |
 | [Urban Street Furniture](../../showcase/crosswalk-v0.1.0-contact-sheet.png) | [Models](../../portable/crosswalk) | [Guide](../../docs/CROSSWALK.md) |
 | [Vehicle Detailing Station](../../showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](../../portable/vacrow) | [Guide](../../docs/VACROW.md) |
+| [Veterinary Surgery Equipment](../../showcase/vetward-v0.1.0-contact-sheet.png) | [Models](../../portable/vetward) | [Guide](../../docs/VETWARD.md) |
 | [Village Guard Room and Cell](../../showcase/keywatch-v0.1.0-contact-sheet.png) | [Models](../../portable/keywatch) | [Guide](../../docs/KEYWATCH.md) |
 | [Village Washhouse](../../showcase/ashlaunder-v0.1.0-contact-sheet.png) | [Models](../../portable/ashlaunder) | [Guide](../../docs/ASHLAUNDER.md) |
 | [Wetland Survey Equipment](../../showcase/rillmark-v0.1.0-contact-sheet.png) | [Models](../../portable/rillmark) | [Guide](../../docs/RILLMARK.md) |

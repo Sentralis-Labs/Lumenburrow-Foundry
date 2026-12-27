@@ -676,6 +676,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Deep Sea Research Sprites](showcase/divepanel-v0.1.0-contact-sheet.png) · [Sprites](portable/divepanel) · [Godot render](previews/divepanel/divepanel-v0.1.0-showcase.png) · [Setup](docs/DIVEPANEL.md)
 
+[Dental Treatment Room](showcase/dental-v0.1.0-contact-sheet.png) · [Models](portable/dental) · [Demo](previews/dental/dental-v0.1.0-preview.png) · [Guide](docs/DENTAL.md)
+
 [Desert Caravan Equipment](showcase/saffronway-v0.1.0-contact-sheet.png) · [Models](portable/saffronway) · [Demo](previews/saffronway/saffronway-v0.1.0-preview.png) · [Guide](docs/SAFFRONWAY.md)
 
 [Desert Market and Well](showcase/dunepalm-v0.1.0-contact-sheet.png) · [Models](portable/dunepalm) · [Demo](previews/dunepalm/dunepalm-v0.1.0-preview.png) · [Guide](docs/DUNEPALM.md)
@@ -1680,6 +1682,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) · [Models](portable/matstone) · [Demo](previews/matstone/matstone-v0.1.0-preview.png) · [Guide](docs/MATSTONE.md)
 
+[Optician Examination Room](showcase/eyeclinic-v0.1.0-contact-sheet.png) · [Models](portable/eyeclinic) · [Demo](previews/eyeclinic/eyeclinic-v0.1.0-preview.png) · [Guide](docs/EYECLINIC.md)
+
 [Orbital Maintenance Robot Animations](showcase/orbitfix-v0.1.0-contact-sheet.png) · [Sprites](portable/orbitfix) · [Godot render](previews/orbitfix/orbitfix-v0.1.0-showcase.png) · [Setup](docs/ORBITFIX.md)
 
 [Orbital Terminal Sprites](showcase/orbitblink-v0.1.0-contact-sheet.png) · [Sprites](portable/orbitblink) · [Godot render](previews/orbitblink/orbitblink-v0.1.0-showcase.png) · [Setup](docs/ORBITBLINK.md)
@@ -1851,6 +1855,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Phoenix Sanctuary Ember Tiles](showcase/coalflight-v0.1.0-contact-sheet.png) · [Tiles](portable/coalflight) · [Godot render](previews/coalflight/coalflight-v0.1.0-showcase.png) · [Setup](docs/COALFLIGHT.md)
 
 [Phoenix Sanctuary Sprites](showcase/hearthwing-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthwing) · [Godot render](previews/hearthwing/hearthwing-v0.1.0-showcase.png) · [Setup](docs/HEARTHWING.md)
+
+[Physiotherapy Gym Equipment](showcase/physiogym-v0.1.0-contact-sheet.png) · [Models](portable/physiogym) · [Demo](previews/physiogym/physiogym-v0.1.0-preview.png) · [Guide](docs/PHYSIOGYM.md)
 
 [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) · [Models](portable/dillcroft) · [Demo](previews/dillcroft/dillcroft-v0.1.0-preview.png) · [Guide](docs/DILLCROFT.md)
 
@@ -2559,6 +2565,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) · [Sprites](portable/jarvine) · [Godot render](previews/jarvine/jarvine-v0.1.0-showcase.png) · [Setup](docs/JARVINE.md)
 
 [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) · [Models](portable/vacrow) · [Demo](previews/vacrow/vacrow-v0.1.0-preview.png) · [Guide](docs/VACROW.md)
+
+[Veterinary Surgery Equipment](showcase/vetward-v0.1.0-contact-sheet.png) · [Models](portable/vetward) · [Demo](previews/vetward/vetward-v0.1.0-preview.png) · [Guide](docs/VETWARD.md)
 
 [Victorian Sewing Room](showcase/velvetpin-v0.1.0-contact-sheet.png) · [Models](portable/velvetpin) · [Demo](previews/velvetpin/velvetpin-v0.1.0-preview.png) · [Guide](docs/VELVETPIN.md)
 

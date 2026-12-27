@@ -901,3 +901,7 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stylized Reef Rays and Skates | source/shellfin.py, source/mesh.py | Original AI-assisted Stylized Reef Rays and Skates artwork. No third-party material. |
 | Stylized Pearl Diving Outpost | source/pearldome.py, source/mesh.py | Original AI-assisted Stylized Pearl Diving Outpost artwork. No third-party material. |
 | Gothic Submerged Cathedral Relics | source/wreckchoir.py, source/mesh.py | Original AI-assisted Gothic Submerged Cathedral Relics artwork. No third-party material. |
+| Optician Examination Room | source/eyeclinic.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Dental Treatment Room | source/dental.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Veterinary Surgery Equipment | source/vetward.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Physiotherapy Gym Equipment | source/physiogym.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
