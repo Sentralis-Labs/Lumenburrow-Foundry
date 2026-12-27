@@ -101,7 +101,7 @@ def rail():
 def coping():
     box(0,0,.056,3,.409,.112,18)
     for i in range(8):
-        rod(((i-3.5)*.371,.166,.171),((i-3.5)*.371,-.383,.091),.196,28 if i%2 else 29,10)
+        rod(((i-3.5)*.371,.166,.296),((i-3.5)*.371,-.383,.217),.196,28 if i%2 else 29,10)
 
 items = {
     walk: ("Alder waterside floor","boardwalk",(3,.16,3),[(x,0,0,0) for x in (-3,0,3)]),
@@ -111,7 +111,7 @@ items = {
     flowers: ("Rounded window box","flowers",(1.283,.749,.474),(-3,-1.133,0.16,0)),
     mat: ("Reeded boot wipe","doormat",(1.511,.065,.577),(0,-1.133,0.16,0)),
     rail: ("Wrapped mooring rail","dock tie",(1.938,.835,.29),(3,-1.133,0.16,0)),
-    coping: ("Waved clay cornice","awning",(3,.339,.511),[(x,1.21,3.16,0) for x in (-3,0,3)]),
+    coping: ("Waved clay cornice","awning",(3,.496,.511),[(x,1.21,3.16,0) for x in (-3,0,3)]),
 }
 route = [(-4.128,0),(4.128,0)]
 route_height = 1.070
