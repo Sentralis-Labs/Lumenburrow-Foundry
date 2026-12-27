@@ -1,0 +1,573 @@
+{
+  "soundhall.chladni": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.461,
+        0.0,
+        -0.4445
+      ],
+      [
+        0.461,
+        1.106,
+        0.4445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4895,
+          0
+        ],
+        "size": [
+          0.861,
+          0.979,
+          0.831
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chladni pattern plate from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      0.922,
+      1.106,
+      0.889
+    ],
+    "file": "portable/soundhall/chladni.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chladni pattern plate",
+    "pivot": "ground",
+    "preview": "previews/soundhall/chladni.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a252d58dbd9a8c71e625df48d5e7419b57ada594ed34e0b5ead5697dbe586ba1",
+    "sockets_m": {},
+    "source": "source/soundhall.py#chladni",
+    "style": "stylized-low-poly",
+    "subcategory": "chladni",
+    "tags": [
+      "sand",
+      "vibration"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.501,
+        0,
+        -0.501
+      ],
+      [
+        0.501,
+        1.05,
+        0.501
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4935,
+          0
+        ],
+        "size": [
+          0.842,
+          0.987,
+          0.839
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Membrane bead drum from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.002,
+      1.05,
+      1.002
+    ],
+    "file": "portable/soundhall/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Membrane bead drum",
+    "pivot": "ground",
+    "preview": "previews/soundhall/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1dcf302036188d721066f3d3488dc948879b0deb9666fe06a0512a18d8a85bd2",
+    "sockets_m": {},
+    "source": "source/soundhall.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.echo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.719,
+        0.0,
+        -0.398
+      ],
+      [
+        0.719,
+        1.58393,
+        0.398
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.634,
+          0
+        ],
+        "size": [
+          1.369,
+          1.268,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Echo time console from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.438,
+      1.58393,
+      0.796
+    ],
+    "file": "portable/soundhall/echo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Echo time console",
+    "pivot": "ground",
+    "preview": "previews/soundhall/echo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "96e9cb8f3d0d279334cc8ea23fd5876965036e78f9ed3056512241c76de9aa54",
+    "sockets_m": {},
+    "source": "source/soundhall.py#echo",
+    "style": "stylized-low-poly",
+    "subcategory": "echo",
+    "tags": [
+      "sound",
+      "delay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.forks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6615,
+        0.0,
+        -0.34
+      ],
+      [
+        0.6615,
+        1.711,
+        0.34
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6475,
+          0
+        ],
+        "size": [
+          1.27,
+          1.295,
+          0.617
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tuning fork trio from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.323,
+      1.711,
+      0.68
+    ],
+    "file": "portable/soundhall/forks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tuning fork trio",
+    "pivot": "ground",
+    "preview": "previews/soundhall/forks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a48fe13bad5c9d724b64fcef4f1c5aee869192104c3861e716be63b3b00abff",
+    "sockets_m": {},
+    "source": "source/soundhall.py#forks",
+    "style": "stylized-low-poly",
+    "subcategory": "forks",
+    "tags": [
+      "pitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.pipes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.789,
+        0.0,
+        -0.3765
+      ],
+      [
+        0.789,
+        2.32161,
+        0.3765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6285,
+          0
+        ],
+        "size": [
+          1.51,
+          1.257,
+          0.694
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resonance pipe keyboard from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.578,
+      2.32161,
+      0.753
+    ],
+    "file": "portable/soundhall/pipes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resonance pipe keyboard",
+    "pivot": "ground",
+    "preview": "previews/soundhall/pipes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "021e78150fae8893068692f7ab5d3f7ea040cbcc841cd3631fd459ab17e1c8c8",
+    "sockets_m": {},
+    "source": "source/soundhall.py#pipes",
+    "style": "stylized-low-poly",
+    "subcategory": "pipes",
+    "tags": [
+      "organ",
+      "pipes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 1044,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.strings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.715,
+        0.0,
+        -0.403
+      ],
+      [
+        0.715,
+        0.852,
+        0.403
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.399,
+          0
+        ],
+        "size": [
+          1.38,
+          0.798,
+          0.758
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "String tension bench from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.43,
+      0.852,
+      0.806
+    ],
+    "file": "portable/soundhall/strings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "String tension bench",
+    "pivot": "ground",
+    "preview": "previews/soundhall/strings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "86f9960b16aae7f7e4918a1ce9e9b4bb28ad650ae4ac14f4bdceac07e3b89072",
+    "sockets_m": {},
+    "source": "source/soundhall.py#strings",
+    "style": "stylized-low-poly",
+    "subcategory": "strings",
+    "tags": [
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.wave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8555,
+        0.0,
+        -0.3455
+      ],
+      [
+        0.8555,
+        1.422,
+        0.3455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.601,
+          0
+        ],
+        "size": [
+          1.646,
+          1.202,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wave amplitude display from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.711,
+      1.422,
+      0.691
+    ],
+    "file": "portable/soundhall/wave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wave amplitude display",
+    "pivot": "ground",
+    "preview": "previews/soundhall/wave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fad3640130c29369b8a7cb06224940faf4327a4be9ac0e392132fba7b958ea84",
+    "sockets_m": {},
+    "source": "source/soundhall.py#wave",
+    "style": "stylized-low-poly",
+    "subcategory": "wave",
+    "tags": [
+      "wave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "soundhall.whisper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.65583,
+        0,
+        -0.476
+      ],
+      [
+        0.65583,
+        2.03983,
+        0.476
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9355,
+          0
+        ],
+        "size": [
+          0.596,
+          1.871,
+          0.473
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Whisper dish from Sound and Resonance Exhibits",
+    "dimensions_m": [
+      1.31166,
+      2.03983,
+      0.952
+    ],
+    "file": "portable/soundhall/whisper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whisper dish",
+    "pivot": "ground",
+    "preview": "previews/soundhall/whisper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc3a937d6ba3898e121a3684092aba23145765ea1b28bac9886f2117a4b6c9d7",
+    "sockets_m": {},
+    "source": "source/soundhall.py#whisper",
+    "style": "stylized-low-poly",
+    "subcategory": "whisper",
+    "tags": [
+      "parabola"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "acoustics"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

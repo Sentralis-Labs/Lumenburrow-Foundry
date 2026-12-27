@@ -1,0 +1,466 @@
+{
+  "rollpath.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2,
+        0.0,
+        -0.04
+      ],
+      [
+        0.2,
+        0.149,
+        0.04
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Eased descent from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.4,
+      0.149,
+      0.08
+    ],
+    "file": "portable/rollpath/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eased descent",
+    "pivot": "ground",
+    "preview": "previews/rollpath/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfc66962c846296d5b015da5cfa5b7df9111b0790975549b5b58e5c151a04654",
+    "sockets_m": {},
+    "source": "source/rollpath.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "drop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2,
+        0.0,
+        -0.0445
+      ],
+      [
+        0.2,
+        0.149,
+        0.0445
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Flyover hump from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.4,
+      0.149,
+      0.089
+    ],
+    "file": "portable/rollpath/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flyover hump",
+    "pivot": "ground",
+    "preview": "previews/rollpath/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5ff9c47b2d9efda346b875780e2fdd498b73aa0ac3c0e013eb0873a7ddda9fc",
+    "sockets_m": {},
+    "source": "source/rollpath.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.chicane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1,
+        0,
+        -0.14
+      ],
+      [
+        0.1,
+        0.049,
+        0.14
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Offset chicane from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.2,
+      0.049,
+      0.28
+    ],
+    "file": "portable/rollpath/chicane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offset chicane",
+    "pivot": "ground",
+    "preview": "previews/rollpath/chicane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21ba2f316100e65d7c48eef591f8075a50028414bed71e9d74ea512d5d565158",
+    "sockets_m": {},
+    "source": "source/rollpath.py#chicane",
+    "style": "stylized-low-poly",
+    "subcategory": "chicane",
+    "tags": [
+      "shift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -0.1
+      ],
+      [
+        0.14,
+        0.049,
+        0.04
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Quarter curve from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.14,
+      0.049,
+      0.14
+    ],
+    "file": "portable/rollpath/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quarter curve",
+    "pivot": "ground",
+    "preview": "previews/rollpath/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d3fa23d41b0189328dc2f721836070cf80eb194777be16f1d0ca08d7bc26365",
+    "sockets_m": {},
+    "source": "source/rollpath.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "corner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.helix": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.165,
+        0.0,
+        -0.165
+      ],
+      [
+        0.165,
+        0.149,
+        0.165
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spiral descent from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.33,
+      0.149,
+      0.33
+    ],
+    "file": "portable/rollpath/helix.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral descent",
+    "pivot": "ground",
+    "preview": "previews/rollpath/helix.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49724530b39b5307dba8201caa29c43d74bce81f3bc6fb4b9d9b75e410c5b343",
+    "sockets_m": {},
+    "source": "source/rollpath.py#helix",
+    "style": "stylized-low-poly",
+    "subcategory": "helix",
+    "tags": [
+      "helix"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.returnbend": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -0.14
+      ],
+      [
+        0.14,
+        0.049,
+        0.14
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hairpin bend from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.14,
+      0.049,
+      0.28
+    ],
+    "file": "portable/rollpath/returnbend.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hairpin bend",
+    "pivot": "ground",
+    "preview": "previews/rollpath/returnbend.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f5aa2e38ae3dea1d66335511b0db3a313ee60d4ab1737a35533edda085f78ba",
+    "sockets_m": {},
+    "source": "source/rollpath.py#returnbend",
+    "style": "stylized-low-poly",
+    "subcategory": "returnbend",
+    "tags": [
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1,
+        0,
+        -0.04
+      ],
+      [
+        0.1,
+        0.049,
+        0.04
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Straight link from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.2,
+      0.049,
+      0.08
+    ],
+    "file": "portable/rollpath/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straight link",
+    "pivot": "ground",
+    "preview": "previews/rollpath/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82649e8800fc263afa79db029087a0a73f13429bad265207d6f33a55428a1015",
+    "sockets_m": {},
+    "source": "source/rollpath.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "level"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rollpath.valley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2,
+        0.0,
+        -0.04
+      ],
+      [
+        0.2,
+        0.149,
+        0.04
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Valley channel from Wooden Marble Run Tracks",
+    "dimensions_m": [
+      0.4,
+      0.149,
+      0.08
+    ],
+    "file": "portable/rollpath/valley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Valley channel",
+    "pivot": "ground",
+    "preview": "previews/rollpath/valley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4af6ab55db6e702bb5fc6ba6db6ad5866d51abeaabc9846cc1d63a7d73ac0b77",
+    "sockets_m": {},
+    "source": "source/rollpath.py#valley",
+    "style": "stylized-low-poly",
+    "subcategory": "valley",
+    "tags": [
+      "valley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "toy",
+      "marble run"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

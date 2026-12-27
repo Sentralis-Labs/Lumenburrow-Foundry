@@ -1,0 +1,580 @@
+{
+  "mechhall.balance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.923,
+        0,
+        -0.3576
+      ],
+      [
+        0.923,
+        1.548,
+        0.3576
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.657,
+          0
+        ],
+        "size": [
+          1.774,
+          1.314,
+          0.471
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging pan balance from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.846,
+      1.548,
+      0.7152
+    ],
+    "file": "portable/mechhall/balance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging pan balance",
+    "pivot": "ground",
+    "preview": "previews/mechhall/balance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4d61dead3acf316b7fda970c8b325b029a67ab8fdd6db92b4e73e365b9a8d1b",
+    "sockets_m": {},
+    "source": "source/mechhall.py#balance",
+    "style": "stylized-low-poly",
+    "subcategory": "balance",
+    "tags": [
+      "lever",
+      "balance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0985,
+        0.0,
+        -0.4065
+      ],
+      [
+        1.0985,
+        1.2765,
+        0.4065
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6195,
+          0
+        ],
+        "size": [
+          2.173,
+          1.239,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Truss bridge demonstrator from Mechanical Science Exhibits",
+    "dimensions_m": [
+      2.197,
+      1.2765,
+      0.813
+    ],
+    "file": "portable/mechhall/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Truss bridge demonstrator",
+    "pivot": "ground",
+    "preview": "previews/mechhall/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8cf2170716d8e8c491e85759974065b1991e3f6497f7a61540590606c3164fd8",
+    "sockets_m": {},
+    "source": "source/mechhall.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "triangle",
+      "beam",
+      "load"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.flywheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.707,
+        0.0,
+        -0.3795
+      ],
+      [
+        0.707,
+        1.738,
+        0.4235
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8545,
+          0
+        ],
+        "size": [
+          1.352,
+          1.709,
+          0.642
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spoked inertia wheel from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.414,
+      1.738,
+      0.803
+    ],
+    "file": "portable/mechhall/flywheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spoked inertia wheel",
+    "pivot": "ground",
+    "preview": "previews/mechhall/flywheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00be2f6d5fcd12d9ca7fc3c68879ab2dfd76290d1346adc9ba106e378a7bbb6d",
+    "sockets_m": {},
+    "source": "source/mechhall.py#flywheel",
+    "style": "stylized-low-poly",
+    "subcategory": "flywheel",
+    "tags": [
+      "momentum",
+      "flywheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.gears": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67482,
+        0.0,
+        -0.32595
+      ],
+      [
+        0.67482,
+        1.61,
+        0.32595
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.793,
+          0
+        ],
+        "size": [
+          1.304,
+          1.586,
+          0.615
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand crank gear pair from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.34964,
+      1.61,
+      0.6519
+    ],
+    "file": "portable/mechhall/gears.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand crank gear pair",
+    "pivot": "ground",
+    "preview": "previews/mechhall/gears.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "669d67d33519a9911080dfbb638bd92147aaee82f8185a2d22fcef27d87f98c2",
+    "sockets_m": {},
+    "source": "source/mechhall.py#gears",
+    "style": "stylized-low-poly",
+    "subcategory": "gears",
+    "tags": [
+      "ratio",
+      "gears",
+      "rotation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.pulley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.628,
+        0.0,
+        -0.3645
+      ],
+      [
+        0.628,
+        2.0405,
+        0.3645
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.002,
+          0
+        ],
+        "size": [
+          1.193,
+          2.004,
+          0.471
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pulley weight display from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.256,
+      2.0405,
+      0.729
+    ],
+    "file": "portable/mechhall/pulley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pulley weight display",
+    "pivot": "ground",
+    "preview": "previews/mechhall/pulley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59e6c567bd58a9f655ee413ee976a5737927be0b43fec6d2e9aa86ee0e8987c0",
+    "sockets_m": {},
+    "source": "source/mechhall.py#pulley",
+    "style": "stylized-low-poly",
+    "subcategory": "pulley",
+    "tags": [
+      "counterweight",
+      "pulley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89217,
+        0.0,
+        -0.33814
+      ],
+      [
+        0.89217,
+        1.35192,
+        0.3475
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6595,
+          0
+        ],
+        "size": [
+          1.742,
+          1.319,
+          0.648
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined roller track from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.78434,
+      1.35192,
+      0.68564
+    ],
+    "file": "portable/mechhall/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined roller track",
+    "pivot": "ground",
+    "preview": "previews/mechhall/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2aa35693a16baa85ee1f59cb3010f47e08f9567b693feb0150d06a6ee1cbe25c",
+    "sockets_m": {},
+    "source": "source/mechhall.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "ramp",
+      "gravity"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.spring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3465,
+        0.0,
+        -0.265
+      ],
+      [
+        0.3465,
+        1.865,
+        0.265
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.928,
+          0
+        ],
+        "size": [
+          0.518,
+          1.856,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring extension gauge from Mechanical Science Exhibits",
+    "dimensions_m": [
+      0.693,
+      1.865,
+      0.53
+    ],
+    "file": "portable/mechhall/spring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring extension gauge",
+    "pivot": "ground",
+    "preview": "previews/mechhall/spring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6237d6e40d8d8ad72fb95f6b716ed3d6614d3e36a11d980fcdd29b91f43df7f4",
+    "sockets_m": {},
+    "source": "source/mechhall.py#spring",
+    "style": "stylized-low-poly",
+    "subcategory": "spring",
+    "tags": [
+      "elasticity",
+      "displacement"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mechhall.wave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8365,
+        0.0,
+        -0.3795
+      ],
+      [
+        0.8365,
+        1.721,
+        0.3915
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8245,
+          0
+        ],
+        "size": [
+          1.663,
+          1.649,
+          0.711
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pendulum wave frame from Mechanical Science Exhibits",
+    "dimensions_m": [
+      1.673,
+      1.721,
+      0.771
+    ],
+    "file": "portable/mechhall/wave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pendulum wave frame",
+    "pivot": "ground",
+    "preview": "previews/mechhall/wave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d697b2cd922f3098cf33c6991c9387b9c6d0c5c81b5e7471bc4b8b3ad709ba5",
+    "sockets_m": {},
+    "source": "source/mechhall.py#wave",
+    "style": "stylized-low-poly",
+    "subcategory": "wave",
+    "tags": [
+      "oscillation",
+      "period"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "science",
+      "mechanics"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

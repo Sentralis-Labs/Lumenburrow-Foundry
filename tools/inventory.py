@@ -342,6 +342,20 @@ eyeclinic
 dental
 vetward
 physiogym
+hearinglab
+limbworks
+dispensary
+mobility
+apronfleet
+fieldlights
+soundhall
+flowhall
+mechhall
+colorhall
+rollpath
+rollgate
+rollstand
+rollscore
 snowlab
 galeprobe
 grainhex
@@ -989,6 +1003,20 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "rollscore": ("rollscore.json", "0.1.0"),
+    "rollstand": ("rollstand.json", "0.1.0"),
+    "rollgate": ("rollgate.json", "0.1.0"),
+    "rollpath": ("rollpath.json", "0.1.0"),
+    "colorhall": ("colorhall.json", "0.1.0"),
+    "mechhall": ("mechhall.json", "0.1.0"),
+    "flowhall": ("flowhall.json", "0.1.0"),
+    "soundhall": ("soundhall.json", "0.1.0"),
+    "fieldlights": ("fieldlights.json", "0.1.0"),
+    "apronfleet": ("apronfleet.json", "0.1.0"),
+    "mobility": ("mobility.json", "0.1.0"),
+    "dispensary": ("dispensary.json", "0.1.0"),
+    "limbworks": ("limbworks.json", "0.1.0"),
+    "hearinglab": ("hearinglab.json", "0.1.0"),
     "physiogym": ("physiogym.json", "0.1.0"),
     "vetward": ("vetward.json", "0.1.0"),
     "dental": ("dental.json", "0.1.0"),

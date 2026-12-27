@@ -905,3 +905,17 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dental Treatment Room | source/dental.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
 | Veterinary Surgery Equipment | source/vetward.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
 | Physiotherapy Gym Equipment | source/physiogym.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Audiology Clinic Equipment | source/hearinglab.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Prosthetics Workshop Equipment | source/limbworks.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Hospital Pharmacy Fixtures | source/dispensary.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Mobility Aids and Transfer Equipment | source/mobility.py, source/mesh.py | Original AI-assisted clinical furniture and equipment. No third-party material. |
+| Airport Service Vehicles | source/apronfleet.py, source/mesh.py | Original AI-assisted airport ground equipment. No third-party material. |
+| Airport Approach Lighting and Navigation | source/fieldlights.py, source/mesh.py | Original AI-assisted airport ground equipment. No third-party material. |
+| Sound and Resonance Exhibits | source/soundhall.py, source/mesh.py | Original AI-assisted science museum exhibits. No third-party material. |
+| Hydraulics and Water Exhibits | source/flowhall.py, source/mesh.py | Original AI-assisted science museum exhibits. No third-party material. |
+| Mechanical Science Exhibits | source/mechhall.py, source/mesh.py | Original AI-assisted science museum exhibits. No third-party material. |
+| Optics and Color Science Gallery | source/colorhall.py, source/mesh.py | Original AI-assisted science museum exhibits. No third-party material. |
+| Wooden Marble Run Tracks | source/rollpath.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
+| Marble Run Junctions and Lifts | source/rollgate.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
+| Marble Run Trestles and Supports | source/rollstand.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
+| Marble Run Starts and Finishes | source/rollscore.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
