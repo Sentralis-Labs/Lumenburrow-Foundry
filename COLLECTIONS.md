@@ -2086,7 +2086,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) · [Models](portable/quillcase) · [Demo](previews/quillcase/quillcase-v0.1.0-preview.png) · [Guide](docs/QUILLCASE.md)
 
+[Painted Caravan Courtyard Stations](showcase/bluecaravan-v0.1.0-contact-sheet.png) · [Models](portable/bluecaravan) · [Demo](previews/bluecaravan/bluecaravan-v0.1.0-preview.png) · [Guide](docs/BLUECARAVAN.md)
+
 [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) · [Models](portable/dyecamp) · [Demo](previews/dyecamp/dyecamp-v0.1.0-preview.png) · [Guide](docs/DYECAMP.md)
+
+[Painted Caravan Tack Alcoves](showcase/saddlerest-v0.1.0-contact-sheet.png) · [Models](portable/saddlerest) · [Demo](previews/saddlerest/saddlerest-v0.1.0-preview.png) · [Guide](docs/SADDLEREST.md)
 
 [Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) · [Models](portable/mewsward) · [Demo](previews/mewsward/mewsward-v0.1.0-preview.png) · [Guide](docs/MEWSWARD.md)
 
@@ -2104,13 +2108,19 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Falconry Birds](showcase/highstoop-v0.1.0-contact-sheet.png) · [Models](portable/highstoop) · [Demo](previews/highstoop/highstoop-v0.1.0-preview.png) · [Guide](docs/HIGHSTOOP.md)
 
+[Painted Felt Room Furnishings](showcase/feltroom-v0.1.0-contact-sheet.png) · [Models](portable/feltroom) · [Demo](previews/feltroom/feltroom-v0.1.0-preview.png) · [Guide](docs/FELTROOM.md)
+
 [Painted Flamingo Flock](showcase/sievebill-v0.1.0-contact-sheet.png) · [Models](portable/sievebill) · [Demo](previews/sievebill/sievebill-v0.1.0-preview.png) · [Guide](docs/SIEVEBILL.md)
 
 [Painted Flamingo Lagoon](showcase/pinkwater-v0.1.0-contact-sheet.png) · [Models](portable/pinkwater) · [Demo](previews/pinkwater/pinkwater-v0.1.0-preview.png) · [Guide](docs/PINKWATER.md)
 
 [Painted Flowering Cherry Trees](showcase/pinkbough-v0.1.0-contact-sheet.png) · [Models](portable/pinkbough) · [Demo](previews/pinkbough/pinkbough-v0.1.0-preview.png) · [Guide](docs/PINKBOUGH.md)
 
+[Painted Guest Tents and Windbreaks](showcase/windtent-v0.1.0-contact-sheet.png) · [Models](portable/windtent) · [Demo](previews/windtent/windtent-v0.1.0-preview.png) · [Guide](docs/WINDTENT.md)
+
 [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) · [Models](portable/tidecourt) · [Demo](previews/tidecourt/tidecourt-v0.1.0-preview.png) · [Guide](docs/TIDECOURT.md)
+
+[Painted Inn Awnings and Textiles](showcase/inncloth-v0.1.0-contact-sheet.png) · [Models](portable/inncloth) · [Demo](previews/inncloth/inncloth-v0.1.0-preview.png) · [Guide](docs/INNCLOTH.md)
 
 [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
 
@@ -2138,6 +2148,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
+[Painted Solar Roofs and Smoke Caps](showcase/sunroof-v0.1.0-contact-sheet.png) · [Models](portable/sunroof) · [Demo](previews/sunroof/sunroof-v0.1.0-preview.png) · [Guide](docs/SUNROOF.md)
+
+[Painted Steppe Meeting House Bays](showcase/steppehall-v0.1.0-contact-sheet.png) · [Models](portable/steppehall) · [Demo](previews/steppehall/steppehall-v0.1.0-preview.png) · [Guide](docs/STEPPEHALL.md)
+
 [Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) · [Models](portable/swanstep) · [Demo](previews/swanstep/swanstep-v0.1.0-preview.png) · [Guide](docs/SWANSTEP.md)
 
 [Painted Swan Ballet Stage](showcase/swanstage-v0.1.0-contact-sheet.png) · [Models](portable/swanstage) · [Demo](previews/swanstage/swanstage-v0.1.0-preview.png) · [Guide](docs/SWANSTAGE.md)
@@ -2151,6 +2165,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) · [Models](portable/perchpost) · [Demo](previews/perchpost/perchpost-v0.1.0-preview.png) · [Guide](docs/PERCHPOST.md)
 
 [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) · [Models](portable/foliofront) · [Demo](previews/foliofront/foliofront-v0.1.0-preview.png) · [Guide](docs/FOLIOFRONT.md)
+
+[Painted Wayside Inn Furniture](showcase/wheatinn-v0.1.0-contact-sheet.png) · [Models](portable/wheatinn) · [Demo](previews/wheatinn/wheatinn-v0.1.0-preview.png) · [Guide](docs/WHEATINN.md)
 
 [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
@@ -2386,19 +2402,31 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Laser Tag Players](showcase/tagteam-v0.1.0-contact-sheet.png) · [Models](portable/tagteam) · [Demo](previews/tagteam/tagteam-v0.1.0-preview.png) · [Guide](docs/TAGTEAM.md)
 
+[Retro Lunar Freight Signals](showcase/moonport-v0.1.0-contact-sheet.png) · [Models](portable/moonport) · [Demo](previews/moonport/moonport-v0.1.0-preview.png) · [Guide](docs/MOONPORT.md)
+
 [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) · [Models](portable/lunardome) · [Demo](previews/lunardome/lunardome-v0.1.0-preview.png) · [Guide](docs/LUNARDOME.md)
 
 [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
 
 [Retro Machine Panel Tiles](showcase/decksteel-v0.1.0-contact-sheet.png) · [Tiles](portable/decksteel) · [Godot render](previews/decksteel/decksteel-v0.1.0-showcase.png) · [Setup](docs/DECKSTEEL.md)
 
+[Retro Moon Freight Trucks](showcase/moontruck-v0.1.0-contact-sheet.png) · [Models](portable/moontruck) · [Demo](previews/moontruck/moontruck-v0.1.0-preview.png) · [Guide](docs/MOONTRUCK.md)
+
 [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) · [Models](portable/mintroom) · [Demo](previews/mintroom/mintroom-v0.1.0-preview.png) · [Guide](docs/MINTROOM.md)
 
 [Retro Neon Night Market](showcase/nightsplice-v0.1.0-contact-sheet.png) · [Models](portable/nightsplice) · [Demo](previews/nightsplice/nightsplice-v0.1.0-preview.png) · [Guide](docs/NIGHTSPLICE.md)
 
+[Retro Orbital Cargo Inspection Drones](showcase/probetug-v0.1.0-contact-sheet.png) · [Models](portable/probetug) · [Demo](previews/probetug/probetug-v0.1.0-preview.png) · [Guide](docs/PROBETUG.md)
+
+[Retro Orbital Container Grapples](showcase/relaycrane-v0.1.0-contact-sheet.png) · [Models](portable/relaycrane) · [Demo](previews/relaycrane/relaycrane-v0.1.0-preview.png) · [Guide](docs/RELAYCRANE.md)
+
+[Retro Orbital Freight Siding and Transfer Rails](showcase/cargospur-v0.1.0-contact-sheet.png) · [Models](portable/cargospur) · [Demo](previews/cargospur/cargospur-v0.1.0-preview.png) · [Guide](docs/CARGOSPUR.md)
+
 [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
+
+[Retro Outpost Freight and Sample Bays](showcase/orbitalbay-v0.1.0-contact-sheet.png) · [Models](portable/orbitalbay) · [Demo](previews/orbitalbay/orbitalbay-v0.1.0-preview.png) · [Guide](docs/ORBITALBAY.md)
 
 [Retro Planetarium Theater](showcase/skyseat-v0.1.0-contact-sheet.png) · [Models](portable/skyseat) · [Demo](previews/skyseat/skyseat-v0.1.0-preview.png) · [Guide](docs/SKYSEAT.md)
 
@@ -2411,6 +2439,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Roller Disco](showcase/glowrink-v0.1.0-contact-sheet.png) · [Models](portable/glowrink) · [Demo](previews/glowrink/glowrink-v0.1.0-preview.png) · [Guide](docs/GLOWRINK.md)
 
 [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
+
+[Retro Rover Loading Lifts](showcase/roverlift-v0.1.0-contact-sheet.png) · [Models](portable/roverlift) · [Demo](previews/roverlift/roverlift-v0.1.0-preview.png) · [Guide](docs/ROVERLIFT.md)
+
+[Retro Sample Capsule Carriers](showcase/capsulecar-v0.1.0-contact-sheet.png) · [Models](portable/capsulecar) · [Demo](previews/capsulecar/capsulecar-v0.1.0-preview.png) · [Guide](docs/CAPSULECAR.md)
 
 [Retro Seaplane Terminal](showcase/floatport-v0.1.0-contact-sheet.png) · [Models](portable/floatport) · [Demo](previews/floatport/floatport-v0.1.0-preview.png) · [Guide](docs/FLOATPORT.md)
 

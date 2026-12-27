@@ -1,0 +1,594 @@
+{
+  "orbitalbay.case": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5585,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.5585,
+        0.7255,
+        0.3545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3625,
+          0
+        ],
+        "size": [
+          1.117,
+          0.725,
+          0.591
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed research case from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      1.117,
+      0.7255,
+      0.65
+    ],
+    "file": "portable/orbitalbay/case.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed research case",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9868ceb6a1854ac61da37d88a37164281d0899ace8d8129918ee7605f2001797",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#case",
+    "style": "stylized-low-poly",
+    "subcategory": "case",
+    "tags": [
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.claw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7135,
+        0.0,
+        -0.2015
+      ],
+      [
+        0.7135,
+        0.557,
+        0.2015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2785,
+          0
+        ],
+        "size": [
+          1.427,
+          0.557,
+          0.403
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open restraint jaws from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      1.427,
+      0.557,
+      0.403
+    ],
+    "file": "portable/orbitalbay/claw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open restraint jaws",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/claw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f050ced337443879643d1d2a3bb2b291a924548d46efbd46cc293d0509bc4cb9",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#claw",
+    "style": "stylized-low-poly",
+    "subcategory": "claw",
+    "tags": [
+      "grab"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.isolation": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.272
+      ],
+      [
+        1.5,
+        2.8,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          3,
+          2.8,
+          0.577
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample isolation lockers from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.608
+    ],
+    "file": "portable/orbitalbay/isolation.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample isolation lockers",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/isolation.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b0ed21aa93f1b7888c45d9cc87e136692ff51eb09cebdbac903bd3809016549",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#isolation",
+    "style": "stylized-low-poly",
+    "subcategory": "isolation",
+    "tags": [
+      "archive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.189,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indigo transfer floor from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      3.0,
+      0.189,
+      3.0
+    ],
+    "file": "portable/orbitalbay/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indigo transfer floor",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a8cc4aa59a5501ab774955c2a0d4a88c5f3cecbe4ddf4636a4e4596116f820d",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.212
+      ],
+      [
+        1.5,
+        0.353,
+        0.2755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1765,
+          0
+        ],
+        "size": [
+          3,
+          0.353,
+          0.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ceiling scan strip from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      3.0,
+      0.353,
+      0.4875
+    ],
+    "file": "portable/orbitalbay/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ceiling scan strip",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "987e5be7a44da4ce1513243c413480d08af591ca6a42c478266b47e0d3b15375",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.recharge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.272
+      ],
+      [
+        1.5,
+        2.8,
+        0.3655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          3,
+          2.8,
+          0.648
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cell charging recess from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.6375
+    ],
+    "file": "portable/orbitalbay/recharge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cell charging recess",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/recharge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff07c2cedba5ddf878f1337267546de8ad469f887ddfe91176a5e2f34cbf1075",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#recharge",
+    "style": "stylized-low-poly",
+    "subcategory": "recharge",
+    "tags": [
+      "power"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.scanner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.272
+      ],
+      [
+        1.5,
+        2.8,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.239,
+          1.26,
+          0
+        ],
+        "size": [
+          0.522,
+          2.52,
+          0.618
+        ]
+      },
+      {
+        "center": [
+          1.239,
+          1.26,
+          0
+        ],
+        "size": [
+          0.522,
+          2.52,
+          0.618
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.567,
+          0
+        ],
+        "size": [
+          2.18,
+          0.466,
+          0.471
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight scan opening from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.608
+    ],
+    "file": "portable/orbitalbay/scanner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight scan opening",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bf19cebcebe0279716fc5fa6b6739aa5c9afdb12485b48f77345207d629ff88",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#scanner",
+    "style": "stylized-low-poly",
+    "subcategory": "scanner",
+    "tags": [
+      "sensors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitalbay.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.326,
+        0.0,
+        -0.2395
+      ],
+      [
+        0.326,
+        1.18689,
+        0.32246
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.559,
+          0
+        ],
+        "size": [
+          0.652,
+          1.118,
+          0.479
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Decontamination spray from Retro Outpost Freight and Sample Bays",
+    "dimensions_m": [
+      0.652,
+      1.18689,
+      0.56196
+    ],
+    "file": "portable/orbitalbay/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Decontamination spray",
+    "pivot": "ground",
+    "preview": "previews/orbitalbay/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30e95d93a15e260a1d2d7170cc8c46af12eaa5261265c3bb83ccc24a9c966760",
+    "sockets_m": {},
+    "source": "source/orbitalbay.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "wash"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

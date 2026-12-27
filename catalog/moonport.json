@@ -1,0 +1,595 @@
+{
+  "moonport.console": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.772,
+        0.0,
+        -0.3525
+      ],
+      [
+        0.772,
+        1.717,
+        0.3525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.86,
+          0
+        ],
+        "size": [
+          1.54,
+          1.72,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight routing console from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      1.544,
+      1.717,
+      0.705
+    ],
+    "file": "portable/moonport/console.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight routing console",
+    "pivot": "ground",
+    "preview": "previews/moonport/console.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f711d12be0a3f1f1af6492bf99222359a6ec5182d8e643b39aefc2724ede0023",
+    "sockets_m": {},
+    "source": "source/moonport.py#console",
+    "style": "stylized-low-poly",
+    "subcategory": "console",
+    "tags": [
+      "switch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5775,
+        0.0,
+        -0.292
+      ],
+      [
+        0.5775,
+        2.1015,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.075,
+          0
+        ],
+        "size": [
+          1.24,
+          2.15,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossed stop board from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      1.155,
+      2.1015,
+      0.584
+    ],
+    "file": "portable/moonport/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossed stop board",
+    "pivot": "ground",
+    "preview": "previews/moonport/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cd07c7a908183d94ac85e0ae4b818fc1df347ac0e51e2442858ab3f16904626",
+    "sockets_m": {},
+    "source": "source/moonport.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "stop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56313,
+        0.0,
+        -0.406
+      ],
+      [
+        0.56313,
+        1.76213,
+        0.406
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.885,
+          0
+        ],
+        "size": [
+          1.13,
+          1.77,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Approach speed dial from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      1.12626,
+      1.76213,
+      0.812
+    ],
+    "file": "portable/moonport/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Approach speed dial",
+    "pivot": "ground",
+    "preview": "previews/moonport/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ed603bcefd28fe2211637369ef375276e0804c43a1f1b69b45e6a72fc1fbc7d",
+    "sockets_m": {},
+    "source": "source/moonport.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "speed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.flare": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.447,
+        0,
+        -0.447
+      ],
+      [
+        0.447,
+        0.822,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.415,
+          0
+        ],
+        "size": [
+          0.89,
+          0.83,
+          0.89
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Magnetic pad flare from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      0.894,
+      0.822,
+      0.894
+    ],
+    "file": "portable/moonport/flare.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Magnetic pad flare",
+    "pivot": "ground",
+    "preview": "previews/moonport/flare.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e95ed882194734d04679db2443f6b223aa41338375ca83493ce5870aca5cb224",
+    "sockets_m": {},
+    "source": "source/moonport.py#flare",
+    "style": "stylized-low-poly",
+    "subcategory": "flare",
+    "tags": [
+      "flare"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.gantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.396,
+        0.0,
+        -0.179
+      ],
+      [
+        1.396,
+        2.574,
+        0.262
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.217,
+          1.075,
+          0
+        ],
+        "size": [
+          0.314,
+          2.15,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          1.217,
+          1.075,
+          0
+        ],
+        "size": [
+          0.314,
+          2.15,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.361,
+          0
+        ],
+        "size": [
+          2.78,
+          0.422,
+          0.372
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berth alignment gate from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      2.792,
+      2.574,
+      0.441
+    ],
+    "file": "portable/moonport/gantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berth alignment gate",
+    "pivot": "ground",
+    "preview": "previews/moonport/gantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1eda20d1c4117b0798c0eb0dac37b28a0b374c1ae2534d711f16774bceb324e0",
+    "sockets_m": {},
+    "source": "source/moonport.py#gantry",
+    "style": "stylized-low-poly",
+    "subcategory": "gantry",
+    "tags": [
+      "gantry",
+      "berth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.scanner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6185,
+        0.0,
+        -0.447
+      ],
+      [
+        0.6185,
+        1.92746,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.21,
+          1.92,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotary docking scanner from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      1.237,
+      1.92746,
+      0.894
+    ],
+    "file": "portable/moonport/scanner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotary docking scanner",
+    "pivot": "ground",
+    "preview": "previews/moonport/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6bd866ba6aaadc5e59100efd00f26edd47a519138e8958eb33c380e496d9f15",
+    "sockets_m": {},
+    "source": "source/moonport.py#scanner",
+    "style": "stylized-low-poly",
+    "subcategory": "scanner",
+    "tags": [
+      "scanner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.292,
+        0.0,
+        -0.292
+      ],
+      [
+        0.292,
+        2.221,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.11,
+          0
+        ],
+        "size": [
+          0.58,
+          2.22,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked traffic beacon from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      0.584,
+      2.221,
+      0.584
+    ],
+    "file": "portable/moonport/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked traffic beacon",
+    "pivot": "ground",
+    "preview": "previews/moonport/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc3c9920e32d94c1464736ac146c099fb090d7e9bd6b17c7ba570b493c1d11b8",
+    "sockets_m": {},
+    "source": "source/moonport.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonport.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83,
+        0.0,
+        -0.292
+      ],
+      [
+        0.83,
+        2.072,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.035,
+          0
+        ],
+        "size": [
+          1.65,
+          2.07,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lane change chevrons from Retro Lunar Freight Signals",
+    "dimensions_m": [
+      1.66,
+      2.072,
+      0.584
+    ],
+    "file": "portable/moonport/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lane change chevrons",
+    "pivot": "ground",
+    "preview": "previews/moonport/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61ffc4932a6cab07e47e2da00624946b1e091b410dd11d749cd50e1a194f9170",
+    "sockets_m": {},
+    "source": "source/moonport.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "lane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
