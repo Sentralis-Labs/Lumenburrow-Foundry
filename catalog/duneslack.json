@@ -1,0 +1,674 @@
+{
+  "duneslack.breach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.4507,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          3,
+          0.19,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sinuous breach from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.4507,
+      3.0
+    ],
+    "file": "portable/duneslack/breach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sinuous breach",
+    "pivot": "ground",
+    "preview": "previews/duneslack/breach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "017193a3032d896e6b9d144ac819a4a7cb37116388255a1cac33faa1fb91dbca",
+    "sockets_m": {},
+    "source": "source/duneslack.py#breach",
+    "style": "stylized-low-poly",
+    "subcategory": "breach",
+    "tags": [
+      "breach",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 752,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.brine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.56976,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brine crystal heads from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.56976,
+      3.0
+    ],
+    "file": "portable/duneslack/brine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brine crystal heads",
+    "pivot": "ground",
+    "preview": "previews/duneslack/brine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "258a7006efb31d7000283b571a46c14926e6ddab8e76b3d0fbb82a940f505ef1",
+    "sockets_m": {},
+    "source": "source/duneslack.py#brine",
+    "style": "stylized-low-poly",
+    "subcategory": "brine",
+    "tags": [
+      "crystal",
+      "field"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.crust": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.321,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          3,
+          0.19,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dry salt polygons from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.321,
+      3.0
+    ],
+    "file": "portable/duneslack/crust.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dry salt polygons",
+    "pivot": "ground",
+    "preview": "previews/duneslack/crust.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb6e3ac969c37253c75147b7f09e39c1c4cfbbcba743e44b9a9e108642a4e9e8",
+    "sockets_m": {},
+    "source": "source/duneslack.py#crust",
+    "style": "stylized-low-poly",
+    "subcategory": "crust",
+    "tags": [
+      "cracked",
+      "salt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 1224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.ledges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.453,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt stair fringe from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.453,
+      3.0
+    ],
+    "file": "portable/duneslack/ledges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt stair fringe",
+    "pivot": "ground",
+    "preview": "previews/duneslack/ledges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "638d93d55c8b86b6839b14bde6073c3a353850d94396be4f8827bded9860eb1c",
+    "sockets_m": {},
+    "source": "source/duneslack.py#ledges",
+    "style": "stylized-low-poly",
+    "subcategory": "ledges",
+    "tags": [
+      "shelf",
+      "crust"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.outwash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.48684,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          3,
+          0.19,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outwash curl from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.48684,
+      3.0
+    ],
+    "file": "portable/duneslack/outwash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outwash curl",
+    "pivot": "ground",
+    "preview": "previews/duneslack/outwash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00dde7474cfba1751fb131ab4d8178ab596e01d39e7b7e00df3f70ddb85472f6",
+    "sockets_m": {},
+    "source": "source/duneslack.py#outwash",
+    "style": "stylized-low-poly",
+    "subcategory": "outwash",
+    "tags": [
+      "sediment",
+      "drift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.pocket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.42927,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two briny pockets from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.42927,
+      3.0
+    ],
+    "file": "portable/duneslack/pocket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two briny pockets",
+    "pivot": "ground",
+    "preview": "previews/duneslack/pocket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbdbc72e375a608a01a9ebe1f665a2a2b63caf151aeca48ffd85083d50509446",
+    "sockets_m": {},
+    "source": "source/duneslack.py#pocket",
+    "style": "stylized-low-poly",
+    "subcategory": "pocket",
+    "tags": [
+      "brackish",
+      "ponds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.spring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.44813,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          3,
+          0.19,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue slack spring from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.44813,
+      3.0
+    ],
+    "file": "portable/duneslack/spring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue slack spring",
+    "pivot": "ground",
+    "preview": "previews/duneslack/spring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33daa1eb5426ef990fa239e8f301f24914a857fa47b841f76ee30a7a34ff11b9",
+    "sockets_m": {},
+    "source": "source/duneslack.py#spring",
+    "style": "stylized-low-poly",
+    "subcategory": "spring",
+    "tags": [
+      "mineral",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duneslack.windrows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.348,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.095,
+          0.99
+        ],
+        "size": [
+          3,
+          0.19,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rust strand lines from Seasonal Dune Hollows and Salt Pans",
+    "dimensions_m": [
+      3.0,
+      0.348,
+      3.0
+    ],
+    "file": "portable/duneslack/windrows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rust strand lines",
+    "pivot": "ground",
+    "preview": "previews/duneslack/windrows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6bce2d3a4c48cc6cc65d426f3854074927f9c79439f4e7afa6a795da3a01064",
+    "sockets_m": {},
+    "source": "source/duneslack.py#windrows",
+    "style": "stylized-low-poly",
+    "subcategory": "windrows",
+    "tags": [
+      "wrack",
+      "lines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sand",
+      "dunes"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
