@@ -1,0 +1,572 @@
+{
+  "feedfloor.barrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.664,
+        0.0,
+        -1.09134
+      ],
+      [
+        0.664,
+        1.19691,
+        0.6965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.518,
+          0
+        ],
+        "size": [
+          1.161,
+          1.036,
+          1.386
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meal barrow from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.328,
+      1.19691,
+      1.78784
+    ],
+    "file": "portable/feedfloor/barrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meal barrow",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/barrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b69aaf586fa69dbf672ebbb99fe1574f00ffcb6e9274c004444ba0c90550163d",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#barrow",
+    "style": "stylized-low-poly",
+    "subcategory": "barrow",
+    "tags": [
+      "wheel",
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.flakes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7855,
+        0.0,
+        -0.507
+      ],
+      [
+        0.7855,
+        1.861,
+        0.649
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8665,
+          0
+        ],
+        "size": [
+          1.421,
+          1.733,
+          0.912
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oat flaking rolls from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.571,
+      1.861,
+      1.156
+    ],
+    "file": "portable/feedfloor/flakes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oat flaking rolls",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/flakes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c51b7a3caf8def2a5105db6b6e1d69037e075f1c0ee4affff8e3a83c0226eae",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#flakes",
+    "style": "stylized-low-poly",
+    "subcategory": "flakes",
+    "tags": [
+      "flatten",
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58,
+        0.0,
+        -0.569
+      ],
+      [
+        0.81,
+        2.284,
+        0.569
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.066,
+          0
+        ],
+        "size": [
+          1.012,
+          2.132,
+          0.869
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed portion gate from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.39,
+      2.284,
+      1.138
+    ],
+    "file": "portable/feedfloor/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed portion gate",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d729f8bb62d29c852bf45da95a488aca727f4c3c244a1949dc19ffef59c5fa4",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "metering"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.pellets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.817,
+        0.0,
+        -0.608
+      ],
+      [
+        0.817,
+        1.56155,
+        0.6985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.698,
+          0
+        ],
+        "size": [
+          1.106,
+          1.396,
+          1.069
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pellet die plate from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.634,
+      1.56155,
+      1.3065
+    ],
+    "file": "portable/feedfloor/pellets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pellet die plate",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/pellets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "808fdcbcaa1803a19bff3ac12077094e69243fd2d4b4bb96784408a5b04c5f34",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#pellets",
+    "style": "stylized-low-poly",
+    "subcategory": "pellets",
+    "tags": [
+      "press"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.246,
+        0.0,
+        -0.476
+      ],
+      [
+        1.246,
+        2.365,
+        0.476
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1705,
+          0
+        ],
+        "size": [
+          2.206,
+          2.341,
+          0.642
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed bucket rail from Feed Preparation and Transfer",
+    "dimensions_m": [
+      2.492,
+      2.365,
+      0.952
+    ],
+    "file": "portable/feedfloor/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed bucket rail",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1fa930a28f67c14a8793d9eab82a9654546654cab6df5cce252cabf6b8ff424b",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "delivery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.steam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.751,
+        0.0,
+        -0.493
+      ],
+      [
+        0.822,
+        1.857,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7285,
+          0
+        ],
+        "size": [
+          1.491,
+          1.457,
+          0.929
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed steaming drum from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.573,
+      1.857,
+      0.986
+    ],
+    "file": "portable/feedfloor/steam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed steaming drum",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/steam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b06b1904a5c1ac3a87d0e326a62068f9e74461581610ea20a0db4c6c1032b573",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#steam",
+    "style": "stylized-low-poly",
+    "subcategory": "steam",
+    "tags": [
+      "steam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.tilt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.732,
+        0.0,
+        -0.767
+      ],
+      [
+        0.721,
+        1.82223,
+        0.6955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7655,
+          0
+        ],
+        "size": [
+          1.331,
+          1.531,
+          1.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sack tipping cradle from Feed Preparation and Transfer",
+    "dimensions_m": [
+      1.453,
+      1.82223,
+      1.4625
+    ],
+    "file": "portable/feedfloor/tilt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sack tipping cradle",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/tilt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ae147c0fa41f8152bd9fbf27ade272a3f7853567852f7cb81f899f7c734a489",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#tilt",
+    "style": "stylized-low-poly",
+    "subcategory": "tilt",
+    "tags": [
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feedfloor.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.466,
+        0,
+        -0.466
+      ],
+      [
+        0.466,
+        1.936,
+        0.512
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.888,
+          0
+        ],
+        "size": [
+          0.819,
+          1.776,
+          0.833
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mash water measure from Feed Preparation and Transfer",
+    "dimensions_m": [
+      0.932,
+      1.936,
+      0.978
+    ],
+    "file": "portable/feedfloor/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mash water measure",
+    "pivot": "ground",
+    "preview": "previews/feedfloor/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d43cbb74a9687ee99e78eda5b8e234b11d5faa28278575bb5bf12abfffdd028",
+    "sockets_m": {},
+    "source": "source/feedfloor.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "dose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
