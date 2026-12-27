@@ -51,13 +51,13 @@ def tapir(pose):
         y=side*size*.751+yaw*.772
         a=(.657,yaw*.442+side*.129,hz+.212)
         b=(.57,yaw*.442+side*.227,hz+.406)
-        rod(a,b,.091,17,8)
-        rod(b,(b[0]-.016,b[1]+side*.014,b[2]+.047),.085,23,8)
+        rod(a,b,.091,17,6)
+        rod(b,(b[0]-.016,b[1]+side*.014,b[2]+.047),.085,23,6)
         if sleep:
             rod((.861,y,hz+.069),(.971,y+side*.013,hz+.048),.026,16,6)
         else:
             rod((.918,y-.052*side,hz+.086),(.918,y+.031*side,hz+.086),.054,16,8)
-            rod((.939,y+.021*side,hz+.104),(.939,y+.043*side,hz+.104),.016,23,6)
+            rod((.939,y+.021*side,hz+.104),(.939,y+.043*side,hz+.104),.016,23,4)
         for front in (-1,1):
             x=front*.513
             offset={'walk':.223,'dash':.346,'stretch':.271,'calf':.14}.get(pose,.046)
@@ -73,17 +73,17 @@ def tapir(pose):
                 fy=side*.317
                 knee=x-.069
                 kz=.181
-            rod((x,side*.172,z+.036),(knee,fy,kz),.141,brown,7)
-            rod((knee,fy,kz+.033),(foot,fy,top+.104),.091,17,7)
-            pot(foot+.021,fy,top,[(0,.107),(.087,.112),(.138,.072)],16,7)
+            rod((x,side*.172,z+.036),(knee,fy,kz),.141,brown,6)
+            rod((knee,fy,kz+.033),(foot,fy,top+.104),.091,17,6)
+            pot(foot+.021,fy,top,[(0,.107),(.087,.112),(.138,.072)],16,6)
             for j in (-1,1):
                 box(foot+.111,fy+j*.037,top+.036,.059,.059,.072,19)
         if young:
             for j in range(4):
                 x=-.584+j*.254
                 d=(.338,.38,.376,.359)[j]
-                rod((x,side*d,z+.045),(x+.167,side*(d-.006),z+.089),.034,23,6)
-                rod((x+.061,side*(d-.052),z+.203),(x+.146,side*(d-.048),z+.216),.031,22,6)
+                rod((x,side*d,z+.045),(x+.167,side*(d-.006),z+.089),.034,23,4)
+                rod((x+.061,side*(d-.052),z+.203),(x+.146,side*(d-.048),z+.216),.031,22,4)
     if young:
         from source.mesh import faces
         for i,(points,c) in enumerate(faces):
