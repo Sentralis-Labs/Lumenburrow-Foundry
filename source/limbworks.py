@@ -116,18 +116,23 @@ def dryer():
         pot(x, -.124, 1.091, [(0, r*1.04), (.037, r*1.04)], S, 8)
 
 
-def rails():
-    # A low deck joins both rails and leaves a clear walk-through.
-    box(0, 0, .007, 2.91, 1.284, .014, 6)
-    for i in range(9):
-        box(.307*(i-4), 0, .015, .107, .051, .005, P)
+def gaitmat():
+    # Two pressure strips with opposing optical gates and an offline histogram.
+    box(0, 0, .005, 2.528, 1.284, .01, D)
     for s in (-1, 1):
-        box(0, s*.537, .044, 2.81, .142, .074, T)
-        for x in (-1.164, 0, 1.164):
-            box(x, s*.537, .332, .085, .081, .522, E)
-            box(x, s*.537, .593, .105, .092, .071, A)
-            box(x, s*.537, .766, .052, .049, .291, S)
-        rod((-1.436, s*.537, .921), (1.436, s*.537, .921), .042, 3, 8)
+        box(0, s*.225, .012, 2.479, .432, .009, T)
+        for i in range(6):
+            x = .391*(i-2.5)
+            box(x, s*.225, .017, .363, .397, .005, E if (i+(s+1)//2)%2 else 6)
+        for x in (-1.121, 1.121):
+            box(x, s*.552, .094, .144, .138, .178, S)
+            box(x, s*.552, .194, .188, .157, .086, T)
+            box(x, s*.471, .198, .113, .025, .039, A)
+    box(.369, .556, .308, .161, .144, .606, S)
+    box(.369, .558, .736, .679, .126, .369, T)
+    box(.369, .494, .74, .577, .042, .29, D)
+    for i, h in enumerate((.044, .115, .206, .152, .091, .237, .073, .051)):
+        box(.369+(i-3.5)*.066, .469, .614+h/2, .04, .015, h, A if i == 5 else 13)
 
 
 def seat():
@@ -153,13 +158,14 @@ items = {
     dryer: ("Hanging cast dryer", "casts rack", (1.19, 1.307, .542), (-.523, 1.41, 0, 0)),
     former: ("Socket vacuum former", "socket molding", (.873, 1.627, .725), (.793, 1.41, 0, 0)),
     grinder: ("Twin finishing wheels", "buffing tool", (.798, 1.252, .503), (1.932, 1.41, 0, 0)),
-    rails: ("Training parallel bars", "walkway rehabilitation", None, (0, 0, 0, 0)),
+    gaitmat: ("Gait pressure scanner", "sensors footprint", None, (0, 0, 0, 0)),
     stride: ("Prosthetic leg display", "prosthesis knee foot", (.317, 1.021, .382), (-1.463, -1.457, 0, 0)),
     grasp: ("Mechanical hand demonstrator", "prosthesis fingers", (.318, .451, .239), (-.503, -1.457, 0, 0)),
     seat: ("Calf support fitting chair", "chair footrest", None, (.928, -1.457, 0, 0)),
 }
 proxies = {
-    "rails": [proxy(0, .472, s*.537, 2.857, .944, .131) for s in (-1, 1)],
+    "gaitmat": [proxy(x, .121, z, .177, .226, .158) for x in (-1.121, 1.121) for z in (-.552, .552)]
+               + [proxy(.369, .463, -.556, .172, .915, .163)],
     "seat": [proxy(0, .302, -.121, .63, .604, .534),
              proxy(0, .865, -.324, .572, .511, .123),
              proxy(0, .254, .423, .401, .162, .177)],

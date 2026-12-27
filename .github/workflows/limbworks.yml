@@ -50,7 +50,7 @@ jobs:
               p=capture(fn)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert all(not a.defects for a in p),fn.__name__
-              if fn==g.rails:
+              if fn==g.gaitmat:
                   assert all(a.bounds[2][1]<.025 or a.bounds[1][0]>.435 or a.bounds[1][1]<-.435 for a in p)
               else:
                   assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
@@ -71,7 +71,7 @@ jobs:
       - name: Compare committed catalog and GLBs
         if: github.event_name == 'pull_request'
         run: |
-          python3 foundry.py pack limbworks.grasp limbworks.rails --out build/selected-limbworks
+          python3 foundry.py pack limbworks.grasp limbworks.gaitmat --out build/selected-limbworks
           cmp build/limbworks/limbworks.json catalog/limbworks.json
           diff -qr build/limbworks/package/portable/limbworks portable/limbworks
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
