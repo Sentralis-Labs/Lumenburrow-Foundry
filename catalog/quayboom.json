@@ -1,0 +1,582 @@
+{
+  "quayboom.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.14932
+      ],
+      [
+        1.3,
+        0.5685,
+        0.14932
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.275,
+          0
+        ],
+        "size": [
+          2.6,
+          0.55,
+          0.3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Segmented spill curtain from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.5685,
+      0.29864
+    ],
+    "file": "portable/quayboom/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Segmented spill curtain",
+    "pivot": "ground",
+    "preview": "previews/quayboom/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c421e78cbe6fb2860921964c0a19c26534b226498d6dde9b23a3f5d2147b9ff",
+    "sockets_m": {},
+    "source": "source/quayboom.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "spill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.debris": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.257
+      ],
+      [
+        1.3,
+        0.9745,
+        0.257
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          2.6,
+          0.94,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Debris screen fence from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.9745,
+      0.514
+    ],
+    "file": "portable/quayboom/debris.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Debris screen fence",
+    "pivot": "ground",
+    "preview": "previews/quayboom/debris.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c82ae82b05f4eac9bfb2f4bb5d3a1db5cdef69a5bbb3e96c00b97246e3a2f981",
+    "sockets_m": {},
+    "source": "source/quayboom.py#debris",
+    "style": "stylized-low-poly",
+    "subcategory": "debris",
+    "tags": [
+      "mesh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.flare": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.2292
+      ],
+      [
+        1.3,
+        1.632,
+        0.2292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          2.6,
+          0.56,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazard marker boom from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      1.632,
+      0.4584
+    ],
+    "file": "portable/quayboom/flare.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazard marker boom",
+    "pivot": "ground",
+    "preview": "previews/quayboom/flare.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91ada07aee7d6fd68e2008236aee5bb6eb4fcf94f826bedd5da512241cf51373",
+    "sockets_m": {},
+    "source": "source/quayboom.py#flare",
+    "style": "stylized-low-poly",
+    "subcategory": "flare",
+    "tags": [
+      "beacon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.hinge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -1.179
+      ],
+      [
+        1.3,
+        0.857,
+        1.179
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          2.6,
+          0.56,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross boom junction from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.857,
+      2.358
+    ],
+    "file": "portable/quayboom/hinge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross boom junction",
+    "pivot": "ground",
+    "preview": "previews/quayboom/hinge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "741b5b9fbae206a73db0a36c4f96700380713d5d9e6d65aeadc1c0db77df08b9",
+    "sockets_m": {},
+    "source": "source/quayboom.py#hinge",
+    "style": "stylized-low-poly",
+    "subcategory": "hinge",
+    "tags": [
+      "joint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.inlet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.1885
+      ],
+      [
+        1.3,
+        0.544,
+        1.0175
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.254,
+          0
+        ],
+        "size": [
+          2.6,
+          0.508,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.354,
+          0.538
+        ],
+        "size": [
+          2.283,
+          0.338,
+          0.887
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Debris capture throat from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.544,
+      1.206
+    ],
+    "file": "portable/quayboom/inlet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Debris capture throat",
+    "pivot": "ground",
+    "preview": "previews/quayboom/inlet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a488491a88dd9650bb705cb9e71cf3737f33c7639c3f890cf29558ed21f7bef",
+    "sockets_m": {},
+    "source": "source/quayboom.py#inlet",
+    "style": "stylized-low-poly",
+    "subcategory": "inlet",
+    "tags": [
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.skimmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.64232
+      ],
+      [
+        1.3,
+        0.7845,
+        0.64232
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          2.6,
+          0.65,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin float skimmer from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.7845,
+      1.28464
+    ],
+    "file": "portable/quayboom/skimmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin float skimmer",
+    "pivot": "ground",
+    "preview": "previews/quayboom/skimmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0361edfe34932d510a1c9d5abc86e642b2d10f4fd8abd2ce82fec04d4c97fb44",
+    "sockets_m": {},
+    "source": "source/quayboom.py#skimmer",
+    "style": "stylized-low-poly",
+    "subcategory": "skimmer",
+    "tags": [
+      "recovery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.sponge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.40336
+      ],
+      [
+        1.3,
+        0.599,
+        0.40336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          2.6,
+          0.56,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired absorbent rolls from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.599,
+      0.80672
+    ],
+    "file": "portable/quayboom/sponge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired absorbent rolls",
+    "pivot": "ground",
+    "preview": "previews/quayboom/sponge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78186e4276db57d9c3a219f9b2172b1edd0cc9ce275f911e370e307576647fee",
+    "sockets_m": {},
+    "source": "source/quayboom.py#sponge",
+    "style": "stylized-low-poly",
+    "subcategory": "sponge",
+    "tags": [
+      "pad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quayboom.weights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3,
+        0.0,
+        -0.253
+      ],
+      [
+        1.3,
+        0.6815,
+        0.253
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          2.6,
+          0.64,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ballast drum line from Floating Harbor Containment Barriers",
+    "dimensions_m": [
+      2.6,
+      0.6815,
+      0.506
+    ],
+    "file": "portable/quayboom/weights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ballast drum line",
+    "pivot": "ground",
+    "preview": "previews/quayboom/weights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c75c6b50a1bee1b99b183d9b18f2e7da4e3936763c4e898e6ec625c9fc20125",
+    "sockets_m": {},
+    "source": "source/quayboom.py#weights",
+    "style": "stylized-low-poly",
+    "subcategory": "weights",
+    "tags": [
+      "anchor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -15,13 +15,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farms and food production](#farms-and-food-production) | [141](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [67](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [38](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [63](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [77](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [74](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [60](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [68](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -1176,10 +1176,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) | [Models](portable/giltstripe) | [Guide](docs/GILTSTRIPE.md) |
 | [Cozy Lily Pond Bandstand](showcase/lilygig-v0.1.0-contact-sheet.png) | [Models](portable/lilygig) | [Guide](docs/LILYGIG.md) |
 | [Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) | [Models](portable/gourdglow) | [Guide](docs/GOURDGLOW.md) |
+| [Cue Lights and Backstage Communications](showcase/cuebox-v0.1.0-contact-sheet.png) | [Models](portable/cuebox) | [Guide](docs/CUEBOX.md) |
 | [Festival Games and Puppet Stage](showcase/pennypop-v0.1.0-contact-sheet.png) | [Models](portable/pennypop) | [Guide](docs/PENNYPOP.md) |
 | [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](portable/maskfire) | [Guide](docs/MASKFIRE.md) |
 | [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](portable/bowhollow) | [Guide](docs/BOWHOLLOW.md) |
 | [Film Projection Booth](showcase/framegate-v0.1.0-contact-sheet.png) | [Models](portable/framegate) | [Guide](docs/FRAMEGATE.md) |
+| [Fly Loft Guides and Counterweight Racks](showcase/flyloft-v0.1.0-contact-sheet.png) | [Models](portable/flyloft) | [Guide](docs/FLYLOFT.md) |
 | [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) | [Models](portable/skyfair) | [Guide](docs/SKYFAIR.md) |
 | [Illusion Theater](showcase/velvetmoon-v0.1.0-contact-sheet.png) | [Models](portable/velvetmoon) | [Guide](docs/VELVETMOON.md) |
 | [Kite Maker Workshop](showcase/windshop-v0.1.0-contact-sheet.png) | [Models](portable/windshop) | [Guide](docs/WINDSHOP.md) |
@@ -1191,12 +1193,18 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) | [Models](portable/pulsepark) | [Guide](docs/PULSEPARK.md) |
 | [Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) | [Models](portable/courtband) | [Guide](docs/COURTBAND.md) |
 | [Painted Swan Ballet Stage](showcase/swanstage-v0.1.0-contact-sheet.png) | [Models](portable/swanstage) | [Guide](docs/SWANSTAGE.md) |
+| [Prompt Corner and Stage Management](showcase/promptdesk-v0.1.0-contact-sheet.png) | [Models](portable/promptdesk) | [Guide](docs/PROMPTDESK.md) |
 | [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](portable/groovefold) | [Guide](docs/GROOVEFOLD.md) |
 | [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](portable/velvetake) | [Guide](docs/VELVETAKE.md) |
 | [Retro Planetarium Theater](showcase/skyseat-v0.1.0-contact-sheet.png) | [Models](portable/skyseat) | [Guide](docs/SKYSEAT.md) |
+| [Scenery Trucks and Revolves](showcase/scenewagon-v0.1.0-contact-sheet.png) | [Models](portable/scenewagon) | [Guide](docs/SCENEWAGON.md) |
+| [Scenic Cloth and Backdrop Painting](showcase/dropcloth-v0.1.0-contact-sheet.png) | [Models](portable/dropcloth) | [Guide](docs/DROPCLOTH.md) |
+| [Scenic Flats and Carpentry](showcase/flatshop-v0.1.0-contact-sheet.png) | [Models](portable/flatshop) | [Guide](docs/FLATSHOP.md) |
 | [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) | [Models](portable/trickbox) | [Guide](docs/TRICKBOX.md) |
 | [Tavern Music Stage](showcase/honeystring-v0.1.0-contact-sheet.png) | [Models](portable/honeystring) | [Guide](docs/HONEYSTRING.md) |
 | [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) | [Models](portable/plumepaint) | [Guide](docs/PLUMEPAINT.md) |
+| [Theater Trapdoors and Lift Platforms](showcase/trapdeck-v0.1.0-contact-sheet.png) | [Models](portable/trapdeck) | [Guide](docs/TRAPDECK.md) |
+| [Touring Instrument and Stage Cases](showcase/roadcase-v0.1.0-contact-sheet.png) | [Models](portable/roadcase) | [Guide](docs/ROADCASE.md) |
 | [Tournament Stands and Awards](showcase/crownrow-v0.1.0-contact-sheet.png) | [Models](portable/crownrow) | [Guide](docs/CROWNROW.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -1772,8 +1780,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dragon Prow Longship](showcase/wavewyrm-v0.1.0-contact-sheet.png) | [Models](portable/wavewyrm) | [Guide](docs/WAVEWYRM.md) |
 | [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](portable/keelpit) | [Guide](docs/KEELPIT.md) |
 | [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) | [Models](portable/brinehook) | [Guide](docs/BRINEHOOK.md) |
+| [Floating Harbor Containment Barriers](showcase/quayboom-v0.1.0-contact-sheet.png) | [Models](portable/quayboom) | [Guide](docs/QUAYBOOM.md) |
+| [Floating Repair Workshops](showcase/floatshop-v0.1.0-contact-sheet.png) | [Models](portable/floatshop) | [Guide](docs/FLOATSHOP.md) |
 | [Freight Harnesses and Rigging Store](showcase/slingshed-v0.1.0-contact-sheet.png) | [Models](portable/slingshed) | [Guide](docs/SLINGSHED.md) |
 | [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) | [Models](portable/chainford) | [Guide](docs/CHAINFORD.md) |
+| [Harbor Launch Ramps and Dock Approaches](showcase/slipbase-v0.1.0-contact-sheet.png) | [Models](portable/slipbase) | [Guide](docs/SLIPBASE.md) |
+| [Harbor Tenders and Workboats](showcase/tugquay-v0.1.0-contact-sheet.png) | [Models](portable/tugquay) | [Guide](docs/TUGQUAY.md) |
+| [Hull Maintenance Pontoons](showcase/hullpatch-v0.1.0-contact-sheet.png) | [Models](portable/hullpatch) | [Guide](docs/HULLPATCH.md) |
 | [Lagoon Gondola Landing](showcase/lagoonwalk-v0.1.0-contact-sheet.png) | [Models](portable/lagoonwalk) | [Guide](docs/LAGOONWALK.md) |
 | [Lagoon Gondolas and Rowing Gear](showcase/lagoonboat-v0.1.0-contact-sheet.png) | [Models](portable/lagoonboat) | [Guide](docs/LAGOONBOAT.md) |
 | [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](portable/wickglass) | [Guide](docs/WICKGLASS.md) |
@@ -1788,6 +1801,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) | [Models](portable/tidecourt) | [Guide](docs/TIDECOURT.md) |
 | [Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) | [Models](portable/chartberth) | [Guide](docs/CHARTBERTH.md) |
 | [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](portable/keelcove) | [Guide](docs/KEELCOVE.md) |
+| [Port Service Skiffs](showcase/portskiff-v0.1.0-contact-sheet.png) | [Models](portable/portskiff) | [Guide](docs/PORTSKIFF.md) |
 | [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
 | [Raised River Warehouse Foundations and Flood Bays](showcase/quaystore-v0.1.0-contact-sheet.png) | [Models](portable/quaystore) | [Guide](docs/QUAYSTORE.md) |
 | [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](portable/rushwing) | [Guide](docs/RUSHWING.md) |
@@ -1800,6 +1814,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
 | [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) | [Models](portable/tallowquay) | [Guide](docs/TALLOWQUAY.md) |
 | [Shipbuilding Yard](showcase/ribshore-v0.1.0-contact-sheet.png) | [Models](portable/ribshore) | [Guide](docs/RIBSHORE.md) |
+| [Shore Power and Dock Utilities](showcase/dockpower-v0.1.0-contact-sheet.png) | [Models](portable/dockpower) | [Guide](docs/DOCKPOWER.md) |
+| [Shoreline Haul Out Rails and Hull Supports](showcase/launchpad-v0.1.0-contact-sheet.png) | [Models](portable/launchpad) | [Guide](docs/LAUNCHPAD.md) |
 | [Stylized Coral Fan Gardens](showcase/fanbank-v0.1.0-contact-sheet.png) | [Models](portable/fanbank) | [Guide](docs/FANBANK.md) |
 | [Stylized Pearl Diving Outpost](showcase/pearldome-v0.1.0-contact-sheet.png) | [Models](portable/pearldome) | [Guide](docs/PEARLDOME.md) |
 | [Stylized Shell Beach](showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](portable/spiraltide) | [Guide](docs/SPIRALTIDE.md) |

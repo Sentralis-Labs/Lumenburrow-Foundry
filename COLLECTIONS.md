@@ -714,6 +714,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Crystal Shelves and Cave Roots](showcase/prismhush-v0.1.0-contact-sheet.png) · [Models](portable/prismhush) · [Demo](previews/prismhush/prismhush-v0.1.0-preview.png) · [Guide](docs/PRISMHUSH.md)
 
+[Cue Lights and Backstage Communications](showcase/cuebox-v0.1.0-contact-sheet.png) · [Models](portable/cuebox) · [Demo](previews/cuebox/cuebox-v0.1.0-preview.png) · [Guide](docs/CUEBOX.md)
+
 [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) · [Sprites](portable/cycadhatch) · [Godot render](previews/cycadhatch/cycadhatch-v0.1.0-showcase.png) · [Setup](docs/CYCADHATCH.md)
 
 [Cypress Swamp Plants](showcase/kneewater-v0.1.0-contact-sheet.png) · [Models](portable/kneewater) · [Demo](previews/kneewater/kneewater-v0.1.0-preview.png) · [Guide](docs/KNEEWATER.md)
@@ -1008,13 +1010,19 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Floating Cloud Trail Tiles](showcase/lambent-v0.1.0-contact-sheet.png) · [Tiles](portable/lambent) · [Godot render](previews/lambent/lambent-v0.1.0-showcase.png) · [Setup](docs/LAMBENT.md)
 
+[Floating Harbor Containment Barriers](showcase/quayboom-v0.1.0-contact-sheet.png) · [Models](portable/quayboom) · [Demo](previews/quayboom/quayboom-v0.1.0-preview.png) · [Guide](docs/QUAYBOOM.md)
+
 [Floating Peat Mats and Quaking Bog](showcase/fenraft-v0.1.0-contact-sheet.png) · [Models](portable/fenraft) · [Demo](previews/fenraft/fenraft-v0.1.0-preview.png) · [Guide](docs/FENRAFT.md)
+
+[Floating Repair Workshops](showcase/floatshop-v0.1.0-contact-sheet.png) · [Models](portable/floatshop) · [Demo](previews/floatshop/floatshop-v0.1.0-preview.png) · [Guide](docs/FLOATSHOP.md)
 
 [Flooded Dungeon Corridors](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
 
 [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) · [Sprites](portable/roseloop) · [Godot render](previews/roseloop/roseloop-v0.1.0-showcase.png) · [Setup](docs/ROSELOOP.md)
 
 [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) · [Models](portable/vinebell) · [Demo](previews/vinebell/vinebell-v0.1.0-preview.png) · [Guide](docs/VINEBELL.md)
+
+[Fly Loft Guides and Counterweight Racks](showcase/flyloft-v0.1.0-contact-sheet.png) · [Models](portable/flyloft) · [Demo](previews/flyloft/flyloft-v0.1.0-preview.png) · [Guide](docs/FLYLOFT.md)
 
 [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) · [Sprite strips](portable/meadowflight) · [Godot frame capture](previews/meadowflight/meadowflight-v0.1.0-showcase.png) · [Animation guide](docs/MEADOWFLIGHT.md)
 
@@ -1222,9 +1230,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) · [Models](portable/crusthaven) · [Demo](previews/crusthaven/crusthaven-v0.1.0-preview.png) · [Guide](docs/CRUSTHAVEN.md)
 
+[Harbor Launch Ramps and Dock Approaches](showcase/slipbase-v0.1.0-contact-sheet.png) · [Models](portable/slipbase) · [Demo](previews/slipbase/slipbase-v0.1.0-preview.png) · [Guide](docs/SLIPBASE.md)
+
 [Harbor Machinery Animations](showcase/dockdance-v0.1.0-contact-sheet.png) · [Sprites](portable/dockdance) · [Godot render](previews/dockdance/dockdance-v0.1.0-showcase.png) · [Setup](docs/DOCKDANCE.md)
 
 [Harbor Pontoon Tiles](showcase/ropewalk-v0.1.0-contact-sheet.png) · [Tiles](portable/ropewalk) · [Godot render](previews/ropewalk/ropewalk-v0.1.0-showcase.png) · [Setup](docs/ROPEWALK.md)
+
+[Harbor Tenders and Workboats](showcase/tugquay-v0.1.0-contact-sheet.png) · [Models](portable/tugquay) · [Demo](previews/tugquay/tugquay-v0.1.0-preview.png) · [Guide](docs/TUGQUAY.md)
 
 [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) · [Sprites](portable/harborfive) · [Godot render](previews/harborfive/harborfive-v0.1.0-showcase.png) · [Setup](docs/HARBORFIVE.md)
 
@@ -1291,6 +1303,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hot Spring Shrine and Baths](showcase/wellveil-v0.1.0-contact-sheet.png) · [Models](portable/wellveil) · [Demo](previews/wellveil/wellveil-v0.1.0-preview.png) · [Guide](docs/WELLVEIL.md)
 
 [Hotel Guest Suite Furniture](showcase/velvetkey-v0.1.0-contact-sheet.png) · [Models](portable/velvetkey) · [Demo](previews/velvetkey/velvetkey-v0.1.0-preview.png) · [Guide](docs/VELVETKEY.md)
+
+[Hull Maintenance Pontoons](showcase/hullpatch-v0.1.0-contact-sheet.png) · [Models](portable/hullpatch) · [Demo](previews/hullpatch/hullpatch-v0.1.0-preview.png) · [Guide](docs/HULLPATCH.md)
 
 [Hydraulic Puzzle Consoles](showcase/pressurehall-v0.1.0-contact-sheet.png) · [Models](portable/pressurehall) · [Demo](previews/pressurehall/pressurehall-v0.1.0-preview.png) · [Guide](docs/PRESSUREHALL.md)
 
@@ -2122,6 +2136,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) · [Models](portable/rowanstep) · [Demo](previews/rowanstep/rowanstep-v0.1.0-preview.png) · [Guide](docs/ROWANSTEP.md)
 
+[Port Service Skiffs](showcase/portskiff-v0.1.0-contact-sheet.png) · [Models](portable/portskiff) · [Demo](previews/portskiff/portskiff-v0.1.0-preview.png) · [Guide](docs/PORTSKIFF.md)
+
 [Potted Bonsai Trees](showcase/mosscradle-v0.1.0-contact-sheet.png) · [Models](portable/mosscradle) · [Demo](previews/mosscradle/mosscradle-v0.1.0-preview.png) · [Guide](docs/MOSSCRADLE.md)
 
 [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) · [Models](portable/claywick) · [Demo](previews/claywick/claywick-v0.1.0-preview.png) · [Guide](docs/CLAYWICK.md)
@@ -2133,6 +2149,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Printing Press and Paper Shop](showcase/leafpress-v0.1.0-contact-sheet.png) · [Models](portable/leafpress) · [Demo](previews/leafpress/leafpress-v0.1.0-preview.png) · [Guide](docs/LEAFPRESS.md)
 
 [Prison Escape Sprites](showcase/wardkey-v0.1.0-contact-sheet.png) · [Sprites](portable/wardkey) · [Godot render](previews/wardkey/wardkey-v0.1.0-showcase.png) · [Setup](docs/WARDKEY.md)
+
+[Prompt Corner and Stage Management](showcase/promptdesk-v0.1.0-contact-sheet.png) · [Models](portable/promptdesk) · [Demo](previews/promptdesk/promptdesk-v0.1.0-preview.png) · [Guide](docs/PROMPTDESK.md)
 
 [Prosthetics Workshop Equipment](showcase/limbworks-v0.1.0-contact-sheet.png) · [Models](portable/limbworks) · [Demo](previews/limbworks/limbworks-v0.1.0-preview.png) · [Guide](docs/LIMBWORKS.md)
 
@@ -2446,6 +2464,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Scarab Vault Sprites](showcase/duskseal-v0.1.0-contact-sheet.png) · [Sprites](portable/duskseal) · [Godot render](previews/duskseal/duskseal-v0.1.0-showcase.png) · [Setup](docs/DUSKSEAL.md)
 
+[Scenery Trucks and Revolves](showcase/scenewagon-v0.1.0-contact-sheet.png) · [Models](portable/scenewagon) · [Demo](previews/scenewagon/scenewagon-v0.1.0-preview.png) · [Guide](docs/SCENEWAGON.md)
+
+[Scenic Cloth and Backdrop Painting](showcase/dropcloth-v0.1.0-contact-sheet.png) · [Models](portable/dropcloth) · [Demo](previews/dropcloth/dropcloth-v0.1.0-preview.png) · [Guide](docs/DROPCLOTH.md)
+
+[Scenic Flats and Carpentry](showcase/flatshop-v0.1.0-contact-sheet.png) · [Models](portable/flatshop) · [Demo](previews/flatshop/flatshop-v0.1.0-preview.png) · [Guide](docs/FLATSHOP.md)
+
 [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) · [Models](portable/chalkwick) · [Demo](previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Guide](docs/CHALKWICK.md)
 
 [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) · [Models](portable/waxmark) · [Demo](previews/waxmark/waxmark-v0.1.0-preview.png) · [Guide](docs/WAXMARK.md)
@@ -2504,7 +2528,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) · [Models](portable/mallbay) · [Demo](previews/mallbay/mallbay-v0.1.0-preview.png) · [Guide](docs/MALLBAY.md)
 
+[Shore Power and Dock Utilities](showcase/dockpower-v0.1.0-contact-sheet.png) · [Models](portable/dockpower) · [Demo](previews/dockpower/dockpower-v0.1.0-preview.png) · [Guide](docs/DOCKPOWER.md)
+
 [Shorebird Tracks and Feeding Signs](showcase/tidetrack-v0.1.0-contact-sheet.png) · [Models](portable/tidetrack) · [Demo](previews/tidetrack/tidetrack-v0.1.0-preview.png) · [Guide](docs/TIDETRACK.md)
+
+[Shoreline Haul Out Rails and Hull Supports](showcase/launchpad-v0.1.0-contact-sheet.png) · [Models](portable/launchpad) · [Demo](previews/launchpad/launchpad-v0.1.0-preview.png) · [Guide](docs/LAUNCHPAD.md)
 
 [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) · [Models](portable/limebar) · [Demo](previews/limebar/limebar-v0.1.0-preview.png) · [Guide](docs/LIMEBAR.md)
 
@@ -2754,6 +2782,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) · [Models](portable/plumepaint) · [Demo](previews/plumepaint/plumepaint-v0.1.0-preview.png) · [Guide](docs/PLUMEPAINT.md)
 
+[Theater Trapdoors and Lift Platforms](showcase/trapdeck-v0.1.0-contact-sheet.png) · [Models](portable/trapdeck) · [Demo](previews/trapdeck/trapdeck-v0.1.0-preview.png) · [Guide](docs/TRAPDECK.md)
+
 [Thermal Cave Animations](showcase/poolhiss-v0.1.0-contact-sheet.png) · [Sprites](portable/poolhiss) · [Godot render](previews/poolhiss/poolhiss-v0.1.0-showcase.png) · [Setup](docs/POOLHISS.md)
 
 [Thermal Spring Sprites](showcase/hisspool-v0.1.0-contact-sheet.png) · [Sprites](portable/hisspool) · [Godot render](previews/hisspool/hisspool-v0.1.0-showcase.png) · [Setup](docs/HISSPOOL.md)
@@ -2783,6 +2813,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tool Upgrade Status Icons](showcase/rivetkit-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/rivetkit) · [Godot render](previews/rivetkit/rivetkit-v0.1.0-showcase.png) · [Setup](docs/RIVETKIT.md)
 
 [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) · [Sprites](portable/towild) · [Godot render](previews/towild/towild-v0.1.0-showcase.png) · [Setup](docs/TOWILD.md)
+
+[Touring Instrument and Stage Cases](showcase/roadcase-v0.1.0-contact-sheet.png) · [Models](portable/roadcase) · [Demo](previews/roadcase/roadcase-v0.1.0-preview.png) · [Guide](docs/ROADCASE.md)
 
 [Tournament Cavalry Sprites](showcase/listflag-v0.1.0-contact-sheet.png) · [Sprites](portable/listflag) · [Godot render](previews/listflag/listflag-v0.1.0-showcase.png) · [Setup](docs/LISTFLAG.md)
 

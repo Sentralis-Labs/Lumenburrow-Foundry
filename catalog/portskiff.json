@@ -1,0 +1,581 @@
+{
+  "portskiff.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.643,
+        0,
+        -0.687
+      ],
+      [
+        1.643,
+        2.392,
+        0.687
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.614,
+          0
+        ],
+        "size": [
+          3.032,
+          1.228,
+          1.225
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marker light skiff from Port Service Skiffs",
+    "dimensions_m": [
+      3.286,
+      2.392,
+      1.374
+    ],
+    "file": "portable/portskiff/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marker light skiff",
+    "pivot": "ground",
+    "preview": "previews/portskiff/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e78bdf72a52edc339d06b18b7032ff010a980c069fae851a8e41bdbf9d194ea0",
+    "sockets_m": {},
+    "source": "source/portskiff.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "signal",
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.boom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.649,
+        0,
+        -0.872
+      ],
+      [
+        1.649,
+        1.95224,
+        0.872
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6195,
+          0
+        ],
+        "size": [
+          3.016,
+          1.239,
+          1.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Light davit skiff from Port Service Skiffs",
+    "dimensions_m": [
+      3.298,
+      1.95224,
+      1.744
+    ],
+    "file": "portable/portskiff/boom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Light davit skiff",
+    "pivot": "ground",
+    "preview": "previews/portskiff/boom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e6ee85454ac4e1705bed2fa432c74679b8308faabae8b197d5d0c1506d727db",
+    "sockets_m": {},
+    "source": "source/portskiff.py#boom",
+    "style": "stylized-low-poly",
+    "subcategory": "boom",
+    "tags": [
+      "load",
+      "arm"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.836,
+        0,
+        -0.823
+      ],
+      [
+        1.546,
+        1.774,
+        0.823
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.821,
+          0
+        ],
+        "size": [
+          2.942,
+          1.642,
+          1.549
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered crew skiff from Port Service Skiffs",
+    "dimensions_m": [
+      3.382,
+      1.774,
+      1.646
+    ],
+    "file": "portable/portskiff/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered crew skiff",
+    "pivot": "ground",
+    "preview": "previews/portskiff/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36280ee056398890369b1460bfba353ec54a06c2af5c6e0e42e13784ca521555",
+    "sockets_m": {},
+    "source": "source/portskiff.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "commuter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.float": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.779,
+        0,
+        -0.839
+      ],
+      [
+        1.779,
+        1.555,
+        0.839
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6455,
+          0
+        ],
+        "size": [
+          3.453,
+          1.291,
+          1.572
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buoy shuttle from Port Service Skiffs",
+    "dimensions_m": [
+      3.558,
+      1.555,
+      1.678
+    ],
+    "file": "portable/portskiff/float.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buoy shuttle",
+    "pivot": "ground",
+    "preview": "previews/portskiff/float.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0605d62ff022c6ac83165112c7a619dac221f5f842a47e8bc4c9beb87f1625a",
+    "sockets_m": {},
+    "source": "source/portskiff.py#float",
+    "style": "stylized-low-poly",
+    "subcategory": "float",
+    "tags": [
+      "markers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.line": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.836,
+        0,
+        -0.77917
+      ],
+      [
+        1.523,
+        1.347,
+        0.77917
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6035,
+          0
+        ],
+        "size": [
+          2.942,
+          1.207,
+          1.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Messenger line boat from Port Service Skiffs",
+    "dimensions_m": [
+      3.359,
+      1.347,
+      1.55834
+    ],
+    "file": "portable/portskiff/line.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Messenger line boat",
+    "pivot": "ground",
+    "preview": "previews/portskiff/line.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb5c74eb796b60a03140384339c946b8990618434a3f15da57918dd51f21fc2d",
+    "sockets_m": {},
+    "source": "source/portskiff.py#line",
+    "style": "stylized-low-poly",
+    "subcategory": "line",
+    "tags": [
+      "line",
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.paint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.546,
+        0,
+        -0.722
+      ],
+      [
+        1.546,
+        1.6284,
+        0.722
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.572,
+          0
+        ],
+        "size": [
+          2.916,
+          1.144,
+          1.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hull painting skiff from Port Service Skiffs",
+    "dimensions_m": [
+      3.092,
+      1.6284,
+      1.444
+    ],
+    "file": "portable/portskiff/paint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hull painting skiff",
+    "pivot": "ground",
+    "preview": "previews/portskiff/paint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df36c3d89c97581a5cf04691bcfc1034af86b996078344cf2945b89b7351abdd",
+    "sockets_m": {},
+    "source": "source/portskiff.py#paint",
+    "style": "stylized-low-poly",
+    "subcategory": "paint",
+    "tags": [
+      "coating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.punt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.863,
+        0,
+        -0.706
+      ],
+      [
+        1.87227,
+        1.3905,
+        0.706
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5815,
+          0
+        ],
+        "size": [
+          3.528,
+          1.163,
+          1.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quay pole punt from Port Service Skiffs",
+    "dimensions_m": [
+      3.73527,
+      1.3905,
+      1.412
+    ],
+    "file": "portable/portskiff/punt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quay pole punt",
+    "pivot": "ground",
+    "preview": "previews/portskiff/punt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbf6d62a8df93bd1d39aa24ec15a7346221460794aac3d506fb47358eab00087",
+    "sockets_m": {},
+    "source": "source/portskiff.py#punt",
+    "style": "stylized-low-poly",
+    "subcategory": "punt",
+    "tags": [
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portskiff.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.836,
+        0,
+        -0.9736
+      ],
+      [
+        1.56552,
+        1.48,
+        0.9736
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.593,
+          0
+        ],
+        "size": [
+          2.953,
+          1.186,
+          1.879
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue sled skiff from Port Service Skiffs",
+    "dimensions_m": [
+      3.40152,
+      1.48,
+      1.9472
+    ],
+    "file": "portable/portskiff/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue sled skiff",
+    "pivot": "ground",
+    "preview": "previews/portskiff/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e33fbbfe1213b9c641a2e0f1fe2f8beaf3587e41c110ac14ac9284c727ae5dc",
+    "sockets_m": {},
+    "source": "source/portskiff.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "fenders"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

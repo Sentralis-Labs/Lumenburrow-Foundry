@@ -508,6 +508,22 @@ signalcabin
 switchframe
 railgauge
 wheelbench
+slipbase
+launchpad
+tugquay
+portskiff
+floatshop
+hullpatch
+dockpower
+quayboom
+trapdeck
+flyloft
+scenewagon
+flatshop
+promptdesk
+cuebox
+roadcase
+dropcloth
 snowlab
 galeprobe
 grainhex
@@ -1155,6 +1171,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "dropcloth": ("dropcloth.json", "0.1.0"),
+    "roadcase": ("roadcase.json", "0.1.0"),
+    "cuebox": ("cuebox.json", "0.1.0"),
+    "promptdesk": ("promptdesk.json", "0.1.0"),
+    "flatshop": ("flatshop.json", "0.1.0"),
+    "scenewagon": ("scenewagon.json", "0.1.0"),
+    "flyloft": ("flyloft.json", "0.1.0"),
+    "trapdeck": ("trapdeck.json", "0.1.0"),
+    "quayboom": ("quayboom.json", "0.1.0"),
+    "dockpower": ("dockpower.json", "0.1.0"),
+    "hullpatch": ("hullpatch.json", "0.1.0"),
+    "floatshop": ("floatshop.json", "0.1.0"),
+    "portskiff": ("portskiff.json", "0.1.0"),
+    "tugquay": ("tugquay.json", "0.1.0"),
+    "launchpad": ("launchpad.json", "0.1.0"),
+    "slipbase": ("slipbase.json", "0.1.0"),
     "wheelbench": ("wheelbench.json", "0.1.0"),
     "railgauge": ("railgauge.json", "0.1.0"),
     "switchframe": ("switchframe.json", "0.1.0"),

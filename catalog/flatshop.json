@@ -1,0 +1,573 @@
+{
+  "flatshop.bin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8335,
+        0.0,
+        -0.51227
+      ],
+      [
+        0.8335,
+        2.1223,
+        0.4965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.719,
+          0
+        ],
+        "size": [
+          1.619,
+          1.438,
+          0.903
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright offcut bin from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      1.667,
+      2.1223,
+      1.00877
+    ],
+    "file": "portable/flatshop/bin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright offcut bin",
+    "pivot": "ground",
+    "preview": "previews/flatshop/bin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "325e6531e6d954b38efe38b81b3926e7f697ffe6eb4ae5a96729cdf6e89048d5",
+    "sockets_m": {},
+    "source": "source/flatshop.py#bin",
+    "style": "stylized-low-poly",
+    "subcategory": "bin",
+    "tags": [
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.cuts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.219,
+        0.0,
+        -0.487
+      ],
+      [
+        1.219,
+        1.47,
+        0.487
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.516,
+          0
+        ],
+        "size": [
+          2.348,
+          1.032,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Miter guide stand from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.438,
+      1.47,
+      0.974
+    ],
+    "file": "portable/flatshop/cuts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Miter guide stand",
+    "pivot": "ground",
+    "preview": "previews/flatshop/cuts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "146e556fbcf268b9292b397fb0e6774e0b86f12157669ddec1585a7510feafaf",
+    "sockets_m": {},
+    "source": "source/flatshop.py#cuts",
+    "style": "stylized-low-poly",
+    "subcategory": "cuts",
+    "tags": [
+      "cutting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.jig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2265,
+        0.0,
+        -0.642
+      ],
+      [
+        1.2265,
+        1.25,
+        0.642
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5515,
+          0
+        ],
+        "size": [
+          2.411,
+          1.103,
+          1.247
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pin layout bench from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.453,
+      1.25,
+      1.284
+    ],
+    "file": "portable/flatshop/jig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pin layout bench",
+    "pivot": "ground",
+    "preview": "previews/flatshop/jig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34b6f345a609b948fbd9c68ef4747805429919a28aeb71c8ead9c3db5c5ad8f3",
+    "sockets_m": {},
+    "source": "source/flatshop.py#jig",
+    "style": "stylized-low-poly",
+    "subcategory": "jig",
+    "tags": [
+      "timber",
+      "stops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.roofline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.338,
+        0.0,
+        -0.6095
+      ],
+      [
+        1.338,
+        2.5045,
+        0.6095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0405,
+          0
+        ],
+        "size": [
+          2.568,
+          2.081,
+          0.916
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted roofline from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.676,
+      2.5045,
+      1.219
+    ],
+    "file": "portable/flatshop/roofline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted roofline",
+    "pivot": "ground",
+    "preview": "previews/flatshop/roofline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c050ad4eafaa5fcd1f7f61282fa1a938bceab729f79eaaa14e728adf2154c145",
+    "sockets_m": {},
+    "source": "source/flatshop.py#roofline",
+    "style": "stylized-low-poly",
+    "subcategory": "roofline",
+    "tags": [
+      "silhouette"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.scroll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.242,
+        0.0,
+        -0.6095
+      ],
+      [
+        1.237,
+        2.541,
+        0.6095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1955,
+          0
+        ],
+        "size": [
+          2.052,
+          2.391,
+          0.913
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling city scroll from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.479,
+      2.541,
+      1.219
+    ],
+    "file": "portable/flatshop/scroll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling city scroll",
+    "pivot": "ground",
+    "preview": "previews/flatshop/scroll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb6f26e6f83d13fcd13970a4023fd5bde2cb15ecc6846778495c6b4d197e7842",
+    "sockets_m": {},
+    "source": "source/flatshop.py#scroll",
+    "style": "stylized-low-poly",
+    "subcategory": "scroll",
+    "tags": [
+      "backdrop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.skeleton": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2945,
+        0.0,
+        -0.6095
+      ],
+      [
+        1.2945,
+        2.16,
+        0.61113
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0475,
+          0
+        ],
+        "size": [
+          2.454,
+          2.095,
+          0.894
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposed flat frame from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.589,
+      2.16,
+      1.22063
+    ],
+    "file": "portable/flatshop/skeleton.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposed flat frame",
+    "pivot": "ground",
+    "preview": "previews/flatshop/skeleton.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b82fcefcf4c323d57bc670b6614a06ba93d4aed22a7cf650cbbbd20f98ffc46",
+    "sockets_m": {},
+    "source": "source/flatshop.py#skeleton",
+    "style": "stylized-low-poly",
+    "subcategory": "skeleton",
+    "tags": [
+      "bracing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.sweep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.165,
+        0.0,
+        -0.6835
+      ],
+      [
+        1.165,
+        1.1575,
+        0.6835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5195,
+          0
+        ],
+        "size": [
+          2.237,
+          1.039,
+          1.287
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trammel worktop from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.33,
+      1.1575,
+      1.367
+    ],
+    "file": "portable/flatshop/sweep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trammel worktop",
+    "pivot": "ground",
+    "preview": "previews/flatshop/sweep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eeb2f84e697d50a7f4f8504733545a50ab5e933fb13c9b9380a017d864117b31",
+    "sockets_m": {},
+    "source": "source/flatshop.py#sweep",
+    "style": "stylized-low-poly",
+    "subcategory": "sweep",
+    "tags": [
+      "curve",
+      "marking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flatshop.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2385,
+        0.0,
+        -0.6095
+      ],
+      [
+        1.2385,
+        2.631,
+        0.6095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2645,
+          0
+        ],
+        "size": [
+          2.342,
+          2.529,
+          0.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sash window flat from Scenic Flats and Carpentry",
+    "dimensions_m": [
+      2.477,
+      2.631,
+      1.219
+    ],
+    "file": "portable/flatshop/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sash window flat",
+    "pivot": "ground",
+    "preview": "previews/flatshop/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "409aa7bb9642e55e983930cce646a70c4336dc3dc47102597ad704b6a19c2b3f",
+    "sockets_m": {},
+    "source": "source/flatshop.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "false",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
