@@ -9,7 +9,7 @@ category = "structure"
 def leaf(x,y,z,t,l,w,h,c):
     def ring(u,v,b):
         return [(x+l*u*cos(t)-a*v*sin(t),y+l*u*sin(t)+a*v*cos(t),z+b+d)
-                for a,d in [(-1,-.008),(1,-.008),(1,.008),(-1,.008)]]
+                for a,d in [(-1,-.008),(1,-.008),(0,.01)]]
     loft([ring(0,.009,0),ring(.45,w,h*.8+.044),ring(1,.005,h)],c)
 
 
@@ -23,8 +23,8 @@ def clump():
         x,y=.185*cos(t),.185*sin(t)
         h=.851+.163*(i%3)
         rod((x,y,.137),(x*1.54,y*1.54,h),.029,23,4)
-        for j in range(2):
-            leaf(x*(1.54-j*.148),y*(1.54-j*.09),h-j*.224-.033,t+(-1)**j*.693,.477,.085,.168-j*.092,22+j%3)
+        for j in range(3):
+            leaf(x*(1.54-j*.121),y*(1.54-j*.09),h-j*.189-.021,t+(-1)**j*.85+j*.501,.488,.096,.184-j*.118,22+j%3)
 
 
 def panicle():
