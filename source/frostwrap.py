@@ -16,7 +16,8 @@ title = "Winter Orchard Trunk Guards"
 
 
 def spiral():
-    pot(0,0,0,[(0,.194),(.173,.115),(2.136,.069)],O,8)
+    pot(0,0,0,[(0,.194),(.173,.115)],O,8)
+    pot(0,0,.163,[(0,.115),(1.973,.069)],O,8)
     for i in range(48):
         def at(j):
             a=j*pi/4
@@ -41,7 +42,8 @@ def straw():
 
 def lime():
     # Whitewash follows a crooked trunk to the lower crotch.
-    pot(0,0,0,[(0,.387),(.333,.252),(1.119,.193)],W,8)
+    pot(0,0,0,[(0,.387),(.333,.252)],W,8)
+    pot(0,0,.319,[(0,.252),(.8,.193)],W,8)
     for i,a in enumerate((.36,2.217,4.31)):
         x,y=.82*cos(a),.82*sin(a)
         z=1.823+.161*i
