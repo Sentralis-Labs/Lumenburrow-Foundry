@@ -35,8 +35,8 @@ def hatch():
         box(0,s*1.195,.842,1.568,.61,.116,30)
         box(s*.393,0,.829,.782,1.773,.142,28)
         for y in (-.58,.58):
-            box(s*.816,y,.892,.228,.132,.016,19)
-            box(s*.816,y,.891,.061,.146,.014,27)
+            box(s*.816,y,.896,.228,.132,.024,19)
+            box(s*.816,y,.908,.061,.146,.014,27)
 
 
 def lift():
@@ -62,7 +62,7 @@ def slot():
 
 
 def panel():
-    box(0,0,.039,1.737,.124,.078,16)
+    box(0,0,.039,1.737,.117,.078,16)
     box(0,.027,.339,1.712,.058,.612,28)
     for s in sides:
         box(s*.626,-.016,.351,.111,.054,.589,19)
@@ -107,7 +107,7 @@ items = {
     slot: ("Open slot deck","scenery cut",None,(3,0,0,0)),
     rail: ("Removable trap guard","barrier",(2.17,1.085,.242),(-3,1.177,0.9,0)),
     bellows: ("Pleated lift skirt","concertina",(1,.729,.391),(0,1.057,0.9,0)),
-    panel: ("Raised slot flap","cover",(1.737,.645,.124),(3,0.752,0.9,0)),
+    panel: ("Raised slot flap","cover",(1.737,.645,.117),(3,0.758,0.9,0)),
     pedal: ("Paired release pedals","switch",(.62,.248,.431),(-3,-1.138,0.9,0)),
     limit: ("Twin travel stops","limit switch",(.622,.81,.349),(3,-1.062,0.9,0)),
 }
