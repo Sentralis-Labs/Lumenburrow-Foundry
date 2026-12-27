@@ -1,0 +1,572 @@
+{
+  "ballastcar.boom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.817
+      ],
+      [
+        2.2,
+        2.93502,
+        0.817
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9565,
+          0
+        ],
+        "size": [
+          3.645,
+          1.913,
+          1.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail lifting crane from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      2.93502,
+      1.634
+    ],
+    "file": "portable/ballastcar/boom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail lifting crane",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/boom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e901018025f0909b03d560a3a225226f16b680e71d217eb6b36e2d19d760b5f",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#boom",
+    "style": "stylized-low-poly",
+    "subcategory": "boom",
+    "tags": [
+      "boom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.817
+      ],
+      [
+        2.2,
+        2.2768,
+        0.817
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.092,
+          0
+        ],
+        "size": [
+          3.652,
+          2.184,
+          1.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable drum wagon from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      2.2768,
+      1.634
+    ],
+    "file": "portable/ballastcar/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable drum wagon",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0eb557ef9434a9ac806f2fa9e73a16d46429bae5d8d193bcdfc22917cdb6ed61",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "reels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 748,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.886
+      ],
+      [
+        2.2,
+        2.179,
+        0.886
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.977,
+          0
+        ],
+        "size": [
+          3.768,
+          1.954,
+          1.655
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ballast hopper from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      2.179,
+      1.772
+    ],
+    "file": "portable/ballastcar/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ballast hopper",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d819d0593047e3d67604f3ded484b91a459a8dfcc1fd651f621b2fa1cc2dedd",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "stone",
+      "fill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.plow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.05
+      ],
+      [
+        2.2,
+        1.4225,
+        1.05
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6675,
+          0
+        ],
+        "size": [
+          3.58,
+          1.335,
+          1.942
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoulder plow wagon from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      1.4225,
+      2.1
+    ],
+    "file": "portable/ballastcar/plow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoulder plow wagon",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/plow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06314b5e9e15296b39d0c40978794380779d567ccb24038070afc5614c0e6a13",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#plow",
+    "style": "stylized-low-poly",
+    "subcategory": "plow",
+    "tags": [
+      "grading"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.877
+      ],
+      [
+        2.2,
+        1.6395,
+        0.877
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.738,
+          0
+        ],
+        "size": [
+          3.914,
+          1.476,
+          1.649
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long rail bolster from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      1.6395,
+      1.754
+    ],
+    "file": "portable/ballastcar/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long rail bolster",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24f65bc0227336180c4cd22762247046d616ebfe24cf6d5a10b0f3f2e7f34cd6",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "lengths"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.skip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.817
+      ],
+      [
+        2.2,
+        1.9405,
+        0.817
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.953,
+          0
+        ],
+        "size": [
+          3.627,
+          1.906,
+          1.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin tipping skips from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      1.9405,
+      1.634
+    ],
+    "file": "portable/ballastcar/skip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin tipping skips",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/skip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad24044e561309b402bdfc095a85c64131d51cf53e88598c32df8818fe642114",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#skip",
+    "style": "stylized-low-poly",
+    "subcategory": "skip",
+    "tags": [
+      "spoil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.sleepers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.9115
+      ],
+      [
+        2.2,
+        1.136,
+        0.9115
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.547,
+          0
+        ],
+        "size": [
+          3.592,
+          1.094,
+          1.778
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeper bolster car from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      1.136,
+      1.823
+    ],
+    "file": "portable/ballastcar/sleepers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeper bolster car",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/sleepers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3beb6c8fa6588e676408a5a22ec2b828e97f29fd06c5dd77f95905366bd2318b",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#sleepers",
+    "style": "stylized-low-poly",
+    "subcategory": "sleepers",
+    "tags": [
+      "tie",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ballastcar.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.88875
+      ],
+      [
+        2.2,
+        2.474,
+        0.88875
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.087,
+          0
+        ],
+        "size": [
+          3.614,
+          2.174,
+          1.55
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dust control tanker from Ballast and Track Works Wagons",
+    "dimensions_m": [
+      4.4,
+      2.474,
+      1.7775
+    ],
+    "file": "portable/ballastcar/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dust control tanker",
+    "pivot": "ground",
+    "preview": "previews/ballastcar/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "581479ed646595e349913c758ba3899878066cddf4fdca5935ce356c038f339e",
+    "sockets_m": {},
+    "source": "source/ballastcar.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "service",
+      "industrial"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
