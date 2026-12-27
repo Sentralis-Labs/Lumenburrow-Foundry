@@ -1,0 +1,577 @@
+{
+  "oatfield.furrows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.431,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freshly drilled grain from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.431,
+      1.731
+    ],
+    "file": "portable/oatfield/furrows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freshly drilled grain",
+    "pivot": "ground",
+    "preview": "previews/oatfield/furrows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a563c92781e8fd9e8a3557e694388687a9bc2fdf2d8a9cef13c63958fb19bd02",
+    "sockets_m": {},
+    "source": "source/oatfield.py#furrows",
+    "style": "stylized-low-poly",
+    "subcategory": "furrows",
+    "tags": [
+      "seed",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.glean": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        1.27743,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Missed harvest heads from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      1.27743,
+      1.731
+    ],
+    "file": "portable/oatfield/glean.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Missed harvest heads",
+    "pivot": "ground",
+    "preview": "previews/oatfield/glean.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94adc9cb049bcec971da9915f765fb3a7848a44902d6e59ff7369ca9b8e9ff0a",
+    "sockets_m": {},
+    "source": "source/oatfield.py#glean",
+    "style": "stylized-low-poly",
+    "subcategory": "glean",
+    "tags": [
+      "gleaning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.lodged": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.61511,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind lodged cereal from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.61511,
+      1.731
+    ],
+    "file": "portable/oatfield/lodged.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind lodged cereal",
+    "pivot": "ground",
+    "preview": "previews/oatfield/lodged.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42edd6c478ba15f667bad40d044bae4c04850f0d2c60113adf6a64cfad7809c5",
+    "sockets_m": {},
+    "source": "source/oatfield.py#lodged",
+    "style": "stylized-low-poly",
+    "subcategory": "lodged",
+    "tags": [
+      "crop",
+      "lodging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 1048,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.scorched": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.8731,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scorched grain margin from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.8731,
+      1.731
+    ],
+    "file": "portable/oatfield/scorched.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scorched grain margin",
+    "pivot": "ground",
+    "preview": "previews/oatfield/scorched.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9c6f9a4dbb16dbdb5b65937fb6925d04f59d1110d69e20cdf9d49bbbbaa8fa6",
+    "sockets_m": {},
+    "source": "source/oatfield.py#scorched",
+    "style": "stylized-low-poly",
+    "subcategory": "scorched",
+    "tags": [
+      "burn",
+      "zone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 1328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.stubble": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.415,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Short cut stubble from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.415,
+      1.731
+    ],
+    "file": "portable/oatfield/stubble.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Short cut stubble",
+    "pivot": "ground",
+    "preview": "previews/oatfield/stubble.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "932a5239afdf01cbc1ae36dc73bcf170a10b3704ea7b4454b2bd4e2d94817fa4",
+    "sockets_m": {},
+    "source": "source/oatfield.py#stubble",
+    "style": "stylized-low-poly",
+    "subcategory": "stubble",
+    "tags": [
+      "harvest",
+      "aftermath"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.tracks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.71382,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel compressed row from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.71382,
+      1.731
+    ],
+    "file": "portable/oatfield/tracks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel compressed row",
+    "pivot": "ground",
+    "preview": "previews/oatfield/tracks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ced514e50ee41365c37c0b04717815009402ff49be832a1068bd93fd6ff5af34",
+    "sockets_m": {},
+    "source": "source/oatfield.py#tracks",
+    "style": "stylized-low-poly",
+    "subcategory": "tracks",
+    "tags": [
+      "rut",
+      "soil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.washed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.505,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Washed field channel from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.0,
+      0.505,
+      1.731
+    ],
+    "file": "portable/oatfield/washed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Washed field channel",
+    "pivot": "ground",
+    "preview": "previews/oatfield/washed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2795550ac45040cb7c7157bac4d7b75a8717254787fe41b80e987c607dbaaec",
+    "sockets_m": {},
+    "source": "source/oatfield.py#washed",
+    "style": "stylized-low-poly",
+    "subcategory": "washed",
+    "tags": [
+      "rain",
+      "damage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatfield.windrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.02365,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.0,
+        0.64799,
+        0.8655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          2,
+          0.246,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loose straw windrow from Cereal Field Conditions and Harvest Aftermath",
+    "dimensions_m": [
+      2.02365,
+      0.64799,
+      1.731
+    ],
+    "file": "portable/oatfield/windrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loose straw windrow",
+    "pivot": "ground",
+    "preview": "previews/oatfield/windrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c417e0fb30e0d42094c980a60d62393a30b8e9c5aa995b80f592f4e5da9a78c0",
+    "sockets_m": {},
+    "source": "source/oatfield.py#windrow",
+    "style": "stylized-low-poly",
+    "subcategory": "windrow",
+    "tags": [
+      "swath",
+      "crop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

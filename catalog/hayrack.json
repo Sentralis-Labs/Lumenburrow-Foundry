@@ -1,0 +1,586 @@
+{
+  "hayrack.fence": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2555,
+        0.0,
+        -0.6615
+      ],
+      [
+        1.2555,
+        2.21,
+        0.6615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0695,
+          0
+        ],
+        "size": [
+          2.309,
+          2.139,
+          0.764
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail hung hay screen from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      2.511,
+      2.21,
+      1.323
+    ],
+    "file": "portable/hayrack/fence.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail hung hay screen",
+    "pivot": "ground",
+    "preview": "previews/hayrack/fence.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e3eed0680532778049b9c940465996d1838db8f2e05470a0edbb04a838fb702",
+    "sockets_m": {},
+    "source": "source/hayrack.py#fence",
+    "style": "stylized-low-poly",
+    "subcategory": "fence",
+    "tags": [
+      "air",
+      "drying"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87792,
+        0,
+        -0.88616
+      ],
+      [
+        0.889,
+        1.962,
+        0.88616
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9185,
+          0
+        ],
+        "size": [
+          1.352,
+          1.837,
+          1.338
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pegged rick hood from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      1.76692,
+      1.962,
+      1.77232
+    ],
+    "file": "portable/hayrack/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pegged rick hood",
+    "pivot": "ground",
+    "preview": "previews/hayrack/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "029a37c50222923bcec65c2be66926989eb18fb584d8f55ee0c1135ce14f746f",
+    "sockets_m": {},
+    "source": "source/hayrack.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "rain",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.92897,
+        0,
+        -0.80793
+      ],
+      [
+        0.93095,
+        2.71,
+        0.81797
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.266,
+          0
+        ],
+        "size": [
+          1.354,
+          2.532,
+          1.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral drying mast from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      1.85992,
+      2.71,
+      1.6259
+    ],
+    "file": "portable/hayrack/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral drying mast",
+    "pivot": "ground",
+    "preview": "previews/hayrack/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f40fe83104748c89de27f888872be8358f875a5c2d2e8ff6d420a3db790699fa",
+    "sockets_m": {},
+    "source": "source/hayrack.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "arm",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.pole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.964,
+        0.0,
+        -0.399
+      ],
+      [
+        0.984,
+        1.517,
+        0.399
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6845,
+          0
+        ],
+        "size": [
+          1.874,
+          1.369,
+          0.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample bunch line from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      1.948,
+      1.517,
+      0.798
+    ],
+    "file": "portable/hayrack/pole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample bunch line",
+    "pivot": "ground",
+    "preview": "previews/hayrack/pole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27ca4d247d070c29d71f4b739bbacdedd9a42a3ec72c0f46f71d0184fac0c27d",
+    "sockets_m": {},
+    "source": "source/hayrack.py#pole",
+    "style": "stylized-low-poly",
+    "subcategory": "pole",
+    "tags": [
+      "hanging",
+      "test"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.211,
+        0.0,
+        -0.7135
+      ],
+      [
+        1.436,
+        1.98,
+        0.7135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9235,
+          0
+        ],
+        "size": [
+          2.238,
+          1.847,
+          1.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain sheet roller from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      2.647,
+      1.98,
+      1.427
+    ],
+    "file": "portable/hayrack/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain sheet roller",
+    "pivot": "ground",
+    "preview": "previews/hayrack/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e7d0be8fbddcda3d495dfe199cefeb4ca6c8727c4e47607ba61bba7df6bf5c59",
+    "sockets_m": {},
+    "source": "source/hayrack.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "canvas",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.221,
+        0.0,
+        -0.843
+      ],
+      [
+        1.221,
+        2.577,
+        0.843
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.169,
+          0
+        ],
+        "size": [
+          2.106,
+          2.338,
+          1.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four post lifting roof from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      2.442,
+      2.577,
+      1.686
+    ],
+    "file": "portable/hayrack/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four post lifting roof",
+    "pivot": "ground",
+    "preview": "previews/hayrack/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48f0cf690622328e9ea6d6ddb7583b964ed0163180fabe673c65cefe46ac26ed",
+    "sockets_m": {},
+    "source": "source/hayrack.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "covered",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.133,
+        0.0,
+        -0.688
+      ],
+      [
+        1.133,
+        1.3032,
+        0.683
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.532,
+          0
+        ],
+        "size": [
+          2.213,
+          1.064,
+          1.268
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open slat curing bed from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      2.266,
+      1.3032,
+      1.371
+    ],
+    "file": "portable/hayrack/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open slat curing bed",
+    "pivot": "ground",
+    "preview": "previews/hayrack/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4a42f71ad403bf3b27cc364915850bd1bd2923e336aa11ea34050c9017f08a0",
+    "sockets_m": {},
+    "source": "source/hayrack.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "hay",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayrack.tent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.271,
+        0.0,
+        -0.93963
+      ],
+      [
+        1.293,
+        1.795,
+        0.93963
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.684,
+          0
+        ],
+        "size": [
+          2.329,
+          1.368,
+          1.422
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double slope wind rack from Hay Curing Frames and Covers",
+    "dimensions_m": [
+      2.564,
+      1.795,
+      1.87926
+    ],
+    "file": "portable/hayrack/tent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double slope wind rack",
+    "pivot": "ground",
+    "preview": "previews/hayrack/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ca14db028aed34d993f10d8136bc7eedb81807916e9877b6913531a90209132",
+    "sockets_m": {},
+    "source": "source/hayrack.py#tent",
+    "style": "stylized-low-poly",
+    "subcategory": "tent",
+    "tags": [
+      "inclined",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

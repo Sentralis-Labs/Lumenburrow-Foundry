@@ -374,6 +374,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Bread Oven and Workstations](../../showcase/maltfield-v0.1.0-contact-sheet.png) | [Models](../../portable/maltfield) | [Guide](../../docs/MALTFIELD.md) |
 | [Calf Nursery](../../showcase/cloverpail-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverpail) | [Guide](../../docs/CLOVERPAIL.md) |
 | [Cardamom Terraces and Curing House](../../showcase/cardamom-v0.1.0-contact-sheet.png) | [Models](../../portable/cardamom) | [Guide](../../docs/CARDAMOM.md) |
+| [Cereal Field Conditions and Harvest Aftermath](../../showcase/oatfield-v0.1.0-contact-sheet.png) | [Models](../../portable/oatfield) | [Guide](../../docs/OATFIELD.md) |
 | [Cheese Press and Dairy Tools](../../showcase/curdwell-v0.1.0-contact-sheet.png) | [Models](../../portable/curdwell) | [Guide](../../docs/CURDWELL.md) |
 | [Chestnut Drying House and Stall](../../showcase/nuthearth-v0.1.0-contact-sheet.png) | [Models](../../portable/nuthearth) | [Guide](../../docs/NUTHEARTH.md) |
 | [Chestnut Orchard](../../showcase/burrvale-v0.1.0-contact-sheet.png) | [Models](../../portable/burrvale) | [Guide](../../docs/BURRVALE.md) |
@@ -390,18 +391,24 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dairy Shed Furniture](../../showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](../../portable/butterfold) | [Guide](../../docs/BUTTERFOLD.md) |
 | [Dairy Washroom and Butter Churn](../../showcase/scaldbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/scaldbeck) | [Guide](../../docs/SCALDBECK.md) |
 | [Date Palm Oasis](../../showcase/dateloom-v0.1.0-contact-sheet.png) | [Models](../../portable/dateloom) | [Guide](../../docs/DATELOOM.md) |
+| [Draft Collars and Yoke Workshop](../../showcase/fieldyoke-v0.1.0-contact-sheet.png) | [Models](../../portable/fieldyoke) | [Guide](../../docs/FIELDYOKE.md) |
 | [Dragon Fruit Orchard](../../showcase/pitaya-v0.1.0-contact-sheet.png) | [Models](../../portable/pitaya) | [Guide](../../docs/PITAYA.md) |
 | [Duck Pond Farm](../../showcase/reednest-v0.1.0-contact-sheet.png) | [Models](../../portable/reednest) | [Guide](../../docs/REEDNEST.md) |
 | [Egg Market Stall](../../showcase/shellfair-v0.1.0-contact-sheet.png) | [Models](../../portable/shellfair) | [Guide](../../docs/SHELLFAIR.md) |
 | [Farm Buildings and Equipment](../../showcase/millbank-v0.1.0-contact-sheet.png) | [Models](../../portable/millbank) | [Guide](../../docs/MILLBANK.md) |
 | [Farmhouse Pickling Equipment](../../showcase/dillhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/dillhouse) | [Guide](../../docs/DILLHOUSE.md) |
+| [Feed Preparation and Transfer](../../showcase/feedfloor-v0.1.0-contact-sheet.png) | [Models](../../portable/feedfloor) | [Guide](../../docs/FEEDFLOOR.md) |
 | [Flax Fields and Harvest Tools](../../showcase/flaxfen-v0.1.0-contact-sheet.png) | [Models](../../portable/flaxfen) | [Guide](../../docs/FLAXFEN.md) |
+| [Fodder Chopping and Mixing Machinery](../../showcase/foddercut-v0.1.0-contact-sheet.png) | [Models](../../portable/foddercut) | [Guide](../../docs/FODDERCUT.md) |
 | [Ginger and Turmeric Beds](../../showcase/rootcrop-v0.1.0-contact-sheet.png) | [Models](../../portable/rootcrop) | [Guide](../../docs/ROOTCROP.md) |
 | [Glass Orangery](../../showcase/sunpane-v0.1.0-contact-sheet.png) | [Models](../../portable/sunpane) | [Guide](../../docs/SUNPANE.md) |
 | [Goat Dairy and Play Yard](../../showcase/cragkid-v0.1.0-contact-sheet.png) | [Models](../../portable/cragkid) | [Guide](../../docs/CRAGKID.md) |
+| [Grain Cleaning and Grading](../../showcase/grainclean-v0.1.0-contact-sheet.png) | [Models](../../portable/grainclean) | [Guide](../../docs/GRAINCLEAN.md) |
 | [Grain Mill and Sails](../../showcase/oatwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/oatwatch) | [Guide](../../docs/OATWATCH.md) |
 | [Grain Storage Equipment](../../showcase/chafford-v0.1.0-contact-sheet.png) | [Models](../../portable/chafford) | [Guide](../../docs/CHAFFORD.md) |
 | [Grain Threshing Yard](../../showcase/oatsway-v0.1.0-contact-sheet.png) | [Models](../../portable/oatsway) | [Guide](../../docs/OATSWAY.md) |
+| [Hay Curing Frames and Covers](../../showcase/hayrack-v0.1.0-contact-sheet.png) | [Models](../../portable/hayrack) | [Guide](../../docs/HAYRACK.md) |
+| [Hayloft Storage and Handling](../../showcase/hayloft-v0.1.0-contact-sheet.png) | [Models](../../portable/hayloft) | [Guide](../../docs/HAYLOFT.md) |
 | [Highland Coffee Garden](../../showcase/cherryslope-v0.1.0-contact-sheet.png) | [Models](../../portable/cherryslope) | [Guide](../../docs/CHERRYSLOPE.md) |
 | [Honey Harvest Equipment](../../showcase/goldskein-v0.1.0-contact-sheet.png) | [Models](../../portable/goldskein) | [Guide](../../docs/GOLDSKEIN.md) |
 | [Hop Drying Barn](../../showcase/hopgarth-v0.1.0-contact-sheet.png) | [Models](../../portable/hopgarth) | [Guide](../../docs/HOPGARTH.md) |
@@ -412,6 +419,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Lavender Fields and Harvest Tools](../../showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](../../portable/violetacre) | [Guide](../../docs/VIOLETACRE.md) |
 | [Lemonade Kiosk](../../showcase/coolzest-v0.1.0-contact-sheet.png) | [Models](../../portable/coolzest) | [Guide](../../docs/COOLZEST.md) |
 | [Livestock and Field Shelter](../../showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/fellbeck) | [Guide](../../docs/FELLBECK.md) |
+| [Livestock Transfer Lanes](../../showcase/stocklane-v0.1.0-contact-sheet.png) | [Models](../../portable/stocklane) | [Guide](../../docs/STOCKLANE.md) |
 | [Malt House Equipment](../../showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](../../portable/sproutmalt) | [Guide](../../docs/SPROUTMALT.md) |
 | [Maple Tasting Fair](../../showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/boilhouse) | [Guide](../../docs/BOILHOUSE.md) |
 | [Market Garden Beds and Tools](../../showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](../../portable/fernwick) | [Guide](../../docs/FERNWICK.md) |
@@ -436,6 +444,10 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Orchard Scion Storage and Records](../../showcase/scioncase-v0.1.0-contact-sheet.png) | [Models](../../portable/scioncase) | [Guide](../../docs/SCIONCASE.md) |
 | [Orchard Wind and Wildlife Covers](../../showcase/fruitcloak-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitcloak) | [Guide](../../docs/FRUITCLOAK.md) |
 | [Outdoor Grafting Yard](../../showcase/graftyard-v0.1.0-contact-sheet.png) | [Models](../../portable/graftyard) | [Guide](../../docs/GRAFTYARD.md) |
+| [Ox Team Shelter and Wide Yoke Bays](../../showcase/oxhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/oxhouse) | [Guide](../../docs/OXHOUSE.md) |
+| [Pack Mule Rest Bays and Saddle Clearance](../../showcase/mulebay-v0.1.0-contact-sheet.png) | [Models](../../portable/mulebay) | [Guide](../../docs/MULEBAY.md) |
+| [Pasture Drinking Stations](../../showcase/drinkpad-v0.1.0-contact-sheet.png) | [Models](../../portable/drinkpad) | [Guide](../../docs/DRINKPAD.md) |
+| [Pasture Pond Access and Bank Protection](../../showcase/grazepond-v0.1.0-contact-sheet.png) | [Models](../../portable/grazepond) | [Guide](../../docs/GRAZEPOND.md) |
 | [Peat Harvest Yard](../../showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](../../portable/turfhold) | [Guide](../../docs/TURFHOLD.md) |
 | [Pepper Vine Harvest Equipment](../../showcase/pepperhill-v0.1.0-contact-sheet.png) | [Models](../../portable/pepperhill) | [Guide](../../docs/PEPPERHILL.md) |
 | [Pickling Cellar](../../showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](../../portable/dillcroft) | [Guide](../../docs/DILLCROFT.md) |
@@ -443,13 +455,17 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Pomegranate Orchard](../../showcase/redcrown-v0.1.0-contact-sheet.png) | [Models](../../portable/redcrown) | [Guide](../../docs/REDCROWN.md) |
 | [Rice Terrace Irrigation](../../showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](../../portable/stepwater) | [Guide](../../docs/STEPWATER.md) |
 | [Rice Terraces and Harvest Sled](../../showcase/paddygold-v0.1.0-contact-sheet.png) | [Models](../../portable/paddygold) | [Guide](../../docs/PADDYGOLD.md) |
+| [Roadside Rest Paddocks](../../showcase/restpen-v0.1.0-contact-sheet.png) | [Models](../../portable/restpen) | [Guide](../../docs/RESTPEN.md) |
 | [Root Vegetable Harvest](../../showcase/ridgecrop-v0.1.0-contact-sheet.png) | [Models](../../portable/ridgecrop) | [Guide](../../docs/RIDGECROP.md) |
 | [Sesame Sheaves and Seed Collection](../../showcase/sesameyard-v0.1.0-contact-sheet.png) | [Models](../../portable/sesameyard) | [Guide](../../docs/SESAMEYARD.md) |
 | [Sheep Shearing Equipment](../../showcase/fleecebay-v0.1.0-contact-sheet.png) | [Models](../../portable/fleecebay) | [Guide](../../docs/FLEECEBAY.md) |
+| [Small Grain Stands and Seed Heads](../../showcase/grainpatch-v0.1.0-contact-sheet.png) | [Models](../../portable/grainpatch) | [Guide](../../docs/GRAINPATCH.md) |
+| [Smallholder Grain Stores](../../showcase/grainbin-v0.1.0-contact-sheet.png) | [Models](../../portable/grainbin) | [Guide](../../docs/GRAINBIN.md) |
 | [Stone Sheep Pens](../../showcase/gritfold-v0.1.0-contact-sheet.png) | [Models](../../portable/gritfold) | [Guide](../../docs/GRITFOLD.md) |
 | [Sugar Cane Fields](../../showcase/caneshade-v0.1.0-contact-sheet.png) | [Models](../../portable/caneshade) | [Guide](../../docs/CANESHADE.md) |
 | [Sugar Mill Equipment](../../showcase/honeyturn-v0.1.0-contact-sheet.png) | [Models](../../portable/honeyturn) | [Guide](../../docs/HONEYTURN.md) |
 | [Summer Vegetable Garden](../../showcase/tendrilrow-v0.1.0-contact-sheet.png) | [Models](../../portable/tendrilrow) | [Guide](../../docs/TENDRILROW.md) |
+| [Tack Cleaning and Drying Fixtures](../../showcase/tackwash-v0.1.0-contact-sheet.png) | [Models](../../portable/tackwash) | [Guide](../../docs/TACKWASH.md) |
 | [Tea Plantation Terraces](../../showcase/leafstep-v0.1.0-contact-sheet.png) | [Models](../../portable/leafstep) | [Guide](../../docs/LEAFSTEP.md) |
 | [Tea Processing Equipment](../../showcase/teaweald-v0.1.0-contact-sheet.png) | [Models](../../portable/teaweald) | [Guide](../../docs/TEAWEALD.md) |
 | [Terrace Lemon Grove](../../showcase/sunrind-v0.1.0-contact-sheet.png) | [Models](../../portable/sunrind) | [Guide](../../docs/SUNRIND.md) |

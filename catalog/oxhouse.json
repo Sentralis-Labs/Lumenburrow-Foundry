@@ -1,0 +1,602 @@
+{
+  "oxhouse.buffers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.276,
+        0,
+        -0.179
+      ],
+      [
+        1.276,
+        0.988,
+        0.179
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.194,
+          0
+        ],
+        "size": [
+          2.403,
+          0.388,
+          0.257
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hoof stop pair from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      2.552,
+      0.988,
+      0.358
+    ],
+    "file": "portable/oxhouse/buffers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hoof stop pair",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/buffers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "44023945a0a6b8410db54ce462bc5a1e071afe1fc67d8d81baa761ef35998223",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#buffers",
+    "style": "stylized-low-poly",
+    "subcategory": "buffers",
+    "tags": [
+      "low",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.chaff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.219,
+        0.0,
+        -0.284
+      ],
+      [
+        1.219,
+        0.59017,
+        0.284
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          2.416,
+          0.408,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Replenishment straw curb from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      2.438,
+      0.59017,
+      0.568
+    ],
+    "file": "portable/oxhouse/chaff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Replenishment straw curb",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/chaff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6972af425b149eda8ef5bdfc59ddf39441b1b224c83dd1f4b81f24495a0ab700",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#chaff",
+    "style": "stylized-low-poly",
+    "subcategory": "chaff",
+    "tags": [
+      "bedding",
+      "cache"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 594,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.eaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.291
+      ],
+      [
+        1.5,
+        0.465,
+        1.443
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.187,
+          0.521
+        ],
+        "size": [
+          3,
+          0.374,
+          1.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloping ox bay visor from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      3.0,
+      0.465,
+      1.734
+    ],
+    "file": "portable/oxhouse/eaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloping ox bay visor",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/eaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29f3fe2d52560655b2ab24cdf0153cda5aada45027761d125dfe6e802160b598",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#eaves",
+    "style": "stylized-low-poly",
+    "subcategory": "eaves",
+    "tags": [
+      "roof",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.pads": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.18,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ox bay tread timbers from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      3.0,
+      0.18,
+      3.0
+    ],
+    "file": "portable/oxhouse/pads.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ox bay tread timbers",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/pads.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc2845681a58625c40c7e9070afc6957e6588706e8570a274d9151e6836b7a5a",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#pads",
+    "style": "stylized-low-poly",
+    "subcategory": "pads",
+    "tags": [
+      "bedded",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1605
+      ],
+      [
+        1.5,
+        2.6,
+        0.1605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.318,
+          1.178,
+          0
+        ],
+        "size": [
+          0.364,
+          2.356,
+          0.262
+        ]
+      },
+      {
+        "center": [
+          1.318,
+          1.178,
+          0
+        ],
+        "size": [
+          0.364,
+          2.356,
+          0.262
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.49,
+          0
+        ],
+        "size": [
+          3,
+          0.22,
+          0.258
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wide horn clearance from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.321
+    ],
+    "file": "portable/oxhouse/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wide horn clearance",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95a1cc0736f1445551183a994cb37dc5c03a5c0b59b0ccf7945da7b11f408a0e",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "portal",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.tether": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.204,
+        0.0,
+        -0.1655
+      ],
+      [
+        1.204,
+        1.164,
+        0.184
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.556,
+          0
+        ],
+        "size": [
+          2.211,
+          1.112,
+          0.229
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin tether rings from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      2.408,
+      1.164,
+      0.3495
+    ],
+    "file": "portable/oxhouse/tether.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin tether rings",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/tether.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca7c593f4057762ec28cb0f6da70edd97d4b3c8138c26f177060cd2836bb2d59",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#tether",
+    "style": "stylized-low-poly",
+    "subcategory": "tether",
+    "tags": [
+      "tie",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.windbreak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1605
+      ],
+      [
+        1.5,
+        2.6,
+        0.1605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louvered horn barrier from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.321
+    ],
+    "file": "portable/oxhouse/windbreak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louvered horn barrier",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/windbreak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea917bdd9145630d54d8b392f7869057a969721a8eb7d98582aa060fc44894f4",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#windbreak",
+    "style": "stylized-low-poly",
+    "subcategory": "windbreak",
+    "tags": [
+      "draft",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxhouse.yoke": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1605
+      ],
+      [
+        1.5,
+        2.6,
+        0.26676
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.308
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired yoke recess from Ox Team Shelter and Wide Yoke Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.42726
+    ],
+    "file": "portable/oxhouse/yoke.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired yoke recess",
+    "pivot": "ground",
+    "preview": "previews/oxhouse/yoke.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b299e4c6b3919c8e738c276a0d8666bc19272ac89ccab92795a0ecde778b5a6",
+    "sockets_m": {},
+    "source": "source/oxhouse.py#yoke",
+    "style": "stylized-low-poly",
+    "subcategory": "yoke",
+    "tags": [
+      "fitted",
+      "yoke"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "livestock"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

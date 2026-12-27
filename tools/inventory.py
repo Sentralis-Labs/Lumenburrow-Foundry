@@ -476,6 +476,22 @@ frostwrap
 fruitcloak
 scioncase
 treebrace
+grainpatch
+oatfield
+hayrack
+hayloft
+grainclean
+feedfloor
+foddercut
+grainbin
+oxhouse
+mulebay
+stocklane
+restpen
+tackwash
+fieldyoke
+drinkpad
+grazepond
 snowlab
 galeprobe
 grainhex
@@ -1123,6 +1139,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "grazepond": ("grazepond.json", "0.1.0"),
+    "drinkpad": ("drinkpad.json", "0.1.0"),
+    "fieldyoke": ("fieldyoke.json", "0.1.0"),
+    "tackwash": ("tackwash.json", "0.1.0"),
+    "restpen": ("restpen.json", "0.1.0"),
+    "stocklane": ("stocklane.json", "0.1.0"),
+    "mulebay": ("mulebay.json", "0.1.0"),
+    "oxhouse": ("oxhouse.json", "0.1.0"),
+    "grainbin": ("grainbin.json", "0.1.0"),
+    "foddercut": ("foddercut.json", "0.1.0"),
+    "feedfloor": ("feedfloor.json", "0.1.0"),
+    "grainclean": ("grainclean.json", "0.1.0"),
+    "hayloft": ("hayloft.json", "0.1.0"),
+    "hayrack": ("hayrack.json", "0.1.0"),
+    "oatfield": ("oatfield.json", "0.1.0"),
+    "grainpatch": ("grainpatch.json", "0.1.0"),
     "treebrace": ("treebrace.json", "0.1.0"),
     "scioncase": ("scioncase.json", "0.1.0"),
     "fruitcloak": ("fruitcloak.json", "0.1.0"),

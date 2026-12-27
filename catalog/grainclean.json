@@ -1,0 +1,571 @@
+{
+  "grainclean.drawers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7065,
+        0.0,
+        -0.43
+      ],
+      [
+        0.7065,
+        1.87084,
+        0.665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.763,
+          0
+        ],
+        "size": [
+          1.312,
+          1.526,
+          1.054
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grading drawers from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.413,
+      1.87084,
+      1.095
+    ],
+    "file": "portable/grainclean/drawers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grading drawers",
+    "pivot": "ground",
+    "preview": "previews/grainclean/drawers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e27f13430d2cff92235e4117e380988d9eb08f33bd42bd07cc3fe6c5f665e14f",
+    "sockets_m": {},
+    "source": "source/grainclean.py#drawers",
+    "style": "stylized-low-poly",
+    "subcategory": "drawers",
+    "tags": [
+      "sorting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.grille": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0255,
+        0.0,
+        -0.6745
+      ],
+      [
+        1.0255,
+        1.307,
+        0.701
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4825,
+          0
+        ],
+        "size": [
+          1.973,
+          0.965,
+          1.309
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw catch grille from Grain Cleaning and Grading",
+    "dimensions_m": [
+      2.051,
+      1.307,
+      1.3755
+    ],
+    "file": "portable/grainclean/grille.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw catch grille",
+    "pivot": "ground",
+    "preview": "previews/grainclean/grille.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "40ed79115d56b79ddb68907a5fa3ddaf60a6187cc181fe26b4b95c414914308a",
+    "sockets_m": {},
+    "source": "source/grainclean.py#grille",
+    "style": "stylized-low-poly",
+    "subcategory": "grille",
+    "tags": [
+      "scalping"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.magnet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.627,
+        0.0,
+        -0.448
+      ],
+      [
+        0.627,
+        1.608,
+        0.448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7465,
+          0
+        ],
+        "size": [
+          1.137,
+          1.493,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Iron debris trap from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.254,
+      1.608,
+      0.896
+    ],
+    "file": "portable/grainclean/magnet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iron debris trap",
+    "pivot": "ground",
+    "preview": "previews/grainclean/magnet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1853b9141f5d3e59d742b30481348ef854dd1286e6746c3c28567eecf049a02e",
+    "sockets_m": {},
+    "source": "source/grainclean.py#magnet",
+    "style": "stylized-low-poly",
+    "subcategory": "magnet",
+    "tags": [
+      "magnet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.rotor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.037,
+        0.0,
+        -0.6455
+      ],
+      [
+        1.285,
+        1.66186,
+        0.6455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7895,
+          0
+        ],
+        "size": [
+          1.792,
+          1.579,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotary kernel screen from Grain Cleaning and Grading",
+    "dimensions_m": [
+      2.322,
+      1.66186,
+      1.291
+    ],
+    "file": "portable/grainclean/rotor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotary kernel screen",
+    "pivot": "ground",
+    "preview": "previews/grainclean/rotor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "800dc69196fa2c4af29da4bf7c7abf30449fe753d651b00da366df74dc9e0862",
+    "sockets_m": {},
+    "source": "source/grainclean.py#rotor",
+    "style": "stylized-low-poly",
+    "subcategory": "rotor",
+    "tags": [
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.samples": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.756,
+        0,
+        -0.472
+      ],
+      [
+        0.756,
+        1.608,
+        0.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.68,
+          0
+        ],
+        "size": [
+          1.237,
+          1.36,
+          0.862
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grade sample stand from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.512,
+      1.608,
+      0.974
+    ],
+    "file": "portable/grainclean/samples.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grade sample stand",
+    "pivot": "ground",
+    "preview": "previews/grainclean/samples.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9e81bca1ed727cd5f5d0f20cd074891f020a3565d19a7d2b36cf56a35929070",
+    "sockets_m": {},
+    "source": "source/grainclean.py#samples",
+    "style": "stylized-low-poly",
+    "subcategory": "samples",
+    "tags": [
+      "comparison"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.scour": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.554,
+        0,
+        -0.52689
+      ],
+      [
+        0.554,
+        2.056,
+        0.52689
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9355,
+          0
+        ],
+        "size": [
+          0.956,
+          1.871,
+          0.956
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain scouring brush from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.108,
+      2.056,
+      1.05378
+    ],
+    "file": "portable/grainclean/scour.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain scouring brush",
+    "pivot": "ground",
+    "preview": "previews/grainclean/scour.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c11a737d8dabd1996ddee03b9939e1e99d08700f67233c267094e291b6cd5e7e",
+    "sockets_m": {},
+    "source": "source/grainclean.py#scour",
+    "style": "stylized-low-poly",
+    "subcategory": "scour",
+    "tags": [
+      "comb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.655,
+        0,
+        -0.62294
+      ],
+      [
+        0.655,
+        2.271,
+        0.62294
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0835,
+          0
+        ],
+        "size": [
+          1.117,
+          2.167,
+          1.117
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral seed separator from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.31,
+      2.271,
+      1.24588
+    ],
+    "file": "portable/grainclean/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral seed separator",
+    "pivot": "ground",
+    "preview": "previews/grainclean/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70b55bc476b4caf1012369f121fc6628ad9c6dc12011eb5b2faa50175708598c",
+    "sockets_m": {},
+    "source": "source/grainclean.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "round",
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainclean.stone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9115,
+        0.0,
+        -0.726
+      ],
+      [
+        0.9115,
+        1.2988,
+        0.726
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5355,
+          0
+        ],
+        "size": [
+          1.718,
+          1.071,
+          1.446
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloping stone bed from Grain Cleaning and Grading",
+    "dimensions_m": [
+      1.823,
+      1.2988,
+      1.452
+    ],
+    "file": "portable/grainclean/stone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloping stone bed",
+    "pivot": "ground",
+    "preview": "previews/grainclean/stone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ff09328b4eff3c474ae1afe2042f397a02d90600872e3a9889f6f646c8b5476",
+    "sockets_m": {},
+    "source": "source/grainclean.py#stone",
+    "style": "stylized-low-poly",
+    "subcategory": "stone",
+    "tags": [
+      "gravity"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "feed"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

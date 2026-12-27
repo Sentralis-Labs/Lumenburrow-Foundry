@@ -1,0 +1,570 @@
+{
+  "drinkpad.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.937,
+        0.0,
+        -0.5635
+      ],
+      [
+        0.937,
+        2.144,
+        0.5635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          1.73,
+          2.1,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roofed field drinker from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.874,
+      2.144,
+      1.127
+    ],
+    "file": "portable/drinkpad/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roofed field drinker",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "188053d89a1afb085aadb9790adb4e0cd6926ce7391d9e5e9e16d321171c5202",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.896,
+        0,
+        -0.896
+      ],
+      [
+        0.896,
+        1.076,
+        0.896
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          1.74,
+          1.08,
+          1.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Central overflow font from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.792,
+      1.076,
+      1.792
+    ],
+    "file": "portable/drinkpad/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Central overflow font",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7f1a5d5dd7fc4b88eb5d6101485e1f6969956c7c52787a1a72a6de9696b99de",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.frost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7795,
+        0.0,
+        -0.455
+      ],
+      [
+        0.7795,
+        1.022,
+        0.531
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          1.56,
+          1.02,
+          0.95
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated float ports from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.559,
+      1.022,
+      0.986
+    ],
+    "file": "portable/drinkpad/frost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated float ports",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/frost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f55396bb8e3535d2fd0261ca02bf17b68321e0a634c3b1c6ac1452333c31fc8a",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#frost",
+    "style": "stylized-low-poly",
+    "subcategory": "frost",
+    "tags": [
+      "winter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.pedal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.719,
+        0.0,
+        -0.3585
+      ],
+      [
+        0.719,
+        1.155,
+        0.3585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.575,
+          0
+        ],
+        "size": [
+          1.43,
+          1.15,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Treadle pump station from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.438,
+      1.155,
+      0.717
+    ],
+    "file": "portable/drinkpad/pedal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Treadle pump station",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/pedal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "760edbbfdb7e41a5a45a96bf0988bbc302c18f7162eaf937cc20037acdd67d63",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#pedal",
+    "style": "stylized-low-poly",
+    "subcategory": "pedal",
+    "tags": [
+      "pump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.swing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4635,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.4635,
+        1.267,
+        0.46316
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.63,
+          0
+        ],
+        "size": [
+          0.91,
+          1.26,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nose paddle bowl from Pasture Drinking Stations",
+    "dimensions_m": [
+      0.927,
+      1.267,
+      0.80966
+    ],
+    "file": "portable/drinkpad/swing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nose paddle bowl",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/swing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "001b2bf159fe41c91830fbdb2fb284f71367f18c6ebc127551e2c693de485a24",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#swing",
+    "style": "stylized-low-poly",
+    "subcategory": "swing",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.721,
+        0.0,
+        -0.44433
+      ],
+      [
+        0.721,
+        1.53533,
+        0.58629
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          1.44,
+          1.54,
+          0.95
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reservoir cup rail from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.442,
+      1.53533,
+      1.03062
+    ],
+    "file": "portable/drinkpad/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reservoir cup rail",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1efa9d84ffcd7027d919b409421ae3c83e7495bfe89680862d80b5548f940953",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "cups"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.trio": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.841,
+        0,
+        -0.6068
+      ],
+      [
+        0.841,
+        1.083,
+        0.8768
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          1.55,
+          1.08,
+          1.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three arm water post from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.682,
+      1.083,
+      1.4836
+    ],
+    "file": "portable/drinkpad/trio.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three arm water post",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/trio.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "210dfcbc426b133211c1ec0a4ca94e7ef50124796c4195f084e895a784ec49eb",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#trio",
+    "style": "stylized-low-poly",
+    "subcategory": "trio",
+    "tags": [
+      "group"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drinkpad.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.837,
+        0.0,
+        -0.3855
+      ],
+      [
+        0.837,
+        0.99905,
+        0.3855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.485,
+          0
+        ],
+        "size": [
+          1.67,
+          0.97,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two height calf drinker from Pasture Drinking Stations",
+    "dimensions_m": [
+      1.674,
+      0.99905,
+      0.771
+    ],
+    "file": "portable/drinkpad/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two height calf drinker",
+    "pivot": "ground",
+    "preview": "previews/drinkpad/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a73195ae07c68466b7e2c110b76365b6de1b41e775de39dc2d1d7611f5d1a14",
+    "sockets_m": {},
+    "source": "source/drinkpad.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "calf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "pasture",
+      "rural"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

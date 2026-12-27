@@ -1,0 +1,570 @@
+{
+  "fieldyoke.bore": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.84,
+        1.91672,
+        0.417
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.692,
+          0
+        ],
+        "size": [
+          1.453,
+          1.384,
+          0.671
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bow hole boring jig from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      1.68,
+      1.91672,
+      0.8105
+    ],
+    "file": "portable/fieldyoke/bore.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bow hole boring jig",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/bore.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "473a727e24e1a7cc9e515d352177e1bc78561bd911f94a9600812d1b949161cf",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#bore",
+    "style": "stylized-low-poly",
+    "subcategory": "bore",
+    "tags": [
+      "drill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.bows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49,
+        0,
+        -0.46602
+      ],
+      [
+        0.49,
+        1.6639,
+        0.46602
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.781,
+          0
+        ],
+        "size": [
+          0.813,
+          1.562,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved bow former from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      0.98,
+      1.6639,
+      0.93204
+    ],
+    "file": "portable/fieldyoke/bows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved bow former",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/bows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e07af86ad33fa16a4c1a02b87177655443fe2b89d4121e0e4a5aa596d308870",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#bows",
+    "style": "stylized-low-poly",
+    "subcategory": "bows",
+    "tags": [
+      "bending"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4834,
+        0.0,
+        -0.364
+      ],
+      [
+        0.4834,
+        1.52017,
+        0.364
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.692,
+          0
+        ],
+        "size": [
+          0.843,
+          1.384,
+          0.652
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lined draft collar cradle from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      0.9668,
+      1.52017,
+      0.728
+    ],
+    "file": "portable/fieldyoke/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lined draft collar cradle",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7d452bddbf83f53bfcf143ee7ea03cd9d48125bcaba4b9667e5e4e25c69e7f2",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "fitting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.fill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41958,
+        0,
+        -0.43662
+      ],
+      [
+        0.44011,
+        1.787,
+        0.4411
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5565,
+          0
+        ],
+        "size": [
+          0.746,
+          1.113,
+          0.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Collar stuffing drum from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      0.85969,
+      1.787,
+      0.87772
+    ],
+    "file": "portable/fieldyoke/fill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Collar stuffing drum",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/fill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b79272b44dc65388a2c952442ae7d3cbd6f540458089f53d4278d6fbbbbc77cd",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#fill",
+    "style": "stylized-low-poly",
+    "subcategory": "fill",
+    "tags": [
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5625,
+        0.0,
+        -0.255
+      ],
+      [
+        0.5625,
+        2.108,
+        0.308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8705,
+          0
+        ],
+        "size": [
+          0.847,
+          1.741,
+          0.482
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding shoulder gauge from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      1.125,
+      2.108,
+      0.563
+    ],
+    "file": "portable/fieldyoke/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding shoulder gauge",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9764d228c4d899f945628eea8c7f5c8d78979e09e2cff9f01b5124896feb20cf",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.hames": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5565,
+        0.0,
+        -0.2865
+      ],
+      [
+        0.5565,
+        2.014,
+        0.2865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8305,
+          0
+        ],
+        "size": [
+          0.831,
+          1.661,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brass tipped hame clamp from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      1.113,
+      2.014,
+      0.573
+    ],
+    "file": "portable/fieldyoke/hames.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass tipped hame clamp",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/hames.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b722ffcedc0342de1d2c39052c4eb835d63285d8fcee8373df54832c5f84ac5",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#hames",
+    "style": "stylized-low-poly",
+    "subcategory": "hames",
+    "tags": [
+      "harness"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.team": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.17896,
+        0.0,
+        -0.4125
+      ],
+      [
+        1.17896,
+        1.388,
+        0.4125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.613,
+          0
+        ],
+        "size": [
+          1.922,
+          1.226,
+          0.609
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Team yoke with paired bows from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      2.35792,
+      1.388,
+      0.825
+    ],
+    "file": "portable/fieldyoke/team.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Team yoke with paired bows",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/team.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65284e83459cdd16d0cfc6a2321752f79e3a4d7eb0f359e79c03c3281efd840c",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#team",
+    "style": "stylized-low-poly",
+    "subcategory": "team",
+    "tags": [
+      "oxen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldyoke.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9995,
+        0.0,
+        -0.393
+      ],
+      [
+        0.9995,
+        0.644,
+        0.621
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.274,
+          0
+        ],
+        "size": [
+          1.616,
+          0.548,
+          0.559
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivot tree mounting block from Draft Collars and Yoke Workshop",
+    "dimensions_m": [
+      1.999,
+      0.644,
+      1.014
+    ],
+    "file": "portable/fieldyoke/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot tree mounting block",
+    "pivot": "ground",
+    "preview": "previews/fieldyoke/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2de559dbad3470538694609e51fd3e530d757e155d4b812600350086c9255ec",
+    "sockets_m": {},
+    "source": "source/fieldyoke.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "hitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tack",
+      "farm",
+      "draft"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

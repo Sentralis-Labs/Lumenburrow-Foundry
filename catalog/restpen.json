@@ -1,0 +1,698 @@
+{
+  "restpen.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.869,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planted browse rail from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      1.869,
+      3.0
+    ],
+    "file": "portable/restpen/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planted browse rail",
+    "pivot": "ground",
+    "preview": "previews/restpen/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f4c968057b32965df2ec34d74dfe2ea7722239da72506d81a0b24f580697539",
+    "sockets_m": {},
+    "source": "source/restpen.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 654,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.041,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.06,
+          0.954,
+          -1.188
+        ],
+        "size": [
+          0.743,
+          1.908,
+          0.228
+        ]
+      },
+      {
+        "center": [
+          1.06,
+          0.954,
+          -1.188
+        ],
+        "size": [
+          0.743,
+          1.908,
+          0.228
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Whitecap pen opening from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      2.041,
+      3.0
+    ],
+    "file": "portable/restpen/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whitecap pen opening",
+    "pivot": "ground",
+    "preview": "previews/restpen/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37a7afe0be71f4fdd7bf8a2858a15a9cb701d933c0128b282eacf035d0a8a1f4",
+    "sockets_m": {},
+    "source": "source/restpen.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.hitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tie horn fence from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/restpen/hitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tie horn fence",
+    "pivot": "ground",
+    "preview": "previews/restpen/hitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3770d9c7b97f5f830a01662a5e76aa74ac14829a92132ca6f7f5fa78bc6d046",
+    "sockets_m": {},
+    "source": "source/restpen.py#hitch",
+    "style": "stylized-low-poly",
+    "subcategory": "hitch",
+    "tags": [
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.holt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.705,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.561,
+          -0.613
+        ],
+        "size": [
+          2.863,
+          0.188,
+          1.609
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cantilever shade rail from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      2.705,
+      3.0
+    ],
+    "file": "portable/restpen/holt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cantilever shade rail",
+    "pivot": "ground",
+    "preview": "previews/restpen/holt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3575ecdc86d80709669c163111723bdea1f3ae441c4d9762fa60c72ed345b5e",
+    "sockets_m": {},
+    "source": "source/restpen.py#holt",
+    "style": "stylized-low-poly",
+    "subcategory": "holt",
+    "tags": [
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.pad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw bed edge from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/restpen/pad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw bed edge",
+    "pivot": "ground",
+    "preview": "previews/restpen/pad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "86afcfa9730447dcea1a0f45a34389f660e417dc9d0b0da7a71ed6ee57fc8808",
+    "sockets_m": {},
+    "source": "source/restpen.py#pad",
+    "style": "stylized-low-poly",
+    "subcategory": "pad",
+    "tags": [
+      "bedding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.7615,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loose fly screen from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      1.7615,
+      3.0
+    ],
+    "file": "portable/restpen/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loose fly screen",
+    "pivot": "ground",
+    "preview": "previews/restpen/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ce9b6909a969bdffa7617d7ca5378d3af0ae47efb03b938ac0fb79e815e1e2d",
+    "sockets_m": {},
+    "source": "source/restpen.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.rub": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.035,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin rubbing posts from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      2.035,
+      3.0
+    ],
+    "file": "portable/restpen/rub.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin rubbing posts",
+    "pivot": "ground",
+    "preview": "previews/restpen/rub.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef9d2fd116eefbbf6ffb2db46d76d51f2cef574dfe1c3847babc2be74e037490",
+    "sockets_m": {},
+    "source": "source/restpen.py#rub",
+    "style": "stylized-low-poly",
+    "subcategory": "rub",
+    "tags": [
+      "grooming"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "restpen.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.871,
+          -1.038
+        ],
+        "size": [
+          2.877,
+          1.742,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mineral block posts from Roadside Rest Paddocks",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/restpen/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mineral block posts",
+    "pivot": "ground",
+    "preview": "previews/restpen/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97125c1a32c43d84b51498d815c824622ce294144c1aa3bb9ef482f43e16cc3a",
+    "sockets_m": {},
+    "source": "source/restpen.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "lick"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

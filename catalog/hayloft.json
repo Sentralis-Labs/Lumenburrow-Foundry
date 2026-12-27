@@ -1,0 +1,586 @@
+{
+  "hayloft.bonnet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3585,
+        0.0,
+        -0.6815
+      ],
+      [
+        1.3585,
+        2.5605,
+        0.9525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.246,
+          0
+        ],
+        "size": [
+          2.346,
+          2.492,
+          1.004
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loft pulley bonnet from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.717,
+      2.5605,
+      1.634
+    ],
+    "file": "portable/hayloft/bonnet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loft pulley bonnet",
+    "pivot": "ground",
+    "preview": "previews/hayloft/bonnet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2923f446da67326f941075af3bc0de40d0c53f89e25cad7b6aa825528f0afaec",
+    "sockets_m": {},
+    "source": "source/hayloft.py#bonnet",
+    "style": "stylized-low-poly",
+    "subcategory": "bonnet",
+    "tags": [
+      "pulley",
+      "overhang"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.127,
+        0.0,
+        -0.714
+      ],
+      [
+        1.4055,
+        1.214,
+        0.714
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4685,
+          0
+        ],
+        "size": [
+          1.808,
+          0.937,
+          1.161
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fork bed trolley from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.5325,
+      1.214,
+      1.428
+    ],
+    "file": "portable/hayloft/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fork bed trolley",
+    "pivot": "ground",
+    "preview": "previews/hayloft/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a3ed8ce5248924d9d3b561951abdca8eccf6e05dbf7ccfbcaddf29b71cbfaf1",
+    "sockets_m": {},
+    "source": "source/hayloft.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "wheels",
+      "forks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28717,
+        0.0,
+        -0.67599
+      ],
+      [
+        1.28717,
+        1.94655,
+        0.67599
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.594,
+          0
+        ],
+        "size": [
+          2.372,
+          1.188,
+          1.115
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gravity hay chute from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.57434,
+      1.94655,
+      1.35198
+    ],
+    "file": "portable/hayloft/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gravity hay chute",
+    "pivot": "ground",
+    "preview": "previews/hayloft/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ea271f20478c145fae1c146fc047835d5845d5b794adb616cee492a51efc254",
+    "sockets_m": {},
+    "source": "source/hayloft.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "delivery",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.flap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1805,
+        0.0,
+        -0.7465
+      ],
+      [
+        1.1805,
+        1.31628,
+        0.7465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4355,
+          0
+        ],
+        "size": [
+          2.247,
+          0.871,
+          1.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced loft flap from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.361,
+      1.31628,
+      1.493
+    ],
+    "file": "portable/hayloft/flap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced loft flap",
+    "pivot": "ground",
+    "preview": "previews/hayloft/flap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e40875a26b1e8a6503abafb939120135f6c25b44c304b2385492ef68453e639",
+    "sockets_m": {},
+    "source": "source/hayloft.py#flap",
+    "style": "stylized-low-poly",
+    "subcategory": "flap",
+    "tags": [
+      "timber",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.forks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9055,
+        0.0,
+        -0.3955
+      ],
+      [
+        0.9055,
+        2.384,
+        0.3955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0445,
+          0
+        ],
+        "size": [
+          1.782,
+          2.089,
+          0.736
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long fork dock from Hayloft Storage and Handling",
+    "dimensions_m": [
+      1.811,
+      2.384,
+      0.791
+    ],
+    "file": "portable/hayloft/forks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long fork dock",
+    "pivot": "ground",
+    "preview": "previews/hayloft/forks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32bbca62cc95e9b5b8b2853ff575937506e368f964cb8e879d1fb19692cf6ca7",
+    "sockets_m": {},
+    "source": "source/hayloft.py#forks",
+    "style": "stylized-low-poly",
+    "subcategory": "forks",
+    "tags": [
+      "tines",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.grapple": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1435,
+        0.0,
+        -0.517
+      ],
+      [
+        1.1435,
+        1.663,
+        0.517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.607,
+          0
+        ],
+        "size": [
+          2.163,
+          1.214,
+          0.981
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivot grapple stand from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.287,
+      1.663,
+      1.034
+    ],
+    "file": "portable/hayloft/grapple.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot grapple stand",
+    "pivot": "ground",
+    "preview": "previews/hayloft/grapple.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1563a703c74acdc3c66e4cd83a1e353b6f9ecfa38c27b97ed39ddbfd935351a5",
+    "sockets_m": {},
+    "source": "source/hayloft.py#grapple",
+    "style": "stylized-low-poly",
+    "subcategory": "grapple",
+    "tags": [
+      "cradle",
+      "jaws"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.092,
+        0.0,
+        -0.718
+      ],
+      [
+        1.092,
+        2.008,
+        0.718
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6155,
+          0
+        ],
+        "size": [
+          2.088,
+          1.231,
+          1.284
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay sheet harness from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.184,
+      2.008,
+      1.436
+    ],
+    "file": "portable/hayloft/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay sheet harness",
+    "pivot": "ground",
+    "preview": "previews/hayloft/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "195cc1a8279601c83b31c408fc718db19a900821c45912e0c372b83e338e2d35",
+    "sockets_m": {},
+    "source": "source/hayloft.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "bundle",
+      "lifting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hayloft.stall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.319,
+        0.0,
+        -0.655
+      ],
+      [
+        1.319,
+        1.4985,
+        0.655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          2.536,
+          1.386,
+          1.261
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Partitioned hay bin from Hayloft Storage and Handling",
+    "dimensions_m": [
+      2.638,
+      1.4985,
+      1.31
+    ],
+    "file": "portable/hayloft/stall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Partitioned hay bin",
+    "pivot": "ground",
+    "preview": "previews/hayloft/stall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f44283d491f5e3e9bdb983aa7ce21faca8224c6f21d067dbe8970360265667e6",
+    "sockets_m": {},
+    "source": "source/hayloft.py#stall",
+    "style": "stylized-low-poly",
+    "subcategory": "stall",
+    "tags": [
+      "hay",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "fodder",
+      "hay",
+      "harvest"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

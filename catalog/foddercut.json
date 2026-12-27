@@ -1,0 +1,570 @@
+{
+  "foddercut.chopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85339,
+        0.0,
+        -0.399
+      ],
+      [
+        0.83158,
+        1.75858,
+        0.631
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          1.51,
+          1.76,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flywheel forage cutter from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.68497,
+      1.75858,
+      1.03
+    ],
+    "file": "portable/foddercut/chopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flywheel forage cutter",
+    "pivot": "ground",
+    "preview": "previews/foddercut/chopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22c401741dca0d53c1c0e99f59b0e63b0d36f32d68bc70ae2d4728de7b1c5c8c",
+    "sockets_m": {},
+    "source": "source/foddercut.py#chopper",
+    "style": "stylized-low-poly",
+    "subcategory": "chopper",
+    "tags": [
+      "fodder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.feeder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.658,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.658,
+        1.823,
+        0.50464
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          1.33,
+          1.82,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin additive doser from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.316,
+      1.823,
+      0.89814
+    ],
+    "file": "portable/foddercut/feeder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin additive doser",
+    "pivot": "ground",
+    "preview": "previews/foddercut/feeder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a09895d3eeb1af35f1342be4810edf3cad15407b4178af5c0f4064fafc0135a",
+    "sockets_m": {},
+    "source": "source/foddercut.py#feeder",
+    "style": "stylized-low-poly",
+    "subcategory": "feeder",
+    "tags": [
+      "supplement"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.hammer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.642,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.74,
+        1.892,
+        0.3935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.945,
+          0
+        ],
+        "size": [
+          1.32,
+          1.89,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hopper hammer mill from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.382,
+      1.892,
+      0.787
+    ],
+    "file": "portable/foddercut/hammer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hopper hammer mill",
+    "pivot": "ground",
+    "preview": "previews/foddercut/hammer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7a770d1c940bd385b53a19068d8815e82a5bb3b589f5a850a7d8dfc15121818",
+    "sockets_m": {},
+    "source": "source/foddercut.py#hammer",
+    "style": "stylized-low-poly",
+    "subcategory": "hammer",
+    "tags": [
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.mash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.561,
+        0,
+        -0.53354
+      ],
+      [
+        0.561,
+        1.76,
+        0.5625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          1.09,
+          1.76,
+          1.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steam mash cooker from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.122,
+      1.76,
+      1.09604
+    ],
+    "file": "portable/foddercut/mash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam mash cooker",
+    "pivot": "ground",
+    "preview": "previews/foddercut/mash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a0adcf0b8911327ea420de101dccac6625b5da7c85aecf81fb6474a2b25cdbc",
+    "sockets_m": {},
+    "source": "source/foddercut.py#mash",
+    "style": "stylized-low-poly",
+    "subcategory": "mash",
+    "tags": [
+      "steam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.pedal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.744,
+        0.0,
+        -0.3945
+      ],
+      [
+        0.744,
+        1.32247,
+        0.413
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.665,
+          0
+        ],
+        "size": [
+          1.49,
+          1.33,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pedal root chopper from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.488,
+      1.32247,
+      0.8075
+    ],
+    "file": "portable/foddercut/pedal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pedal root chopper",
+    "pivot": "ground",
+    "preview": "previews/foddercut/pedal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6494234bb299d868dc9c9f2f73131968a36a7566de82b8a91ff3f1593f7a7878",
+    "sockets_m": {},
+    "source": "source/foddercut.py#pedal",
+    "style": "stylized-low-poly",
+    "subcategory": "pedal",
+    "tags": [
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.rootwash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.71,
+        0.0,
+        -0.4705
+      ],
+      [
+        0.71,
+        1.13354,
+        0.4705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          1.33,
+          1.14,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted washing drum from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.42,
+      1.13354,
+      0.941
+    ],
+    "file": "portable/foddercut/rootwash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted washing drum",
+    "pivot": "ground",
+    "preview": "previews/foddercut/rootwash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93912c7685efd109d72d8dd39dd7bf54b7638b5843c09de64da9967491d061b2",
+    "sockets_m": {},
+    "source": "source/foddercut.py#rootwash",
+    "style": "stylized-low-poly",
+    "subcategory": "rootwash",
+    "tags": [
+      "clean"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.screw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.727,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.721,
+        1.50554,
+        0.3935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          1.32,
+          1.5,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open ribbon blender from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.448,
+      1.50554,
+      0.787
+    ],
+    "file": "portable/foddercut/screw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open ribbon blender",
+    "pivot": "ground",
+    "preview": "previews/foddercut/screw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "776fb7d1f7ab5b49e24936853fca21e39af1794f17f4fbafcc646b55d62c95c2",
+    "sockets_m": {},
+    "source": "source/foddercut.py#screw",
+    "style": "stylized-low-poly",
+    "subcategory": "screw",
+    "tags": [
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foddercut.tub": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6435,
+        0,
+        -0.548
+      ],
+      [
+        0.6435,
+        1.682,
+        0.548
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.84,
+          0
+        ],
+        "size": [
+          1.26,
+          1.68,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crank mash mixer from Fodder Chopping and Mixing Machinery",
+    "dimensions_m": [
+      1.287,
+      1.682,
+      1.096
+    ],
+    "file": "portable/foddercut/tub.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crank mash mixer",
+    "pivot": "ground",
+    "preview": "previews/foddercut/tub.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd83f67972cafa2dfa737e1e8c531ab9d82ac01668ed612c43311b6e35d38a5d",
+    "sockets_m": {},
+    "source": "source/foddercut.py#tub",
+    "style": "stylized-low-poly",
+    "subcategory": "tub",
+    "tags": [
+      "mix"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
