@@ -17,16 +17,15 @@ title = "Nutmeg Fruit and Mace Harvest"
 
 
 def bough():
-    pot(0,0,0,[(0,.177),(.086,.196),(.216,.094),(1.516,.069)],18,9)
-    for i in range(5):
+    pot(0,0,0,[(0,.177),(1.516,.069)],18,6)
+    for i in range(4):
         t=i*2.401
         x,y=.627*cos(t),.627*sin(t)
         h=1.152+.178*i
-        rod((0,0,h-.427),(x,y,h),.059,17,6)
-        for j in range(6):
-            leaf(x,y,h,t+j*1.024,.429,.127,.144 if j%2 else -.083,22+j%3)
-        rod((x,y,h),(x,y,h-.193),.021,23,6)
-        pot(x,y,h-.315,[(0,.051),(.098,.12),(.202,.087),(.241,.03)],26,8)
+        rod((0,0,h-.427),(x,y,h),.059,17,4)
+        pot(x,y,h-.083,[(0,.091),(.137,.501),(.366,.133)],22+i%3,6)
+        rod((x,y,h),(x,y,h-.193),.021,23,4)
+        pot(x,y,h-.315,[(0,.051),(.153,.134),(.241,.03)],26,4)
 
 
 def split():
@@ -115,6 +114,7 @@ def seedbin():
     box(0,-.384,.373,.105,.021,.049,27)
 
 
+categories={"bough":"vegetation","split":"food","hulls":"food","pole":"tool","nutpress":"furniture","sorter":"furniture"}
 items = {
     bough: ("Fruit laden nutmeg tree","tree",(0.178,1.44,0.178),(-3.77,1.61,0,0)),
     split: ("Mace aril cutaway","seed",None,(-1.21,1.61,0,0)),
