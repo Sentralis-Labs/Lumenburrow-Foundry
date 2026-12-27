@@ -28,7 +28,7 @@ def shore():
 
 
 def ledge(x,y,z,w,d):
-    box(x,y,(z+.13)/2,w,d,z-.13,18)
+    box(x,y,(z+.108)/2,w,d,z-.152,18)
     box(x,y,z-.023,w+.014,d+.014,.046,20)
 
 
