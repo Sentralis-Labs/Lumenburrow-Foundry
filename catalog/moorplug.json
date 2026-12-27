@@ -1,0 +1,778 @@
+{
+  "moorplug.barrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.842,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3975,
+          0.25
+        ],
+        "size": [
+          0.873,
+          0.795,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound coir rolls from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      0.842,
+      3.0
+    ],
+    "file": "portable/moorplug/barrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound coir rolls",
+    "pivot": "ground",
+    "preview": "previews/moorplug/barrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e47874349ade5dffc4f00cd5c4ad285e91bd5aa31816956883fabb37fe59bd6",
+    "sockets_m": {},
+    "source": "source/moorplug.py#barrel",
+    "style": "stylized-low-poly",
+    "subcategory": "barrel",
+    "tags": [
+      "fiber",
+      "baffle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.blocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.22369,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.387,
+          0.25
+        ],
+        "size": [
+          1.083,
+          0.774,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staggered sod stack from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      1.22369,
+      3.0
+    ],
+    "file": "portable/moorplug/blocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staggered sod stack",
+    "pivot": "ground",
+    "preview": "previews/moorplug/blocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d19b4369f4d161cc2357deae10690559f9f218f8a5d062fe7e723f4e6e28e3ba",
+    "sockets_m": {},
+    "source": "source/moorplug.py#blocks",
+    "style": "stylized-low-poly",
+    "subcategory": "blocks",
+    "tags": [
+      "peat",
+      "plug"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9254,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3965,
+          0.25
+        ],
+        "size": [
+          0.959,
+          0.793,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chevron pile check from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      0.9254,
+      3.0
+    ],
+    "file": "portable/moorplug/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chevron pile check",
+    "pivot": "ground",
+    "preview": "previews/moorplug/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9ba4dcff5ab6fce7e9ca12b5a97aa2147d62226def3b79e0b0a4007aa9239a9",
+    "sockets_m": {},
+    "source": "source/moorplug.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "timber",
+      "elbow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.hurdle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.009,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.494,
+          0.25
+        ],
+        "size": [
+          0.83,
+          0.988,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven willow check from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      1.009,
+      3.0
+    ],
+    "file": "portable/moorplug/hurdle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven willow check",
+    "pivot": "ground",
+    "preview": "previews/moorplug/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f3aaa91025f9103b08f5dc38c88e990881d0dcd9c86709160054930ea95d44e",
+    "sockets_m": {},
+    "source": "source/moorplug.py#hurdle",
+    "style": "stylized-low-poly",
+    "subcategory": "hurdle",
+    "tags": [
+      "wattle",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 1008,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.notch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.313,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6545,
+          0.25
+        ],
+        "size": [
+          0.477,
+          1.309,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Notched board weir from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      1.313,
+      3.0
+    ],
+    "file": "portable/moorplug/notch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Notched board weir",
+    "pivot": "ground",
+    "preview": "previews/moorplug/notch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25f3c32793cbe59fded0530480c2f3747b83b45a3a611806cb053ca4a66dc290",
+    "sockets_m": {},
+    "source": "source/moorplug.py#notch",
+    "style": "stylized-low-poly",
+    "subcategory": "notch",
+    "tags": [
+      "spill",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.304,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.583,
+          0.25
+        ],
+        "size": [
+          1.406,
+          1.166,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeved pipe plug from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      1.304,
+      3.0
+    ],
+    "file": "portable/moorplug/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeved pipe plug",
+    "pivot": "ground",
+    "preview": "previews/moorplug/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c73459d0275b05bfc009e17f89273d7e9c3f4bdab52df77587b43713c59e74a3",
+    "sockets_m": {},
+    "source": "source/moorplug.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "sluice",
+      "shoe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.rill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.24589,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4195,
+          0.25
+        ],
+        "size": [
+          1.558,
+          0.839,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped bypass flume from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      1.24589,
+      3.0
+    ],
+    "file": "portable/moorplug/rill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped bypass flume",
+    "pivot": "ground",
+    "preview": "previews/moorplug/rill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2983144e7c273e7859c0fa8a1f91da028930827264d09f7644a37fc7d5b12ae4",
+    "sockets_m": {},
+    "source": "source/moorplug.py#rill",
+    "style": "stylized-low-poly",
+    "subcategory": "rill",
+    "tags": [
+      "water",
+      "chute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorplug.stakes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9445,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.25
+        ],
+        "size": [
+          3,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4585,
+          0.25
+        ],
+        "size": [
+          1.274,
+          0.917,
+          1.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swept stake curtain from Drain Plugs and Rewetting Fixtures",
+    "dimensions_m": [
+      3.0,
+      0.9445,
+      3.0
+    ],
+    "file": "portable/moorplug/stakes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swept stake curtain",
+    "pivot": "ground",
+    "preview": "previews/moorplug/stakes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c84af3f4f79a0af499a8dd528061eecd963628b0e6d87cb5b79b040dea0fe48b",
+    "sockets_m": {},
+    "source": "source/moorplug.py#stakes",
+    "style": "stylized-low-poly",
+    "subcategory": "stakes",
+    "tags": [
+      "palisade",
+      "arc"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
