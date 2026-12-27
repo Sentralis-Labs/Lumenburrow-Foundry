@@ -93,7 +93,7 @@ def crutch():
 def threshold():
     sill()
     arch(-.984,1.031,range(10))
-    arch(.516,1.969,[0,1,8,9])
+    arch(.51575,1.9685,[0,1,8,9])
     for s in (-1,1):
         for i in range(3):
             x=.087+i*.424
