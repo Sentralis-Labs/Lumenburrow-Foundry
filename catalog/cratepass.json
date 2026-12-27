@@ -1,0 +1,570 @@
+{
+  "cratepass.buffer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8465,
+        0.0,
+        -0.485
+      ],
+      [
+        0.8465,
+        0.755,
+        0.485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.255,
+          0
+        ],
+        "size": [
+          1.69,
+          0.51,
+          0.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dolly capture stop from Food Dock Crate Exchange",
+    "dimensions_m": [
+      1.693,
+      0.755,
+      0.97
+    ],
+    "file": "portable/cratepass/buffer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dolly capture stop",
+    "pivot": "ground",
+    "preview": "previews/cratepass/buffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b957868edce48405fa4364f1584f8b5eceefe53d26145450acba7d9971e31d2",
+    "sockets_m": {},
+    "source": "source/cratepass.py#buffer",
+    "style": "stylized-low-poly",
+    "subcategory": "buffer",
+    "tags": [
+      "bumper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.163,
+        0.0,
+        -0.5515
+      ],
+      [
+        1.163,
+        2.291,
+        0.5515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.135,
+          0
+        ],
+        "size": [
+          2.32,
+          2.27,
+          1.09
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Receiving shutter from Food Dock Crate Exchange",
+    "dimensions_m": [
+      2.326,
+      2.291,
+      1.103
+    ],
+    "file": "portable/cratepass/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Receiving shutter",
+    "pivot": "ground",
+    "preview": "previews/cratepass/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3dce081190a9207fc310a3bb25ce1e4416b225d285f14173d8d803ebc1128732",
+    "sockets_m": {},
+    "source": "source/cratepass.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6685,
+        0.0,
+        -0.468
+      ],
+      [
+        0.6685,
+        1.0875,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          1.33,
+          1.08,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crate lift platform from Food Dock Crate Exchange",
+    "dimensions_m": [
+      1.337,
+      1.0875,
+      0.936
+    ],
+    "file": "portable/cratepass/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crate lift platform",
+    "pivot": "ground",
+    "preview": "previews/cratepass/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcfa81b73629c4dfbaa340518c0ca86790ac268e112576c271032a6e7489a884",
+    "sockets_m": {},
+    "source": "source/cratepass.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "scissor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.091,
+        0.0,
+        -0.4435
+      ],
+      [
+        1.091,
+        1.0815,
+        0.4435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.535,
+          0
+        ],
+        "size": [
+          2.18,
+          1.07,
+          0.88
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crate transfer rollers from Food Dock Crate Exchange",
+    "dimensions_m": [
+      2.182,
+      1.0815,
+      0.887
+    ],
+    "file": "portable/cratepass/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crate transfer rollers",
+    "pivot": "ground",
+    "preview": "previews/cratepass/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4eeef3c20599200b900e56854833352a91bde24a47b4a63b8c8ae275f01ea606",
+    "sockets_m": {},
+    "source": "source/cratepass.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "arrival"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.773,
+        0.0,
+        -0.496
+      ],
+      [
+        0.792,
+        1.382,
+        0.496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.49,
+          0
+        ],
+        "size": [
+          1.54,
+          0.98,
+          0.99
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Incoming floor scale from Food Dock Crate Exchange",
+    "dimensions_m": [
+      1.565,
+      1.382,
+      0.992
+    ],
+    "file": "portable/cratepass/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Incoming floor scale",
+    "pivot": "ground",
+    "preview": "previews/cratepass/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "acf126be348bd00dbe912e495adc2a311779d4e4184ea34d76f243858527ba05",
+    "sockets_m": {},
+    "source": "source/cratepass.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "weigh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1055,
+        0.0,
+        -0.4195
+      ],
+      [
+        1.1055,
+        1.637,
+        0.4195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.685,
+          0
+        ],
+        "size": [
+          2.2,
+          1.37,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crate grading lanes from Food Dock Crate Exchange",
+    "dimensions_m": [
+      2.211,
+      1.637,
+      0.839
+    ],
+    "file": "portable/cratepass/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crate grading lanes",
+    "pivot": "ground",
+    "preview": "previews/cratepass/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "217963893005e7a24533077c7b553e15e26ed03e99836e3581090fe4f6b059d5",
+    "sockets_m": {},
+    "source": "source/cratepass.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "sorting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.467,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.467,
+        1.8105,
+        0.3935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          0.92,
+          1.79,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Empty crate stacker from Food Dock Crate Exchange",
+    "dimensions_m": [
+      0.934,
+      1.8105,
+      0.787
+    ],
+    "file": "portable/cratepass/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Empty crate stacker",
+    "pivot": "ground",
+    "preview": "previews/cratepass/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0309420113e512870e5097c21b0f306f5ec3751e063951e533de68903d2772e",
+    "sockets_m": {},
+    "source": "source/cratepass.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cratepass.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.813,
+        0.0,
+        -0.4815
+      ],
+      [
+        0.813,
+        1.7695,
+        0.4815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.875,
+          0
+        ],
+        "size": [
+          1.61,
+          1.75,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strip curtain tunnel from Food Dock Crate Exchange",
+    "dimensions_m": [
+      1.626,
+      1.7695,
+      0.963
+    ],
+    "file": "portable/cratepass/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strip curtain tunnel",
+    "pivot": "ground",
+    "preview": "previews/cratepass/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32a1a92a393b73a3c057785c3bd7a419989cc4e9cda9af94d466035526e5a9f4",
+    "sockets_m": {},
+    "source": "source/cratepass.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "clean"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

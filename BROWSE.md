@@ -10,7 +10,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Architecture and interiors](#architecture-and-interiors) | [123](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [83](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [86](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [141](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [67](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
@@ -19,7 +19,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Plants and gardens](#plants-and-gardens) | [63](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [85](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [82](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [57](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [68](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
@@ -515,18 +515,23 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) | [Models](portable/pinlane) | [Guide](docs/PINLANE.md) |
 | [Coin Striking and Assay Equipment](showcase/diescale-v0.1.0-contact-sheet.png) | [Models](portable/diescale) | [Guide](docs/DIESCALE.md) |
 | [Cozy Hedgehog Sewing Den](showcase/quiltden-v0.1.0-contact-sheet.png) | [Models](portable/quiltden) | [Guide](docs/QUILTDEN.md) |
+| [Door Rehanging and Hinge Setting Stations](showcase/hingevice-v0.1.0-contact-sheet.png) | [Models](portable/hingevice) | [Guide](docs/HINGEVICE.md) |
+| [Fastener Sorting Benches](showcase/boltgrade-v0.1.0-contact-sheet.png) | [Models](portable/boltgrade) | [Guide](docs/BOLTGRADE.md) |
 | [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) | [Models](portable/quillcap) | [Guide](docs/QUILLCAP.md) |
+| [Furniture Frame Clamping and Squaring Benches](showcase/framejig-v0.1.0-contact-sheet.png) | [Models](portable/framejig) | [Guide](docs/FRAMEJIG.md) |
 | [Gem Cutting Workshop](showcase/cutglow-v0.1.0-contact-sheet.png) | [Models](portable/cutglow) | [Guide](docs/CUTGLOW.md) |
 | [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) | [Models](portable/fluxhill) | [Guide](docs/FLUXHILL.md) |
 | [Glassblower Workshop and Stemware](showcase/vitrelle-v0.1.0-contact-sheet.png) | [Models](portable/vitrelle) | [Guide](docs/VITRELLE.md) |
 | [Gothic Cartographer Furniture](showcase/quillchart-v0.1.0-contact-sheet.png) | [Models](portable/quillchart) | [Guide](docs/QUILLCHART.md) |
 | [Guild Emblem Windows](showcase/prismcourt-v0.1.0-contact-sheet.png) | [Models](portable/prismcourt) | [Guide](docs/PRISMCOURT.md) |
 | [Hand Bookbinding Tools](showcase/quireford-v0.1.0-contact-sheet.png) | [Models](portable/quireford) | [Guide](docs/QUIREFORD.md) |
+| [Hardware Bins and Dispensers](showcase/partswall-v0.1.0-contact-sheet.png) | [Models](portable/partswall) | [Guide](docs/PARTSWALL.md) |
 | [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) | [Models](portable/garbrow) | [Guide](docs/GARBROW.md) |
 | [Lavender Oil and Soap Workshop](showcase/stillpetal-v0.1.0-contact-sheet.png) | [Models](portable/stillpetal) | [Guide](docs/STILLPETAL.md) |
 | [Leather Finishing Tools](showcase/waxwelt-v0.1.0-contact-sheet.png) | [Models](portable/waxwelt) | [Guide](docs/WAXWELT.md) |
 | [Limestone Cutting Equipment](showcase/cutstone-v0.1.0-contact-sheet.png) | [Models](portable/cutstone) | [Guide](docs/CUTSTONE.md) |
 | [Linen Processing Tools](showcase/bastwood-v0.1.0-contact-sheet.png) | [Models](portable/bastwood) | [Guide](docs/BASTWOOD.md) |
+| [Luggage and Zipper Repair](showcase/zipmend-v0.1.0-contact-sheet.png) | [Models](portable/zipmend) | [Guide](docs/ZIPMEND.md) |
 | [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) | [Models](portable/vellumstar) | [Guide](docs/VELLUMSTAR.md) |
 | [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](portable/shellgold) | [Guide](docs/SHELLGOLD.md) |
 | [Marble Sculpture Courtyard](showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](portable/griffstone) | [Guide](docs/GRIFFSTONE.md) |
@@ -540,6 +545,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modern Warehouse Pallet Loads](showcase/crateyard-v0.1.0-contact-sheet.png) | [Models](portable/crateyard) | [Guide](docs/CRATEYARD.md) |
 | [Modular Voxel Forge Hall](showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](portable/forgehall) | [Guide](docs/FORGEHALL.md) |
 | [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](portable/chipglaze) | [Guide](docs/CHIPGLAZE.md) |
+| [Motor Rewinding and Service Fixtures](showcase/motorcare-v0.1.0-contact-sheet.png) | [Models](portable/motorcare) | [Guide](docs/MOTORCARE.md) |
 | [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) | [Models](portable/dyecamp) | [Guide](docs/DYECAMP.md) |
 | [Painted Coaching Inn Tack Room](showcase/saddletree-v0.1.0-contact-sheet.png) | [Models](portable/saddletree) | [Guide](docs/SADDLETREE.md) |
 | [Painted Money Changer Furniture](showcase/goldledger-v0.1.0-contact-sheet.png) | [Models](portable/goldledger) | [Guide](docs/GOLDLEDGER.md) |
@@ -555,6 +561,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rural Silk Farm](showcase/cocoonhill-v0.1.0-contact-sheet.png) | [Models](portable/cocoonhill) | [Guide](docs/COCOONHILL.md) |
 | [Saddle Making Equipment](showcase/reinwright-v0.1.0-contact-sheet.png) | [Models](portable/reinwright) | [Guide](docs/REINWRIGHT.md) |
 | [Sail Making Loft](showcase/boltloft-v0.1.0-contact-sheet.png) | [Models](portable/boltloft) | [Guide](docs/BOLTLOFT.md) |
+| [Shaft Alignment and Belt Repair Tools](showcase/shaftline-v0.1.0-contact-sheet.png) | [Models](portable/shaftline) | [Guide](docs/SHAFTLINE.md) |
+| [Shoe Fitting and Sole Repair](showcase/solelast-v0.1.0-contact-sheet.png) | [Models](portable/solelast) | [Guide](docs/SOLELAST.md) |
 | [Shoemaker’s Workshop](showcase/solewick-v0.1.0-contact-sheet.png) | [Models](portable/solewick) | [Guide](docs/SOLEWICK.md) |
 | [Silk Reeling Workshop](showcase/softreel-v0.1.0-contact-sheet.png) | [Models](portable/softreel) | [Guide](docs/SOFTREEL.md) |
 | [Spice Processing Equipment](showcase/barkmill-v0.1.0-contact-sheet.png) | [Models](portable/barkmill) | [Guide](docs/BARKMILL.md) |
@@ -1594,6 +1602,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Art Deco Hotel Lobby](showcase/fancrest-v0.1.0-contact-sheet.png) | [Models](portable/fancrest) | [Guide](docs/FANCREST.md) |
 | [Bakery Tools and Fixtures](showcase/crustmill-v0.1.0-contact-sheet.png) | [Models](portable/crustmill) | [Guide](docs/CRUSTMILL.md) |
 | [Barber Shop Equipment](showcase/bladeclub-v0.1.0-contact-sheet.png) | [Models](portable/bladeclub) | [Guide](docs/BLADECLUB.md) |
+| [Blast Chilling and Food Holding](showcase/cookchill-v0.1.0-contact-sheet.png) | [Models](portable/cookchill) | [Guide](docs/COOKCHILL.md) |
+| [Bulk Food Preparation and Portioning](showcase/prepbank-v0.1.0-contact-sheet.png) | [Models](portable/prepbank) | [Guide](docs/PREPBANK.md) |
 | [Carpet Merchant Stalls](showcase/fringegate-v0.1.0-contact-sheet.png) | [Models](portable/fringegate) | [Guide](docs/FRINGEGATE.md) |
 | [Cartoon Capybara Spa](showcase/orangebath-v0.1.0-contact-sheet.png) | [Models](portable/orangebath) | [Guide](docs/ORANGEBATH.md) |
 | [Cartoon Street Food Trucks](showcase/foodwheels-v0.1.0-contact-sheet.png) | [Models](portable/foodwheels) | [Guide](docs/FOODWHEELS.md) |
@@ -1601,18 +1611,23 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clockmaker Toy Shop](showcase/springcase-v0.1.0-contact-sheet.png) | [Models](portable/springcase) | [Guide](docs/SPRINGCASE.md) |
 | [Cloud Candy Shop](showcase/puffwhirl-v0.1.0-contact-sheet.png) | [Models](portable/puffwhirl) | [Guide](docs/PUFFWHIRL.md) |
 | [Coin Laundry and Linen Carts](showcase/foamline-v0.1.0-contact-sheet.png) | [Models](portable/foamline) | [Guide](docs/FOAMLINE.md) |
+| [Commercial Broilers and Roasting Stations](showcase/roastline-v0.1.0-contact-sheet.png) | [Models](portable/roastline) | [Guide](docs/ROASTLINE.md) |
 | [Covered Timber Market Stalls](showcase/barterhall-v0.1.0-contact-sheet.png) | [Models](portable/barterhall) | [Guide](docs/BARTERHALL.md) |
 | [Cozy Woodland Bakehouse](showcase/hearthloaf-v0.1.0-contact-sheet.png) | [Models](portable/hearthloaf) | [Guide](docs/HEARTHLOAF.md) |
 | [Desert Market and Well](showcase/dunepalm-v0.1.0-contact-sheet.png) | [Models](portable/dunepalm) | [Guide](docs/DUNEPALM.md) |
 | [Diner Booths and Jukebox](showcase/cherryplate-v0.1.0-contact-sheet.png) | [Models](portable/cherryplate) | [Guide](docs/CHERRYPLATE.md) |
+| [Dish Conveyors and Dryers](showcase/dishbelt-v0.1.0-contact-sheet.png) | [Models](portable/dishbelt) | [Guide](docs/DISHBELT.md) |
 | [Dry Cleaning Equipment](showcase/pressbay-v0.1.0-contact-sheet.png) | [Models](portable/pressbay) | [Guide](docs/PRESSBAY.md) |
 | [Electronics Repair Shop](showcase/voltrow-v0.1.0-contact-sheet.png) | [Models](portable/voltrow) | [Guide](docs/VOLTROW.md) |
 | [Fish Market Displays](showcase/brinebell-v0.1.0-contact-sheet.png) | [Models](portable/brinebell) | [Guide](docs/BRINEBELL.md) |
+| [Food Dock Crate Exchange](showcase/cratepass-v0.1.0-contact-sheet.png) | [Models](portable/cratepass) | [Guide](docs/CRATEPASS.md) |
 | [Giant’s Kitchen and Cookware](showcase/brothbarrel-v0.1.0-contact-sheet.png) | [Models](portable/brothbarrel) | [Guide](docs/BROTHBARREL.md) |
 | [Grocery Store Fixtures](showcase/fernline-v0.1.0-contact-sheet.png) | [Models](portable/fernline) | [Guide](docs/FERNLINE.md) |
 | [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) | [Models](portable/crusthaven) | [Guide](docs/CRUSTHAVEN.md) |
 | [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) | [Models](portable/hyssopgate) | [Guide](docs/HYSSOPGATE.md) |
 | [Incense Market Stall](showcase/resinrow-v0.1.0-contact-sheet.png) | [Models](portable/resinrow) | [Guide](docs/RESINROW.md) |
+| [Institutional Steamers and Tilting Kettles](showcase/steamline-v0.1.0-contact-sheet.png) | [Models](portable/steamline) | [Guide](docs/STEAMLINE.md) |
+| [Insulated Meal Dispatch Stations](showcase/hotroute-v0.1.0-contact-sheet.png) | [Models](portable/hotroute) | [Guide](docs/HOTROUTE.md) |
 | [Laundromat Fixtures](showcase/spinrow-v0.1.0-contact-sheet.png) | [Models](portable/spinrow) | [Guide](docs/SPINROW.md) |
 | [Market Canopy and Scales](showcase/saffron-v0.1.0-contact-sheet.png) | [Models](portable/saffron) | [Guide](docs/SAFFRON.md) |
 | [Medieval Market Props](previews/market.png) | [Model links](docs/CINDERFAIR.md) | [Catalog](catalog/assets.json) |
@@ -1635,6 +1650,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) | [Models](portable/hidefair) | [Guide](docs/HIDEFAIR.md) |
 | [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) | [Models](portable/limebar) | [Guide](docs/LIMEBAR.md) |
 | [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) | [Models](portable/spicegate) | [Guide](docs/SPICEGATE.md) |
+| [Tray Return and Prewash](showcase/trayrinse-v0.1.0-contact-sheet.png) | [Models](portable/trayrinse) | [Guide](docs/TRAYRINSE.md) |
 | [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) | [Models](portable/crustwick) | [Guide](docs/CRUSTWICK.md) |
 | [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) | [Models](portable/silkfold) | [Guide](docs/SILKFOLD.md) |
 | [Village Florist Stall](showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](portable/petalshop) | [Guide](docs/PETALSHOP.md) |

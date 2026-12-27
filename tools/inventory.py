@@ -540,6 +540,22 @@ filmreader
 filmstore
 mendpaper
 packetline
+framejig
+hingevice
+partswall
+boltgrade
+solelast
+zipmend
+motorcare
+shaftline
+steamline
+roastline
+trayrinse
+dishbelt
+cookchill
+prepbank
+cratepass
+hotroute
 snowlab
 galeprobe
 grainhex
@@ -1187,6 +1203,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "hotroute": ("hotroute.json", "0.1.0"),
+    "cratepass": ("cratepass.json", "0.1.0"),
+    "prepbank": ("prepbank.json", "0.1.0"),
+    "cookchill": ("cookchill.json", "0.1.0"),
+    "dishbelt": ("dishbelt.json", "0.1.0"),
+    "trayrinse": ("trayrinse.json", "0.1.0"),
+    "roastline": ("roastline.json", "0.1.0"),
+    "steamline": ("steamline.json", "0.1.0"),
+    "shaftline": ("shaftline.json", "0.1.0"),
+    "motorcare": ("motorcare.json", "0.1.0"),
+    "zipmend": ("zipmend.json", "0.1.0"),
+    "solelast": ("solelast.json", "0.1.0"),
+    "boltgrade": ("boltgrade.json", "0.1.0"),
+    "partswall": ("partswall.json", "0.1.0"),
+    "hingevice": ("hingevice.json", "0.1.0"),
+    "framejig": ("framejig.json", "0.1.0"),
     "packetline": ("packetline.json", "0.1.0"),
     "mendpaper": ("mendpaper.json", "0.1.0"),
     "filmstore": ("filmstore.json", "0.1.0"),
