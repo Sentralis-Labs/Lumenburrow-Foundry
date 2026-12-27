@@ -29,14 +29,14 @@ def rib():
 
 
 def lagging():
-    box(0,.098,1.05,2,.124,2.1,17)
-    for i in range(9):
+    box(0,.098,.927,2,.124,1.854,17)
+    for i in range(8):
         z = .119+i*.232
         box(0,.008,z,1.988,.144,.223,31 if i%3 else 22)
         for s in sides:
             box(s*.814,-.045,z,.069,.078,.064,16)
     for s in sides:
-        box(s*.761,-.088,1.069,.098,.137,2.012,32)
+        box(s*.761,-.088,.917,.098,.137,1.785,32)
         for z in (.417,1.613):
             box(s*.761,-.165,z,.265,.062,.223,28)
             rod((s*.761,-.179,z),(s*.761,-.252,z),.078,19,6)
@@ -134,7 +134,7 @@ def plumb():
 
 items = {
     rib: ("Jointed gallery rib","support frame",None,[(x,0,0,0) for x in (-2,2)]),
-    lagging: ("Bolted timber lagging","rock retaining wall",(2,2.1,.31),[(x,1.52,0,0) for x in (-1,1)]),
+    lagging: ("Bolted timber lagging","rock retaining wall",(2,1.854,.31),[(x,1.52,0,0) for x in (-1,1)]),
     tie: ("Longitudinal roof tie","beam brace",(3.8,.289,.23),(0,.887,2.6,0)),
     jack: ("Telescoping pressure jack","pit prop",(.407,2.586,.418),(.926,.887,0,0)),
     telltale: ("Crack displacement plates","wall monitor ruler",(.85,.548,.092),(-1,1.312,.477,0)),
