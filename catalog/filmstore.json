@@ -1,0 +1,570 @@
+{
+  "filmstore.cans": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8785,
+        0.0,
+        -0.388
+      ],
+      [
+        0.8785,
+        1.418,
+        0.388
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6525,
+          0
+        ],
+        "size": [
+          1.631,
+          1.305,
+          0.715
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked reel can rack from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.757,
+      1.418,
+      0.776
+    ],
+    "file": "portable/filmstore/cans.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked reel can rack",
+    "pivot": "ground",
+    "preview": "previews/filmstore/cans.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c3173efe8531fcd9cf5a1a7908a311d359df201469e387259ab3ec55d9d4e5b",
+    "sockets_m": {},
+    "source": "source/filmstore.py#cans",
+    "style": "stylized-low-poly",
+    "subcategory": "cans",
+    "tags": [
+      "archive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 1036,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.382,
+        0.0,
+        -0.4195
+      ],
+      [
+        0.382,
+        1.546,
+        0.543
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.731,
+          0
+        ],
+        "size": [
+          0.725,
+          1.462,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reel return chute from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      0.764,
+      1.546,
+      0.9625
+    ],
+    "file": "portable/filmstore/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reel return chute",
+    "pivot": "ground",
+    "preview": "previews/filmstore/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15aef163b71410c736b5c5a34a95a5e8f8eb01074abe6783c3a337088d6868e9",
+    "sockets_m": {},
+    "source": "source/filmstore.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "deposit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.edge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.638,
+        0.0,
+        -0.295
+      ],
+      [
+        0.638,
+        1.749,
+        0.295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8445,
+          0
+        ],
+        "size": [
+          1.167,
+          1.689,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Perforation viewer from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.276,
+      1.749,
+      0.59
+    ],
+    "file": "portable/filmstore/edge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Perforation viewer",
+    "pivot": "ground",
+    "preview": "previews/filmstore/edge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c89a9b46df1f8eaa96e8d9a633c5a305137e446f2914fe7419263942193f2adc",
+    "sockets_m": {},
+    "source": "source/filmstore.py#edge",
+    "style": "stylized-low-poly",
+    "subcategory": "edge",
+    "tags": [
+      "edge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.loupe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.536,
+        0,
+        -0.536
+      ],
+      [
+        0.536,
+        1.54,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5515,
+          0
+        ],
+        "size": [
+          0.849,
+          1.103,
+          0.849
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Backlit loupe table from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.072,
+      1.54,
+      1.072
+    ],
+    "file": "portable/filmstore/loupe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Backlit loupe table",
+    "pivot": "ground",
+    "preview": "previews/filmstore/loupe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7baa66634edd0cf045e95db0c106d90a120fc7fb99792b561e1a296989479dd",
+    "sockets_m": {},
+    "source": "source/filmstore.py#loupe",
+    "style": "stylized-low-poly",
+    "subcategory": "loupe",
+    "tags": [
+      "inspection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.sleeves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6195,
+        0.0,
+        -0.397
+      ],
+      [
+        0.6195,
+        1.383,
+        0.397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6505,
+          0
+        ],
+        "size": [
+          1.114,
+          1.301,
+          0.725
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indexed film sleeves from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.239,
+      1.383,
+      0.794
+    ],
+    "file": "portable/filmstore/sleeves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indexed film sleeves",
+    "pivot": "ground",
+    "preview": "previews/filmstore/sleeves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "186ba96fc9446691842c45d1f8d0d837af699787e5c2b5b7470a8dcbae2a90c6",
+    "sockets_m": {},
+    "source": "source/filmstore.py#sleeves",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeves",
+    "tags": [
+      "folders"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.splice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6235,
+        0.0,
+        -0.306
+      ],
+      [
+        0.6235,
+        1.52524,
+        0.35604
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.575,
+          0
+        ],
+        "size": [
+          1.097,
+          1.15,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Film splice guide from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.247,
+      1.52524,
+      0.66204
+    ],
+    "file": "portable/filmstore/splice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Film splice guide",
+    "pivot": "ground",
+    "preview": "previews/filmstore/splice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e4d18f478ff23162e68d640687d54b7bd21996e73ad6aa672e69bf9cbcad48b1",
+    "sockets_m": {},
+    "source": "source/filmstore.py#splice",
+    "style": "stylized-low-poly",
+    "subcategory": "splice",
+    "tags": [
+      "join"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 124,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.trunk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7215,
+        0.0,
+        -0.4575
+      ],
+      [
+        0.7215,
+        1.052,
+        0.59924
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.497,
+          0
+        ],
+        "size": [
+          1.432,
+          0.994,
+          0.825
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open reel transit trunk from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      1.443,
+      1.052,
+      1.05674
+    ],
+    "file": "portable/filmstore/trunk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open reel transit trunk",
+    "pivot": "ground",
+    "preview": "previews/filmstore/trunk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff5dbfae5c4b4527514ab8f4f06a06e99829ef39fac87eda2ac930aa46aee43e",
+    "sockets_m": {},
+    "source": "source/filmstore.py#trunk",
+    "style": "stylized-low-poly",
+    "subcategory": "trunk",
+    "tags": [
+      "case"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmstore.wind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.052,
+        0.0,
+        -0.386
+      ],
+      [
+        1.052,
+        1.57696,
+        0.386
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6915,
+          0
+        ],
+        "size": [
+          1.912,
+          1.383,
+          0.703
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand rewind station from Reel Storage and Film Inspection",
+    "dimensions_m": [
+      2.104,
+      1.57696,
+      0.772
+    ],
+    "file": "portable/filmstore/wind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand rewind station",
+    "pivot": "ground",
+    "preview": "previews/filmstore/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c67a2e0ed28970234d6cf24a2fee776e0b51edfb60ae57c996e4d1cc98ebd53",
+    "sockets_m": {},
+    "source": "source/filmstore.py#wind",
+    "style": "stylized-low-poly",
+    "subcategory": "wind",
+    "tags": [
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
