@@ -1,0 +1,628 @@
+{
+  "rockbolt.jack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.396,
+        0.0,
+        -0.3015
+      ],
+      [
+        0.40913,
+        2.6,
+        0.41806
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.293,
+          0
+        ],
+        "size": [
+          0.407,
+          2.586,
+          0.418
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Telescoping pressure jack from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.80513,
+      2.6,
+      0.71956
+    ],
+    "file": "portable/rockbolt/jack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telescoping pressure jack",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/jack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80449af8301cc030caccfa242d595fa316f432683788ad7f866ce509fd71e21b",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#jack",
+    "style": "stylized-low-poly",
+    "subcategory": "jack",
+    "tags": [
+      "pit",
+      "prop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.lagging": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.16
+      ],
+      [
+        1.0,
+        1.8545,
+        0.252
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.927,
+          0
+        ],
+        "size": [
+          2,
+          1.854,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolted timber lagging from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      2.0,
+      1.8545,
+      0.412
+    ],
+    "file": "portable/rockbolt/lagging.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolted timber lagging",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/lagging.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02632b7528b349e3f528dfd8c55439ec2fd6a52bffd13c56145c64144736a60d",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#lagging",
+    "style": "stylized-low-poly",
+    "subcategory": "lagging",
+    "tags": [
+      "rock",
+      "retaining",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.optic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3105,
+        0,
+        -0.46159
+      ],
+      [
+        0.533,
+        1.668,
+        0.46159
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7275,
+          0
+        ],
+        "size": [
+          0.591,
+          1.455,
+          0.534
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Optical survey head from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.8435,
+      1.668,
+      0.92318
+    ],
+    "file": "portable/rockbolt/optic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Optical survey head",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/optic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29124e551e9933f93e6885fbe378e6e93d433a2f2a481fdd011a5b91228f36a6",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#optic",
+    "style": "stylized-low-poly",
+    "subcategory": "optic",
+    "tags": [
+      "level",
+      "tripod"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.plumb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4555,
+        0.0,
+        -0.2315
+      ],
+      [
+        0.4555,
+        1.912,
+        0.2315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9365,
+          0
+        ],
+        "size": [
+          0.826,
+          1.873,
+          0.229
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pendulum witness frame from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.911,
+      1.912,
+      0.463
+    ],
+    "file": "portable/rockbolt/plumb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pendulum witness frame",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/plumb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58a7c217c152d08e48250f33ef81b7da18c6a4f097342a29a4f45e6018513821",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#plumb",
+    "style": "stylized-low-poly",
+    "subcategory": "plumb",
+    "tags": [
+      "plumb",
+      "reference"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.rib": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.116,
+        0.0,
+        -2.0
+      ],
+      [
+        0.156,
+        2.9545,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.091,
+          -1.8
+        ],
+        "size": [
+          0.212,
+          2.182,
+          0.236
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.091,
+          1.8
+        ],
+        "size": [
+          0.212,
+          2.182,
+          0.236
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.427,
+          -1.461
+        ],
+        "size": [
+          0.2,
+          0.493,
+          0.524
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.427,
+          1.461
+        ],
+        "size": [
+          0.2,
+          0.493,
+          0.524
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.811,
+          0
+        ],
+        "size": [
+          0.197,
+          0.248,
+          2.335
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jointed gallery rib from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.272,
+      2.9545,
+      4.0
+    ],
+    "file": "portable/rockbolt/rib.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jointed gallery rib",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/rib.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fad1d2b9593588526743c4d7ba31e1c0d5c2d6e3704c1f9701ed91291c16b4ad",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#rib",
+    "style": "stylized-low-poly",
+    "subcategory": "rib",
+    "tags": [
+      "support",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.strands": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2915,
+        0.0,
+        -0.147
+      ],
+      [
+        0.2915,
+        1.2,
+        0.147
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5955,
+          0
+        ],
+        "size": [
+          0.506,
+          1.191,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three strand roof indicator from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.583,
+      1.2,
+      0.294
+    ],
+    "file": "portable/rockbolt/strands.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three strand roof indicator",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/strands.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "991db3cfe33d3b21fa80b2d44b288dbb1f43061c63d2c1a39af65d109d4d2599",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#strands",
+    "style": "stylized-low-poly",
+    "subcategory": "strands",
+    "tags": [
+      "extensometer",
+      "rods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.telltale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4435,
+        0.0,
+        -0.048
+      ],
+      [
+        0.4435,
+        0.562,
+        0.1465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.274,
+          0
+        ],
+        "size": [
+          0.85,
+          0.548,
+          0.092
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crack displacement plates from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      0.887,
+      0.562,
+      0.1945
+    ],
+    "file": "portable/rockbolt/telltale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crack displacement plates",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/telltale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c82bc6695ca7a1e58fc94218977cae3b9c3771d787e4175471175966290b447",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#telltale",
+    "style": "stylized-low-poly",
+    "subcategory": "telltale",
+    "tags": [
+      "wall",
+      "monitor",
+      "ruler"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockbolt.tie": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9,
+        0.0,
+        -0.138
+      ],
+      [
+        1.9,
+        0.29,
+        0.138
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1445,
+          0
+        ],
+        "size": [
+          3.8,
+          0.289,
+          0.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Longitudinal roof tie from Rock Support and Convergence Monitors",
+    "dimensions_m": [
+      3.8,
+      0.29,
+      0.276
+    ],
+    "file": "portable/rockbolt/tie.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Longitudinal roof tie",
+    "pivot": "ground",
+    "preview": "previews/rockbolt/tie.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "feb6bf63f8c5dd2ba9b45244c28edaefe860558fd0c6f9aa80e623de3f39fd71",
+    "sockets_m": {},
+    "source": "source/rockbolt.py#tie",
+    "style": "stylized-low-poly",
+    "subcategory": "tie",
+    "tags": [
+      "beam",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "survey"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
