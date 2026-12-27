@@ -91,7 +91,7 @@ def jack():
         box(.661*s,.14,.924,.157,.676,.094,O)
         rod((.257*s,-.14,.219),(.501*s,-.642,.296),.081,T,4)
     box(0,-.193,.172,.741,.521,.221,O)
-    box(0,-.619,.113,.273,.281,.226,H)
+    box(0,-.589,.113,.273,.329,.226,H)
     for s in sides:
         rod((.058*s,-.521,.17),(.173*s,-.803,.261),.052,G)
 
@@ -124,7 +124,7 @@ def brush():
 
 
 def hats():
-    # Brimmed hats sit on independent shelves around an angled spine.
+    # Brimmed hats sit on independent shelves around a central spine.
     for s in sides:
         box(.433*s,0,.071,.218,.846,.142,O)
         rod((.435*s,0,.101),(0,0,.753),.083,H)
