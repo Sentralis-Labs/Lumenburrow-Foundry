@@ -927,3 +927,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Timber Shop Service Counters | source/hatchbay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
 | Tavern Dining Alcoves | source/alebooth.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
 | Bakehouse Chimneys and Hoods | source/fluebay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Vanilla Orchid Supports and Tools | source/vanillabay.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Pepper Vine Harvest Equipment | source/pepperhill.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Cinnamon Harvest and Drying Yard | source/quillyard.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Ginger and Turmeric Beds | source/rootcrop.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Cardamom Terraces and Curing House | source/cardamom.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Clove Bud Harvest and Grading | source/clovefield.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Nutmeg Fruit and Mace Harvest | source/nutmeghull.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Sesame Sheaves and Seed Collection | source/sesameyard.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |

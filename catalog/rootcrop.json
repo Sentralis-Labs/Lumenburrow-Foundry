@@ -1,0 +1,505 @@
+{
+  "rootcrop.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33517,
+        0,
+        -0.31877
+      ],
+      [
+        0.33517,
+        0.698,
+        0.31877
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Knotted ginger basket from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      0.67034,
+      0.698,
+      0.63754
+    ],
+    "file": "portable/rootcrop/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Knotted ginger basket",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15e674a144fd7e20521eba95cfa4b5a92fc4e0965f3ed11f1145dc92485f8fae",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.cutaway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5455,
+        0.0,
+        -0.2995
+      ],
+      [
+        0.5455,
+        0.6676,
+        0.20234
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2195,
+          0
+        ],
+        "size": [
+          1.03,
+          0.439,
+          0.388
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposed root section from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      1.091,
+      0.6676,
+      0.50184
+    ],
+    "file": "portable/rootcrop/cutaway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposed root section",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/cutaway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8695301eb8b9d166556526645f8d765b64dca4418c85205e1a6b31f32886cf3",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#cutaway",
+    "style": "stylized-low-poly",
+    "subcategory": "cutaway",
+    "tags": [
+      "rhizome"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.205,
+        0.0,
+        -0.1095
+      ],
+      [
+        0.205,
+        1.1715,
+        0.052
+      ]
+    ],
+    "category": "tool",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rhizome lifting fork from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      0.41,
+      1.1715,
+      0.1615
+    ],
+    "file": "portable/rootcrop/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rhizome lifting fork",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04ff442bfe8bc6883d4c4cc3a7cdc038665057b825db78dbcf08a6073b08c70a",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.ginger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87838,
+        0.0,
+        -0.35734
+      ],
+      [
+        0.88798,
+        1.039,
+        0.36004
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.122,
+          0
+        ],
+        "size": [
+          1.69,
+          0.244,
+          0.675
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ginger planting row from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      1.76636,
+      1.039,
+      0.71738
+    ],
+    "file": "portable/rootcrop/ginger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ginger planting row",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/ginger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d0e2064060771a78dc1bb95cb2f9cdc08958f3ab21a32596353cbf9cb68e456",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#ginger",
+    "style": "stylized-low-poly",
+    "subcategory": "ginger",
+    "tags": [
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.sett": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4115,
+        0.0,
+        -0.2165
+      ],
+      [
+        0.4115,
+        0.3528,
+        0.2165
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sprouted seed pieces from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      0.823,
+      0.3528,
+      0.433
+    ],
+    "file": "portable/rootcrop/sett.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sprouted seed pieces",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/sett.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "839028fefb68bda275eb9f8010e75891ef8784b5799488a8d9d3d6eaba324e62",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#sett",
+    "style": "stylized-low-poly",
+    "subcategory": "sett",
+    "tags": [
+      "sprout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.slicer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.418,
+        0.0,
+        -0.209
+      ],
+      [
+        0.418,
+        0.3155,
+        0.209
+      ]
+    ],
+    "category": "tool",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Turmeric slicing board from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      0.836,
+      0.3155,
+      0.418
+    ],
+    "file": "portable/rootcrop/slicer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turmeric slicing board",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/slicer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1531d56251c0c7dfeb22a492e60f79bd458b44ff6cd4cb6fe772098fdef09172",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#slicer",
+    "style": "stylized-low-poly",
+    "subcategory": "slicer",
+    "tags": [
+      "slicing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.turmeric": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54297,
+        0,
+        -0.48539
+      ],
+      [
+        0.5088,
+        1.073,
+        0.62327
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Turmeric blossom mound from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      1.05177,
+      1.073,
+      1.10866
+    ],
+    "file": "portable/rootcrop/turmeric.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turmeric blossom mound",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/turmeric.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a47b07a914d42f2b0614994c083463c1d4bd8211e4cd7a6909b140e715f6eff0",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#turmeric",
+    "style": "stylized-low-poly",
+    "subcategory": "turmeric",
+    "tags": [
+      "broadleaf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootcrop.wash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.686,
+        0.0,
+        -0.3795
+      ],
+      [
+        0.686,
+        0.41207,
+        0.3795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.16,
+          0
+        ],
+        "size": [
+          1.331,
+          0.32,
+          0.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root washing flume from Ginger and Turmeric Beds",
+    "dimensions_m": [
+      1.372,
+      0.41207,
+      0.759
+    ],
+    "file": "portable/rootcrop/wash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root washing flume",
+    "pivot": "ground",
+    "preview": "previews/rootcrop/wash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69d9f246b79d92ac44934074d5153ef6df71dc07c5a562b701e8968aee29e6ad",
+    "sockets_m": {},
+    "source": "source/rootcrop.py#wash",
+    "style": "stylized-low-poly",
+    "subcategory": "wash",
+    "tags": [
+      "rinsing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

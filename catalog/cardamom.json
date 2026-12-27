@@ -1,0 +1,518 @@
+{
+  "cardamom.clump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72281,
+        0,
+        -0.72854
+      ],
+      [
+        0.72281,
+        1.3572,
+        0.72854
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cardamom reed clump from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      1.44562,
+      1.3572,
+      1.45708
+    ],
+    "file": "portable/cardamom/clump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cardamom reed clump",
+    "pivot": "ground",
+    "preview": "previews/cardamom/clump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a668e908e7a4fa48a9c9c4677773d6f72dffbb326f9a4ea93d86e06948fd9a96",
+    "sockets_m": {},
+    "source": "source/cardamom.py#clump",
+    "style": "stylized-low-poly",
+    "subcategory": "clump",
+    "tags": [
+      "crop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.484,
+        0.0,
+        -0.367
+      ],
+      [
+        0.684,
+        0.968,
+        0.367
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.432,
+          0
+        ],
+        "size": [
+          0.84,
+          0.864,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Husk polishing drum from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      1.168,
+      0.968,
+      0.734
+    ],
+    "file": "portable/cardamom/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Husk polishing drum",
+    "pivot": "ground",
+    "preview": "previews/cardamom/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7896da910e1cd1352c69ffdefec836f59a659a543583e81e4e5d7b43c87bf123",
+    "sockets_m": {},
+    "source": "source/cardamom.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "polishing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.furnace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.771,
+        0.0,
+        -0.574
+      ],
+      [
+        0.771,
+        1.936,
+        0.7245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.709,
+          0
+        ],
+        "size": [
+          1.423,
+          1.418,
+          1.086
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cardamom tray kiln from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      1.542,
+      1.936,
+      1.2985
+    ],
+    "file": "portable/cardamom/furnace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cardamom tray kiln",
+    "pivot": "ground",
+    "preview": "previews/cardamom/furnace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "924c53cdbc490a647ccb2cd3ed15b34758a44019265c92d30cd3921a0601c2e3",
+    "sockets_m": {},
+    "source": "source/cardamom.py#furnace",
+    "style": "stylized-low-poly",
+    "subcategory": "furnace",
+    "tags": [
+      "curing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.grading": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.613,
+        0.0,
+        -0.306
+      ],
+      [
+        0.613,
+        0.496,
+        0.3245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.212,
+          0
+        ],
+        "size": [
+          1.21,
+          0.424,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Green pod grades from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      1.226,
+      0.496,
+      0.6305
+    ],
+    "file": "portable/cardamom/grading.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Green pod grades",
+    "pivot": "ground",
+    "preview": "previews/cardamom/grading.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c258aa62098e526746e08fd3dd4851080eada9a3ec72a81ed71b40f83fd5fc6",
+    "sockets_m": {},
+    "source": "source/cardamom.py#grading",
+    "style": "stylized-low-poly",
+    "subcategory": "grading",
+    "tags": [
+      "sorting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.panicle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2421,
+        0,
+        -0.37761
+      ],
+      [
+        0.42721,
+        0.535,
+        0.37761
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Low pod cluster from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      0.66931,
+      0.535,
+      0.75522
+    ],
+    "file": "portable/cardamom/panicle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low pod cluster",
+    "pivot": "ground",
+    "preview": "previews/cardamom/panicle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f5f88c58d008ce01ccd0f2cf5bac36fa55d0aa0445ed187438a8fbe4f7b48f6",
+    "sockets_m": {},
+    "source": "source/cardamom.py#panicle",
+    "style": "stylized-low-poly",
+    "subcategory": "panicle",
+    "tags": [
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2635,
+        0.0,
+        -0.2675
+      ],
+      [
+        0.2635,
+        1.3755,
+        0.1795
+      ]
+    ],
+    "category": "tool",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pod turning rake from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      0.527,
+      1.3755,
+      0.447
+    ],
+    "file": "portable/cardamom/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pod turning rake",
+    "pivot": "ground",
+    "preview": "previews/cardamom/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8e27e9b4a29ffc453d409b4635b4f9f2d05fea0d98e3d45734ab0efd8564c02",
+    "sockets_m": {},
+    "source": "source/cardamom.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.terrace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.874,
+        0.5675
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.17,
+          0
+        ],
+        "size": [
+          2,
+          0.34,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted shade terrace from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      2.0,
+      1.874,
+      1.0675
+    ],
+    "file": "portable/cardamom/terrace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted shade terrace",
+    "pivot": "ground",
+    "preview": "previews/cardamom/terrace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d235a48d68f237efe36fe50e29eb2f245afce558ef0ff19786fddc8307986cc",
+    "sockets_m": {},
+    "source": "source/cardamom.py#terrace",
+    "style": "stylized-low-poly",
+    "subcategory": "terrace",
+    "tags": [
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cardamom.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.478,
+        0.0,
+        -0.222
+      ],
+      [
+        0.478,
+        0.131,
+        0.222
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Slatted pod tray from Cardamom Terraces and Curing House",
+    "dimensions_m": [
+      0.956,
+      0.131,
+      0.444
+    ],
+    "file": "portable/cardamom/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted pod tray",
+    "pivot": "ground",
+    "preview": "previews/cardamom/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4baa459cedbb819c834832ec8758d68b1dd118f475c73edbc210378440c73b2",
+    "sockets_m": {},
+    "source": "source/cardamom.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "drying"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "nutmeghull.bough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86809,
+        0,
+        -0.97525
+      ],
+      [
+        1.128,
+        1.969,
+        1.10096
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.72,
+          0
+        ],
+        "size": [
+          0.178,
+          1.44,
+          0.178
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit laden nutmeg tree from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      1.99609,
+      1.969,
+      2.07621
+    ],
+    "file": "portable/nutmeghull/bough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit laden nutmeg tree",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/bough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92bca0e2fa54f9da122c1d7238922ef20a65289c8d842b8ac5dafe6d81a6763f",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#bough",
+    "style": "stylized-low-poly",
+    "subcategory": "bough",
+    "tags": [
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.hulls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.263,
+        0.0,
+        -0.1755
+      ],
+      [
+        0.263,
+        0.155,
+        0.1755
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Husk sample board from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      0.526,
+      0.155,
+      0.351
+    ],
+    "file": "portable/nutmeghull/hulls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Husk sample board",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/hulls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38bf5f84f7a3f1dce6d94671fd53b4a5e78e5d5850b459b600e76a30e87ffa19",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#hulls",
+    "style": "stylized-low-poly",
+    "subcategory": "hulls",
+    "tags": [
+      "husk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.nutpress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4365,
+        0.0,
+        -0.2405
+      ],
+      [
+        0.4365,
+        0.80094,
+        0.2405
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hand shell press from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      0.873,
+      0.80094,
+      0.481
+    ],
+    "file": "portable/nutmeghull/nutpress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand shell press",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/nutpress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "990f4d2124661144f779dced4700308e4d8fc427c3d6349b66537956347a535d",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#nutpress",
+    "style": "stylized-low-poly",
+    "subcategory": "nutpress",
+    "tags": [
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 366,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.pole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.183,
+        0,
+        -0.17667
+      ],
+      [
+        0.183,
+        2.53001,
+        0.17667
+      ]
+    ],
+    "category": "tool",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Crown picking pole from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      0.366,
+      2.53001,
+      0.35334
+    ],
+    "file": "portable/nutmeghull/pole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crown picking pole",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/pole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c567bb4c485d67a2da011a6149f4a61430c1ff9fa7b01463c8ff5415cf31f579",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#pole",
+    "style": "stylized-low-poly",
+    "subcategory": "pole",
+    "tags": [
+      "picker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.686,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.686,
+        1.086,
+        0.3345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.523,
+          0
+        ],
+        "size": [
+          1.354,
+          1.046,
+          0.65
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mace blade drying rack from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      1.372,
+      1.086,
+      0.669
+    ],
+    "file": "portable/nutmeghull/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mace blade drying rack",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f012f7abc99a0a7ea813118f0290a023516c8077ea6631958dcde271a8447cc0",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "drying"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 1092,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.seedbin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.397,
+        0,
+        -0.397
+      ],
+      [
+        0.397,
+        0.651,
+        0.397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.296,
+          0
+        ],
+        "size": [
+          0.688,
+          0.592,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kernel export bin from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      0.794,
+      0.651,
+      0.794
+    ],
+    "file": "portable/nutmeghull/seedbin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kernel export bin",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/seedbin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb2bd96c5232093c48521b52d33184ed898777b73a9ac5a2250d5ca8224567bd",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#seedbin",
+    "style": "stylized-low-poly",
+    "subcategory": "seedbin",
+    "tags": [
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.sorter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5405,
+        0.0,
+        -0.357
+      ],
+      [
+        0.5405,
+        0.648,
+        0.357
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.306,
+          0
+        ],
+        "size": [
+          1.001,
+          0.612,
+          0.619
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloping nut grader from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      1.081,
+      0.648,
+      0.714
+    ],
+    "file": "portable/nutmeghull/sorter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloping nut grader",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/sorter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6315c7a440189f2ef0908c8abaae8df63dc3292d5ca28b74311999e5161aaed7",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#sorter",
+    "style": "stylized-low-poly",
+    "subcategory": "sorter",
+    "tags": [
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutmeghull.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.20993,
+        0,
+        -0.14456
+      ],
+      [
+        0.20993,
+        0.21461,
+        0.14456
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Mace aril cutaway from Nutmeg Fruit and Mace Harvest",
+    "dimensions_m": [
+      0.41986,
+      0.21461,
+      0.28912
+    ],
+    "file": "portable/nutmeghull/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mace aril cutaway",
+    "pivot": "ground",
+    "preview": "previews/nutmeghull/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f126ebbe4a4f6123bbabd9babf7522ae65f7ae65594cdcbd541d72a5d9f0d01",
+    "sockets_m": {},
+    "source": "source/nutmeghull.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
