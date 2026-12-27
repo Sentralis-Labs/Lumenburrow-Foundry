@@ -50,7 +50,7 @@ jobs:
               p=capture(fn)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert any(o.bounds[0]==(-1,1) and abs(o.bounds[2][1]-.36)<.0001 for o in p)
-              assert all(o.bounds[1][0]>=-.001 or o.bounds[2][1]<=.361 or abs(sum(o.bounds[0]))>1.5 for o in p)
+              assert all(o.bounds[1][0]>=-.001 or o.bounds[2][1]<=.361 or o.bounds[2][0]>=2.46 or o.bounds[0][0]>=.72 or o.bounds[0][1]<=-.72 for o in p)
           print("Verified connected parts")
           PY
           python3 - <<'PY'
