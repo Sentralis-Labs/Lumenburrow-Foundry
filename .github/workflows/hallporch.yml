@@ -87,7 +87,7 @@ jobs:
           for pieces in placed.values():
               for p in pieces:
                   x,y,z = p.bounds
-                  assert y[0] >= .7 or y[1] <= -.7 or z[1] <= 0.16001 or z[0] >= 2.360, p.bounds
+                  assert y[0] >= .7 or y[1] <= -.7 or z[1] <= 0.96001 or z[0] >= 3.160, p.bounds
           print("Verified ten joins and a 1.4 by 2.2 m aisle")
           PY
       - name: Transfer reviewed payloads to the development branch author
