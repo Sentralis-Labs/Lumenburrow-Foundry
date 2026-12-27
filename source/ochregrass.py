@@ -20,7 +20,7 @@ def blade(x,y,z,a,r,h,w,c):
 
 
 def feet(r=.173):
-    pot(0,0,0,[(0,r),(.107,.79*r)],F,6)
+    pot(0,0,0,[(0,r),(.074,.58*r)],F,6)
 
 
 def star():
@@ -31,7 +31,7 @@ def star():
     rod((0,0,.044),(.089,.031,1.157),.027,S)
     for i in range(7):
         a=i*2*pi/7
-        rod((.087,.031,1.121),(.082+.384*cos(a),.031+.384*sin(a),1.241+.081*sin(i)),.047,M if i%2 else O)
+        blade(.087,.031,1.121,a,.414,.149+.072*sin(i),.074,M if i%2 else O)
 
 
 def plume():
@@ -49,7 +49,7 @@ def runner():
     rod((-.489,0,.067),(.493,0,.067),.057,H,5)
     for i in range(3):
         x=(i-1)*.445
-        pot(x,0,0,[(0,.116),(.136,.086)],S,5)
+        pot(x,0,0,[(0,.116),(.091,.064)],S,5)
         for j in range(5):
             blade(x,0,.061,j*2.34+i,.223+.083*cos(j),.451+.166*sin(4*j+i),.062,[T,I,K,S,F][j])
 
@@ -91,11 +91,11 @@ def crown():
 
 def wind():
     # A low hummock of salt-dry leaves, all swept to one side.
-    pot(0,0,0,[(0,.342),(.179,.261)],H,7)
+    pot(0,0,0,[(0,.342),(.111,.233)],F,7)
     for i in range(18):
         a=2.4*i
-        blade(.191*cos(a),.191*sin(a),.076,.811*sin(a),
-              .494+.084*cos(i),.355+.243*cos(a*2),.067,(M,O,T,S)[i%4])
+        blade(.191*cos(a),.191*sin(a),.107,.83*sin(a),
+              .422+.132*cos(i),.408+.182*cos(a*2),.067,(M,O,T,S)[i%4])
 
 
 def club():
@@ -116,7 +116,7 @@ items = {
     nod: ("Drooping reed sedge","pendulous",None,(2.79,1.243,0,0)),
     ladder: ("Ladder spike grass","alternating",None,(-2.79,-1.243,0,0)),
     crown: ("Bracted crown sedge","umbels",None,(-.93,-1.243,0,0)),
-    wind: ("Wind swept hummock","lean",None,(.93,-1.243,0,0)),
+    wind: ("Windswept hummock","lean",None,(.93,-1.243,0,0)),
     club: ("Nut club sedge","heads",None,(2.79,-1.243,0,0)),
 }
 route = [(-3.75,0),(3.75,0)]
