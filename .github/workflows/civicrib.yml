@@ -79,7 +79,7 @@ jobs:
           join((-3,"fan"),(0,"ridge"))
           join((0,"ridge"),(3,"star"))
           for x,part in [(-3,"fan"),(0,"ridge"),(3,"star"),(-3,"foot"),(0,"wing"),(3,"torch")]:
-              join((x,"paving"),(x,part if part in ("foot","wing","torch") else "shaft"))
+              join((x,"paving"),(round(x+.89,2),part) if part in ("foot","wing","torch") else (x,"shaft"))
           for x,part in [(-3,"fan"),(0,"ridge"),(3,"star")]:
               join((x,"shaft"),(x,part))
           for pieces in placed.values():

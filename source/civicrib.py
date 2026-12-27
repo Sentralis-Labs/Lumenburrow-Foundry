@@ -24,7 +24,7 @@ def paving():
     for i in range(5):
         box(0,(i-2)*.6,.137,3,.595,.046,19 if i%2 else 20)
     for s in sides:
-        box(0,s*.821,.15,3,.043,.02,30)
+        box(0,s*.821,.156,3,.043,.015,30)
 
 
 def shaft():
@@ -105,9 +105,9 @@ items = {
     fan: ("Converging fan ribs","fan vault",(3,1.145,2.92),(-3,0,3.16,0)),
     ridge: ("Red ridge ceiling","ridge bay",(3,1.369,2.92),(0,0,3.16,0)),
     star: ("Brass star tracery","star vault",(3,1.141,2.92),(3,0,3.16,0)),
-    foot: ("Tiered seat plinth","footing",(1.211,.286,.496),(-3,-1.116,0.16,0)),
-    wing: ("Pierced bench wing","end screen",(1.112,.886,.336),(0,-1.152,0.16,0)),
-    torch: ("Flame pedestal","light",(.48,1.479,.48),(3,-1.162,0.16,0)),
+    foot: ("Tiered seat plinth","footing",(1.211,.286,.496),(-2.11,-1.116,0.16,0)),
+    wing: ("Pierced bench wing","end screen",(1.112,.886,.336),(.89,-1.152,0.16,0)),
+    torch: ("Flame pedestal","light",(.48,1.479,.48),(3.89,-1.162,0.16,0)),
 }
 proxies = {"shaft":[proxy(0,1.5,s*1.241,.526,3,.511) for s in sides]+[proxy(0,2.932,0,.217,.136,2.57)]}
 route = [(-4.128,0),(4.128,0)]
