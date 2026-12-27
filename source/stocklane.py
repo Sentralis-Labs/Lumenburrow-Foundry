@@ -122,7 +122,7 @@ items={
     flare:("Funnel approach","taper",None,(-4.5,1.5,0,0)),
     arch:("Transfer portal","lintel",None,(-1.5,1.5,0,0)),
     quiet:("Sight break lane","screen",None,(1.5,1.5,0,0)),
-    turn:("Sweep turn","curve",None,(4.5,1.5,0,0)),
+    turn:("Sweep turn","curve",None,(4.5,1.5,0,180)),
     siding:("Solid cheek lane","boards",None,(-4.5,-1.5,0,0)),
     swivel:("Paired swing leaves","hinge",None,(-1.5,-1.5,0,0)),
     spur:("Reserve lane branch","junction",None,(1.5,-1.5,0,0)),
