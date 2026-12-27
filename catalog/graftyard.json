@@ -1,0 +1,586 @@
+{
+  "graftyard.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.698,
+        0.0,
+        -0.258
+      ],
+      [
+        0.698,
+        1.7825,
+        0.258
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8555,
+          0
+        ],
+        "size": [
+          1.327,
+          1.711,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field apron rail from Outdoor Grafting Yard",
+    "dimensions_m": [
+      1.396,
+      1.7825,
+      0.516
+    ],
+    "file": "portable/graftyard/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field apron rail",
+    "pivot": "ground",
+    "preview": "previews/graftyard/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ae81c479fc5887c03c3d72590f8914f9fb7dd347c83e34349faacf3cc9af8512",
+    "sockets_m": {},
+    "source": "source/graftyard.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "pockets",
+      "blades"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.caddy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6955,
+        0.0,
+        -0.4326
+      ],
+      [
+        0.6955,
+        0.926,
+        0.4326
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3825,
+          0
+        ],
+        "size": [
+          1.337,
+          0.765,
+          0.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field solution carrier from Outdoor Grafting Yard",
+    "dimensions_m": [
+      1.391,
+      0.926,
+      0.8652
+    ],
+    "file": "portable/graftyard/caddy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field solution carrier",
+    "pivot": "ground",
+    "preview": "previews/graftyard/caddy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8769d6af37c4cef62ac1263af8352a4f48c421161310e30692652c138e30657",
+    "sockets_m": {},
+    "source": "source/graftyard.py#caddy",
+    "style": "stylized-low-poly",
+    "subcategory": "caddy",
+    "tags": [
+      "bottle",
+      "caddy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.cold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.863,
+        0.0,
+        -0.486
+      ],
+      [
+        0.863,
+        1.5145,
+        0.506
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4465,
+          0
+        ],
+        "size": [
+          1.693,
+          0.893,
+          0.929
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated scion chest from Outdoor Grafting Yard",
+    "dimensions_m": [
+      1.726,
+      1.5145,
+      0.992
+    ],
+    "file": "portable/graftyard/cold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated scion chest",
+    "pivot": "ground",
+    "preview": "previews/graftyard/cold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6afb8f61592d16418ddd70ecf8d5b880b2d843ea04c4a84ee019716287a3ae1",
+    "sockets_m": {},
+    "source": "source/graftyard.py#cold",
+    "style": "stylized-low-poly",
+    "subcategory": "cold",
+    "tags": [
+      "cold",
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.donor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.077,
+        0,
+        -0.55827
+      ],
+      [
+        1.11761,
+        2.45226,
+        0.55827
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0895,
+          0
+        ],
+        "size": [
+          1.122,
+          2.179,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mother shoot fan from Outdoor Grafting Yard",
+    "dimensions_m": [
+      2.19461,
+      2.45226,
+      1.11654
+    ],
+    "file": "portable/graftyard/donor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mother shoot fan",
+    "pivot": "ground",
+    "preview": "previews/graftyard/donor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "881fedb330e8b364f4da7b3d5374d961e05370b3f4497f0f24245786660f4c79",
+    "sockets_m": {},
+    "source": "source/graftyard.py#donor",
+    "style": "stylized-low-poly",
+    "subcategory": "donor",
+    "tags": [
+      "budwood",
+      "source"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.ribbon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4635,
+        0.0,
+        -0.4215
+      ],
+      [
+        0.4635,
+        1.485,
+        0.4215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7145,
+          0
+        ],
+        "size": [
+          0.842,
+          1.429,
+          0.813
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grafting tape tree from Outdoor Grafting Yard",
+    "dimensions_m": [
+      0.927,
+      1.485,
+      0.843
+    ],
+    "file": "portable/graftyard/ribbon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grafting tape tree",
+    "pivot": "ground",
+    "preview": "previews/graftyard/ribbon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c98122e3ee5bfda983250598c4bffa7c2aa7916a3ec36746f302349cc19f7f3c",
+    "sockets_m": {},
+    "source": "source/graftyard.py#ribbon",
+    "style": "stylized-low-poly",
+    "subcategory": "ribbon",
+    "tags": [
+      "wrap",
+      "spools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.seal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5205,
+        0,
+        -0.49142
+      ],
+      [
+        0.5205,
+        1.4355,
+        0.49142
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4615,
+          0
+        ],
+        "size": [
+          0.823,
+          0.923,
+          0.758
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wax kettle and dauber from Outdoor Grafting Yard",
+    "dimensions_m": [
+      1.041,
+      1.4355,
+      0.98284
+    ],
+    "file": "portable/graftyard/seal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wax kettle and dauber",
+    "pivot": "ground",
+    "preview": "previews/graftyard/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14588d8caaf6bc8f219c2c303ea71ac3ae81da6bae7f423bf8b9f8a2ee36b3cd",
+    "sockets_m": {},
+    "source": "source/graftyard.py#seal",
+    "style": "stylized-low-poly",
+    "subcategory": "seal",
+    "tags": [
+      "seal",
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 262,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2745,
+        0.0,
+        -0.6385
+      ],
+      [
+        1.2745,
+        2.292,
+        0.7745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.141,
+          0
+        ],
+        "size": [
+          2.227,
+          2.282,
+          1.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scion shade screen from Outdoor Grafting Yard",
+    "dimensions_m": [
+      2.549,
+      2.292,
+      1.413
+    ],
+    "file": "portable/graftyard/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scion shade screen",
+    "pivot": "ground",
+    "preview": "previews/graftyard/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56644afc2087dbcda1cd6bcb90caf4ab2874e73fefe71b16cc4da1b7e1d9b53b",
+    "sockets_m": {},
+    "source": "source/graftyard.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "lattice",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftyard.soak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55938,
+        0,
+        -0.57707
+      ],
+      [
+        0.583,
+        1.63611,
+        0.57707
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.358,
+          0
+        ],
+        "size": [
+          0.974,
+          0.716,
+          0.932
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Budwood soaking tub from Outdoor Grafting Yard",
+    "dimensions_m": [
+      1.14238,
+      1.63611,
+      1.15414
+    ],
+    "file": "portable/graftyard/soak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Budwood soaking tub",
+    "pivot": "ground",
+    "preview": "previews/graftyard/soak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73a679bbb9402ab2302ec37024fb4ef80d2ddba3b5179189aeb230c9418691ac",
+    "sockets_m": {},
+    "source": "source/graftyard.py#soak",
+    "style": "stylized-low-poly",
+    "subcategory": "soak",
+    "tags": [
+      "bundled",
+      "stems"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "orchard",
+      "nursery",
+      "outdoor"
+    ],
+    "triangles": 762,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
