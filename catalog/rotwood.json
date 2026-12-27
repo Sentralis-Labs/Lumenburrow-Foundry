@@ -1,0 +1,573 @@
+{
+  "rotwood.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.90676,
+        0,
+        -0.93529
+      ],
+      [
+        0.93497,
+        0.94716,
+        0.92708
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.374,
+          0
+        ],
+        "size": [
+          1.416,
+          0.748,
+          1.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heartwood rain bowl from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      1.84173,
+      0.94716,
+      1.86237
+    ],
+    "file": "portable/rotwood/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heartwood rain bowl",
+    "pivot": "ground",
+    "preview": "previews/rotwood/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00609e6aa5b6193db359935bac6ce8d979b4a6b80df5f5531f7e83ea1157a567",
+    "sockets_m": {},
+    "source": "source/rotwood.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "rain",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00094,
+        0,
+        -0.98859
+      ],
+      [
+        1.00564,
+        2.35001,
+        0.97899
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.893,
+          0
+        ],
+        "size": [
+          0.997,
+          1.786,
+          0.872
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Char heart chimney from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.00658,
+      2.35001,
+      1.96758
+    ],
+    "file": "portable/rotwood/chimney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Char heart chimney",
+    "pivot": "ground",
+    "preview": "previews/rotwood/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "549d8119cf523bd59ef8d09d9b8bf1c4ff02e2bf81ebcb84dc0e8956ab7cfeab",
+    "sockets_m": {},
+    "source": "source/rotwood.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "burnt",
+      "cavity"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.cleft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.20755,
+        0,
+        -0.74072
+      ],
+      [
+        1.36033,
+        1.44374,
+        0.74072
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.318,
+          0.74,
+          1.042
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split wet sockets from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.56788,
+      1.44374,
+      1.48144
+    ],
+    "file": "portable/rotwood/cleft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split wet sockets",
+    "pivot": "ground",
+    "preview": "previews/rotwood/cleft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea8dffb376cfac1dfa2e7c3bc3ea56ecbda71f8c5e4e928fa134d6d484fb10d4",
+    "sockets_m": {},
+    "source": "source/rotwood.py#cleft",
+    "style": "stylized-low-poly",
+    "subcategory": "cleft",
+    "tags": [
+      "twin",
+      "cavities"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.dust": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.05511,
+        0,
+        -0.86762
+      ],
+      [
+        1.06061,
+        0.648,
+        0.86762
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Crumbling fiber heap from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.11572,
+      0.648,
+      1.73524
+    ],
+    "file": "portable/rotwood/dust.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crumbling fiber heap",
+    "pivot": "ground",
+    "preview": "previews/rotwood/dust.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e18f226f25bf00d0a1cf8f5515503be49686a56c2ef822d7cba47dc4a15feb2e",
+    "sockets_m": {},
+    "source": "source/rotwood.py#dust",
+    "style": "stylized-low-poly",
+    "subcategory": "dust",
+    "tags": [
+      "mulch",
+      "fragments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.pockets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.34843,
+        0.0,
+        -0.81043
+      ],
+      [
+        1.34843,
+        0.8649,
+        0.83869
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2955,
+          0
+        ],
+        "size": [
+          2.473,
+          0.591,
+          0.869
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linked knot pools from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.69686,
+      0.8649,
+      1.64912
+    ],
+    "file": "portable/rotwood/pockets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linked knot pools",
+    "pivot": "ground",
+    "preview": "previews/rotwood/pockets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2efc1d1d161bb0c7742d51b23a6ae2b5541a3602193bb7bfc3bb9f8faada34dd",
+    "sockets_m": {},
+    "source": "source/rotwood.py#pockets",
+    "style": "stylized-low-poly",
+    "subcategory": "pockets",
+    "tags": [
+      "open",
+      "cavities"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.shell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.393,
+        0.0,
+        -0.8013
+      ],
+      [
+        1.322,
+        1.04717,
+        0.71309
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2695,
+          0
+        ],
+        "size": [
+          2.57,
+          0.539,
+          1.116
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stripped bark ribs from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.715,
+      1.04717,
+      1.51439
+    ],
+    "file": "portable/rotwood/shell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stripped bark ribs",
+    "pivot": "ground",
+    "preview": "previews/rotwood/shell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "380c426f5fbdc92bf892fb0589d50b4ee52954a9e536cd80c26fd5ab17c2023f",
+    "sockets_m": {},
+    "source": "source/rotwood.py#shell",
+    "style": "stylized-low-poly",
+    "subcategory": "shell",
+    "tags": [
+      "exposed",
+      "fibers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.shelves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.71,
+        0,
+        -0.71
+      ],
+      [
+        0.736,
+        2.32042,
+        0.71
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.906,
+          0
+        ],
+        "size": [
+          0.967,
+          1.812,
+          0.769
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss fracture steps from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      1.446,
+      2.32042,
+      1.42
+    ],
+    "file": "portable/rotwood/shelves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss fracture steps",
+    "pivot": "ground",
+    "preview": "previews/rotwood/shelves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71e638ec65b777b331908b4ce0990d09f2f132096420b14f8da3a04b790e5c46",
+    "sockets_m": {},
+    "source": "source/rotwood.py#shelves",
+    "style": "stylized-low-poly",
+    "subcategory": "shelves",
+    "tags": [
+      "fractured",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotwood.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.265,
+        -0.0,
+        -0.89677
+      ],
+      [
+        1.264,
+        0.8975,
+        0.89677
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.252,
+          0
+        ],
+        "size": [
+          2.309,
+          0.504,
+          1.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waterlogged half shell from Log Decay and Wet Cavities",
+    "dimensions_m": [
+      2.529,
+      0.8975,
+      1.79354
+    ],
+    "file": "portable/rotwood/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waterlogged half shell",
+    "pivot": "ground",
+    "preview": "previews/rotwood/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaa2b51a33350d5da1127cee01661993fb4e0249cee4824ca5f5902e96b4c93a",
+    "sockets_m": {},
+    "source": "source/rotwood.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "wet",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "tree",
+      "decay",
+      "habitat"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
