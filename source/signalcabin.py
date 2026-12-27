@@ -103,13 +103,13 @@ def floor():
 
 def roof():
     loft([[(x,y,z) for x,z in [(-1.1,0),(1.1,0),(1.1,.116),(0,.684),(-1.1,.116)]]
-          for y in (.995,-.995)],F)
-    box(0,0,.66,.195,1.997,.111,S)
+          for y in (1.1,-1.1)],F)
+    box(0,0,.66,.195,2.2,.111,S)
     for s in sides:
         box(1.052*s,0,.093,.096,2.2,.101,D)
         for i in range(5):
             x=(i+.45)*.201
-            box(x*s,0,.68-.516*x,.064,2.012,.057,S)
+            box(x*s,0,.68-.516*x,.064,2.2,.057,S)
     box(-.447,.501,.628,.287,.354,.733,C)
     box(-.447,.501,.966,.339,.421,.09,I)
 
@@ -132,7 +132,7 @@ items = {
     wires: ("Rodding conduit wall","wire",(2.2,2.65,.326),(3.3,2.312,0,0)),
     locking: ("Locking room plinth","base",(2.2,1.2,2.194),(-3.3,-2.312,0,0)),
     floor: ("Cable hatch floor","grille",(2.2,.18,2.2),(-1.1,-2.312,0,0)),
-    roof: ("Chimney roof section","ridge",(2.2,.492,1.991),(1.1,-2.312,0,0)),
+    roof: ("Chimney roof section","ridge",(2.2,.492,2.2),(1.1,-2.312,0,0)),
     gallery: ("Inspection gallery","rail",(1,1,1),(3.3,-2.312,0,0)),
 }
 proxies = {
