@@ -1,0 +1,589 @@
+{
+  "skipdrive.bail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.571,
+        0.0,
+        -0.1585
+      ],
+      [
+        0.571,
+        0.955,
+        0.186
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.445,
+          0
+        ],
+        "size": [
+          1.028,
+          0.89,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Detachable skip bail from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.142,
+      0.955,
+      0.3445
+    ],
+    "file": "portable/skipdrive/bail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Detachable skip bail",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/bail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eabb4db1345c96ef4d828ae8bf3986ee11996bbfd2dcd49d948da9f961eee159",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#bail",
+    "style": "stylized-low-poly",
+    "subcategory": "bail",
+    "tags": [
+      "suspension",
+      "shackle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.cam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.816,
+        0.0,
+        -0.468
+      ],
+      [
+        0.816,
+        2.421,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1845,
+          0
+        ],
+        "size": [
+          1.521,
+          2.369,
+          0.876
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved tipping guide from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.632,
+      2.421,
+      0.936
+    ],
+    "file": "portable/skipdrive/cam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved tipping guide",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/cam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d058f9f950612dc542c78a2882e0fb1c709b3a53721fe3a979d497e9b103e45d",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#cam",
+    "style": "stylized-low-poly",
+    "subcategory": "cam",
+    "tags": [
+      "cam",
+      "track",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.857,
+        0.0,
+        -0.656
+      ],
+      [
+        0.857,
+        1.404,
+        0.656
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6245,
+          0
+        ],
+        "size": [
+          1.579,
+          1.249,
+          1.282
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rocking skip cradle from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.714,
+      1.404,
+      1.312
+    ],
+    "file": "portable/skipdrive/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rocking skip cradle",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b7a19c31f2575a55821e03b2a6787be570b4a8a7f9ec971ef2bf70b91c096b2",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "pivot",
+      "bearings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.cylinder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.749,
+        0,
+        -0.589
+      ],
+      [
+        0.749,
+        1.872,
+        0.589
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.93,
+          0
+        ],
+        "size": [
+          1.32,
+          1.86,
+          1.112
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bottom release shaft skip from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.498,
+      1.872,
+      1.178
+    ],
+    "file": "portable/skipdrive/cylinder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottom release shaft skip",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/cylinder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "129b3b2adfa3dfe94ab3f43653120feee3d4358c883ab6ba75120daf8b287555",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#cylinder",
+    "style": "stylized-low-poly",
+    "subcategory": "cylinder",
+    "tags": [
+      "cylinder",
+      "closure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.dogs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82945,
+        0.0,
+        -0.4765
+      ],
+      [
+        0.82945,
+        1.19591,
+        0.4765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5335,
+          0
+        ],
+        "size": [
+          1.523,
+          1.067,
+          0.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired trip dogs from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.6589,
+      1.19591,
+      0.953
+    ],
+    "file": "portable/skipdrive/dogs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired trip dogs",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/dogs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5920a21d9540dc04d83a49b35701d7868a1e694c510f531ef911230a3e30b3a0",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#dogs",
+    "style": "stylized-low-poly",
+    "subcategory": "dogs",
+    "tags": [
+      "trip",
+      "linkage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.skip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8565,
+        0.0,
+        -0.5265
+      ],
+      [
+        0.8565,
+        2.593,
+        0.58574
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.234,
+          0
+        ],
+        "size": [
+          1.556,
+          2.468,
+          1.044
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Side discharge ore skip from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.713,
+      2.593,
+      1.11224
+    ],
+    "file": "portable/skipdrive/skip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Side discharge ore skip",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/skip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a57de7f650c621e242ad7325f592abaf954f19b0491c830791f5a39a0ebccf0",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#skip",
+    "style": "stylized-low-poly",
+    "subcategory": "skip",
+    "tags": [
+      "release",
+      "trunnions",
+      "shoes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.spout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80002,
+        0.0,
+        -0.6605
+      ],
+      [
+        0.80002,
+        1.62625,
+        0.72862
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7525,
+          0
+        ],
+        "size": [
+          1.543,
+          1.505,
+          1.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Replaceable impact chute from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.60004,
+      1.62625,
+      1.38912
+    ],
+    "file": "portable/skipdrive/spout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Replaceable impact chute",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/spout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbd78dbe8a0f276a571c00b63badb86f5848d15e793618d57519a0d919dfbc31",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#spout",
+    "style": "stylized-low-poly",
+    "subcategory": "spout",
+    "tags": [
+      "liner",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skipdrive.weigh": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8705,
+        0.0,
+        -0.6985
+      ],
+      [
+        0.8705,
+        0.48,
+        0.6985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.24,
+          0
+        ],
+        "size": [
+          1.728,
+          0.48,
+          1.39
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspension weigh plate from Ore Skip Tipping Machinery",
+    "dimensions_m": [
+      1.741,
+      0.48,
+      1.397
+    ],
+    "file": "portable/skipdrive/weigh.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspension weigh plate",
+    "pivot": "ground",
+    "preview": "previews/skipdrive/weigh.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04cb575dba46dd91abdd154b2146f194f63668e7c209314eab0789adbcf3f24f",
+    "sockets_m": {},
+    "source": "source/skipdrive.py#weigh",
+    "style": "stylized-low-poly",
+    "subcategory": "weigh",
+    "tags": [
+      "load",
+      "plate",
+      "suspension"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "ore",
+      "shaft",
+      "tipping"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
