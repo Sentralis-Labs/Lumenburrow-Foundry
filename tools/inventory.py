@@ -338,6 +338,10 @@ plantbay
 keephex
 liftjaw
 yardlift
+eyeclinic
+dental
+vetward
+physiogym
 snowlab
 galeprobe
 grainhex
@@ -985,6 +989,10 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "physiogym": ("physiogym.json", "0.1.0"),
+    "vetward": ("vetward.json", "0.1.0"),
+    "dental": ("dental.json", "0.1.0"),
+    "eyeclinic": ("eyeclinic.json", "0.1.0"),
     "leadvine": ("leadvine.json", "0.1.0"),
     "rainpocket": ("rainpocket.json", "0.1.0"),
     "moorwick": ("moorwick.json", "0.1.0"),

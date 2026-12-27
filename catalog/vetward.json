@@ -1,0 +1,559 @@
+{
+  "vetward.bandages": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.191,
+        0.0,
+        -0.1575
+      ],
+      [
+        0.191,
+        0.214,
+        0.1575
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bandage supplies from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      0.382,
+      0.214,
+      0.315
+    ],
+    "file": "portable/vetward/bandages.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bandage supplies",
+    "pivot": "ground",
+    "preview": "previews/vetward/bandages.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9ee672bc734993416c4f7bcb64cab2f013136c33b07a5cc7800d9665b53c843",
+    "sockets_m": {},
+    "source": "source/vetward.py#bandages",
+    "style": "stylized-low-poly",
+    "subcategory": "bandages",
+    "tags": [
+      "wraps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2375,
+        0.0,
+        -0.341
+      ],
+      [
+        0.2375,
+        0.5105,
+        0.375
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.214,
+          0
+        ],
+        "size": [
+          0.441,
+          0.428,
+          0.634
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pet transport crate from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      0.475,
+      0.5105,
+      0.716
+    ],
+    "file": "portable/vetward/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pet transport crate",
+    "pivot": "ground",
+    "preview": "previews/vetward/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4ae8dbf9ab28e5d0126c889a3848e8cc37a814d038fd2d9d84b681df322ed2f",
+    "sockets_m": {},
+    "source": "source/vetward.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.kennel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6565,
+        0.0,
+        -0.3635
+      ],
+      [
+        0.6565,
+        1.4325,
+        0.377
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          1.302,
+          1.426,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recovery kennel bank from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      1.313,
+      1.4325,
+      0.7405
+    ],
+    "file": "portable/vetward/kennel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recovery kennel bank",
+    "pivot": "ground",
+    "preview": "previews/vetward/kennel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d9a9917967eb23d1b51b09f75b957b483945f4852637896cf7675c9678527be",
+    "sockets_m": {},
+    "source": "source/vetward.py#kennel",
+    "style": "stylized-low-poly",
+    "subcategory": "kennel",
+    "tags": [
+      "cages"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.oxygen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.233,
+        0.0,
+        -0.161
+      ],
+      [
+        0.233,
+        1.2605,
+        0.161
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.583,
+          0
+        ],
+        "size": [
+          0.452,
+          1.166,
+          0.301
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oxygen bottle rack from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      0.466,
+      1.2605,
+      0.322
+    ],
+    "file": "portable/vetward/oxygen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oxygen bottle rack",
+    "pivot": "ground",
+    "preview": "previews/vetward/oxygen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a819a7078dd8fbe5ec904d20c6b3177e569f71472ca198ecc58df10818c68095",
+    "sockets_m": {},
+    "source": "source/vetward.py#oxygen",
+    "style": "stylized-low-poly",
+    "subcategory": "oxygen",
+    "tags": [
+      "tanks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.246,
+        0,
+        -0.246
+      ],
+      [
+        0.246,
+        1.803,
+        0.246
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          0.181,
+          1.79,
+          0.184
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin infusion pump from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      0.492,
+      1.803,
+      0.492
+    ],
+    "file": "portable/vetward/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin infusion pump",
+    "pivot": "ground",
+    "preview": "previews/vetward/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e14be7463bd05884ba12337a0b957bc1c1b48a432717c1d6c00824378260491f",
+    "sockets_m": {},
+    "source": "source/vetward.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "drip",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.556,
+        0.0,
+        -0.3105
+      ],
+      [
+        0.556,
+        0.8965,
+        0.3105
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.048,
+          0
+        ],
+        "size": [
+          1.102,
+          0.096,
+          0.608
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Animal platform scale from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      1.112,
+      0.8965,
+      0.621
+    ],
+    "file": "portable/vetward/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Animal platform scale",
+    "pivot": "ground",
+    "preview": "previews/vetward/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fd034020305ff06c15b70d15292feb41ea69b6ace3b2c12bc35ba5648a775aa",
+    "sockets_m": {},
+    "source": "source/vetward.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "scales"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.707,
+        0.0,
+        -0.336
+      ],
+      [
+        0.707,
+        1.6795,
+        0.336
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.426,
+          0
+        ],
+        "size": [
+          1.403,
+          0.852,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Veterinary lift table from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      1.414,
+      1.6795,
+      0.672
+    ],
+    "file": "portable/vetward/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Veterinary lift table",
+    "pivot": "ground",
+    "preview": "previews/vetward/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0fdc5053fed7dc82235bad34da26e85d2b847a8edc0285073e8c1abe63eb4c9",
+    "sockets_m": {},
+    "source": "source/vetward.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "surgery",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vetward.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.432,
+        0.0,
+        -0.3125
+      ],
+      [
+        0.432,
+        0.616,
+        0.33
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          0.833,
+          0.59,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Neonatal warming bay from Veterinary Surgery Equipment",
+    "dimensions_m": [
+      0.864,
+      0.616,
+      0.6425
+    ],
+    "file": "portable/vetward/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Neonatal warming bay",
+    "pivot": "ground",
+    "preview": "previews/vetward/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c345f2309b133500924d7e460880020fd7cc649a44133c2c2437f670f12998f",
+    "sockets_m": {},
+    "source": "source/vetward.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "warmer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "veterinary",
+      "clinic"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "eyeclinic.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.94,
+        0.0,
+        -0.3355
+      ],
+      [
+        0.94,
+        0.821,
+        0.3445
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4105,
+          0
+        ],
+        "size": [
+          1.88,
+          0.821,
+          0.669
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispensing workbench from Optician Examination Room",
+    "dimensions_m": [
+      1.88,
+      0.821,
+      0.68
+    ],
+    "file": "portable/eyeclinic/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispensing workbench",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "baa99142944ab8ef9184e5fd46132077a81c4f33cdd027108dde271a222191b4",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "cabinet",
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.29,
+        0,
+        -0.29
+      ],
+      [
+        0.29,
+        1.278,
+        0.521
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          0.56,
+          1.08,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hydraulic exam chair from Optician Examination Room",
+    "dimensions_m": [
+      0.58,
+      1.278,
+      0.811
+    ],
+    "file": "portable/eyeclinic/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hydraulic exam chair",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "196d58b76e123421a797d52888f56f539d7c99eabb9c550a49fee260039a1a51",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "chair",
+      "footrest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.308,
+        0.0,
+        -0.203
+      ],
+      [
+        0.308,
+        1.7165,
+        0.203
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          0.604,
+          1.7,
+          0.286
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Acuity eye chart from Optician Examination Room",
+    "dimensions_m": [
+      0.616,
+      1.7165,
+      0.406
+    ],
+    "file": "portable/eyeclinic/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acuity eye chart",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a3cc4816bf2e5a446ebc7ec9ee39dbdb45623a838b5ba6ee6d3881f4af19b81",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "eyesight",
+      "chart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.edger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.303,
+        0.0,
+        -0.222
+      ],
+      [
+        0.303,
+        0.3825,
+        0.232
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lens edging machine from Optician Examination Room",
+    "dimensions_m": [
+      0.606,
+      0.3825,
+      0.454
+    ],
+    "file": "portable/eyeclinic/edger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lens edging machine",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/edger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9bba8992a0324d4b99cfd7fbc1ad1ee36b33289066ea0941f5f63c2a8349f1b",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#edger",
+    "style": "stylized-low-poly",
+    "subcategory": "edger",
+    "tags": [
+      "lens",
+      "grinding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.mirror": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.196,
+        0,
+        -0.17214
+      ],
+      [
+        0.196,
+        0.49891,
+        0.17214
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tilting fitting mirror from Optician Examination Room",
+    "dimensions_m": [
+      0.392,
+      0.49891,
+      0.34428
+    ],
+    "file": "portable/eyeclinic/mirror.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tilting fitting mirror",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/mirror.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cb40711e69f4e0eeac4f5418d5037e4ad9e5de49bc90bb8881051a50c4c1ffc",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#mirror",
+    "style": "stylized-low-poly",
+    "subcategory": "mirror",
+    "tags": [
+      "mirror",
+      "fitting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.scope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.29,
+        0,
+        -0.29
+      ],
+      [
+        0.29,
+        1.333,
+        0.29
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          0.456,
+          1.29,
+          0.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refraction lens stand from Optician Examination Room",
+    "dimensions_m": [
+      0.58,
+      1.333,
+      0.58
+    ],
+    "file": "portable/eyeclinic/scope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refraction lens stand",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/scope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c0c00fb089c3382301adafa7a089e87ee203baa13402d95a0b4b353173fdad5",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#scope",
+    "style": "stylized-low-poly",
+    "subcategory": "scope",
+    "tags": [
+      "phoropter",
+      "lenses"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.slitlamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.218,
+        0.0,
+        -0.2255
+      ],
+      [
+        0.218,
+        0.4255,
+        0.2255
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Slit lamp microscope from Optician Examination Room",
+    "dimensions_m": [
+      0.436,
+      0.4255,
+      0.451
+    ],
+    "file": "portable/eyeclinic/slitlamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slit lamp microscope",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/slitlamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0a09e5aae5793c4f4b69b26cea50be7409d6573c4ea1a962817db41b4d951f9",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#slitlamp",
+    "style": "stylized-low-poly",
+    "subcategory": "slitlamp",
+    "tags": [
+      "microscope",
+      "diagnostic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eyeclinic.trials": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.305,
+        0.0,
+        -0.193
+      ],
+      [
+        0.305,
+        0.3405,
+        0.204
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Trial lens case from Optician Examination Room",
+    "dimensions_m": [
+      0.61,
+      0.3405,
+      0.397
+    ],
+    "file": "portable/eyeclinic/trials.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trial lens case",
+    "pivot": "ground",
+    "preview": "previews/eyeclinic/trials.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9fe5ab804df501b823cbedb2b640b2fe48fa06b39a078c304cf0276e5a31388",
+    "sockets_m": {},
+    "source": "source/eyeclinic.py#trials",
+    "style": "stylized-low-poly",
+    "subcategory": "trials",
+    "tags": [
+      "case",
+      "lenses"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "optometry",
+      "clinic"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

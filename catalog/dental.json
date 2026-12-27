@@ -1,0 +1,548 @@
+{
+  "dental.autoclave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.278,
+        0.0,
+        -0.2855
+      ],
+      [
+        0.284,
+        0.418,
+        0.38
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steam sterilizer from Dental Treatment Room",
+    "dimensions_m": [
+      0.562,
+      0.418,
+      0.6655
+    ],
+    "file": "portable/dental/autoclave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam sterilizer",
+    "pivot": "ground",
+    "preview": "previews/dental/autoclave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3537ea0d7a85d3e7849bd3097793d03aa8d2c8a106ef5381ce275d46a936ca6f",
+    "sockets_m": {},
+    "source": "source/dental.py#autoclave",
+    "style": "stylized-low-poly",
+    "subcategory": "autoclave",
+    "tags": [
+      "autoclave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.console": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2355,
+        0.0,
+        -0.207
+      ],
+      [
+        0.2355,
+        0.92955,
+        0.28296
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.422,
+          0.81,
+          0.409
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Handpiece console from Dental Treatment Room",
+    "dimensions_m": [
+      0.471,
+      0.92955,
+      0.48996
+    ],
+    "file": "portable/dental/console.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Handpiece console",
+    "pivot": "ground",
+    "preview": "previews/dental/console.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "77a1874a8015a2756b7fca04f1abb82d0a7a7ea59649b760b446fae930ee97ba",
+    "sockets_m": {},
+    "source": "source/dental.py#console",
+    "style": "stylized-low-poly",
+    "subcategory": "console",
+    "tags": [
+      "dental",
+      "drill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45436,
+        0,
+        -0.337
+      ],
+      [
+        0.678,
+        2.06866,
+        0.337
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          0.274,
+          1.52,
+          0.274
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Articulated dental light from Dental Treatment Room",
+    "dimensions_m": [
+      1.13236,
+      2.06866,
+      0.674
+    ],
+    "file": "portable/dental/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Articulated dental light",
+    "pivot": "ground",
+    "preview": "previews/dental/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c80a465598ce27504e82963066333b731ec45df327401587ec0a3ed5971e8961",
+    "sockets_m": {},
+    "source": "source/dental.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.recliner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3325,
+        0.0,
+        -1.1315
+      ],
+      [
+        0.3325,
+        1.194,
+        0.892
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          0.57,
+          0.68,
+          1.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reclining patient chair from Dental Treatment Room",
+    "dimensions_m": [
+      0.665,
+      1.194,
+      2.0235
+    ],
+    "file": "portable/dental/recliner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reclining patient chair",
+    "pivot": "ground",
+    "preview": "previews/dental/recliner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2ded6c39ad961565415f4f679c7635ad1cad65679375504d65678d6e0669554",
+    "sockets_m": {},
+    "source": "source/dental.py#recliner",
+    "style": "stylized-low-poly",
+    "subcategory": "recliner",
+    "tags": [
+      "recliner",
+      "chair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.rinse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.256,
+        0,
+        -0.256
+      ],
+      [
+        0.256,
+        1.05955,
+        0.256
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.432,
+          0.81,
+          0.432
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rinsing basin from Dental Treatment Room",
+    "dimensions_m": [
+      0.512,
+      1.05955,
+      0.512
+    ],
+    "file": "portable/dental/rinse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rinsing basin",
+    "pivot": "ground",
+    "preview": "previews/dental/rinse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "313971b40c3af66a429612232e611c9b0ee312809547eca0a18f785c04325e5a",
+    "sockets_m": {},
+    "source": "source/dental.py#rinse",
+    "style": "stylized-low-poly",
+    "subcategory": "rinse",
+    "tags": [
+      "basin",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.298,
+        0,
+        -0.298
+      ],
+      [
+        0.298,
+        0.781,
+        0.298
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.305,
+          0
+        ],
+        "size": [
+          0.366,
+          0.61,
+          0.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling operator seat from Dental Treatment Room",
+    "dimensions_m": [
+      0.596,
+      0.781,
+      0.596
+    ],
+    "file": "portable/dental/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling operator seat",
+    "pivot": "ground",
+    "preview": "previews/dental/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4c3de02f15d379f59b5fc33d5bd0c096262687ff7dddb44deed8071c372c664",
+    "sockets_m": {},
+    "source": "source/dental.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "stool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2425,
+        -0.0,
+        -0.202
+      ],
+      [
+        0.2425,
+        0.8185,
+        0.202
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.39,
+          0
+        ],
+        "size": [
+          0.461,
+          0.78,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Instrument trolley from Dental Treatment Room",
+    "dimensions_m": [
+      0.485,
+      0.8185,
+      0.404
+    ],
+    "file": "portable/dental/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Instrument trolley",
+    "pivot": "ground",
+    "preview": "previews/dental/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32de20441608ed67cfb95c06abea25b0aa41a53554b68811c3f9f07275ba89f3",
+    "sockets_m": {},
+    "source": "source/dental.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "instruments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dental.viewer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.358,
+        0.0,
+        -0.1205
+      ],
+      [
+        0.358,
+        0.583,
+        0.1205
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Dental film viewer from Dental Treatment Room",
+    "dimensions_m": [
+      0.716,
+      0.583,
+      0.241
+    ],
+    "file": "portable/dental/viewer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dental film viewer",
+    "pivot": "ground",
+    "preview": "previews/dental/viewer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7dd47439d3abeafb4835b568566c8b1414f62cdc48cdbf7fbe8a4deb94fae5fb",
+    "sockets_m": {},
+    "source": "source/dental.py#viewer",
+    "style": "stylized-low-poly",
+    "subcategory": "viewer",
+    "tags": [
+      "xray",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "dentistry",
+      "clinic"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
