@@ -1,0 +1,574 @@
+{
+  "pagehoist.ascent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.802,
+        0.0,
+        -0.454
+      ],
+      [
+        0.802,
+        3.233,
+        0.454
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.487,
+          0
+        ],
+        "size": [
+          1.469,
+          2.974,
+          0.863
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal lift cradle from Library Folio Transport",
+    "dimensions_m": [
+      1.604,
+      3.233,
+      0.908
+    ],
+    "file": "portable/pagehoist/ascent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal lift cradle",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/ascent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "007774a485c64b52dbbde57e03d9a625f18291d8ebe39a7cbe4b767a4a08f37b",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#ascent",
+    "style": "stylized-low-poly",
+    "subcategory": "ascent",
+    "tags": [
+      "suspension"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.buffer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72534,
+        0.0,
+        -0.436
+      ],
+      [
+        0.72534,
+        1.3575,
+        0.436
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6315,
+          0
+        ],
+        "size": [
+          1.221,
+          1.263,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring landing buffer from Library Folio Transport",
+    "dimensions_m": [
+      1.45068,
+      1.3575,
+      0.872
+    ],
+    "file": "portable/pagehoist/buffer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring landing buffer",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/buffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e9b86ed593758f3492065da49a11a3179b34c953fea900701e117ed096c41d3",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#buffer",
+    "style": "stylized-low-poly",
+    "subcategory": "buffer",
+    "tags": [
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.576,
+        0.0,
+        -0.8035
+      ],
+      [
+        0.576,
+        2.21134,
+        0.957
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0285,
+          0
+        ],
+        "size": [
+          1.017,
+          2.057,
+          1.543
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped return chute from Library Folio Transport",
+    "dimensions_m": [
+      1.152,
+      2.21134,
+      1.7605
+    ],
+    "file": "portable/pagehoist/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped return chute",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfcf0c4f25255ad0933a4361628efe66c78c4f57919fe2bab92def380f23ba13",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "slide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.claw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6195,
+        0.0,
+        -0.603
+      ],
+      [
+        0.6195,
+        2.4275,
+        0.783
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1585,
+          0
+        ],
+        "size": [
+          0.957,
+          2.317,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retrieval tongs from Library Folio Transport",
+    "dimensions_m": [
+      1.239,
+      2.4275,
+      1.386
+    ],
+    "file": "portable/pagehoist/claw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retrieval tongs",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/claw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd72935d1349b9fd7ee5e3e55f484a414dde6abdbf87e5f63c3fefbc99f39edb",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#claw",
+    "style": "stylized-low-poly",
+    "subcategory": "claw",
+    "tags": [
+      "parcel",
+      "grab"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.476,
+        0,
+        -0.476
+      ],
+      [
+        0.476,
+        2.3645,
+        0.476
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1065,
+          0
+        ],
+        "size": [
+          0.767,
+          2.213,
+          0.714
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Telescoping shelf fork from Library Folio Transport",
+    "dimensions_m": [
+      0.952,
+      2.3645,
+      0.952
+    ],
+    "file": "portable/pagehoist/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telescoping shelf fork",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbdbc7a341142a6f2c717f0fb46f11dda3b2ca285f52034fb7f1bbc7e48bfca8",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "raise"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.04793,
+        0,
+        -0.53
+      ],
+      [
+        1.04793,
+        1.88152,
+        0.53
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.837,
+          0
+        ],
+        "size": [
+          1.592,
+          1.674,
+          0.677
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winged dispatch satchel from Library Folio Transport",
+    "dimensions_m": [
+      2.09586,
+      1.88152,
+      1.06
+    ],
+    "file": "portable/pagehoist/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winged dispatch satchel",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0a9b598340b20998e367e1874b3bbe92b7dca9d56542a6869a6897a46d7f24c",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "launch",
+      "perch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.shuttle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0,
+        -0.49265
+      ],
+      [
+        0.518,
+        2.575,
+        0.525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2215,
+          0
+        ],
+        "size": [
+          0.787,
+          2.443,
+          0.774
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capsule transfer tube from Library Folio Transport",
+    "dimensions_m": [
+      1.036,
+      2.575,
+      1.01765
+    ],
+    "file": "portable/pagehoist/shuttle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capsule transfer tube",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/shuttle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64f0b282f801bdc66c60403c2e4a164fc9e0338523915fa800c105647f2dd386",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#shuttle",
+    "style": "stylized-low-poly",
+    "subcategory": "shuttle",
+    "tags": [
+      "sealed",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pagehoist.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79581,
+        0,
+        -0.74124
+      ],
+      [
+        0.8005,
+        3.217,
+        0.72132
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4255,
+          0
+        ],
+        "size": [
+          1.316,
+          2.851,
+          1.354
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rising folio carousel from Library Folio Transport",
+    "dimensions_m": [
+      1.59631,
+      3.217,
+      1.46256
+    ],
+    "file": "portable/pagehoist/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rising folio carousel",
+    "pivot": "ground",
+    "preview": "previews/pagehoist/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0206dfb7c3f17a3302eabc9ace6c96cbc24e0530d4761cc6611dfb58400e0831",
+    "sockets_m": {},
+    "source": "source/pagehoist.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "spiral",
+      "dispatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "archive",
+      "magic"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
