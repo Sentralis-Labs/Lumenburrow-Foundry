@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [87](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [107](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [115](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -196,6 +196,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Apartment Lounge and Pet Accessories](showcase/larkden-v0.1.0-contact-sheet.png) | [Models](portable/larkden) | [Guide](docs/LARKDEN.md) |
 | [Attic Framing and Furnishings](showcase/peakrest-v0.1.0-contact-sheet.png) | [Models](portable/peakrest) | [Guide](docs/PEAKREST.md) |
 | [Attic Furniture](showcase/eaveroom-v0.1.0-contact-sheet.png) | [Models](portable/eaveroom) | [Guide](docs/EAVEROOM.md) |
+| [Bakehouse Chimneys and Hoods](showcase/fluebay-v0.1.0-contact-sheet.png) | [Models](portable/fluebay) | [Guide](docs/FLUEBAY.md) |
 | [Bathhouse Supplies and Boiler](showcase/embermint-v0.1.0-contact-sheet.png) | [Models](portable/embermint) | [Guide](docs/EMBERMINT.md) |
 | [Birch Library Study Area](showcase/stackmere-v0.1.0-contact-sheet.png) | [Models](portable/stackmere) | [Guide](docs/STACKMERE.md) |
 | [Blacksmith’s Sleeping Loft](showcase/bellowsrest-v0.1.0-contact-sheet.png) | [Models](portable/bellowsrest) | [Guide](docs/BELLOWSREST.md) |
@@ -207,6 +208,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
+| [Courtyard Drains and Rain Chains](showcase/gutterstone-v0.1.0-contact-sheet.png) | [Models](portable/gutterstone) | [Guide](docs/GUTTERSTONE.md) |
 | [Cozy Beekeeper Cottage Furniture](showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](portable/honeynook) | [Guide](docs/HONEYNOOK.md) |
 | [Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](portable/waxcote) | [Guide](docs/WAXCOTE.md) |
 | [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](portable/thimbleton) | [Guide](docs/THIMBLETON.md) |
@@ -260,6 +262,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Stilt House](showcase/rushfen-v0.1.0-contact-sheet.png) | [Models](portable/rushfen) | [Guide](docs/RUSHFEN.md) |
 | [Modular Timber Buildings](showcase/timbercross-v0.1.0-contact-sheet.png) | [Models](portable/timbercross) | [Guide](docs/TIMBERCROSS.md) |
 | [Mosaic Courtyard Furniture](showcase/knotcourt-v0.1.0-contact-sheet.png) | [Models](portable/knotcourt) | [Guide](docs/KNOTCOURT.md) |
+| [Oak Attic Frames and Dormers](showcase/oakattic-v0.1.0-contact-sheet.png) | [Models](portable/oakattic) | [Guide](docs/OAKATTIC.md) |
+| [Oak Stairwells and Gallery Landings](showcase/stairbay-v0.1.0-contact-sheet.png) | [Models](portable/stairbay) | [Guide](docs/STAIRBAY.md) |
 | [Office Tower Lobby](showcase/atriumdesk-v0.1.0-contact-sheet.png) | [Models](portable/atriumdesk) | [Guide](docs/ATRIUMDESK.md) |
 | [Ossuary Records Room](showcase/vigilwax-v0.1.0-contact-sheet.png) | [Models](portable/vigilwax) | [Guide](docs/VIGILWAX.md) |
 | [Ossuary Vaults and Sculptures](showcase/marrowarch-v0.1.0-contact-sheet.png) | [Models](portable/marrowarch) | [Guide](docs/MARROWARCH.md) |
@@ -274,6 +278,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](portable/perchpost) | [Guide](docs/PERCHPOST.md) |
 | [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](portable/foliofront) | [Guide](docs/FOLIOFRONT.md) |
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
+| [Plaster Room Niches and Beam Sockets](showcase/plasterbay-v0.1.0-contact-sheet.png) | [Models](portable/plasterbay) | [Guide](docs/PLASTERBAY.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
 | [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) | [Models](portable/snowlab) | [Guide](docs/SNOWLAB.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
@@ -284,8 +289,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](portable/mallbay) | [Guide](docs/MALLBAY.md) |
 | [Snowy Sauna Cabin](showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](portable/emberbirch) | [Guide](docs/EMBERBIRCH.md) |
 | [Stone Shrine Courtyard](showcase/solstice-v0.1.0-contact-sheet.png) | [Models](portable/solstice) | [Guide](docs/SOLSTICE.md) |
+| [Stone Undercroft Vault Transitions](showcase/vaultbay-v0.1.0-contact-sheet.png) | [Models](portable/vaultbay) | [Guide](docs/VAULTBAY.md) |
+| [Tavern Dining Alcoves](showcase/alebooth-v0.1.0-contact-sheet.png) | [Models](portable/alebooth) | [Guide](docs/ALEBOOTH.md) |
 | [Thatched Cottage Frame](showcase/bowhall-v0.1.0-contact-sheet.png) | [Models](portable/bowhall) | [Guide](docs/BOWHALL.md) |
 | [Tiled Stove Room](showcase/hearthblue-v0.1.0-contact-sheet.png) | [Models](portable/hearthblue) | [Guide](docs/HEARTHBLUE.md) |
+| [Timber Shop Service Counters](showcase/hatchbay-v0.1.0-contact-sheet.png) | [Models](portable/hatchbay) | [Guide](docs/HATCHBAY.md) |
 | [Town Paving and Curbs](showcase/roundsett-v0.1.0-contact-sheet.png) | [Models](portable/roundsett) | [Guide](docs/ROUNDSETT.md) |
 | [Townhouse Heirlooms and Furniture](showcase/eaveskeep-v0.1.0-contact-sheet.png) | [Models](portable/eaveskeep) | [Guide](docs/EAVESKEEP.md) |
 | [Turf Roof Cottage Exterior](showcase/rootbank-v0.1.0-contact-sheet.png) | [Models](portable/rootbank) | [Guide](docs/ROOTBANK.md) |

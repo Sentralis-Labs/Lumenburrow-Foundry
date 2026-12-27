@@ -1,0 +1,582 @@
+{
+  "gutterstone.barrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.335,
+        0,
+        -0.36
+      ],
+      [
+        0.335,
+        2.17,
+        0.335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.344,
+          0
+        ],
+        "size": [
+          0.577,
+          0.688,
+          0.579
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain barrel inlet from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      0.67,
+      2.17,
+      0.695
+    ],
+    "file": "portable/gutterstone/barrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain barrel inlet",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/barrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1b48ecb7cb15e9b6c94758cc593ebbeeb822234ccf4ddf48be289e6a0aa58eb",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#barrel",
+    "style": "stylized-low-poly",
+    "subcategory": "barrel",
+    "tags": [
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.35,
+        0,
+        -0.4065
+      ],
+      [
+        0.35,
+        2.6,
+        0.33287
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.255,
+          0
+        ],
+        "size": [
+          0.42,
+          2.51,
+          0.426
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper cup chain from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      0.7,
+      2.6,
+      0.73937
+    ],
+    "file": "portable/gutterstone/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper cup chain",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ceb6558f9d620fc46d44581304029e2943b3bc3acca0ba415f73ec190bb35c8f",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "chain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 856,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.cistern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.501,
+        0,
+        -0.501
+      ],
+      [
+        0.501,
+        1.123,
+        0.64412
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.558,
+          0
+        ],
+        "size": [
+          0.812,
+          1.116,
+          0.825
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spigoted cistern from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      1.002,
+      1.123,
+      1.14512
+    ],
+    "file": "portable/gutterstone/cistern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spigoted cistern",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/cistern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2893012cf9223158dd1f1afec4dd1a5789ffc672ed60331006668548207f145b",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#cistern",
+    "style": "stylized-low-poly",
+    "subcategory": "cistern",
+    "tags": [
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.2,
+        0.1965,
+        0.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.404,
+          0.091,
+          0
+        ],
+        "size": [
+          1.192,
+          0.182,
+          0.384
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.091,
+          -0.594
+        ],
+        "size": [
+          0.384,
+          0.182,
+          0.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain elbow from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      1.2,
+      0.1965,
+      1.2
+    ],
+    "file": "portable/gutterstone/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain elbow",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "673a4c9e073868ce12b6eefd0ece337efef8a3b38b83889659b227e5a7c2a246",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "turn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.2
+      ],
+      [
+        1.0,
+        0.1965,
+        0.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.092,
+          0
+        ],
+        "size": [
+          2,
+          0.184,
+          0.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Iron grate channel from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      2.0,
+      0.1965,
+      0.4
+    ],
+    "file": "portable/gutterstone/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iron grate channel",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4799a507f34b500d68b18b347648e78fee4f61681f571caa656e6a4ac7f74331",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.runnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.2
+      ],
+      [
+        1.0,
+        0.1965,
+        0.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.092,
+          0
+        ],
+        "size": [
+          2,
+          0.184,
+          0.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open stone drain from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      2.0,
+      0.1965,
+      0.4
+    ],
+    "file": "portable/gutterstone/runnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open stone drain",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/runnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b78e6fa5374f4e92853053b447c6a29a2c19516e61a70cfe4e1e174f833a6fbb",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#runnel",
+    "style": "stylized-low-poly",
+    "subcategory": "runnel",
+    "tags": [
+      "gutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.spout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.365,
+        0.0,
+        -0.285
+      ],
+      [
+        0.365,
+        1.0635,
+        0.6265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4935,
+          0
+        ],
+        "size": [
+          0.623,
+          0.987,
+          0.487
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced spill spout from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      0.73,
+      1.0635,
+      0.9115
+    ],
+    "file": "portable/gutterstone/spout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced spill spout",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/spout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f7b0dc3a76a965f936f5b70bb418121d6055ef2831d9bf9d59ffb0c6e32e7c2",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#spout",
+    "style": "stylized-low-poly",
+    "subcategory": "spout",
+    "tags": [
+      "spillway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gutterstone.trap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.344,
+        0.0,
+        -0.344
+      ],
+      [
+        0.344,
+        0.2005,
+        0.344
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          0.672,
+          0.19,
+          0.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift out debris trap from Courtyard Drains and Rain Chains",
+    "dimensions_m": [
+      0.688,
+      0.2005,
+      0.688
+    ],
+    "file": "portable/gutterstone/trap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift out debris trap",
+    "pivot": "ground",
+    "preview": "previews/gutterstone/trap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1971ad1867f770dcea5efdf22ba362fc098fa33ff26cfff6dc2661af1d1b3cd0",
+    "sockets_m": {},
+    "source": "source/gutterstone.py#trap",
+    "style": "stylized-low-poly",
+    "subcategory": "trap",
+    "tags": [
+      "filter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "water",
+      "courtyard"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

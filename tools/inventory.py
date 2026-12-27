@@ -356,6 +356,14 @@ rollpath
 rollgate
 rollstand
 rollscore
+plasterbay
+vaultbay
+oakattic
+gutterstone
+stairbay
+hatchbay
+alebooth
+fluebay
 snowlab
 galeprobe
 grainhex
@@ -1003,6 +1011,14 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "fluebay": ("fluebay.json", "0.1.0"),
+    "alebooth": ("alebooth.json", "0.1.0"),
+    "hatchbay": ("hatchbay.json", "0.1.0"),
+    "stairbay": ("stairbay.json", "0.1.0"),
+    "gutterstone": ("gutterstone.json", "0.1.0"),
+    "oakattic": ("oakattic.json", "0.1.0"),
+    "vaultbay": ("vaultbay.json", "0.1.0"),
+    "plasterbay": ("plasterbay.json", "0.1.0"),
     "rollscore": ("rollscore.json", "0.1.0"),
     "rollstand": ("rollstand.json", "0.1.0"),
     "rollgate": ("rollgate.json", "0.1.0"),

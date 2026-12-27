@@ -1,0 +1,1014 @@
+{
+  "stairbay.flight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -1.0
+      ],
+      [
+        0.5,
+        1.3,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08125,
+          0.875
+        ],
+        "size": [
+          1,
+          0.1625,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1625,
+          0.625
+        ],
+        "size": [
+          1,
+          0.325,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.24375000000000002,
+          0.375
+        ],
+        "size": [
+          1,
+          0.48750000000000004,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.325,
+          0.125
+        ],
+        "size": [
+          1,
+          0.65,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.40625,
+          -0.125
+        ],
+        "size": [
+          1,
+          0.8125,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.48750000000000004,
+          -0.375
+        ],
+        "size": [
+          1,
+          0.9750000000000001,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.56875,
+          -0.625
+        ],
+        "size": [
+          1,
+          1.1375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.65,
+          -0.875
+        ],
+        "size": [
+          1,
+          1.3,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open half flight from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      1.0,
+      1.3,
+      2.0
+    ],
+    "file": "portable/stairbay/flight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open half flight",
+    "pivot": "ground",
+    "preview": "previews/stairbay/flight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dca422d55d04b09e1d40ace389b4b1f5832bb7e34f5a79bbc2787339cde976c3",
+    "sockets_m": {},
+    "source": "source/stairbay.py#flight",
+    "style": "stylized-low-poly",
+    "subcategory": "flight",
+    "tags": [
+      "stair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.halfwall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1105
+      ],
+      [
+        1.0,
+        1.022,
+        0.1585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          2,
+          1,
+          0.202
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carved parapet from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      2.0,
+      1.022,
+      0.269
+    ],
+    "file": "portable/stairbay/halfwall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved parapet",
+    "pivot": "ground",
+    "preview": "previews/stairbay/halfwall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20b532510f2964e113ccab1717f47a1c7d9d87a352931a2984b2a02f60a52b57",
+    "sockets_m": {},
+    "source": "source/stairbay.py#halfwall",
+    "style": "stylized-low-poly",
+    "subcategory": "halfwall",
+    "tags": [
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.1935,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08125,
+          0
+        ],
+        "size": [
+          2,
+          0.1625,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.619,
+          -0.936
+        ],
+        "size": [
+          2,
+          0.95,
+          0.12
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return landing from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      2.0,
+      1.1935,
+      2.0
+    ],
+    "file": "portable/stairbay/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return landing",
+    "pivot": "ground",
+    "preview": "previews/stairbay/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f2830971f972f1c591a84d89ba73b6afed17aa592676c1f371282a91e0feab7",
+    "sockets_m": {},
+    "source": "source/stairbay.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "switchback"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1385,
+        0.0,
+        -0.1385
+      ],
+      [
+        0.1385,
+        1.3205,
+        0.1385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6405,
+          0
+        ],
+        "size": [
+          0.266,
+          1.281,
+          0.266
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capped newel from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      0.277,
+      1.3205,
+      0.277
+    ],
+    "file": "portable/stairbay/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capped newel",
+    "pivot": "ground",
+    "preview": "previews/stairbay/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2ed3c95bc0f348723f36536ebc88aa8d8308a2d959baa1e05f4ff843bde581f",
+    "sockets_m": {},
+    "source": "source/stairbay.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -1.0
+      ],
+      [
+        0.5,
+        2.25479,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08125,
+          0.875
+        ],
+        "size": [
+          1,
+          0.1625,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1625,
+          0.625
+        ],
+        "size": [
+          1,
+          0.325,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.24375000000000002,
+          0.375
+        ],
+        "size": [
+          1,
+          0.48750000000000004,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.325,
+          0.125
+        ],
+        "size": [
+          1,
+          0.65,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.40625,
+          -0.125
+        ],
+        "size": [
+          1,
+          0.8125,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.48750000000000004,
+          -0.375
+        ],
+        "size": [
+          1,
+          0.9750000000000001,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.56875,
+          -0.625
+        ],
+        "size": [
+          1,
+          1.1375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.65,
+          -0.875
+        ],
+        "size": [
+          1,
+          1.3,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          0.576,
+          0.875
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          0.576,
+          0.875
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          0.7384999999999999,
+          0.625
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          0.7384999999999999,
+          0.625
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          0.901,
+          0.375
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          0.901,
+          0.375
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          1.0635,
+          0.125
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          1.0635,
+          0.125
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          1.226,
+          -0.125
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          1.226,
+          -0.125
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          1.3885,
+          -0.375
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          1.3885,
+          -0.375
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          1.5510000000000002,
+          -0.625
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          1.5510000000000002,
+          -0.625
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.455,
+          1.7134999999999998,
+          -0.875
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.455,
+          1.7134999999999998,
+          -0.875
+        ],
+        "size": [
+          0.068,
+          0.91,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banister flight from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      1.0,
+      2.25479,
+      2.0
+    ],
+    "file": "portable/stairbay/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banister flight",
+    "pivot": "ground",
+    "preview": "previews/stairbay/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfabe9f7e1da3d7880b3dc27c6125d6c9e981640565c3ee11389b91b2cffa6c6",
+    "sockets_m": {},
+    "source": "source/stairbay.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "stairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.raildeck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.1115,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08125,
+          0
+        ],
+        "size": [
+          2,
+          0.1625,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.619,
+          -0.936
+        ],
+        "size": [
+          2,
+          0.95,
+          0.12
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.619,
+          0.936
+        ],
+        "size": [
+          2,
+          0.95,
+          0.12
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery walkway from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      2.0,
+      1.1115,
+      2.0
+    ],
+    "file": "portable/stairbay/raildeck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery walkway",
+    "pivot": "ground",
+    "preview": "previews/stairbay/raildeck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17ac09041d8214286228c72f698998d3ce12c0a988ea1f08f04342fbda929430",
+    "sockets_m": {},
+    "source": "source/stairbay.py#raildeck",
+    "style": "stylized-low-poly",
+    "subcategory": "raildeck",
+    "tags": [
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.stairwell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.1115,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.781,
+          0.091,
+          0
+        ],
+        "size": [
+          0.438,
+          0.182,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.781,
+          0.091,
+          0
+        ],
+        "size": [
+          0.438,
+          0.182,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.61,
+          -0.911
+        ],
+        "size": [
+          1.547,
+          1.117,
+          0.156
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guarded stair opening from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      2.0,
+      1.1115,
+      2.0
+    ],
+    "file": "portable/stairbay/stairwell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guarded stair opening",
+    "pivot": "ground",
+    "preview": "previews/stairbay/stairwell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45ed4885a946305d9794765ee5beb62df515aa96c4eec9da142cfd782a7f2f8f",
+    "sockets_m": {},
+    "source": "source/stairbay.py#stairwell",
+    "style": "stylized-low-poly",
+    "subcategory": "stairwell",
+    "tags": [
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairbay.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.197,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08125,
+          0
+        ],
+        "size": [
+          2,
+          0.1625,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.619,
+          -0.936
+        ],
+        "size": [
+          2,
+          0.95,
+          0.12
+        ]
+      },
+      {
+        "center": [
+          0.936,
+          0.62,
+          0
+        ],
+        "size": [
+          0.116,
+          0.95,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner landing from Oak Stairwells and Gallery Landings",
+    "dimensions_m": [
+      2.0,
+      1.197,
+      2.0
+    ],
+    "file": "portable/stairbay/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner landing",
+    "pivot": "ground",
+    "preview": "previews/stairbay/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a5fe256567c0d73431d84aad537b5bec167f95035ad9b14f00dc5f8004f0653a",
+    "sockets_m": {},
+    "source": "source/stairbay.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "turn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior",
+      "stair"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

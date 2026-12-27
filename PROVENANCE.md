@@ -919,3 +919,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Marble Run Junctions and Lifts | source/rollgate.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
 | Marble Run Trestles and Supports | source/rollstand.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
 | Marble Run Starts and Finishes | source/rollscore.py, source/mesh.py | Original AI-assisted tabletop run components. No third-party material. |
+| Plaster Room Niches and Beam Sockets | source/plasterbay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Stone Undercroft Vault Transitions | source/vaultbay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Oak Attic Frames and Dormers | source/oakattic.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Courtyard Drains and Rain Chains | source/gutterstone.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Oak Stairwells and Gallery Landings | source/stairbay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Timber Shop Service Counters | source/hatchbay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Tavern Dining Alcoves | source/alebooth.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |
+| Bakehouse Chimneys and Hoods | source/fluebay.py, source/mesh.py | Original AI-assisted modular building components. No third-party material. |

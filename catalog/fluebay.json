@@ -1,0 +1,712 @@
+{
+  "fluebay.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.994,
+        0.0,
+        -0.679
+      ],
+      [
+        0.994,
+        1.8,
+        0.679
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.862,
+          0.74,
+          0
+        ],
+        "size": [
+          0.18,
+          1.47,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0.862,
+          0.74,
+          0
+        ],
+        "size": [
+          0.18,
+          1.47,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0.24,
+          1.272,
+          0
+        ],
+        "size": [
+          1.12,
+          0.436,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended copper smoke bell from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      1.988,
+      1.8,
+      1.358
+    ],
+    "file": "portable/fluebay/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended copper smoke bell",
+    "pivot": "ground",
+    "preview": "previews/fluebay/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "471e8a726ab2b7a1d59cb4e6949ad041998b15e9e9551e5198cbe63812d950ef",
+    "sockets_m": {},
+    "source": "source/fluebay.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "copper",
+      "hood",
+      "yoke"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.996,
+        0.0,
+        -0.6815
+      ],
+      [
+        0.996,
+        1.8,
+        0.709
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.091,
+          0
+        ],
+        "size": [
+          1.918,
+          0.182,
+          1.286
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.438,
+          0
+        ],
+        "size": [
+          1.95,
+          0.446,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.697,
+          -0.475
+        ],
+        "size": [
+          1.432,
+          1.008,
+          0.171
+        ]
+      },
+      {
+        "center": [
+          -0.791,
+          0.691,
+          0
+        ],
+        "size": [
+          0.212,
+          1.014,
+          1.14
+        ]
+      },
+      {
+        "center": [
+          0.791,
+          0.691,
+          0
+        ],
+        "size": [
+          0.212,
+          1.014,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grated hearth canopy from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      1.992,
+      1.8,
+      1.3905
+    ],
+    "file": "portable/fluebay/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grated hearth canopy",
+    "pivot": "ground",
+    "preview": "previews/fluebay/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71f183d5204b41d3389ff4e11b46e7572b2d9382a356c806fc91dd76410a9943",
+    "sockets_m": {},
+    "source": "source/fluebay.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "hearth",
+      "chimney",
+      "hood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.cleanout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.283,
+        0.0,
+        -0.283
+      ],
+      [
+        0.283,
+        0.8,
+        0.37417
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          0.48,
+          0.8,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Soot access hatch flue from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      0.566,
+      0.8,
+      0.65717
+    ],
+    "file": "portable/fluebay/cleanout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Soot access hatch flue",
+    "pivot": "ground",
+    "preview": "previews/fluebay/cleanout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fcbfe8f9f5a0ff9daa074ced50810ae4d2bacd4c7c72975dfb40913203d81b25",
+    "sockets_m": {},
+    "source": "source/fluebay.py#cleanout",
+    "style": "stylized-low-poly",
+    "subcategory": "cleanout",
+    "tags": [
+      "cleanout",
+      "shaft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.cowl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.421,
+        0.0,
+        -0.4145
+      ],
+      [
+        0.421,
+        1.09,
+        0.4145
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2995,
+          0
+        ],
+        "size": [
+          0.643,
+          0.599,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pyramidal chimney shelter from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      0.842,
+      1.09,
+      0.829
+    ],
+    "file": "portable/fluebay/cowl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pyramidal chimney shelter",
+    "pivot": "ground",
+    "preview": "previews/fluebay/cowl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ce458de30505b91a24e16510c45ba5599030df4c9433c4a495ecc1beaeba841",
+    "sockets_m": {},
+    "source": "source/fluebay.py#cowl",
+    "style": "stylized-low-poly",
+    "subcategory": "cowl",
+    "tags": [
+      "cowl",
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2735,
+        0,
+        -0.292
+      ],
+      [
+        0.5135,
+        0.8,
+        0.2995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.24,
+          0.132,
+          0
+        ],
+        "size": [
+          0.48,
+          0.264,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0.12,
+          0.397,
+          0
+        ],
+        "size": [
+          0.48,
+          0.264,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.667,
+          0
+        ],
+        "size": [
+          0.48,
+          0.266,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offset return duct from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      0.787,
+      0.8,
+      0.5915
+    ],
+    "file": "portable/fluebay/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offset return duct",
+    "pivot": "ground",
+    "preview": "previews/fluebay/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9401768b586cb56db149505c3a47c37c4659a130642fab62104441e83fcbfda4",
+    "sockets_m": {},
+    "source": "source/fluebay.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "elbow",
+      "shift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.flashing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0.0,
+        -1
+      ],
+      [
+        1,
+        1.1375,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.62,
+          0.557,
+          0
+        ],
+        "size": [
+          0.76,
+          0.16,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.62,
+          0.557,
+          0
+        ],
+        "size": [
+          0.76,
+          0.16,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.24700000000000005,
+          0.62
+        ],
+        "size": [
+          0.48,
+          0.16,
+          0.76
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.867,
+          -0.62
+        ],
+        "size": [
+          0.48,
+          0.16,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slate roof with copper flashing from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      2,
+      1.1375,
+      2
+    ],
+    "file": "portable/fluebay/flashing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slate roof with copper flashing",
+    "pivot": "ground",
+    "preview": "previews/fluebay/flashing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41986b1afc6929fd2c096edf00bb1ea0a6cc907d1ddb6a3d7fddf24a81ff97da",
+    "sockets_m": {},
+    "source": "source/fluebay.py#flashing",
+    "style": "stylized-low-poly",
+    "subcategory": "flashing",
+    "tags": [
+      "roof",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.sleeve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2655,
+        0.0,
+        -0.2655
+      ],
+      [
+        0.2655,
+        1.2,
+        0.2655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          0.48,
+          1.2,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banded firestop sleeve from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      0.531,
+      1.2,
+      0.531
+    ],
+    "file": "portable/fluebay/sleeve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banded firestop sleeve",
+    "pivot": "ground",
+    "preview": "previews/fluebay/sleeve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13ff18c45ff98bccc4db4bfabc2185f3bbacc30eec95c30d5b98981197f430ea",
+    "sockets_m": {},
+    "source": "source/fluebay.py#sleeve",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeve",
+    "tags": [
+      "chimney",
+      "penetration"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluebay.sparkguard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.376,
+        0.0,
+        -0.3576
+      ],
+      [
+        0.376,
+        1.053,
+        0.3576
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.457,
+          0
+        ],
+        "size": [
+          0.536,
+          0.914,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caged chimney pot from Bakehouse Chimneys and Hoods",
+    "dimensions_m": [
+      0.752,
+      1.053,
+      0.7152
+    ],
+    "file": "portable/fluebay/sparkguard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caged chimney pot",
+    "pivot": "ground",
+    "preview": "previews/fluebay/sparkguard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f04558bccc3e881f3a4c61a02f063e19d2014cda5ff08835fb490f23feb685e7",
+    "sockets_m": {},
+    "source": "source/fluebay.py#sparkguard",
+    "style": "stylized-low-poly",
+    "subcategory": "sparkguard",
+    "tags": [
+      "spark",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "bakehouse",
+      "chimney"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
