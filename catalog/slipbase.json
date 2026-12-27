@@ -1,0 +1,792 @@
+{
+  "slipbase.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.123,
+        0.0,
+        -1.157
+      ],
+      [
+        0.123,
+        0.144,
+        1.157
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.072,
+          0
+        ],
+        "size": [
+          0.246,
+          0.144,
+          2.314
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runoff cover from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      0.246,
+      0.144,
+      2.314
+    ],
+    "file": "portable/slipbase/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runoff cover",
+    "pivot": "ground",
+    "preview": "previews/slipbase/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0dae196bdb99692d413a663cb80e95c56c0abc43bc71c89d014f1f550ad0158",
+    "sockets_m": {},
+    "source": "source/slipbase.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.crest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.846,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planked ramp head from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      4.0,
+      0.846,
+      3.0
+    ],
+    "file": "portable/slipbase/crest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planked ramp head",
+    "pivot": "ground",
+    "preview": "previews/slipbase/crest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cca58e6e74e67ceb13e6014aa5023c7f6b304e83ba440845777c64f77fe79822",
+    "sockets_m": {},
+    "source": "source/slipbase.py#crest",
+    "style": "stylized-low-poly",
+    "subcategory": "crest",
+    "tags": [
+      "dock",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.depth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2095,
+        0.0,
+        -0.161
+      ],
+      [
+        0.2095,
+        1.969,
+        0.161
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9845,
+          0
+        ],
+        "size": [
+          0.419,
+          1.969,
+          0.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water depth staff from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      0.419,
+      1.969,
+      0.322
+    ],
+    "file": "portable/slipbase/depth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water depth staff",
+    "pivot": "ground",
+    "preview": "previews/slipbase/depth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f07dcab9114ae859b6398f4b59ab184319f698e9458a87ea9d03a712df8d9a8",
+    "sockets_m": {},
+    "source": "source/slipbase.py#depth",
+    "style": "stylized-low-poly",
+    "subcategory": "depth",
+    "tags": [
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.hose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.306,
+        0.0,
+        -0.1905
+      ],
+      [
+        0.33503,
+        0.75379,
+        0.1905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.381,
+          0
+        ],
+        "size": [
+          0.612,
+          0.762,
+          0.381
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slip rinse hose from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      0.64103,
+      0.75379,
+      0.381
+    ],
+    "file": "portable/slipbase/hose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slip rinse hose",
+    "pivot": "ground",
+    "preview": "previews/slipbase/hose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "003a0493f893b96ff673a02f7c74bb1146328fa4de1ac4844815814f5872a52b",
+    "sockets_m": {},
+    "source": "source/slipbase.py#hose",
+    "style": "stylized-low-poly",
+    "subcategory": "hose",
+    "tags": [
+      "wash",
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.kerbstop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.446,
+        0.0,
+        -0.1755
+      ],
+      [
+        0.446,
+        0.46134,
+        0.1755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.231,
+          0
+        ],
+        "size": [
+          0.882,
+          0.462,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orange roller stop from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      0.892,
+      0.46134,
+      0.351
+    ],
+    "file": "portable/slipbase/kerbstop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orange roller stop",
+    "pivot": "ground",
+    "preview": "previews/slipbase/kerbstop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9e42c907296a25ce96c0599a3b05052ea442da067ca97d709e72e1f27cab7ef",
+    "sockets_m": {},
+    "source": "source/slipbase.py#kerbstop",
+    "style": "stylized-low-poly",
+    "subcategory": "kerbstop",
+    "tags": [
+      "wheel",
+      "chock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.pennant": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.22,
+        0,
+        -0.22
+      ],
+      [
+        0.48437,
+        1.72314,
+        0.22
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.806,
+          0
+        ],
+        "size": [
+          0.342,
+          1.612,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hollow lead pennant from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      0.70437,
+      1.72314,
+      0.44
+    ],
+    "file": "portable/slipbase/pennant.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hollow lead pennant",
+    "pivot": "ground",
+    "preview": "previews/slipbase/pennant.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bed2016339725753a6b067a29c04c27a067844e65481ad376f528091e1a43b7c",
+    "sockets_m": {},
+    "source": "source/slipbase.py#pennant",
+    "style": "stylized-low-poly",
+    "subcategory": "pennant",
+    "tags": [
+      "alignment",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.slip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.892,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.8,
+          0.388,
+          0
+        ],
+        "size": [
+          0.4,
+          0.776,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.4000000000000001,
+          0.364,
+          0
+        ],
+        "size": [
+          0.4,
+          0.728,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.0,
+          0.34,
+          0
+        ],
+        "size": [
+          0.4,
+          0.68,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.6000000000000001,
+          0.316,
+          0
+        ],
+        "size": [
+          0.4,
+          0.632,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.2,
+          0.29200000000000004,
+          0
+        ],
+        "size": [
+          0.4,
+          0.5840000000000001,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.2,
+          0.268,
+          0
+        ],
+        "size": [
+          0.4,
+          0.536,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.6000000000000001,
+          0.24400000000000002,
+          0
+        ],
+        "size": [
+          0.4,
+          0.48800000000000004,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.0,
+          0.22000000000000003,
+          0
+        ],
+        "size": [
+          0.4,
+          0.44000000000000006,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.4000000000000001,
+          0.196,
+          0
+        ],
+        "size": [
+          0.4,
+          0.392,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.8,
+          0.17200000000000001,
+          0
+        ],
+        "size": [
+          0.4,
+          0.34400000000000003,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grooved descent from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      4.0,
+      0.892,
+      3.0
+    ],
+    "file": "portable/slipbase/slip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grooved descent",
+    "pivot": "ground",
+    "preview": "previews/slipbase/slip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58090168c70adf5939ac9dfa62b629ef2e4d9946e937fd35d58315558f6b552a",
+    "sockets_m": {},
+    "source": "source/slipbase.py#slip",
+    "style": "stylized-low-poly",
+    "subcategory": "slip",
+    "tags": [
+      "launch",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slipbase.toe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.412,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.8,
+          0.154,
+          0
+        ],
+        "size": [
+          0.4,
+          0.308,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.4000000000000001,
+          0.14200000000000002,
+          0
+        ],
+        "size": [
+          0.4,
+          0.28400000000000003,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.0,
+          0.13,
+          0
+        ],
+        "size": [
+          0.4,
+          0.26,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.6000000000000001,
+          0.118,
+          0
+        ],
+        "size": [
+          0.4,
+          0.236,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.2,
+          0.10600000000000001,
+          0
+        ],
+        "size": [
+          0.4,
+          0.21200000000000002,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.2,
+          0.094,
+          0
+        ],
+        "size": [
+          0.4,
+          0.188,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.6000000000000001,
+          0.082,
+          0
+        ],
+        "size": [
+          0.4,
+          0.164,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.0,
+          0.07,
+          0
+        ],
+        "size": [
+          0.4,
+          0.14,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.4000000000000001,
+          0.057999999999999996,
+          0
+        ],
+        "size": [
+          0.4,
+          0.11599999999999999,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.8,
+          0.046,
+          0
+        ],
+        "size": [
+          0.4,
+          0.092,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Submerged tread apron from Harbor Launch Ramps and Dock Approaches",
+    "dimensions_m": [
+      4.0,
+      0.412,
+      3.0
+    ],
+    "file": "portable/slipbase/toe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Submerged tread apron",
+    "pivot": "ground",
+    "preview": "previews/slipbase/toe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e8222cdd0d2172b684ed673f3c4f759d7f2cf83ef5dbd0e4bf194638791ede6",
+    "sockets_m": {},
+    "source": "source/slipbase.py#toe",
+    "style": "stylized-low-poly",
+    "subcategory": "toe",
+    "tags": [
+      "ramp",
+      "end"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marine",
+      "dock",
+      "launch"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
