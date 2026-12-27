@@ -28,7 +28,7 @@ def oats():
     rod((.177,.012,.957),(.592,.017,1.338),.031,O)
     for i in range(6):
         x=.196+i*.076
-        y=.072*(-1)**i
+        y=.121*(-1)**i
         z=.978+.069*i
         rod((x,.011,z),(x+.091,y,z-.076),.031,O,3)
         pot(x+.1,y,z-.32,[(0,.032),(.134,.089),(.272,.033)],C if i%2 else M,4)
@@ -44,7 +44,7 @@ def marram():
         x,y=.189*cos(a),.189*sin(a)
         h=.562+.243*sin(4.23*i)
         rod((.7*x,.7*y,.036),(x,y,h),.057,S if i%2 else T)
-        rod((x,y,h-.022),(2.431*x,2.431*y,h+.222),.042,I if i%2 else M)
+        flag(x,y,h-.022,a,.289,.287,.063,I if i%2 else M)
 
 
 def panic():
@@ -74,7 +74,7 @@ def spokes():
     # Radiating runners, each ending in a small folded fan.
     turf(.149)
     for i in range(4):
-        a=i*pi/2+.457
+        a=i*pi/2-.213+.126*sin(i)
         x,y=.544*cos(a),.544*sin(a)
         rod((0,0,.05),(x,y,.047),.046,H)
         pot(x,y,0,[(0,.103),(.089,.061)],F,4)
@@ -97,7 +97,7 @@ def hooks():
 
 def dune():
     # Sea couch grass on a low dune, with paired long, tapering ears.
-    turf(.326)
+    turf(.238)
     for i in range(7):
         flag(0,0,.044,i*2.4,.468,.48+.14*cos(i),.057,T if i%2 else K)
     for s in sides:
@@ -107,7 +107,7 @@ def dune():
         rod((x,0,z-.022),(x+.297,0,z+.331),.06,O,4)
         for j in range(5):
             t=.18*j
-            rod((x+.297*t,0,z+.33*t),(x+.297*t+.148,.091*(-1)**j,z+.33*t+.19),.041,M,3)
+            rod((x+.297*t,0,z+.33*t),(x+.297*t+.148,.091*(-1)**j,z+.33*t+.279),.048,M,3)
 
 
 def sprawl():
@@ -119,7 +119,7 @@ def sprawl():
             a,b=pts[i-1]
             rod((a,b,.074),(x,y,.074),.043,O)
         for s in sides:
-            flag(x,y,.088,s*1.421,.29,.251+.086*sin(i),.074,K if s>0 else S)
+            flag(x,y,.088,s*1.987,.288,.251+.086*sin(i),.074,K if s>0 else S)
         pot(x,y,.111,[(0,.043),(.189+.057*cos(i),.079)],C if i%2 else M,5)
 
 
