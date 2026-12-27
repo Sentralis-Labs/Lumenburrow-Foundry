@@ -4,6 +4,7 @@ from math import sin, cos, pi
 from source.mesh import box, palette, pot, rod, loft
 
 category = "structure"
+categories = {k:"furniture" for k in ("pillows","carpet","tassels")}
 theme = ["painted","inn","caravan"]
 D, O, H, T, P, W, S, F, G, I, B, C = range(len(palette),len(palette)+12)
 palette.extend("3c2435 743e36 b65937 dd8343 f6b85b ffebc6 152c5e 3056a1 f9c143 634445 589395 c3292f".split())
@@ -11,7 +12,7 @@ sides = (-1,1)
 
 
 def stud(x,y,z,r=.04):
-    rod((x,y,z),(x,y-.058,z),r,G,8)
+    rod((x,y,z),(x,y-.058,z),r,G,6)
 
 
 def bend(points,r,c,n=6):
@@ -28,9 +29,9 @@ def border(x,y,z,w,n):
 
 
 def stripe(x,y,z,r,h):
-    pot(x,y,z,[(0,r),(h,.984*r)],H,8)
+    pot(x,y,z,[(0,r),(h,.984*r)],H,6)
     for t,c in [(.13,S),(.29,C),(.86,S),(.93,P)]:
-        pot(x,y,z+h*t,[(0,r*1.106),(.041*h,r*1.103)],c,8)
+        pot(x,y,z+h*t,[(0,r*1.106),(.041*h,r*1.103)],c,6)
 
 
 def posts(y,h):
@@ -104,21 +105,21 @@ def carpet():
         rod((.774*s,.374,.231),(.797*s,.374,.231),.061,H,10)
     for i in range(7):
         box((i-3)*.191,-.206,.105,.118,.361,.027,W if i%2 else T)
-    border(0,-.517,.081,1.447,11)
+    border(0,-.517,.081,1.447,8)
 
 
 def pillows():
     box(0,0,.244,1.224,.773,.488,H)
-    border(0,-.394,.351,1.219,9)
+    border(0,-.394,.351,1.219,5)
     for i,c in enumerate((F,W,C)):
         z=.467+.172*i
         loft([[(x*w,y*d,z+t) for x,y in [(-1,-1),(1,-1),(1,1),(-1,1)]]
               for w,d,t in [(.489,.311,0),(.614,.427,.093),(.479,.312,.199)]],c)
-        border(0,-.407,z+.089,.971,7)
+        border(0,-.407,z+.089,.971,3)
 
 
 def tassels():
-    pot(0,0,0,[(0,.349),(.164,.29)],H,8)
+    pot(0,0,0,[(0,.349),(.164,.29)],H,6)
     stripe(0,0,.136,.099,1.945)
     for j in range(3):
         z=1.027+j*.455
@@ -127,8 +128,8 @@ def tassels():
         for s in sides:
             x=s*(r-.046)
             rod((x,0,z),(x,0,z-.238),.022,G)
-            pot(x,0,z-.471,[(0,.131),(.243,.051)],C if j%2 else F,8)
-            pot(x,0,z-.261,[(0,.064),(.068,.074)],G,8)
+            pot(x,0,z-.471,[(0,.131),(.243,.051)],C if j%2 else F,6)
+            pot(x,0,z-.261,[(0,.064),(.068,.074)],G,6)
 
 
 items = {
