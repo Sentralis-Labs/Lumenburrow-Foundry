@@ -27,9 +27,9 @@ def hummock(x,y,w,d,h,c):
 def mattress(x,y,w,d,h):
     rings([(x,y,.224,w*.889,d*.844),(x,y,h-.063,w,d),(x,y,h,w*.926,d*.925)],18,7)
     rings([(x,y,h-.048,w*.968,d*.938),(x,y,h+.034,w*.862,d*.834)],26,7)
-    for i in range(5):
-        a = i*tau/5
-        rod((x,y,h-.086),(x+w*1.065*cos(a),y+d*1.061*sin(a),.251),.024,21,5)
+    for i in range(4):
+        a = i*tau/4
+        rod((x,y,h-.086),(x+w*1.065*cos(a),y+d*1.061*sin(a),.251),.016,21,4)
 
 
 def strip():
@@ -44,7 +44,7 @@ def tongue():
     strip()
     mattress(-.047,1.014,1.221,.418,.401)
     for i in range(4):
-        mattress((i-1.5)*.659,-.794,.283,.286,.342+i%2*.076)
+        mattress((i-1.5)*.659,-.812,.283,.27,.342+i%2*.076)
 
 
 def stitches():
@@ -52,16 +52,16 @@ def stitches():
     for s in (-1,1):
         for i in range(5):
             x = (i-2)*.562
-            y = s*(.903+i%2*.224)
+            y = s*(.916+i%2*.184)
             mattress(x,y,.328,.342,.391+i*.027)
-            rod((x-.124,y,.33),(x+.21,y-s*.412,.311),.048,21)
+            rod((x-.124,y,.307),(x+.21,y-s*.412,.296),.048,21)
 
 
 def parted():
     strip()
     for s in (-1,1):
         for j in (-1,1):
-            mattress(s*.844,j*1.002,.597,.472,.316+.081*(s==j))
+            mattress(s*.831,j*.991,.584,.446,.316+.081*(s==j))
             for i in range(4):
                 x = s*(.19+i*.196)
                 rod((x,j*.41,.281),(x-.116,j*1.311,.268),.042,17)
