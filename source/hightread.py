@@ -33,7 +33,7 @@ def deck():
 def posts(xs,h):
     for y in (-.969,.969):
         for x in xs:
-            box(x,y,h/2+.532,.162,.163,h+.051,24)
+            box(x,y,h/2+1.085,.162,.163,h+.094,24)
             stripe(x,y,h+1.097)
 
 
