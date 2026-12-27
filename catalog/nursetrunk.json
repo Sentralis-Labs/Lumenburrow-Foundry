@@ -1,0 +1,674 @@
+{
+  "nursetrunk.breach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33764
+      ],
+      [
+        1.5,
+        1.897,
+        1.33764
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5305,
+          0
+        ],
+        "size": [
+          3,
+          1.061,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overgrown break scar from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      1.897,
+      2.67528
+    ],
+    "file": "portable/nursetrunk/breach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overgrown break scar",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/breach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa027e1b5c6b994debf99c7fc6df8627dcb04abcc337e81be2facf399f3b6b6e",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#breach",
+    "style": "stylized-low-poly",
+    "subcategory": "breach",
+    "tags": [
+      "root",
+      "split"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33
+      ],
+      [
+        1.5,
+        2.404,
+        1.2939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5305,
+          0
+        ],
+        "size": [
+          3,
+          1.061,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross rooted cradle from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.404,
+      2.6239
+    ],
+    "file": "portable/nursetrunk/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross rooted cradle",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "413e902fcb58d5c07b5d3c5ffcf49f642401382cf3e9e7ebba7e79ff38b36f5a",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "slant",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33
+      ],
+      [
+        1.5,
+        2.04014,
+        1.71156
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          3,
+          1.35,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wrenched limb junction from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.04014,
+      3.04156
+    ],
+    "file": "portable/nursetrunk/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wrenched limb junction",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d649103b896b8e0133cc26aece4ffa9f19996243ac38112c43cf230dc74cb56d",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "fork",
+      "growth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.rampart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33
+      ],
+      [
+        1.5,
+        2.409,
+        1.2939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5305,
+          0
+        ],
+        "size": [
+          3,
+          1.061,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss bolster crest from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.409,
+      2.6239
+    ],
+    "file": "portable/nursetrunk/rampart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss bolster crest",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/rampart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad4f064ec9a787b9aedadc1e69e9c76f066754bb35fcccd4903ceb61aff3e738",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#rampart",
+    "style": "stylized-low-poly",
+    "subcategory": "rampart",
+    "tags": [
+      "crest",
+      "mound"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.6099
+      ],
+      [
+        1.5,
+        2.227,
+        1.2939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          3,
+          1.35,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root loop saddle from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.227,
+      2.9038
+    ],
+    "file": "portable/nursetrunk/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root loop saddle",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00dd2052859b51ce948031d66e6ba77f74fd67196ebb58078316046a914805c3",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "root",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.scar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33
+      ],
+      [
+        1.5,
+        1.94536,
+        1.30652
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          3,
+          1.35,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split heartwood spurs from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      1.94536,
+      2.63652
+    ],
+    "file": "portable/nursetrunk/scar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split heartwood spurs",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/scar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b59bd19a77df13e85ddfc465784b54302c6bf98cb8993dc4066fe33f2125884",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#scar",
+    "style": "stylized-low-poly",
+    "subcategory": "scar",
+    "tags": [
+      "ridge",
+      "scar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.sprout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.43974
+      ],
+      [
+        1.5,
+        2.289,
+        1.2939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          3,
+          1.35,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5305,
+          0.99
+        ],
+        "size": [
+          3,
+          1.061,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin canopy recruits from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.289,
+      2.73364
+    ],
+    "file": "portable/nursetrunk/sprout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin canopy recruits",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/sprout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc407e88c67a93143ebb6563c3d850b38beb41c1f42102e9c98a522884642159",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#sprout",
+    "style": "stylized-low-poly",
+    "subcategory": "sprout",
+    "tags": [
+      "saplings",
+      "walk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nursetrunk.thicket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.33
+      ],
+      [
+        1.5,
+        2.836,
+        1.2939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5305,
+          0
+        ],
+        "size": [
+          3,
+          1.061,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sapling nursery strip from Giant Nurse Trunk Walks and Canopy Gaps",
+    "dimensions_m": [
+      3.0,
+      2.836,
+      2.6239
+    ],
+    "file": "portable/nursetrunk/thicket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sapling nursery strip",
+    "pivot": "ground",
+    "preview": "previews/nursetrunk/thicket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de71c8624e1ddeb75cacc0ac25c8d62e8e1a68164858cf4c07620565424b403e",
+    "sockets_m": {},
+    "source": "source/nursetrunk.py#thicket",
+    "style": "stylized-low-poly",
+    "subcategory": "thicket",
+    "tags": [
+      "canopy",
+      "thicket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

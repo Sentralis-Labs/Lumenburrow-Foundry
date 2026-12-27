@@ -1,0 +1,544 @@
+{
+  "scioncase.book": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.24333,
+        0.0,
+        -0.179
+      ],
+      [
+        0.241,
+        0.128,
+        0.16
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Graft season notebook from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      0.48433,
+      0.128,
+      0.339
+    ],
+    "file": "portable/scioncase/book.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Graft season notebook",
+    "pivot": "ground",
+    "preview": "previews/scioncase/book.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "538411bbda10e311a203e1653077957bff8aec0a8919ec139f774f8acce13f68",
+    "sockets_m": {},
+    "source": "source/scioncase.py#book",
+    "style": "stylized-low-poly",
+    "subcategory": "book",
+    "tags": [
+      "notes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.dispatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.696,
+        0.0,
+        -0.432
+      ],
+      [
+        0.696,
+        1.00715,
+        0.432
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.39,
+          1,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tagged shipment caddy from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      1.392,
+      1.00715,
+      0.864
+    ],
+    "file": "portable/scioncase/dispatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tagged shipment caddy",
+    "pivot": "ground",
+    "preview": "previews/scioncase/dispatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "779478e809a6d8666bc31ce9cd2b261e046c6c4a10d6a986b1e0fd1b6422b455",
+    "sockets_m": {},
+    "source": "source/scioncase.py#dispatch",
+    "style": "stylized-low-poly",
+    "subcategory": "dispatch",
+    "tags": [
+      "ship"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.696,
+        0.0,
+        -0.373
+      ],
+      [
+        0.696,
+        1.536,
+        0.373
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.775,
+          0
+        ],
+        "size": [
+          1.39,
+          1.55,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stem length comparator from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      1.392,
+      1.536,
+      0.746
+    ],
+    "file": "portable/scioncase/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stem length comparator",
+    "pivot": "ground",
+    "preview": "previews/scioncase/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a4ba4f689ba4e6d44734ecdde87d7ede3ae6c40ed79e96738f4f9ef3bb175fb",
+    "sockets_m": {},
+    "source": "source/scioncase.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "grade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.humid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.451,
+        0,
+        -0.42893
+      ],
+      [
+        0.451,
+        1.684,
+        0.42893
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          0.86,
+          1.7,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound cutting barrel from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      0.902,
+      1.684,
+      0.85786
+    ],
+    "file": "portable/scioncase/humid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound cutting barrel",
+    "pivot": "ground",
+    "preview": "previews/scioncase/humid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21d556749fe0bbc7b0f3e53f9db0c47e336346ba37dd4508179cfcbd9af4483d",
+    "sockets_m": {},
+    "source": "source/scioncase.py#humid",
+    "style": "stylized-low-poly",
+    "subcategory": "humid",
+    "tags": [
+      "bundle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.register": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.819,
+        0.0,
+        -0.4065
+      ],
+      [
+        0.819,
+        2.001,
+        0.4065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.48,
+          2,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parent tree register from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      1.638,
+      2.001,
+      0.813
+    ],
+    "file": "portable/scioncase/register.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parent tree register",
+    "pivot": "ground",
+    "preview": "previews/scioncase/register.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88d0ac5a1667d1692b9fd4d968794b0203ae2b7d8d8e60e6b25d3d19d154809a",
+    "sockets_m": {},
+    "source": "source/scioncase.py#register",
+    "style": "stylized-low-poly",
+    "subcategory": "register",
+    "tags": [
+      "records"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47283,
+        0.0,
+        -0.283
+      ],
+      [
+        0.417,
+        0.15883,
+        0.286
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cutting sample wrap from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      0.88983,
+      0.15883,
+      0.569
+    ],
+    "file": "portable/scioncase/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cutting sample wrap",
+    "pivot": "ground",
+    "preview": "previews/scioncase/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a85b22d6b5e9ee8e6b41502dbfc25a31f4caac99f482ad978b36e3e294fdeb00",
+    "sockets_m": {},
+    "source": "source/scioncase.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.sandcase": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6955,
+        0.0,
+        -0.398
+      ],
+      [
+        0.6955,
+        1.0568,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          1.39,
+          1.08,
+          0.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moist sand cutting bins from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      1.391,
+      1.0568,
+      0.85
+    ],
+    "file": "portable/scioncase/sandcase.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moist sand cutting bins",
+    "pivot": "ground",
+    "preview": "previews/scioncase/sandcase.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c403180e7418880fdf10e7e9cd9e32759689c2ee73a73ed1ca9733abacd6a913",
+    "sockets_m": {},
+    "source": "source/scioncase.py#sandcase",
+    "style": "stylized-low-poly",
+    "subcategory": "sandcase",
+    "tags": [
+      "hold"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scioncase.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.837,
+        0.0,
+        -0.5135
+      ],
+      [
+        0.837,
+        1.797,
+        0.732
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.53,
+          1.79,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated scion drawers from Orchard Scion Storage and Records",
+    "dimensions_m": [
+      1.674,
+      1.797,
+      1.2455
+    ],
+    "file": "portable/scioncase/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated scion drawers",
+    "pivot": "ground",
+    "preview": "previews/scioncase/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bc9abe53e863725aa1de25a9a42ffd667e524c0ce7d88213b92546c9f3451e5",
+    "sockets_m": {},
+    "source": "source/scioncase.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "cellar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "nursery"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

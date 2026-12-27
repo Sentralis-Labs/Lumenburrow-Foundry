@@ -12,11 +12,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [86](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [61](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Farms and food production](#farms-and-food-production) | [117](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [67](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [61](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [63](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [77](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
@@ -855,15 +855,22 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](portable/berryspindle) | [Guide](docs/BERRYSPINDLE.md) |
 | [Mushroom Growing Cellar](showcase/sporevault-v0.1.0-contact-sheet.png) | [Models](portable/sporevault) | [Guide](docs/SPOREVAULT.md) |
 | [Night Pollination Equipment](showcase/moonbrush-v0.1.0-contact-sheet.png) | [Models](portable/moonbrush) | [Guide](docs/MOONBRUSH.md) |
+| [Nursery Spacing and Transplant Fixtures](showcase/stockrow-v0.1.0-contact-sheet.png) | [Models](portable/stockrow) | [Guide](docs/STOCKROW.md) |
 | [Nutmeg Fruit and Mace Harvest](showcase/nutmeghull-v0.1.0-contact-sheet.png) | [Models](portable/nutmeghull) | [Guide](docs/NUTMEGHULL.md) |
 | [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) | [Models](portable/ringrill) | [Guide](docs/RINGRILL.md) |
 | [Olive Grove and Harvest Tools](showcase/olivefold-v0.1.0-contact-sheet.png) | [Models](portable/olivefold) | [Guide](docs/OLIVEFOLD.md) |
 | [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) | [Models](portable/matstone) | [Guide](docs/MATSTONE.md) |
 | [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) | [Models](portable/sunvale) | [Guide](docs/SUNVALE.md) |
 | [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) | [Models](portable/combwell) | [Guide](docs/COMBWELL.md) |
+| [Orchard Drip Manifolds and Row Feeds](showcase/orchdrip-v0.1.0-contact-sheet.png) | [Models](portable/orchdrip) | [Guide](docs/ORCHDRIP.md) |
 | [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
 | [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](portable/graftshop) | [Guide](docs/GRAFTSHOP.md) |
+| [Orchard Limb Supports and Braces](showcase/treebrace-v0.1.0-contact-sheet.png) | [Models](portable/treebrace) | [Guide](docs/TREEBRACE.md) |
 | [Orchard Packing Line](showcase/fruitgrade-v0.1.0-contact-sheet.png) | [Models](portable/fruitgrade) | [Guide](docs/FRUITGRADE.md) |
+| [Orchard Root Basins and Subsoil Water Control](showcase/rootbasin-v0.1.0-contact-sheet.png) | [Models](portable/rootbasin) | [Guide](docs/ROOTBASIN.md) |
+| [Orchard Scion Storage and Records](showcase/scioncase-v0.1.0-contact-sheet.png) | [Models](portable/scioncase) | [Guide](docs/SCIONCASE.md) |
+| [Orchard Wind and Wildlife Covers](showcase/fruitcloak-v0.1.0-contact-sheet.png) | [Models](portable/fruitcloak) | [Guide](docs/FRUITCLOAK.md) |
+| [Outdoor Grafting Yard](showcase/graftyard-v0.1.0-contact-sheet.png) | [Models](portable/graftyard) | [Guide](docs/GRAFTYARD.md) |
 | [Painted Saffron Crocus Farm](showcase/crocusrow-v0.1.0-contact-sheet.png) | [Models](portable/crocusrow) | [Guide](docs/CROCUSROW.md) |
 | [Painted Saffron Processing Room](showcase/stigmatray-v0.1.0-contact-sheet.png) | [Models](portable/stigmatray) | [Guide](docs/STIGMATRAY.md) |
 | [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
@@ -892,6 +899,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Wetland Herb Harvest](showcase/rushmere-v0.1.0-contact-sheet.png) | [Models](portable/rushmere) | [Guide](docs/RUSHMERE.md) |
 | [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) | [Models](portable/westmere) | [Guide](docs/WESTMERE.md) |
 | [Winter Horse Stable](showcase/pinehalter-v0.1.0-contact-sheet.png) | [Models](portable/pinehalter) | [Guide](docs/PINEHALTER.md) |
+| [Winter Orchard Trunk Guards](showcase/frostwrap-v0.1.0-contact-sheet.png) | [Models](portable/frostwrap) | [Guide](docs/FROSTWRAP.md) |
 | [Winter Pantry Equipment](showcase/loafkeep-v0.1.0-contact-sheet.png) | [Models](portable/loafkeep) | [Guide](docs/LOAFKEEP.md) |
 | [Winter Produce Storage](showcase/rootwick-v0.1.0-contact-sheet.png) | [Models](portable/rootwick) | [Guide](docs/ROOTWICK.md) |
 | [Winter Vegetable Beds](showcase/coldrow-v0.1.0-contact-sheet.png) | [Models](portable/coldrow) | [Guide](docs/COLDROW.md) |
@@ -977,10 +985,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Elevated Dune Access](showcase/boardrise-v0.1.0-contact-sheet.png) | [Models](portable/boardrise) | [Guide](docs/BOARDRISE.md) |
 | [Elevated Ravine Crossings](showcase/hightread-v0.1.0-contact-sheet.png) | [Models](portable/hightread) | [Guide](docs/HIGHTREAD.md) |
 | [Floating Peat Mats and Quaking Bog](showcase/fenraft-v0.1.0-contact-sheet.png) | [Models](portable/fenraft) | [Guide](docs/FENRAFT.md) |
+| [Forest Roost Cavities and Perches](showcase/woodholes-v0.1.0-contact-sheet.png) | [Models](portable/woodholes) | [Guide](docs/WOODHOLES.md) |
 | [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](portable/opalrime) | [Guide](docs/OPALRIME.md) |
+| [Giant Nurse Trunk Walks and Canopy Gaps](showcase/nursetrunk-v0.1.0-contact-sheet.png) | [Models](portable/nursetrunk) | [Guide](docs/NURSETRUNK.md) |
 | [Glacial Runoff Crossings](showcase/meltarch-v0.1.0-contact-sheet.png) | [Models](portable/meltarch) | [Guide](docs/MELTARCH.md) |
 | [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
 | [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) | [Models](portable/flintbend) | [Guide](docs/FLINTBEND.md) |
+| [Hollow Trunk Shelters](showcase/hollowden-v0.1.0-contact-sheet.png) | [Models](portable/hollowden) | [Guide](docs/HOLLOWDEN.md) |
+| [Log Decay and Wet Cavities](showcase/rotwood-v0.1.0-contact-sheet.png) | [Models](portable/rotwood) | [Guide](docs/ROTWOOD.md) |
 | [Miniature Kingdom Mountain Sites](showcase/ridgehex-v0.1.0-contact-sheet.png) | [Models](portable/ridgehex) | [Guide](docs/RIDGEHEX.md) |
 | [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) | [Models](portable/packridge) | [Guide](docs/PACKRIDGE.md) |
 | [Mountain Pass Supply Caches](showcase/ridgecache-v0.1.0-contact-sheet.png) | [Models](portable/ridgecache) | [Guide](docs/RIDGECACHE.md) |
@@ -1018,6 +1030,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
 | [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](portable/cycadvale) | [Guide](docs/CYCADVALE.md) |
 | [Wind Carved Coastal Dune Faces](showcase/sandface-v0.1.0-contact-sheet.png) | [Models](portable/sandface) | [Guide](docs/SANDFACE.md) |
+| [Windfall Barriers and Hanging Limbs](showcase/windthrow-v0.1.0-contact-sheet.png) | [Models](portable/windthrow) | [Guide](docs/WINDTHROW.md) |
+| [Windthrow Root Plates and Soil Profiles](showcase/rootplate-v0.1.0-contact-sheet.png) | [Models](portable/rootplate) | [Guide](docs/ROOTPLATE.md) |
 | [Woodland Paths and Arches](showcase/boughway-v0.1.0-contact-sheet.png) | [Models](portable/boughway) | [Guide](docs/BOUGHWAY.md) |
 | [Woodland River Ford](showcase/dunford-v0.1.0-contact-sheet.png) | [Models](portable/dunford) | [Guide](docs/DUNFORD.md) |
 | [Woodland Stream Crossing](showcase/runwood-v0.1.0-contact-sheet.png) | [Models](portable/runwood) | [Guide](docs/RUNWOOD.md) |
@@ -1195,6 +1209,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Abbey Herb Garden](showcase/rosechapel-v0.1.0-contact-sheet.png) | [Models](portable/rosechapel) | [Guide](docs/ROSECHAPEL.md) |
 | [Autumn Chestnut Woods](showcase/burrwood-v0.1.0-contact-sheet.png) | [Models](portable/burrwood) | [Guide](docs/BURRWOOD.md) |
 | [Bamboo Forest Gateway](showcase/cloudculm-v0.1.0-contact-sheet.png) | [Models](portable/cloudculm) | [Guide](docs/CLOUDCULM.md) |
+| [Bark Fragments and Insect Galleries](showcase/barkfall-v0.1.0-contact-sheet.png) | [Models](portable/barkfall) | [Guide](docs/BARKFALL.md) |
 | [Bonsai Nursery Tools](showcase/loamrest-v0.1.0-contact-sheet.png) | [Models](portable/loamrest) | [Guide](docs/LOAMREST.md) |
 | [Bramble Hedges and Wildflowers](showcase/briarbank-v0.1.0-contact-sheet.png) | [Models](portable/briarbank) | [Guide](docs/BRIARBANK.md) |
 | [Butterfly Habitat Plants](showcase/nectarglen-v0.1.0-contact-sheet.png) | [Models](portable/nectarglen) | [Guide](docs/NECTARGLEN.md) |
@@ -1245,6 +1260,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Riverbank Vegetation](showcase/wispbank-v0.1.0-contact-sheet.png) | [Models](portable/wispbank) | [Guide](docs/WISPBANK.md) |
 | [Rooftop Hydroponic Greenhouse](showcase/roofsprig-v0.1.0-contact-sheet.png) | [Models](portable/roofsprig) | [Guide](docs/ROOFSPRIG.md) |
 | [Salt Tolerant Coastal Flowers](showcase/saltleaf-v0.1.0-contact-sheet.png) | [Models](portable/saltleaf) | [Guide](docs/SALTLEAF.md) |
+| [Shelf Fungi and Rotting Wood Flora](showcase/shelfcap-v0.1.0-contact-sheet.png) | [Models](portable/shelfcap) | [Guide](docs/SHELFCAP.md) |
 | [Stone Orchard Terraces](showcase/pipledge-v0.1.0-contact-sheet.png) | [Models](portable/pipledge) | [Guide](docs/PIPLEDGE.md) |
 | [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) | [Models](portable/sandbloom) | [Guide](docs/SANDBLOOM.md) |
 | [Temperate Hedgerow Plants](showcase/wrenbrake-v0.1.0-contact-sheet.png) | [Models](portable/wrenbrake) | [Guide](docs/WRENBRAKE.md) |

@@ -166,6 +166,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Barber Shop Equipment](showcase/bladeclub-v0.1.0-contact-sheet.png) · [Models](portable/bladeclub) · [Demo](previews/bladeclub/bladeclub-v0.1.0-preview.png) · [Guide](docs/BLADECLUB.md)
 
+[Bark Fragments and Insect Galleries](showcase/barkfall-v0.1.0-contact-sheet.png) · [Models](portable/barkfall) · [Demo](previews/barkfall/barkfall-v0.1.0-preview.png) · [Guide](docs/BARKFALL.md)
+
 [Basalt Cavern Formations](showcase/riftmouth-v0.1.0-contact-sheet.png) · [Models](portable/riftmouth) · [Demo](previews/riftmouth/riftmouth-v0.1.0-preview.png) · [Guide](docs/RIFTMOUTH.md)
 
 [Basalt Dungeon Bridge and Floors](showcase/nightspan-v0.1.0-contact-sheet.png) · [Models](portable/nightspan) · [Demo](previews/nightspan/nightspan-v0.1.0-preview.png) · [Guide](docs/NIGHTSPAN.md)
@@ -1012,6 +1014,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Forest Insect Sprites](showcase/glintbug-v0.1.0-contact-sheet.png) · [Sprites](portable/glintbug) · [Godot render](previews/glintbug/glintbug-v0.1.0-showcase.png) · [Setup](docs/GLINTBUG.md)
 
+[Forest Roost Cavities and Perches](showcase/woodholes-v0.1.0-contact-sheet.png) · [Models](portable/woodholes) · [Demo](previews/woodholes/woodholes-v0.1.0-preview.png) · [Guide](docs/WOODHOLES.md)
+
 [Forest Stag Memorial](showcase/hartmere-v0.1.0-contact-sheet.png) · [Models](portable/hartmere) · [Demo](previews/hartmere/hartmere-v0.1.0-preview.png) · [Guide](docs/HARTMERE.md)
 
 [Forest Trail Marker Icons](showcase/woodmark-v0.1.0-contact-sheet.png) · [Sprites](portable/woodmark) · [Godot render](previews/woodmark/woodmark-v0.1.0-showcase.png) · [Setup](docs/WOODMARK.md)
@@ -1065,6 +1069,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Giant Caravan Snails](showcase/trailhorn-v0.1.0-contact-sheet.png) · [Models](portable/trailhorn) · [Demo](previews/trailhorn/trailhorn-v0.1.0-preview.png) · [Guide](docs/TRAILHORN.md)
 
 [Giant Flytrap Bog Crossing](showcase/briarjaw-v0.1.0-contact-sheet.png) · [Models](portable/briarjaw) · [Demo](previews/briarjaw/briarjaw-v0.1.0-preview.png) · [Guide](docs/BRIARJAW.md)
+
+[Giant Nurse Trunk Walks and Canopy Gaps](showcase/nursetrunk-v0.1.0-contact-sheet.png) · [Models](portable/nursetrunk) · [Demo](previews/nursetrunk/nursetrunk-v0.1.0-preview.png) · [Guide](docs/NURSETRUNK.md)
 
 [Giant Spiders and Nests](showcase/orbsilk-v0.1.0-contact-sheet.png) · [Models](portable/orbsilk) · [Demo](previews/orbsilk/orbsilk-v0.1.0-preview.png) · [Guide](docs/ORBSILK.md)
 
@@ -1238,6 +1244,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
 
+[Hollow Trunk Shelters](showcase/hollowden-v0.1.0-contact-sheet.png) · [Models](portable/hollowden) · [Demo](previews/hollowden/hollowden-v0.1.0-preview.png) · [Guide](docs/HOLLOWDEN.md)
+
 [Honey Cottage Sprites](showcase/waxlace-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlace) · [Godot render](previews/waxlace/waxlace-v0.1.0-showcase.png) · [Setup](docs/WAXLACE.md)
 
 [Honey Harvest Equipment](showcase/goldskein-v0.1.0-contact-sheet.png) · [Models](portable/goldskein) · [Demo](previews/goldskein/goldskein-v0.1.0-preview.png) · [Guide](docs/GOLDSKEIN.md)
@@ -1405,6 +1413,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Lock Keeper Cottage](showcase/lockhouse-v0.1.0-contact-sheet.png) · [Models](portable/lockhouse) · [Demo](previews/lockhouse/lockhouse-v0.1.0-preview.png) · [Guide](docs/LOCKHOUSE.md)
 
 [Lock Keeper Furnishings](showcase/watchroom-v0.1.0-contact-sheet.png) · [Models](portable/watchroom) · [Demo](previews/watchroom/watchroom-v0.1.0-preview.png) · [Guide](docs/WATCHROOM.md)
+
+[Log Decay and Wet Cavities](showcase/rotwood-v0.1.0-contact-sheet.png) · [Models](portable/rotwood) · [Demo](previews/rotwood/rotwood-v0.1.0-preview.png) · [Guide](docs/ROTWOOD.md)
 
 [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
 
@@ -1800,6 +1810,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Nordic Longhouse Meal Icons](showcase/feastboard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/feastboard) · [Godot render](previews/feastboard/feastboard-v0.1.0-showcase.png) · [Setup](docs/FEASTBOARD.md)
 
+[Nursery Spacing and Transplant Fixtures](showcase/stockrow-v0.1.0-contact-sheet.png) · [Models](portable/stockrow) · [Demo](previews/stockrow/stockrow-v0.1.0-preview.png) · [Guide](docs/STOCKROW.md)
+
 [Nutmeg Fruit and Mace Harvest](showcase/nutmeghull-v0.1.0-contact-sheet.png) · [Models](portable/nutmeghull) · [Demo](previews/nutmeghull/nutmeghull-v0.1.0-preview.png) · [Guide](docs/NUTMEGHULL.md)
 
 ## O
@@ -1848,6 +1860,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Orchard Couriers](showcase/couriers-v0.1.0-contact-sheet.png) · [Models](portable/couriers) · [Guide](docs/COURIERS.md)
 
+[Orchard Drip Manifolds and Row Feeds](showcase/orchdrip-v0.1.0-contact-sheet.png) · [Models](portable/orchdrip) · [Demo](previews/orchdrip/orchdrip-v0.1.0-preview.png) · [Guide](docs/ORCHDRIP.md)
+
 [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) · [Models](portable/pomerill) · [Demo](previews/pomerill/pomerill-v0.1.0-preview.png) · [Guide](docs/POMERILL.md)
 
 [Orchard Garden Bridge](showcase/blossomford-v0.1.0-contact-sheet.png) · [Models](portable/blossomford) · [Demo](previews/blossomford/blossomford-v0.1.0-preview.png) · [Guide](docs/BLOSSOMFORD.md)
@@ -1856,13 +1870,21 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) · [Models](portable/graftshop) · [Demo](previews/graftshop/graftshop-v0.1.0-preview.png) · [Guide](docs/GRAFTSHOP.md)
 
+[Orchard Limb Supports and Braces](showcase/treebrace-v0.1.0-contact-sheet.png) · [Models](portable/treebrace) · [Demo](previews/treebrace/treebrace-v0.1.0-preview.png) · [Guide](docs/TREEBRACE.md)
+
 [Orchard Packing Line](showcase/fruitgrade-v0.1.0-contact-sheet.png) · [Models](portable/fruitgrade) · [Demo](previews/fruitgrade/fruitgrade-v0.1.0-preview.png) · [Guide](docs/FRUITGRADE.md)
 
 [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) · [Models](portable/pearbell) · [Demo](previews/pearbell/pearbell-v0.1.0-preview.png) · [Guide](docs/PEARBELL.md)
 
 [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) · [Models](portable/postroom) · [Demo](previews/postroom/postroom-v0.1.0-preview.png) · [Guide](docs/POSTROOM.md)
 
+[Orchard Root Basins and Subsoil Water Control](showcase/rootbasin-v0.1.0-contact-sheet.png) · [Models](portable/rootbasin) · [Demo](previews/rootbasin/rootbasin-v0.1.0-preview.png) · [Guide](docs/ROOTBASIN.md)
+
+[Orchard Scion Storage and Records](showcase/scioncase-v0.1.0-contact-sheet.png) · [Models](portable/scioncase) · [Demo](previews/scioncase/scioncase-v0.1.0-preview.png) · [Guide](docs/SCIONCASE.md)
+
 [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
+
+[Orchard Wind and Wildlife Covers](showcase/fruitcloak-v0.1.0-contact-sheet.png) · [Models](portable/fruitcloak) · [Demo](previews/fruitcloak/fruitcloak-v0.1.0-preview.png) · [Guide](docs/FRUITCLOAK.md)
 
 [Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/pitpulse) · [Godot render](previews/pitpulse/pitpulse-v0.1.0-showcase.png) · [Setup](docs/PITPULSE.md)
 
@@ -1875,6 +1897,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Otter Creek Tiles](showcase/otterbend-v0.1.0-contact-sheet.png) · [Tiles](portable/otterbend) · [Godot render](previews/otterbend/otterbend-v0.1.0-showcase.png) · [Setup](docs/OTTERBEND.md)
 
 [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) · [Models](portable/pulsepark) · [Demo](previews/pulsepark/pulsepark-v0.1.0-preview.png) · [Guide](docs/PULSEPARK.md)
+
+[Outdoor Grafting Yard](showcase/graftyard-v0.1.0-contact-sheet.png) · [Models](portable/graftyard) · [Demo](previews/graftyard/graftyard-v0.1.0-preview.png) · [Guide](docs/GRAFTYARD.md)
 
 [Outdoor Hearth Kitchen](showcase/kettleacre-v0.1.0-contact-sheet.png) · [Models](portable/kettleacre) · [Demo](previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Guide](docs/KETTLEACRE.md)
 
@@ -2407,6 +2431,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Shared Vestibule Storage and Boot Care](showcase/entrybench-v0.1.0-contact-sheet.png) · [Models](portable/entrybench) · [Demo](previews/entrybench/entrybench-v0.1.0-preview.png) · [Guide](docs/ENTRYBENCH.md)
 
 [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
+
+[Shelf Fungi and Rotting Wood Flora](showcase/shelfcap-v0.1.0-contact-sheet.png) · [Models](portable/shelfcap) · [Demo](previews/shelfcap/shelfcap-v0.1.0-preview.png) · [Guide](docs/SHELFCAP.md)
 
 [Shell Beach Inlet Tiles](showcase/tidefoam-v0.1.0-contact-sheet.png) · [Tiles](portable/tidefoam) · [Godot render](previews/tidefoam/tidefoam-v0.1.0-showcase.png) · [Setup](docs/TIDEFOAM.md)
 
@@ -2948,7 +2974,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Wind Temple Sprites](showcase/airchord-v0.1.0-contact-sheet.png) · [Sprites](portable/airchord) · [Godot render](previews/airchord/airchord-v0.1.0-showcase.png) · [Setup](docs/AIRCHORD.md)
 
+[Windfall Barriers and Hanging Limbs](showcase/windthrow-v0.1.0-contact-sheet.png) · [Models](portable/windthrow) · [Demo](previews/windthrow/windthrow-v0.1.0-preview.png) · [Guide](docs/WINDTHROW.md)
+
 [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) · [Models](portable/westmere) · [Demo](previews/westmere/westmere-v0.1.0-preview.png) · [Guide](docs/WESTMERE.md)
+
+[Windthrow Root Plates and Soil Profiles](showcase/rootplate-v0.1.0-contact-sheet.png) · [Models](portable/rootplate) · [Demo](previews/rootplate/rootplate-v0.1.0-preview.png) · [Guide](docs/ROOTPLATE.md)
 
 [Windup Toy Animals](showcase/cogpets-v0.1.0-contact-sheet.png) · [Models](portable/cogpets) · [Demo](previews/cogpets/cogpets-v0.1.0-preview.png) · [Guide](docs/COGPETS.md)
 
@@ -2965,6 +2995,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Winter Lodge Furnishings](showcase/frosthearth-v0.1.0-contact-sheet.png) · [Models](portable/frosthearth) · [Demo](previews/frosthearth/frosthearth-v0.1.0-preview.png) · [Guide](docs/FROSTHEARTH.md)
 
 [Winter Observatory Instruments](showcase/sleetstar-v0.1.0-contact-sheet.png) · [Models](portable/sleetstar) · [Demo](previews/sleetstar/sleetstar-v0.1.0-preview.png) · [Guide](docs/SLEETSTAR.md)
+
+[Winter Orchard Trunk Guards](showcase/frostwrap-v0.1.0-contact-sheet.png) · [Models](portable/frostwrap) · [Demo](previews/frostwrap/frostwrap-v0.1.0-preview.png) · [Guide](docs/FROSTWRAP.md)
 
 [Winter Pantry Equipment](showcase/loafkeep-v0.1.0-contact-sheet.png) · [Models](portable/loafkeep) · [Demo](previews/loafkeep/loafkeep-v0.1.0-preview.png) · [Guide](docs/LOAFKEEP.md)
 

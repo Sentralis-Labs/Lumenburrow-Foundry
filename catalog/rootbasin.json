@@ -1,0 +1,578 @@
+{
+  "rootbasin.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        0.887,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3025,
+          0
+        ],
+        "size": [
+          2,
+          0.605,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buried gravel crib from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      0.887,
+      1.7765
+    ],
+    "file": "portable/rootbasin/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buried gravel crib",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "987158b152098f6eee208ee5b3953d2103993d212e28b1a345f6af5088824c2c",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "stone",
+      "filter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.berm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        1.236,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2965,
+          0
+        ],
+        "size": [
+          2,
+          0.593,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw catchment ring from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      1.236,
+      1.7765
+    ],
+    "file": "portable/rootbasin/berm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw catchment ring",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/berm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d46f8f2e61113e64c9cd8763c391ee1f1112ca380a4f814ebad854c68e9ff796",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#berm",
+    "style": "stylized-low-poly",
+    "subcategory": "berm",
+    "tags": [
+      "basin",
+      "mulch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        0.667,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.286,
+          0
+        ],
+        "size": [
+          2,
+          0.572,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial root feeders from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      0.667,
+      1.7765
+    ],
+    "file": "portable/rootbasin/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial root feeders",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b8752c295d876bb5274f221c54490037d955ad64e2528f788f0f5e7b0f00e0e",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "subsoil",
+      "tubing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.overflow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        0.729,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.305,
+          0
+        ],
+        "size": [
+          2,
+          0.61,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basin overflow notch from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      0.729,
+      1.7765
+    ],
+    "file": "portable/rootbasin/overflow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basin overflow notch",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/overflow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24e218f3cc8bba6ce4827be8625333fd313576aa661a377de000a82ffe8a8056",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#overflow",
+    "style": "stylized-low-poly",
+    "subcategory": "overflow",
+    "tags": [
+      "weir",
+      "pond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.sample": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        1.408,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.261,
+          0
+        ],
+        "size": [
+          2,
+          0.522,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moisture sample wells from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      1.408,
+      1.7765
+    ],
+    "file": "portable/rootbasin/sample.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moisture sample wells",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/sample.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "900dd192795e84e67d17813462fdc418e2c36a7a81e3d98b946eb2e175ccc71e",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#sample",
+    "style": "stylized-low-poly",
+    "subcategory": "sample",
+    "tags": [
+      "test",
+      "ports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 606,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.seep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        1.085,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2695,
+          0
+        ],
+        "size": [
+          2,
+          0.539,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porous clay seep jar from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      1.085,
+      1.7765
+    ],
+    "file": "portable/rootbasin/seep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porous clay seep jar",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/seep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "006f255f28e093a3207d2da952df72dca81269b25982b18c8c2439bbc5029c27",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#seep",
+    "style": "stylized-low-poly",
+    "subcategory": "seep",
+    "tags": [
+      "wick",
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.sleeve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        1.539,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.314,
+          0
+        ],
+        "size": [
+          2,
+          0.628,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Permeable trunk guard from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      1.539,
+      1.7765
+    ],
+    "file": "portable/rootbasin/sleeve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Permeable trunk guard",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/sleeve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2181cf9e72e4b910f090b2ca4c95373230de55178774a19067d4cae1479c1f81",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#sleeve",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeve",
+    "tags": [
+      "soil",
+      "guard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbasin.wicks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.884
+      ],
+      [
+        1.0,
+        0.79338,
+        0.8925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.284,
+          0
+        ],
+        "size": [
+          2,
+          0.568,
+          1.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capillary wick bed from Orchard Root Basins and Subsoil Water Control",
+    "dimensions_m": [
+      2.0,
+      0.79338,
+      1.7765
+    ],
+    "file": "portable/rootbasin/wicks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capillary wick bed",
+    "pivot": "ground",
+    "preview": "previews/rootbasin/wicks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95c10b3d8bd503ac080b474195371e098c315a672b44c9c0003b2eb6287cc1b5",
+    "sockets_m": {},
+    "source": "source/rootbasin.py#wicks",
+    "style": "stylized-low-poly",
+    "subcategory": "wicks",
+    "tags": [
+      "wick",
+      "mat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
