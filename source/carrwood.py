@@ -55,7 +55,7 @@ def knee():
 
 def gale():
     # A low sweet gale with paired blades along four woody branches.
-    pot(0,0,0,[(0,.274),(.415,.164)],H,5)
+    pot(0,0,0,[(0,.274),(.415,.164)],H,4)
     for i in range(4):
         a=i*pi*.5+.473
         x,y=.739*cos(a),.739*sin(a)
