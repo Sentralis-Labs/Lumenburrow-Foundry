@@ -80,12 +80,15 @@ jobs:
           join((0,"center"),(0,"arch"))
           join((3,"returnbay"),(3,"wicket"))
           join((-3,"square"),(-3,"marker"))
-          join((3,"returnbay"),(3,"stairs"))
+          join((3,"returnbay"),(3,"marker"))
+          join((0,"center"),(0,"stairs"))
+          join((-3,"gate"),(0,"arch"))
+          join((0,"arch"),(3,"wicket"))
           for pieces in placed.values():
               for p in pieces:
                   x,y,z = p.bounds
                   assert y[0] >= .7 or y[1] <= -.7 or z[1] <= 0.16001 or z[0] >= 2.360, p.bounds
-          print("Verified seven joins and a 1.4 by 2.2 m aisle")
+          print("Verified ten joins and a 1.4 by 2.2 m aisle")
           PY
       - name: Transfer reviewed payloads to the development branch author
         if: github.event_name == 'push'
@@ -106,7 +109,7 @@ jobs:
       - name: Compare committed catalog and GLBs
         if: github.event_name == 'pull_request'
         run: |
-          python3 foundry.py pack hallporch.square hallporch.returnbay --out build/selected-hallporch
+          python3 foundry.py pack hallporch.center hallporch.stairs --out build/selected-hallporch
           cmp build/hallporch/hallporch.json catalog/hallporch.json
           diff -qr build/hallporch/package/portable/hallporch portable/hallporch
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f

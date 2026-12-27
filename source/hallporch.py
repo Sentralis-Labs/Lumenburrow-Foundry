@@ -22,7 +22,7 @@ title = "Gothic Civic Portals and Public Stair Porches"
 def floor():
     box(0,0,.08,3,3,.16,19)
     for s in sides:
-        box(0,s*1.49,.097,3,.026,.071,30)
+        box(0,s*1.49,.097,3,.02,.071,30)
 
 
 def square():
@@ -89,7 +89,7 @@ def stairs():
     for i in range(6):
         y=(i-2.5)*.32
         box(0,y,.08*(i+1),2.234,.32,.16*(i+1),19+i%2)
-        box(0,y-.157,.16*(i+1)-.047,1.996,.006,.038,30)
+        box(0,y-.16,.16*(i+1)-.047,1.996,.006,.038,30)
     for s in sides:
         for i in (0,2,5):
             box(s*1.018,(i-2.5)*.32,.16*i+.49,.076,.088,.857,18)
@@ -99,11 +99,11 @@ items = {
     square: ("Recessed entry slab","porch",(3,.16,3),(-3,0,0,0)),
     center: ("Ceremonial landing","entry step",(3,.16,3),(0,0,0,0)),
     returnbay: ("Garnet return slab","porch end",(3,.16,3),(3,0,0,0)),
-    gate: ("Closed council doors","doors",(3,3,.554),(-3,1.08,0.16,0)),
-    arch: ("Open brass portal","gate",None,(0,1.08,0.16,0)),
-    wicket: ("Civic shutter bay","shutter",(3,3,.55),(3,1.08,0.16,0)),
-    marker: ("Red stone finial","marker",(.397,1.576,.396),(-3,-1.013,0.16,0)),
-    stairs: ("Processional stair","steps",None,(3,-1.111,0.16,0)),
+    gate: ("Closed council doors","doors",(3,3,.554),(-3,1.14,0.16,0)),
+    arch: ("Open brass portal","gate",None,(0,1.14,0.16,0)),
+    wicket: ("Civic shutter bay","shutter",(3,3,.55),(3,1.14,0.16,0)),
+    marker: ("Red stone finial","marker",(.397,1.576,.396),[(x,-1.013,0.16,0) for x in (-3,3)]),
+    stairs: ("Processional stair","steps",None,(0,-2.46,-.8,0)),
 }
 proxies = {"arch":[proxy(s*1.182,1.38,0,.555,2.76,.551) for s in sides]+[proxy(0,2.66,0,2.987,.68,.501)],
            "stairs":[proxy(0,.08*(i+1),(.8-i*.32),2.234,.16*(i+1),.32) for i in range(6)]}
