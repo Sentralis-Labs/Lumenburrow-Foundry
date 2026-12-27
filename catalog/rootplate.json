@@ -1,0 +1,674 @@
+{
+  "rootplate.bite": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.98522,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          3,
+          1.29,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheared root collar from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      1.98522,
+      3.0
+    ],
+    "file": "portable/rootplate/bite.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheared root collar",
+    "pivot": "ground",
+    "preview": "previews/rootplate/bite.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "318a2f7841e8667382464eb6cab91da31e0e574fa45a27e050fbed2933286367",
+    "sockets_m": {},
+    "source": "source/rootplate.py#bite",
+    "style": "stylized-low-poly",
+    "subcategory": "bite",
+    "tags": [
+      "torn",
+      "collar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.bowl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.34,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          3,
+          1.29,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposed windthrow bowl from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      1.34,
+      3.0
+    ],
+    "file": "portable/rootplate/bowl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposed windthrow bowl",
+    "pivot": "ground",
+    "preview": "previews/rootplate/bowl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b377c734dfcbc1d2812b41d7950744175207d435e8e668f23d3875749fd6942",
+    "sockets_m": {},
+    "source": "source/rootplate.py#bowl",
+    "style": "stylized-low-poly",
+    "subcategory": "bowl",
+    "tags": [
+      "pit",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.33457,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.155,
+          0
+        ],
+        "size": [
+          3,
+          0.31,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.68,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.36,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.233,
+          0.99
+        ],
+        "size": [
+          3,
+          0.466,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vertical torn root comb from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      2.33457,
+      3.0
+    ],
+    "file": "portable/rootplate/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vertical torn root comb",
+    "pivot": "ground",
+    "preview": "previews/rootplate/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c064683158f403fb626d136f4f0ca17ff1f247fffacdcfc79a0427a568f87560",
+    "sockets_m": {},
+    "source": "source/rootplate.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "exposed",
+      "fringe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.double": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.30587,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.155,
+          0
+        ],
+        "size": [
+          3,
+          0.31,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.68,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.36,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.233,
+          0.99
+        ],
+        "size": [
+          3,
+          0.466,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin root discs from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      2.30587,
+      3.0
+    ],
+    "file": "portable/rootplate/double.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin root discs",
+    "pivot": "ground",
+    "preview": "previews/rootplate/double.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38cecfc13e51bf1ecb3a68b7b0a75b73e682a688637bea30d25ae072fbf72887",
+    "sockets_m": {},
+    "source": "source/rootplate.py#double",
+    "style": "stylized-low-poly",
+    "subcategory": "double",
+    "tags": [
+      "paired",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.481,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.155,
+          0
+        ],
+        "size": [
+          3,
+          0.31,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.68,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.36,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.233,
+          0.99
+        ],
+        "size": [
+          3,
+          0.466,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial earth fan from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      2.481,
+      3.0
+    ],
+    "file": "portable/rootplate/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial earth fan",
+    "pivot": "ground",
+    "preview": "previews/rootplate/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38c0a50c4beb7ad94bdd230b67de2fa831521ff112bb2fa6d4906f6f5af05acf",
+    "sockets_m": {},
+    "source": "source/rootplate.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "soil",
+      "fan",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.465,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          3,
+          1.29,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Layered earth lens from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      1.465,
+      3.0
+    ],
+    "file": "portable/rootplate/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Layered earth lens",
+    "pivot": "ground",
+    "preview": "previews/rootplate/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d0f82165334cfbf530f5233bc4642c750f2a4e5ad2e482f3427fd24b30226b5",
+    "sockets_m": {},
+    "source": "source/rootplate.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "strata"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.lifted": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.87844,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          3,
+          1.29,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised plate struts from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      2.87844,
+      3.0
+    ],
+    "file": "portable/rootplate/lifted.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised plate struts",
+    "pivot": "ground",
+    "preview": "previews/rootplate/lifted.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04d89272ef62a026a14f76213dd56452d3758a9feef52c98aef952a6fc178fc1",
+    "sockets_m": {},
+    "source": "source/rootplate.py#lifted",
+    "style": "stylized-low-poly",
+    "subcategory": "lifted",
+    "tags": [
+      "uprooted",
+      "giant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootplate.slump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.66724,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.155,
+          0
+        ],
+        "size": [
+          3,
+          0.31,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.68,
+          -0.99
+        ],
+        "size": [
+          3,
+          1.36,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.233,
+          0.99
+        ],
+        "size": [
+          3,
+          0.466,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slumped soil ledge from Windthrow Root Plates and Soil Profiles",
+    "dimensions_m": [
+      3.0,
+      2.66724,
+      3.0
+    ],
+    "file": "portable/rootplate/slump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slumped soil ledge",
+    "pivot": "ground",
+    "preview": "previews/rootplate/slump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22a6a4fe9f862f52d6d75a75bbe2d6cc373f9265e7e06ef783b14ed088b2064e",
+    "sockets_m": {},
+    "source": "source/rootplate.py#slump",
+    "style": "stylized-low-poly",
+    "subcategory": "slump",
+    "tags": [
+      "fallen",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fallen tree",
+      "habitat"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
