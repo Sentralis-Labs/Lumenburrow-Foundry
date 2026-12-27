@@ -87,7 +87,7 @@ def tee():
         box(1.373*s,0,2.636,.274,3.14,.214,B)
     box(0,-1.529,2.646,2.875,.246,.251,D)
     for i in range(-3,4):
-        box(i*.261,-1.604,2.644,.154,.084,.152,G)
+        box(i*.261,-1.673,2.644,.154,.084,.152,G)
 
 
 def cross():
@@ -141,14 +141,14 @@ def alcove():
 
 def ladder():
     slab()
-    endwall(-1.889)
+    wall(1)
     for s in sides:
-        wall(s)
-        box(-1.529,.412*s,1.527,.126,.099,2.768,G)
+        box(1.891*s,0,1.388,.195,3.626,2.512,I)
+        box(.412*s,1.529,1.527,.099,.126,2.768,G)
         for z in (.473,2.319):
-            box(-1.723,.411*s,z,.504,.113,.118,D)
+            box(.411*s,1.723,z,.113,.504,.118,D)
     for i in range(9):
-        box(-1.524,0,.418+i*.269,.136,.817,.064,B)
+        box(0,1.524,.418+i*.269,.817,.136,.064,B)
 
 
 items = {
@@ -162,19 +162,22 @@ items = {
     ladder: ("Ladder terminus","end",None,(6,-4.67,0,0)),
 }
 proxies = {fn.__name__:[proxy(0,.08,0,4,.16,4)] for fn in items}
-ports = dict(elbow="ES",sweep="ES",tee="WES",cross="WENS",gate="WE",overhead="WE",alcove="WE",ladder="E")
+ports = dict(elbow="ES",sweep="ES",tee="WES",cross="WENS",gate="WE",overhead="WE",alcove="WE",ladder="S")
 for fn in items:
     boxes=proxies[fn.__name__]
     for x in sides:
         for y in sides:
             if fn in (cross,tee,elbow,sweep) and (fn==cross or y<0 and (fn==tee or x>0)):
                 boxes.append(proxy(1.486*x,1.467,-1.489*y,.541,2.606,.541))
-    if fn in (elbow,sweep,tee,ladder):
+    if fn in (elbow,sweep,tee):
         boxes.append(proxy(0,1.405,-1.552,3.96,2.49,.761))
-    if fn in (elbow,sweep,ladder):
+    if fn in (elbow,sweep):
         boxes.append(proxy(-1.579,1.405,0,.811,2.49,3.938))
     if fn in (ladder,alcove):
-        boxes.append(proxy(0,1.405,1.883 if fn==ladder else -1.883,3.921,2.49,.211))
+        boxes.append(proxy(0,1.405,-1.883,3.921,2.49,.211))
+    if fn==ladder:
+        boxes.extend(proxy(1.891*s,1.391,0,.195,2.512,3.626) for s in sides)
+        boxes.append(proxy(0,1.528,-1.531,.937,2.721,.128))
     if fn in (gate,overhead):
         boxes.extend(proxy(0,1.391,1.391*s,.65 if fn==gate else 2.326,2.459,1.133) for s in sides)
     if fn==alcove:
