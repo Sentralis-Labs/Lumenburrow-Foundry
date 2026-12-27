@@ -96,13 +96,18 @@ def offset():
     pot(0,.164,.447,[(0,.018),(.139,.092),(.207,.061)],28,8)
 
 
+proxies = {"width": [proxy(0,.54,s*.719,.224,1.08,.37) for s in (-1,1)]
+                    + [proxy(0,1.635,s*.918,.169,1.11,.224) for s in (-1,1)]
+                    + [proxy(0,2.477,0,.139,.59,1.924)]}
+
+
 items = {
     bar: ("Graduated gauge bar","track",(0.28,0.28,1.53),(-4.5,2.89,0,0)),
     sight: ("Track sight scope","optics",(0.31,1.51,1.3),(-1.5,2.89,0,0)),
     target: ("Alignment target","marker",(0.29,1.54,1.29),(1.5,2.89,0,0)),
     chord: ("Curve chord frame","arc",(1.95,0.29,1.3),(4.5,2.89,0,0)),
     tilt: ("Cant dial","level",(0.31,0.94,1.32),(-4.5,-2.89,0,0)),
-    width: ("Clearance profile","limit",(0.28,2.74,1.94),(-1.5,-2.89,0,0)),
+    width: ("Clearance profile","limit",None,(-1.5,-2.89,0,0)),
     recorder: ("Profile recorder","chart",(0.48,0.55,1.29),(1.5,-2.89,0,0)),
     offset: ("Offset plumb stand","vertical",(0.28,1.47,1.76),(4.5,-2.89,0,0)),
 }
