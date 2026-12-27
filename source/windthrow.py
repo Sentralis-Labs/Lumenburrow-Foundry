@@ -1,3 +1,4 @@
+from math import sin, cos, tau
 from source.mesh import box, rod, pot, palette
 from source.collision import box as proxy
 
