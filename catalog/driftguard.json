@@ -1,0 +1,571 @@
+{
+  "driftguard.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.414,
+        0.0,
+        -0.764
+      ],
+      [
+        1.414,
+        1.66044,
+        0.742
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7155,
+          0
+        ],
+        "size": [
+          2.742,
+          1.431,
+          0.862
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staggered drift comb from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      2.828,
+      1.66044,
+      1.506
+    ],
+    "file": "portable/driftguard/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staggered drift comb",
+    "pivot": "ground",
+    "preview": "previews/driftguard/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3544c796579b63f661ffbd9f5434c6f82393dc5a4cd499d35b080c0c6ed3b37",
+    "sockets_m": {},
+    "source": "source/driftguard.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "battens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.144,
+        0,
+        -0.73569
+      ],
+      [
+        1.144,
+        2.121,
+        0.71995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9705,
+          0
+        ],
+        "size": [
+          1.858,
+          1.941,
+          1.254
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fixed wind scoop from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      2.288,
+      2.121,
+      1.45564
+    ],
+    "file": "portable/driftguard/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fixed wind scoop",
+    "pivot": "ground",
+    "preview": "previews/driftguard/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "921e4048f80fc448445c1f356fe1f975d02713cd2bfc9fbf61b72f038f35782f",
+    "sockets_m": {},
+    "source": "source/driftguard.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "deflector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.slats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.754
+      ],
+      [
+        1.5,
+        2.228,
+        0.634
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.053,
+          0
+        ],
+        "size": [
+          3,
+          2.106,
+          0.682
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Larch drift slats from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      3.0,
+      2.228,
+      1.388
+    ],
+    "file": "portable/driftguard/slats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Larch drift slats",
+    "pivot": "ground",
+    "preview": "previews/driftguard/slats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b3284482757fa2a4d7e435c158b0dbcda46323feb764bc65386960b675a71b7",
+    "sockets_m": {},
+    "source": "source/driftguard.py#slats",
+    "style": "stylized-low-poly",
+    "subcategory": "slats",
+    "tags": [
+      "raised",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.terrace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.919
+      ],
+      [
+        1.5,
+        1.572,
+        1.0535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.549,
+          0
+        ],
+        "size": [
+          3,
+          1.098,
+          1.884
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Terraced snow sills from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      3.0,
+      1.572,
+      1.9725
+    ],
+    "file": "portable/driftguard/terrace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Terraced snow sills",
+    "pivot": "ground",
+    "preview": "previews/driftguard/terrace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d54d7307a74c9344a4baa5971e88e26c42b3395146a2182d6afc62cd895ee1d7",
+    "sockets_m": {},
+    "source": "source/driftguard.py#terrace",
+    "style": "stylized-low-poly",
+    "subcategory": "terrace",
+    "tags": [
+      "retention"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.trestle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.216,
+        0.0,
+        -0.9295
+      ],
+      [
+        1.216,
+        1.829,
+        0.9545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.807,
+          0
+        ],
+        "size": [
+          2.367,
+          1.614,
+          1.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uphill snow trestle from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      2.432,
+      1.829,
+      1.884
+    ],
+    "file": "portable/driftguard/trestle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uphill snow trestle",
+    "pivot": "ground",
+    "preview": "previews/driftguard/trestle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ddecfb3f78689cb6d5681b2f7ece0a1446449f3110928daf945ae1d87651145",
+    "sockets_m": {},
+    "source": "source/driftguard.py#trestle",
+    "style": "stylized-low-poly",
+    "subcategory": "trestle",
+    "tags": [
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.tripod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84524,
+        0,
+        -0.88495
+      ],
+      [
+        1.13926,
+        2.079,
+        1.08831
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.826,
+          0
+        ],
+        "size": [
+          1.735,
+          1.652,
+          1.628
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial snow tripod from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      1.9845,
+      2.079,
+      1.97326
+    ],
+    "file": "portable/driftguard/tripod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial snow tripod",
+    "pivot": "ground",
+    "preview": "previews/driftguard/tripod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d2929f7d4d0e22d412ba3733e67435b48b30545ff17a2e5306d0031400cd867",
+    "sockets_m": {},
+    "source": "source/driftguard.py#tripod",
+    "style": "stylized-low-poly",
+    "subcategory": "tripod",
+    "tags": [
+      "splayed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0965,
+        0,
+        -1.02056
+      ],
+      [
+        1.13602,
+        2.5675,
+        0.72695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.188,
+          0
+        ],
+        "size": [
+          1.408,
+          2.376,
+          1.372
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drift rudder from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      2.23252,
+      2.5675,
+      1.74751
+    ],
+    "file": "portable/driftguard/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drift rudder",
+    "pivot": "ground",
+    "preview": "previews/driftguard/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1730fbf996f953a793707e40ae59f5a87806d6be1f444c277b098f02d16883a2",
+    "sockets_m": {},
+    "source": "source/driftguard.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "wind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftguard.wing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4185,
+        0.0,
+        -0.749
+      ],
+      [
+        1.43842,
+        2.04105,
+        0.749
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9885,
+          0
+        ],
+        "size": [
+          2.726,
+          1.977,
+          1.379
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crosswind vanes from Snow Drift Barriers and Slope Retention",
+    "dimensions_m": [
+      2.85692,
+      2.04105,
+      1.498
+    ],
+    "file": "portable/driftguard/wing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crosswind vanes",
+    "pivot": "ground",
+    "preview": "previews/driftguard/wing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69dc01fe4298f1d5b0fd6aced1269da059e351363249bcb28f3e7af40b40e20a",
+    "sockets_m": {},
+    "source": "source/driftguard.py#wing",
+    "style": "stylized-low-poly",
+    "subcategory": "wing",
+    "tags": [
+      "baffles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

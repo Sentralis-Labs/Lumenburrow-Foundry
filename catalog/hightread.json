@@ -1,0 +1,802 @@
+{
+  "hightread.arches": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.204
+      ],
+      [
+        1.5,
+        1.764,
+        1.204
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8695,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          1.739,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8695,
+          0.961
+        ],
+        "size": [
+          2.897,
+          1.739,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Segmental slate arch from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      1.764,
+      2.408
+    ],
+    "file": "portable/hightread/arches.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Segmental slate arch",
+    "pivot": "ground",
+    "preview": "previews/hightread/arches.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "75d80e2b8673f76f042e64003a811ee2a3cbb7ff805c0dc4fa4d417d4ecbe19b",
+    "sockets_m": {},
+    "source": "source/hightread.py#arches",
+    "style": "stylized-low-poly",
+    "subcategory": "arches",
+    "tags": [
+      "masonry",
+      "keystone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.3065
+      ],
+      [
+        1.5,
+        3.374,
+        1.3065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.59,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          3.18,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.59,
+          0.961
+        ],
+        "size": [
+          2.897,
+          3.18,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended cable span from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      3.374,
+      2.613
+    ],
+    "file": "portable/hightread/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended cable span",
+    "pivot": "ground",
+    "preview": "previews/hightread/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0925f05033e0248a8783a30784422d47e72b8212113a359e63e37b15f2572ca5",
+    "sockets_m": {},
+    "source": "source/hightread.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "suspension",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 1272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.forks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.2925
+      ],
+      [
+        1.5,
+        1.901,
+        1.2925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan pier crossing from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      1.901,
+      2.585
+    ],
+    "file": "portable/hightread/forks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan pier crossing",
+    "pivot": "ground",
+    "preview": "previews/hightread/forks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37cc7e6972c2372ae814e20052473bf7119272158d206e9bb0ae8a4104b94c0a",
+    "sockets_m": {},
+    "source": "source/hightread.py#forks",
+    "style": "stylized-low-poly",
+    "subcategory": "forks",
+    "tags": [
+      "braced",
+      "pier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.harp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.1885
+      ],
+      [
+        1.5,
+        3.385,
+        1.1885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.622,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          3.244,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.622,
+          0.961
+        ],
+        "size": [
+          2.897,
+          3.244,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harp stay crossing from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      3.385,
+      2.377
+    ],
+    "file": "portable/hightread/harp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harp stay crossing",
+    "pivot": "ground",
+    "preview": "previews/hightread/harp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20118c88a0e2f48dd0906b6e9d5c61ed0396f27f220b42b195d21473ce193a3b",
+    "sockets_m": {},
+    "source": "source/hightread.py#harp",
+    "style": "stylized-low-poly",
+    "subcategory": "harp",
+    "tags": [
+      "cable",
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.jaw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.079
+      ],
+      [
+        1.5,
+        2.595,
+        1.082
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.1835,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          2.367,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.1835,
+          0.961
+        ],
+        "size": [
+          2.897,
+          2.367,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "King post truss from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      2.595,
+      2.161
+    ],
+    "file": "portable/hightread/jaw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "King post truss",
+    "pivot": "ground",
+    "preview": "previews/hightread/jaw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df6a683729d6b1128d30e9104ea6464e95cefc76f9d5dc8cfe32e72e26beb6de",
+    "sockets_m": {},
+    "source": "source/hightread.py#jaw",
+    "style": "stylized-low-poly",
+    "subcategory": "jaw",
+    "tags": [
+      "timber",
+      "triangle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.lattice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0635
+      ],
+      [
+        1.5,
+        2.18,
+        1.0635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lattice trestle from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      2.18,
+      2.127
+    ],
+    "file": "portable/hightread/lattice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lattice trestle",
+    "pivot": "ground",
+    "preview": "previews/hightread/lattice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2ca4bdb38ddcff0debff887588da631c1054cc9ef94ac1071a38028f483f87b",
+    "sockets_m": {},
+    "source": "source/hightread.py#lattice",
+    "style": "stylized-low-poly",
+    "subcategory": "lattice",
+    "tags": [
+      "crossed",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.311
+      ],
+      [
+        1.5,
+        3.7345,
+        1.311
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.695,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          3.39,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.695,
+          0.961
+        ],
+        "size": [
+          2.897,
+          3.39,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          -0.939,
+          3.596,
+          0
+        ],
+        "size": [
+          0.313,
+          0.271,
+          1.687
+        ]
+      },
+      {
+        "center": [
+          0.939,
+          3.596,
+          0
+        ],
+        "size": [
+          0.313,
+          0.271,
+          1.687
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired stone portals from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      3.7345,
+      2.622
+    ],
+    "file": "portable/hightread/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired stone portals",
+    "pivot": "ground",
+    "preview": "previews/hightread/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b883231857411d1bd6ce1f58d5ec6742de7bd8efdbf300f5a75a53059e07d636",
+    "sockets_m": {},
+    "source": "source/hightread.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "lintels",
+      "crossing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hightread.teeth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.207
+      ],
+      [
+        1.5,
+        2.062,
+        1.207
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.033,
+          0
+        ],
+        "size": [
+          3,
+          0.334,
+          1.683
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          -0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.977,
+          0.961
+        ],
+        "size": [
+          2.897,
+          1.954,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow merlon span from Elevated Ravine Crossings",
+    "dimensions_m": [
+      3.0,
+      2.062,
+      2.414
+    ],
+    "file": "portable/hightread/teeth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow merlon span",
+    "pivot": "ground",
+    "preview": "previews/hightread/teeth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "647d4ac33c20ac340da2b40077ae00ca9f27306068d57722f4dde5e91f4a8d1e",
+    "sockets_m": {},
+    "source": "source/hightread.py#teeth",
+    "style": "stylized-low-poly",
+    "subcategory": "teeth",
+    "tags": [
+      "crenellated",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "snow",
+      "cliff",
+      "trail",
+      "mountain"
+    ],
+    "triangles": 920,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

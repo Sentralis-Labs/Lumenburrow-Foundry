@@ -1,0 +1,771 @@
+{
+  "quaystore.floodboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5425,
+        0.0,
+        -0.2235
+      ],
+      [
+        0.5425,
+        1.1935,
+        0.2235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.564,
+          0
+        ],
+        "size": [
+          0.971,
+          1.128,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spare barrier panels from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      1.085,
+      1.1935,
+      0.447
+    ],
+    "file": "portable/quaystore/floodboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spare barrier panels",
+    "pivot": "ground",
+    "preview": "previews/quaystore/floodboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "363f1965a23d9fe0f76b0a13702751e3324e0c2e9eb24a69cd0d9a49b357938f",
+    "sockets_m": {},
+    "source": "source/quaystore.py#floodboard",
+    "style": "stylized-low-poly",
+    "subcategory": "floodboard",
+    "tags": [
+      "shoring",
+      "planks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.grating": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.24,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drainage plank stage from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      3.0,
+      0.24,
+      3.0
+    ],
+    "file": "portable/quaystore/grating.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drainage plank stage",
+    "pivot": "ground",
+    "preview": "previews/quaystore/grating.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d0fc0bdbdbabf67e4c3c68e7c0e90b6dc93c02c4b65c8de95af4d26fb9fd36d",
+    "sockets_m": {},
+    "source": "source/quaystore.py#grating",
+    "style": "stylized-low-poly",
+    "subcategory": "grating",
+    "tags": [
+      "slotted",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.icebreaker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.674,
+        0,
+        -0.44
+      ],
+      [
+        0.674,
+        0.931,
+        0.45174
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.414,
+          0
+        ],
+        "size": [
+          1.118,
+          0.828,
+          0.789
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upstream ice splitter from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      1.348,
+      0.931,
+      0.89174
+    ],
+    "file": "portable/quaystore/icebreaker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upstream ice splitter",
+    "pivot": "ground",
+    "preview": "previews/quaystore/icebreaker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1252ff25a80ae0ba42ce18823556bdd25d45c84061057e4cb243b68c78e9ba5b",
+    "sockets_m": {},
+    "source": "source/quaystore.py#icebreaker",
+    "style": "stylized-low-poly",
+    "subcategory": "icebreaker",
+    "tags": [
+      "breakwater",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 74,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.161
+      ],
+      [
+        1.5,
+        2.8,
+        0.1645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.201,
+          1.184,
+          0
+        ],
+        "size": [
+          0.598,
+          2.368,
+          0.284
+        ]
+      },
+      {
+        "center": [
+          1.201,
+          1.184,
+          0
+        ],
+        "size": [
+          0.598,
+          2.368,
+          0.284
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.584,
+          0
+        ],
+        "size": [
+          3,
+          0.432,
+          0.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised freight entrance from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.3255
+    ],
+    "file": "portable/quaystore/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised freight entrance",
+    "pivot": "ground",
+    "preview": "previews/quaystore/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7bfe68298258723de6ec3fe41ebc5b6b42aee19737b30792409ace500332d563",
+    "sockets_m": {},
+    "source": "source/quaystore.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "lintel",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.sluice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.161
+      ],
+      [
+        1.5,
+        2.8,
+        0.2055
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          3,
+          2.8,
+          0.261
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scupper vent wall from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.3665
+    ],
+    "file": "portable/quaystore/sluice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scupper vent wall",
+    "pivot": "ground",
+    "preview": "previews/quaystore/sluice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8dedc71f3ff08c625fc87846c0e7157042d403a6def9e6f0f46d002a6e6d2a78",
+    "sockets_m": {},
+    "source": "source/quaystore.py#sluice",
+    "style": "stylized-low-poly",
+    "subcategory": "sluice",
+    "tags": [
+      "flood",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91952,
+        0.0,
+        -1.176
+      ],
+      [
+        0.91952,
+        2.14479,
+        1.176
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          1.029
+        ],
+        "size": [
+          1.62,
+          0.15,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          0.735
+        ],
+        "size": [
+          1.62,
+          0.3,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22499999999999998,
+          0.44099999999999995
+        ],
+        "size": [
+          1.62,
+          0.44999999999999996,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          0.147
+        ],
+        "size": [
+          1.62,
+          0.6,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          -0.147
+        ],
+        "size": [
+          1.62,
+          0.75,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -0.44099999999999995
+        ],
+        "size": [
+          1.62,
+          0.8999999999999999,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.525,
+          -0.735
+        ],
+        "size": [
+          1.62,
+          1.05,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          -1.029
+        ],
+        "size": [
+          1.62,
+          1.2,
+          0.294
+        ]
+      },
+      {
+        "center": [
+          -0.858,
+          1.037,
+          0
+        ],
+        "size": [
+          0.092,
+          1.7,
+          2.194
+        ]
+      },
+      {
+        "center": [
+          0.858,
+          1.037,
+          0
+        ],
+        "size": [
+          0.092,
+          1.7,
+          2.194
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "River approach stair from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      1.83904,
+      2.14479,
+      2.352
+    ],
+    "file": "portable/quaystore/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "River approach stair",
+    "pivot": "ground",
+    "preview": "previews/quaystore/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3e1d3c5086a9885126dd61e68f1d68543e720ff6f0db1df6aa1629a5bc1c5b6",
+    "sockets_m": {},
+    "source": "source/quaystore.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "stairs",
+      "oak"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.stoplogs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.161
+      ],
+      [
+        1.5,
+        2.8,
+        0.22096
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          3,
+          2.8,
+          0.295
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shutter and stop logs from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.38196
+    ],
+    "file": "portable/quaystore/stoplogs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shutter and stop logs",
+    "pivot": "ground",
+    "preview": "previews/quaystore/stoplogs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a035877fd350bcccab784aac6cbd150d66b77cc93b091989fe4f6dc4440b3ee",
+    "sockets_m": {},
+    "source": "source/quaystore.py#stoplogs",
+    "style": "stylized-low-poly",
+    "subcategory": "stoplogs",
+    "tags": [
+      "flood",
+      "bulkhead"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quaystore.trestle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.475,
+        0,
+        -1.4425
+      ],
+      [
+        1.475,
+        0.96,
+        1.4425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.164,
+          0.43,
+          -1.103
+        ],
+        "size": [
+          0.413,
+          0.86,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          -1.164,
+          0.43,
+          1.103
+        ],
+        "size": [
+          0.413,
+          0.86,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          1.164,
+          0.43,
+          -1.103
+        ],
+        "size": [
+          0.413,
+          0.86,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          1.164,
+          0.43,
+          1.103
+        ],
+        "size": [
+          0.413,
+          0.86,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          -1.164,
+          0.88,
+          0
+        ],
+        "size": [
+          0.339,
+          0.16,
+          2.885
+        ]
+      },
+      {
+        "center": [
+          1.164,
+          0.88,
+          0
+        ],
+        "size": [
+          0.339,
+          0.16,
+          2.885
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tarred pier undercroft from Raised River Warehouse Foundations and Flood Bays",
+    "dimensions_m": [
+      2.95,
+      0.96,
+      2.885
+    ],
+    "file": "portable/quaystore/trestle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tarred pier undercroft",
+    "pivot": "ground",
+    "preview": "previews/quaystore/trestle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "053314daf9d68c23abf7f7982a9d0ad049b17c35a630085e8a8705c7fc0ec12a",
+    "sockets_m": {},
+    "source": "source/quaystore.py#trestle",
+    "style": "stylized-low-poly",
+    "subcategory": "trestle",
+    "tags": [
+      "foundation",
+      "pile",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -975,3 +975,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Salve and Lozenge Shop Fixtures | source/balmworks.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
 | Infirmary Herb Grinding Equipment | source/herbmill.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
 | Infirmary Meal Service | source/wardsupper.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Raised River Warehouse Foundations and Flood Bays | source/quaystore.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Warehouse Lifting Galleries and Floor Hatches | source/hoistbay.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Freight Harnesses and Rigging Store | source/slingshed.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Bale Compression and Bundling Machinery | source/riverpress.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| River Consignment Registers | source/tallydesk.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| River Customs Inspection Fixtures | source/tollproof.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Dockside Cargo Protection and Lashing | source/loadtwine.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Bulk Cargo Gauges and Receiving Stations | source/dockscale.py, source/mesh.py | Original AI-assisted river warehouse scenery. No third-party material. |
+| Open Avalanche Gallery and Snow Deflectors | source/snowshed.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Buried Mountain Refuge and Tunnel Junctions | source/rimevault.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Cliffside Stair Runs | source/cliffstep.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Elevated Ravine Crossings | source/hightread.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Mountain Rockfall Cribs and Catchments | source/talusworks.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Snow Drift Barriers and Slope Retention | source/driftguard.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Glacial Runoff Crossings | source/meltarch.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Mountain Pass Supply Caches | source/ridgecache.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |

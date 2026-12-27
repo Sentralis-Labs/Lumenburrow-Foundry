@@ -154,6 +154,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Balcony Garden Sprites](showcase/potglen-v0.1.0-contact-sheet.png) · [Sprites](portable/potglen) · [Godot render](previews/potglen/potglen-v0.1.0-showcase.png) · [Setup](docs/POTGLEN.md)
 
+[Bale Compression and Bundling Machinery](showcase/riverpress-v0.1.0-contact-sheet.png) · [Models](portable/riverpress) · [Demo](previews/riverpress/riverpress-v0.1.0-preview.png) · [Guide](docs/RIVERPRESS.md)
+
 [Balloon Flight Sprites](showcase/flarerise-v0.1.0-contact-sheet.png) · [Sprites](portable/flarerise) · [Godot render](previews/flarerise/flarerise-v0.1.0-showcase.png) · [Setup](docs/FLARERISE.md)
 
 [Bamboo Craft Workshop](showcase/braidvale-v0.1.0-contact-sheet.png) · [Models](portable/braidvale) · [Demo](previews/braidvale/braidvale-v0.1.0-preview.png) · [Guide](docs/BRAIDVALE.md)
@@ -219,6 +221,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Brick Sewer Tunnels](showcase/siltvault-v0.1.0-contact-sheet.png) · [Models](portable/siltvault) · [Demo](previews/siltvault/siltvault-v0.1.0-preview.png) · [Guide](docs/SILTVAULT.md)
 
 [Bronze Bell Foundry](showcase/pealcast-v0.1.0-contact-sheet.png) · [Models](portable/pealcast) · [Demo](previews/pealcast/pealcast-v0.1.0-preview.png) · [Guide](docs/PEALCAST.md)
+
+[Bulk Cargo Gauges and Receiving Stations](showcase/dockscale-v0.1.0-contact-sheet.png) · [Models](portable/dockscale) · [Demo](previews/dockscale/dockscale-v0.1.0-preview.png) · [Guide](docs/DOCKSCALE.md)
+
+[Buried Mountain Refuge and Tunnel Junctions](showcase/rimevault-v0.1.0-contact-sheet.png) · [Models](portable/rimevault) · [Demo](previews/rimevault/rimevault-v0.1.0-preview.png) · [Guide](docs/RIMEVAULT.md)
 
 [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) · [Models](portable/dunemouth) · [Demo](previews/dunemouth/dunemouth-v0.1.0-preview.png) · [Guide](docs/DUNEMOUTH.md)
 
@@ -478,6 +484,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cliff Supply Cable and Landing](showcase/tidewinch-v0.1.0-contact-sheet.png) · [Models](portable/tidewinch) · [Demo](previews/tidewinch/tidewinch-v0.1.0-preview.png) · [Guide](docs/TIDEWINCH.md)
 
+[Cliffside Stair Runs](showcase/cliffstep-v0.1.0-contact-sheet.png) · [Models](portable/cliffstep) · [Demo](previews/cliffstep/cliffstep-v0.1.0-preview.png) · [Guide](docs/CLIFFSTEP.md)
+
 [Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) · [Models](portable/briarwalk) · [Demo](previews/briarwalk/briarwalk-v0.1.0-preview.png) · [Guide](docs/BRIARWALK.md)
 
 [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
@@ -734,6 +742,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Diving Bell Cargo Platform](showcase/bellquay-v0.1.0-contact-sheet.png) · [Models](portable/bellquay) · [Demo](previews/bellquay/bellquay-v0.1.0-preview.png) · [Guide](docs/BELLQUAY.md)
 
+[Dockside Cargo Protection and Lashing](showcase/loadtwine-v0.1.0-contact-sheet.png) · [Models](portable/loadtwine) · [Demo](previews/loadtwine/loadtwine-v0.1.0-preview.png) · [Guide](docs/LOADTWINE.md)
+
 [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
 
 [Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) · [Models](portable/pupdash) · [Demo](previews/pupdash/pupdash-v0.1.0-preview.png) · [Guide](docs/PUPDASH.md)
@@ -821,6 +831,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Electronics Repair Shop](showcase/voltrow-v0.1.0-contact-sheet.png) · [Models](portable/voltrow) · [Demo](previews/voltrow/voltrow-v0.1.0-preview.png) · [Guide](docs/VOLTROW.md)
 
 [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) · [Models](portable/skygirder) · [Demo](previews/skygirder/skygirder-v0.1.0-preview.png) · [Guide](docs/SKYGIRDER.md)
+
+[Elevated Ravine Crossings](showcase/hightread-v0.1.0-contact-sheet.png) · [Models](portable/hightread) · [Demo](previews/hightread/hightread-v0.1.0-preview.png) · [Guide](docs/HIGHTREAD.md)
 
 [Elevated Water Channel](showcase/turnwell-v0.1.0-contact-sheet.png) · [Models](portable/turnwell) · [Demo](previews/turnwell/turnwell-v0.1.0-preview.png) · [Guide](docs/TURNWELL.md)
 
@@ -980,6 +992,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fossil Excavation Camp](showcase/stratacamp-v0.1.0-contact-sheet.png) · [Models](portable/stratacamp) · [Demo](previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Guide](docs/STRATACAMP.md)
 
+[Freight Harnesses and Rigging Store](showcase/slingshed-v0.1.0-contact-sheet.png) · [Models](portable/slingshed) · [Demo](previews/slingshed/slingshed-v0.1.0-preview.png) · [Guide](docs/SLINGSHED.md)
+
 [Frog Band Sprites](showcase/reedjam-v0.1.0-contact-sheet.png) · [Sprites](portable/reedjam) · [Godot render](previews/reedjam/reedjam-v0.1.0-showcase.png) · [Setup](docs/REEDJAM.md)
 
 [Frost Court Sprites](showcase/icespell-v0.1.0-contact-sheet.png) · [Sprites](portable/icespell) · [Godot render](previews/icespell/icespell-v0.1.0-showcase.png) · [Setup](docs/ICESPELL.md)
@@ -1029,6 +1043,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) · [Models](portable/ginkgowalk) · [Demo](previews/ginkgowalk/ginkgowalk-v0.1.0-preview.png) · [Guide](docs/GINKGOWALK.md)
 
 [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) · [Sprites](portable/rimeveil) · [Godot render](previews/rimeveil/rimeveil-v0.1.0-showcase.png) · [Setup](docs/RIMEVEIL.md)
+
+[Glacial Runoff Crossings](showcase/meltarch-v0.1.0-contact-sheet.png) · [Models](portable/meltarch) · [Demo](previews/meltarch/meltarch-v0.1.0-preview.png) · [Guide](docs/MELTARCH.md)
 
 [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) · [Tiles](portable/coldrift) · [Godot render](previews/coldrift/coldrift-v0.1.0-showcase.png) · [Setup](docs/COLDRIFT.md)
 
@@ -1654,6 +1670,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) · [Models](portable/cairnwatch) · [Demo](previews/cairnwatch/cairnwatch-v0.1.0-preview.png) · [Guide](docs/CAIRNWATCH.md)
 
+[Mountain Pass Supply Caches](showcase/ridgecache-v0.1.0-contact-sheet.png) · [Models](portable/ridgecache) · [Demo](previews/ridgecache/ridgecache-v0.1.0-preview.png) · [Guide](docs/RIDGECACHE.md)
+
 [Mountain Path and Stair Tiles](showcase/cragroute-v0.1.0-contact-sheet.png) · [Mountain trails](portable/cragroute) · [Godot render](previews/cragroute/cragroute-v0.1.0-showcase.png) · [Setup](docs/CRAGROUTE.md)
 
 [Mountain Rescue Carriers and Rests](showcase/hilllitter-v0.1.0-contact-sheet.png) · [Models](portable/hilllitter) · [Demo](previews/hilllitter/hilllitter-v0.1.0-preview.png) · [Guide](docs/HILLLITTER.md)
@@ -1663,6 +1681,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) · [Rice terraces](portable/floodstep) · [Godot render](previews/floodstep/floodstep-v0.1.0-showcase.png) · [Setup](docs/FLOODSTEP.md)
 
 [Mountain Rice Village](showcase/reedholm-v0.1.0-contact-sheet.png) · [Models](portable/reedholm) · [Demo](previews/reedholm/reedholm-v0.1.0-preview.png) · [Guide](docs/REEDHOLM.md)
+
+[Mountain Rockfall Cribs and Catchments](showcase/talusworks-v0.1.0-contact-sheet.png) · [Models](portable/talusworks) · [Demo](previews/talusworks/talusworks-v0.1.0-preview.png) · [Guide](docs/TALUSWORKS.md)
 
 [Mountain Shrine Ruins](showcase/cragvow-v0.1.0-contact-sheet.png) · [Models](portable/cragvow) · [Demo](previews/cragvow/cragvow-v0.1.0-preview.png) · [Guide](docs/CRAGVOW.md)
 
@@ -1771,6 +1791,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) · [Sprites](portable/oilmark) · [Godot render](previews/oilmark/oilmark-v0.1.0-showcase.png) · [Setup](docs/OILMARK.md)
 
 [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) · [Models](portable/matstone) · [Demo](previews/matstone/matstone-v0.1.0-preview.png) · [Guide](docs/MATSTONE.md)
+
+[Open Avalanche Gallery and Snow Deflectors](showcase/snowshed-v0.1.0-contact-sheet.png) · [Models](portable/snowshed) · [Demo](previews/snowshed/snowshed-v0.1.0-preview.png) · [Guide](docs/SNOWSHED.md)
 
 [Optician Examination Room](showcase/eyeclinic-v0.1.0-contact-sheet.png) · [Models](portable/eyeclinic) · [Demo](previews/eyeclinic/eyeclinic-v0.1.0-preview.png) · [Guide](docs/EYECLINIC.md)
 
@@ -2062,6 +2084,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 
+[Raised River Warehouse Foundations and Flood Bays](showcase/quaystore-v0.1.0-contact-sheet.png) · [Models](portable/quaystore) · [Demo](previews/quaystore/quaystore-v0.1.0-preview.png) · [Guide](docs/QUAYSTORE.md)
+
 [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) · [Models](portable/snowlab) · [Demo](previews/snowlab/snowlab-v0.1.0-preview.png) · [Guide](docs/SNOWLAB.md)
 
 [Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) · [Models](portable/galeprobe) · [Demo](previews/galeprobe/galeprobe-v0.1.0-preview.png) · [Guide](docs/GALEPROBE.md)
@@ -2171,6 +2195,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [River Birds](showcase/reedmere-v0.1.0-contact-sheet.png) · [Models](portable/reedmere) · [Demo](previews/reedmere/reedmere-v0.1.0-preview.png) · [Guide](docs/REEDMERE.md)
 
 [River Boathouse and Pontoon](showcase/oarholt-v0.1.0-contact-sheet.png) · [Models](portable/oarholt) · [Demo](previews/oarholt/oarholt-v0.1.0-preview.png) · [Guide](docs/OARHOLT.md)
+
+[River Consignment Registers](showcase/tallydesk-v0.1.0-contact-sheet.png) · [Models](portable/tallydesk) · [Demo](previews/tallydesk/tallydesk-v0.1.0-preview.png) · [Guide](docs/TALLYDESK.md)
+
+[River Customs Inspection Fixtures](showcase/tollproof-v0.1.0-contact-sheet.png) · [Models](portable/tollproof) · [Demo](previews/tollproof/tollproof-v0.1.0-preview.png) · [Guide](docs/TOLLPROOF.md)
 
 [River Fishing Sprites](showcase/brookcast-v0.1.0-contact-sheet.png) · [Sprites](portable/brookcast) · [Godot render](previews/brookcast/brookcast-v0.1.0-showcase.png) · [Setup](docs/BROOKCAST.md)
 
@@ -2385,6 +2413,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) · [Models](portable/mossrein) · [Demo](previews/mossrein/mossrein-v0.1.0-preview.png) · [Guide](docs/MOSSREIN.md)
 
 [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) · [Sprites](portable/shellstride) · [Godot render](previews/shellstride/shellstride-v0.1.0-showcase.png) · [Setup](docs/SHELLSTRIDE.md)
+
+[Snow Drift Barriers and Slope Retention](showcase/driftguard-v0.1.0-contact-sheet.png) · [Models](portable/driftguard) · [Demo](previews/driftguard/driftguard-v0.1.0-preview.png) · [Guide](docs/DRIFTGUARD.md)
 
 [Snowbound Rail Tiles](showcase/snowcut-v0.1.0-contact-sheet.png) · [Tiles](portable/snowcut) · [Godot render](previews/snowcut/snowcut-v0.1.0-showcase.png) · [Setup](docs/SNOWCUT.md)
 
@@ -2811,6 +2841,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 ## W
 
 [Warehouse Aisle Tiles](showcase/stockpath-v0.1.0-contact-sheet.png) · [Tiles](portable/stockpath) · [Godot render](previews/stockpath/stockpath-v0.1.0-showcase.png) · [Setup](docs/STOCKPATH.md)
+
+[Warehouse Lifting Galleries and Floor Hatches](showcase/hoistbay-v0.1.0-contact-sheet.png) · [Models](portable/hoistbay) · [Demo](previews/hoistbay/hoistbay-v0.1.0-preview.png) · [Guide](docs/HOISTBAY.md)
 
 [Warehouse Logistics Sprites](showcase/forkbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forkbeat) · [Godot render](previews/forkbeat/forkbeat-v0.1.0-showcase.png) · [Setup](docs/FORKBEAT.md)
 

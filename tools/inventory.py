@@ -412,6 +412,22 @@ linenboil
 balmworks
 herbmill
 wardsupper
+quaystore
+hoistbay
+slingshed
+riverpress
+tallydesk
+tollproof
+loadtwine
+dockscale
+snowshed
+rimevault
+cliffstep
+hightread
+talusworks
+driftguard
+meltarch
+ridgecache
 snowlab
 galeprobe
 grainhex
@@ -1059,6 +1075,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "ridgecache": ("ridgecache.json", "0.1.0"),
+    "meltarch": ("meltarch.json", "0.1.0"),
+    "driftguard": ("driftguard.json", "0.1.0"),
+    "talusworks": ("talusworks.json", "0.1.0"),
+    "hightread": ("hightread.json", "0.1.0"),
+    "cliffstep": ("cliffstep.json", "0.1.0"),
+    "rimevault": ("rimevault.json", "0.1.0"),
+    "snowshed": ("snowshed.json", "0.1.0"),
+    "dockscale": ("dockscale.json", "0.1.0"),
+    "loadtwine": ("loadtwine.json", "0.1.0"),
+    "tollproof": ("tollproof.json", "0.1.0"),
+    "tallydesk": ("tallydesk.json", "0.1.0"),
+    "riverpress": ("riverpress.json", "0.1.0"),
+    "slingshed": ("slingshed.json", "0.1.0"),
+    "hoistbay": ("hoistbay.json", "0.1.0"),
+    "quaystore": ("quaystore.json", "0.1.0"),
     "wardsupper": ("wardsupper.json", "0.1.0"),
     "herbmill": ("herbmill.json", "0.1.0"),
     "balmworks": ("balmworks.json", "0.1.0"),

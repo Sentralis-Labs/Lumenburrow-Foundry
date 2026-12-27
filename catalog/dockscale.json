@@ -1,0 +1,573 @@
+{
+  "dockscale.caliper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.925,
+        0.0,
+        -0.791
+      ],
+      [
+        0.925,
+        1.4485,
+        0.768
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.671,
+          0
+        ],
+        "size": [
+          1.352,
+          1.342,
+          1.463
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Log jaw gauge from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.85,
+      1.4485,
+      1.559
+    ],
+    "file": "portable/dockscale/caliper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Log jaw gauge",
+    "pivot": "ground",
+    "preview": "previews/dockscale/caliper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34eb966c0758e683fd7710d80730bf5f771d46aed044c219e43979ee04eb9604",
+    "sockets_m": {},
+    "source": "source/dockscale.py#caliper",
+    "style": "stylized-low-poly",
+    "subcategory": "caliper",
+    "tags": [
+      "diameter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.core": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.549,
+        0.0,
+        -0.441
+      ],
+      [
+        0.549,
+        2.217,
+        0.7335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0445,
+          0
+        ],
+        "size": [
+          1.068,
+          2.089,
+          0.976
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core sample column from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.098,
+      2.217,
+      1.1745
+    ],
+    "file": "portable/dockscale/core.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core sample column",
+    "pivot": "ground",
+    "preview": "previews/dockscale/core.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30833590f10b8a4c2510a9c381e3cf2c14a6a61258a0d69f30a4a41e3d02e88a",
+    "sockets_m": {},
+    "source": "source/dockscale.py#core",
+    "style": "stylized-low-poly",
+    "subcategory": "core",
+    "tags": [
+      "layers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.dip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88642,
+        0,
+        -0.392
+      ],
+      [
+        0.88642,
+        2.521,
+        0.392
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0695,
+          0
+        ],
+        "size": [
+          1.108,
+          2.139,
+          0.711
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cask dipstick fan from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.77284,
+      2.521,
+      0.784
+    ],
+    "file": "portable/dockscale/dip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cask dipstick fan",
+    "pivot": "ground",
+    "preview": "previews/dockscale/dip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a1de099ba4bce8bf57995a8681011297582f3cd5aa0fbf5303f06b5b497e222",
+    "sockets_m": {},
+    "source": "source/dockscale.py#dip",
+    "style": "stylized-low-poly",
+    "subcategory": "dip",
+    "tags": [
+      "volume",
+      "probes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0805,
+        0.0,
+        -0.559
+      ],
+      [
+        1.0805,
+        2.0435,
+        0.559
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0005,
+          0
+        ],
+        "size": [
+          2.095,
+          2.001,
+          1.108
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin receipt chutes from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      2.161,
+      2.0435,
+      1.118
+    ],
+    "file": "portable/dockscale/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin receipt chutes",
+    "pivot": "ground",
+    "preview": "previews/dockscale/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d085f0aeda5b8f8ee88bd3d4f004f9f3c95a72ea59795fe6a09391a6bb1b5cf5",
+    "sockets_m": {},
+    "source": "source/dockscale.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "discharge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.liquid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.908,
+        0.0,
+        -0.414
+      ],
+      [
+        0.908,
+        1.927,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.802,
+          0
+        ],
+        "size": [
+          1.741,
+          1.604,
+          0.682
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Liquid measure standards from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.816,
+      1.927,
+      0.828
+    ],
+    "file": "portable/dockscale/liquid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Liquid measure standards",
+    "pivot": "ground",
+    "preview": "previews/dockscale/liquid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f7818d2d5379e4335392a9b971d115653e634d4e31ab4c6f3e0a5c27b6a6f62",
+    "sockets_m": {},
+    "source": "source/dockscale.py#liquid",
+    "style": "stylized-low-poly",
+    "subcategory": "liquid",
+    "tags": [
+      "graduated",
+      "flasks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.sacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -0.5895
+      ],
+      [
+        0.747,
+        1.931,
+        0.5895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7815,
+          0
+        ],
+        "size": [
+          1.283,
+          1.563,
+          1.106
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sack filling frame from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.467,
+      1.931,
+      1.179
+    ],
+    "file": "portable/dockscale/sacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sack filling frame",
+    "pivot": "ground",
+    "preview": "previews/dockscale/sacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36fdbc17abaea7a9a52ce8003b62962b57959c632e8434abd3dfbc16d6e9dce8",
+    "sockets_m": {},
+    "source": "source/dockscale.py#sacks",
+    "style": "stylized-low-poly",
+    "subcategory": "sacks",
+    "tags": [
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 322,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.sieve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9105,
+        0.0,
+        -0.587
+      ],
+      [
+        0.9105,
+        1.477,
+        0.587
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.612,
+          0
+        ],
+        "size": [
+          1.824,
+          1.224,
+          1.115
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ballast grading deck from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.821,
+      1.477,
+      1.174
+    ],
+    "file": "portable/dockscale/sieve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ballast grading deck",
+    "pivot": "ground",
+    "preview": "previews/dockscale/sieve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f0b0806521a9bb2b388f01ae04d02c2369427326691d2f5605f9a9fdf5d9cd22",
+    "sockets_m": {},
+    "source": "source/dockscale.py#sieve",
+    "style": "stylized-low-poly",
+    "subcategory": "sieve",
+    "tags": [
+      "stone",
+      "screens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 762,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockscale.strike": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.651,
+        0,
+        -0.56303
+      ],
+      [
+        0.765,
+        1.277,
+        0.56303
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5335,
+          0
+        ],
+        "size": [
+          1.158,
+          1.067,
+          1.106
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain strike measure from Bulk Cargo Gauges and Receiving Stations",
+    "dimensions_m": [
+      1.416,
+      1.277,
+      1.12606
+    ],
+    "file": "portable/dockscale/strike.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain strike measure",
+    "pivot": "ground",
+    "preview": "previews/dockscale/strike.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d97d29ca3d7bc35c7ea2c921561a45948833c6e4da8d707879d46f99aa20ea66",
+    "sockets_m": {},
+    "source": "source/dockscale.py#strike",
+    "style": "stylized-low-poly",
+    "subcategory": "strike",
+    "tags": [
+      "bushel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dock",
+      "shipping",
+      "warehouse"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
