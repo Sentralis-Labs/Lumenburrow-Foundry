@@ -1,0 +1,570 @@
+{
+  "moontruck.cells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.327,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.49,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.677,
+          0
+        ],
+        "size": [
+          2.612,
+          1.354,
+          1.552
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Power cell truck from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7365,
+      1.49,
+      1.722
+    ],
+    "file": "portable/moontruck/cells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Power cell truck",
+    "pivot": "ground",
+    "preview": "previews/moontruck/cells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abe6761135a2c8877e8e4e6ce5857260d82f123541999f4ef634d6ef260f91fb",
+    "sockets_m": {},
+    "source": "source/moontruck.py#cells",
+    "style": "stylized-low-poly",
+    "subcategory": "cells",
+    "tags": [
+      "canisters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.327,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        2.067,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.813,
+          0
+        ],
+        "size": [
+          2.554,
+          1.626,
+          1.574
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable drum rover from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7365,
+      2.067,
+      1.722
+    ],
+    "file": "portable/moontruck/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable drum rover",
+    "pivot": "ground",
+    "preview": "previews/moontruck/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b79593bfe2c53b9709b644bbde1930d1b549249f03b0f900dd2d214e0df585e",
+    "sockets_m": {},
+    "source": "source/moontruck.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.flat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.327,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.352,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5855,
+          0
+        ],
+        "size": [
+          2.629,
+          1.171,
+          1.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail pallet truck from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7365,
+      1.352,
+      1.722
+    ],
+    "file": "portable/moontruck/flat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail pallet truck",
+    "pivot": "ground",
+    "preview": "previews/moontruck/flat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef2b934809a4f7906129ef5b2750d317eb8697af33a3d791406ada6a3d19c509",
+    "sockets_m": {},
+    "source": "source/moontruck.py#flat",
+    "style": "stylized-low-poly",
+    "subcategory": "flat",
+    "tags": [
+      "open"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.327,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        2.0195,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.932,
+          0
+        ],
+        "size": [
+          2.616,
+          1.864,
+          1.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended pod hauler from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7365,
+      2.0195,
+      1.722
+    ],
+    "file": "portable/moontruck/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended pod hauler",
+    "pivot": "ground",
+    "preview": "previews/moontruck/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7912a9df94b6fd7fc6f113485c5eb7056351e9eaa3fec43fa0d83f16d1c3770",
+    "sockets_m": {},
+    "source": "source/moontruck.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "gantry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.327,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.793,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8015,
+          0
+        ],
+        "size": [
+          2.617,
+          1.603,
+          1.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cryogenic carrier from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7365,
+      1.793,
+      1.722
+    ],
+    "file": "portable/moontruck/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cryogenic carrier",
+    "pivot": "ground",
+    "preview": "previews/moontruck/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec5d5f612623b86375875397e9440e6d62cc4cb99aac740293480bbce9276ccd",
+    "sockets_m": {},
+    "source": "source/moontruck.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.tipper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.397,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.322,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          2.648,
+          1.24,
+          1.607
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Regolith tipper from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.8065,
+      1.322,
+      1.722
+    ],
+    "file": "portable/moontruck/tipper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Regolith tipper",
+    "pivot": "ground",
+    "preview": "previews/moontruck/tipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9970331630c0f2630da1ed0e20776084abdbf5a6b0a6d8b67661e2215bf75b81",
+    "sockets_m": {},
+    "source": "source/moontruck.py#tipper",
+    "style": "stylized-low-poly",
+    "subcategory": "tipper",
+    "tags": [
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.tubes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.386,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.3315,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5915,
+          0
+        ],
+        "size": [
+          2.685,
+          1.183,
+          1.599
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pipe bundle carrier from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7955,
+      1.3315,
+      1.722
+    ],
+    "file": "portable/moontruck/tubes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pipe bundle carrier",
+    "pivot": "ground",
+    "preview": "previews/moontruck/tubes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89826c7914ee6bf48da674c4cd326dbd8c74073829e6e41899f32a9bb5c3269e",
+    "sockets_m": {},
+    "source": "source/moontruck.py#tubes",
+    "style": "stylized-low-poly",
+    "subcategory": "tubes",
+    "tags": [
+      "stock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontruck.van": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.358,
+        0.0,
+        -0.861
+      ],
+      [
+        1.4095,
+        1.8195,
+        0.861
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8445,
+          0
+        ],
+        "size": [
+          2.589,
+          1.689,
+          1.553
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seal freight van from Retro Moon Freight Trucks",
+    "dimensions_m": [
+      2.7675,
+      1.8195,
+      1.722
+    ],
+    "file": "portable/moontruck/van.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seal freight van",
+    "pivot": "ground",
+    "preview": "previews/moontruck/van.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "967d7da1cd9e95ead451d8f04c2792a49a76afef4bd8abdd842f5a94a1b3ae73",
+    "sockets_m": {},
+    "source": "source/moontruck.py#van",
+    "style": "stylized-low-poly",
+    "subcategory": "van",
+    "tags": [
+      "enclosed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "freight"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
