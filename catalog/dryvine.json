@@ -1,0 +1,590 @@
+{
+  "dryvine.crawl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.297,
+        0.0,
+        -0.53491
+      ],
+      [
+        1.116,
+        0.99266,
+        0.55134
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1805,
+          0
+        ],
+        "size": [
+          2.216,
+          0.361,
+          0.336
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fallen bole creeper from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      2.413,
+      0.99266,
+      1.08625
+    ],
+    "file": "portable/dryvine/crawl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fallen bole creeper",
+    "pivot": "ground",
+    "preview": "previews/dryvine/crawl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33222ff340586e52c26f8dee70bc984130554c6bc87bfc2fd938919d01a03227",
+    "sockets_m": {},
+    "source": "source/dryvine.py#crawl",
+    "style": "stylized-low-poly",
+    "subcategory": "crawl",
+    "tags": [
+      "groundcover",
+      "log"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.90918,
+        0,
+        -0.72654
+      ],
+      [
+        0.90918,
+        2.64752,
+        0.72654
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0655,
+          0
+        ],
+        "size": [
+          0.276,
+          2.131,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High crown parasite from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      1.81836,
+      2.64752,
+      1.45308
+    ],
+    "file": "portable/dryvine/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High crown parasite",
+    "pivot": "ground",
+    "preview": "previews/dryvine/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ddd79fd340e98b29f83941b9cc41dacefa7ea2cb6e7cc0ba78be6f4f2636288",
+    "sockets_m": {},
+    "source": "source/dryvine.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "fruit",
+      "clusters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.039,
+        0,
+        -0.20438
+      ],
+      [
+        1.213,
+        2.45579,
+        0.362
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.803,
+          1.103,
+          0
+        ],
+        "size": [
+          0.337,
+          2.206,
+          0.348
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snag curtain vine from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      2.252,
+      2.45579,
+      0.56638
+    ],
+    "file": "portable/dryvine/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snag curtain vine",
+    "pivot": "ground",
+    "preview": "previews/dryvine/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebf0d354ee7c4e8959b6b21d262ca4938c79c82839e1acfab8b066d3ebd52012",
+    "sockets_m": {},
+    "source": "source/dryvine.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "leaf",
+      "trails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.343,
+        0,
+        -0.249
+      ],
+      [
+        1.343,
+        2.71672,
+        0.537
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.466,
+          0
+        ],
+        "size": [
+          0.27,
+          0.932,
+          0.261
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fork climbing braid from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      2.686,
+      2.71672,
+      0.786
+    ],
+    "file": "portable/dryvine/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fork climbing braid",
+    "pivot": "ground",
+    "preview": "previews/dryvine/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abc0a08d8373a7570d0010197702c3e8088ba4f32486dc5e01dc49bde3606a92",
+    "sockets_m": {},
+    "source": "source/dryvine.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "forking",
+      "branch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.loop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.243,
+        0,
+        -0.21044
+      ],
+      [
+        1.186,
+        1.74516,
+        0.323
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.659,
+          0
+        ],
+        "size": [
+          0.37,
+          1.318,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Looping branch vine from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      1.429,
+      1.74516,
+      0.53344
+    ],
+    "file": "portable/dryvine/loop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Looping branch vine",
+    "pivot": "ground",
+    "preview": "previews/dryvine/loop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b37bf8bfa47a4b6ac9857fd12ea16052975b7aae56803308c0cec58ffdfa6c4c",
+    "sockets_m": {},
+    "source": "source/dryvine.py#loop",
+    "style": "stylized-low-poly",
+    "subcategory": "loop",
+    "tags": [
+      "tendril",
+      "circle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58335,
+        0,
+        -0.48896
+      ],
+      [
+        0.78772,
+        2.9908,
+        0.50111
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.236,
+          0
+        ],
+        "size": [
+          0.257,
+          2.472,
+          0.259
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helical bole climber from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      1.37107,
+      2.9908,
+      0.99007
+    ],
+    "file": "portable/dryvine/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helical bole climber",
+    "pivot": "ground",
+    "preview": "previews/dryvine/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68960cbd4a17f7b8fbe0189d81f262d994bcca9244d5e74b83e9bad6c303180e",
+    "sockets_m": {},
+    "source": "source/dryvine.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "twining",
+      "trunk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.spring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.99266,
+        0,
+        -0.88258
+      ],
+      [
+        1.227,
+        1.52389,
+        0.88258
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.249,
+          0
+        ],
+        "size": [
+          0.521,
+          0.498,
+          0.482
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stump fountain climber from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      2.21966,
+      1.52389,
+      1.76516
+    ],
+    "file": "portable/dryvine/spring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stump fountain climber",
+    "pivot": "ground",
+    "preview": "previews/dryvine/spring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c23045d4dca3b1a0aad27710a44a4529122f2cde0335cc2d6ff0209ca59a5a55",
+    "sockets_m": {},
+    "source": "source/dryvine.py#spring",
+    "style": "stylized-low-poly",
+    "subcategory": "spring",
+    "tags": [
+      "trailing",
+      "stems"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryvine.swag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31103,
+        0,
+        -0.18006
+      ],
+      [
+        1.33557,
+        2.60177,
+        0.376
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.927,
+          1.162,
+          0
+        ],
+        "size": [
+          0.208,
+          2.324,
+          0.226
+        ]
+      },
+      {
+        "center": [
+          0.927,
+          1.162,
+          0
+        ],
+        "size": [
+          0.208,
+          2.324,
+          0.226
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two snag festoon from Woody Climbers on Deadwood",
+    "dimensions_m": [
+      2.6466,
+      2.60177,
+      0.55606
+    ],
+    "file": "portable/dryvine/swag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two snag festoon",
+    "pivot": "ground",
+    "preview": "previews/dryvine/swag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "180e4850359439e039e87bca3325346c6d69c85c2a70b8b3aefadbd874ec47a7",
+    "sockets_m": {},
+    "source": "source/dryvine.py#swag",
+    "style": "stylized-low-poly",
+    "subcategory": "swag",
+    "tags": [
+      "swag",
+      "hanging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "deciduous",
+      "scrub"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

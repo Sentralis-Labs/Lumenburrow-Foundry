@@ -1,0 +1,571 @@
+{
+  "yardcoop.ash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.638,
+        0,
+        -0.638
+      ],
+      [
+        0.638,
+        1.887,
+        0.638
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.827,
+          0
+        ],
+        "size": [
+          0.945,
+          1.654,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hooded ash receiver from Shared Courtyard Utilities",
+    "dimensions_m": [
+      1.276,
+      1.887,
+      1.276
+    ],
+    "file": "portable/yardcoop/ash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hooded ash receiver",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/ash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba13d4125c55627fe92b03c6a3f95b55fa7e2e31d2b962e94ee01ccc229fdc31",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#ash",
+    "style": "stylized-low-poly",
+    "subcategory": "ash",
+    "tags": [
+      "drawer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.brooms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.743,
+        0.0,
+        -0.358
+      ],
+      [
+        0.743,
+        2.173,
+        0.358
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8345,
+          0
+        ],
+        "size": [
+          1.418,
+          1.669,
+          0.522
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shared broom cradle from Shared Courtyard Utilities",
+    "dimensions_m": [
+      1.486,
+      2.173,
+      0.716
+    ],
+    "file": "portable/yardcoop/brooms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shared broom cradle",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/brooms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9320c07129f234c4bf938956ec140d464a6e1de7ba954373c04958ae3af71fd5",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#brooms",
+    "style": "stylized-low-poly",
+    "subcategory": "brooms",
+    "tags": [
+      "dustpan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.buckets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1015,
+        0.0,
+        -0.423
+      ],
+      [
+        1.1015,
+        1.89976,
+        0.423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8395,
+          0
+        ],
+        "size": [
+          2.024,
+          1.679,
+          0.626
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fire bucket rail from Shared Courtyard Utilities",
+    "dimensions_m": [
+      2.203,
+      1.89976,
+      0.846
+    ],
+    "file": "portable/yardcoop/buckets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fire bucket rail",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/buckets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1af42d1a46a9cf3e1dd872b23db6899ed8f1949c5720cd1b2bab673000b89f32",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#buckets",
+    "style": "stylized-low-poly",
+    "subcategory": "buckets",
+    "tags": [
+      "conical",
+      "pails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.grit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.777,
+        0.0,
+        -0.529
+      ],
+      [
+        0.777,
+        1.37953,
+        0.8395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.596,
+          0
+        ],
+        "size": [
+          1.416,
+          1.192,
+          1.149
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Courtyard grit bin from Shared Courtyard Utilities",
+    "dimensions_m": [
+      1.554,
+      1.37953,
+      1.3685
+    ],
+    "file": "portable/yardcoop/grit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Courtyard grit bin",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/grit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab3da086b16a91b802a3581e37d44b4fe2c0d5dd488bf7010325527966e54597",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#grit",
+    "style": "stylized-low-poly",
+    "subcategory": "grit",
+    "tags": [
+      "scoop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7235,
+        0.0,
+        -0.346
+      ],
+      [
+        0.7235,
+        2.1045,
+        0.346
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.971,
+          0
+        ],
+        "size": [
+          1.336,
+          1.942,
+          0.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern refill stand from Shared Courtyard Utilities",
+    "dimensions_m": [
+      1.447,
+      2.1045,
+      0.692
+    ],
+    "file": "portable/yardcoop/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern refill stand",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c807200940f74b879d5a24a1a19723244740f34103ecf665859fdaa34b0a59c",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "lighting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.logs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.13378,
+        0.0,
+        -0.4915
+      ],
+      [
+        0.9935,
+        1.4061,
+        0.4915
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5215,
+          0
+        ],
+        "size": [
+          1.954,
+          1.043,
+          0.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kindling store and block from Shared Courtyard Utilities",
+    "dimensions_m": [
+      2.12728,
+      1.4061,
+      0.983
+    ],
+    "file": "portable/yardcoop/logs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kindling store and block",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/logs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cbf7b3b739b1cfd3347cff8d66beefdc4d1f55e3e392a08c1b5bcb7a7bd8090",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#logs",
+    "style": "stylized-low-poly",
+    "subcategory": "logs",
+    "tags": [
+      "offcuts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.mats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.149,
+        0.0,
+        -0.418
+      ],
+      [
+        1.149,
+        2.011,
+        0.418
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.998,
+          0
+        ],
+        "size": [
+          2.111,
+          1.996,
+          0.464
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rug beating rail from Shared Courtyard Utilities",
+    "dimensions_m": [
+      2.298,
+      2.011,
+      0.836
+    ],
+    "file": "portable/yardcoop/mats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rug beating rail",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/mats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af07c64ef182af8ab9ecc370f37f127f6e7230e7396003736bfa1ba12a201283",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#mats",
+    "style": "stylized-low-poly",
+    "subcategory": "mats",
+    "tags": [
+      "mat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardcoop.sweeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.677,
+        0.0,
+        -0.83767
+      ],
+      [
+        0.677,
+        1.15967,
+        0.60894
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3715,
+          0
+        ],
+        "size": [
+          1.257,
+          0.743,
+          1.189
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Push yard sweeper from Shared Courtyard Utilities",
+    "dimensions_m": [
+      1.354,
+      1.15967,
+      1.44661
+    ],
+    "file": "portable/yardcoop/sweeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Push yard sweeper",
+    "pivot": "ground",
+    "preview": "previews/yardcoop/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aba2aeec843c240f099409b57da9f4a23ca26d1a0c814cbf660860790df181a8",
+    "sockets_m": {},
+    "source": "source/yardcoop.py#sweeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sweeper",
+    "tags": [
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "townhouse",
+      "courtyard",
+      "utility"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

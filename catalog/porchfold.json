@@ -1,0 +1,778 @@
+{
+  "porchfold.concertina": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.7035,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.386,
+          -1.211
+        ],
+        "size": [
+          2.881,
+          2.472,
+          0.508
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canvas concertina from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      2.7035,
+      3.0
+    ],
+    "file": "portable/porchfold/concertina.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canvas concertina",
+    "pivot": "ground",
+    "preview": "previews/porchfold/concertina.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cab457c0348dd3db0a1156a1878ac70a20163a38c89d77f3f0ff1ac7695eb3de",
+    "sockets_m": {},
+    "source": "source/porchfold.py#concertina",
+    "style": "stylized-low-poly",
+    "subcategory": "concertina",
+    "tags": [
+      "fabric",
+      "partition"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 808,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.4275,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.136,
+          -1.211
+        ],
+        "size": [
+          2.881,
+          2.472,
+          0.508
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.298,
+          -0.533
+        ],
+        "size": [
+          2.875,
+          0.149,
+          0.701
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift panel hatch from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      3.4275,
+      3.0
+    ],
+    "file": "portable/porchfold/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift panel hatch",
+    "pivot": "ground",
+    "preview": "previews/porchfold/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0aa92118c5be225957bf531498671f8844eafa6dfd99d009d956ef306a86e919",
+    "sockets_m": {},
+    "source": "source/porchfold.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "hatch",
+      "prop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.511,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.798,
+          -1.211
+        ],
+        "size": [
+          2.881,
+          1.296,
+          0.508
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Zigzag balustrade from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      1.511,
+      3.0
+    ],
+    "file": "portable/porchfold/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Zigzag balustrade",
+    "pivot": "ground",
+    "preview": "previews/porchfold/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65422726862cf9b0f2ec3f10d9f5e681d91e12c1d2ab0200c43fdeb1aff577a3",
+    "sockets_m": {},
+    "source": "source/porchfold.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "rail",
+      "folding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.reveal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.735,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.139,
+          1.281,
+          -1.183
+        ],
+        "size": [
+          0.63,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          1.139,
+          1.281,
+          -1.183
+        ],
+        "size": [
+          0.63,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.582,
+          -1.255
+        ],
+        "size": [
+          2.901,
+          0.262,
+          0.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open screen threshold from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      2.735,
+      3.0
+    ],
+    "file": "portable/porchfold/reveal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open screen threshold",
+    "pivot": "ground",
+    "preview": "previews/porchfold/reveal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38a9f2f30673a2906ffd9b7a851bf234246bf569712901c9eb1da83c60928996",
+    "sockets_m": {},
+    "source": "source/porchfold.py#reveal",
+    "style": "stylized-low-poly",
+    "subcategory": "reveal",
+    "tags": [
+      "entry",
+      "screens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 1316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.4155,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.136,
+          -1.211
+        ],
+        "size": [
+          2.881,
+          2.472,
+          0.508
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding window shutters from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      3.4155,
+      3.0
+    ],
+    "file": "portable/porchfold/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding window shutters",
+    "pivot": "ground",
+    "preview": "previews/porchfold/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35f3b522c4b6ddf5a05474c82f35f57cf74a2358e76445d7f717c06ef1f67313",
+    "sockets_m": {},
+    "source": "source/porchfold.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "shutter",
+      "louver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.409,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.924,
+          2.031,
+          -1.183
+        ],
+        "size": [
+          1.031,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          1.313,
+          2.031,
+          -1.183
+        ],
+        "size": [
+          0.184,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.332,
+          -1.255
+        ],
+        "size": [
+          2.901,
+          0.262,
+          0.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nested lattice stack from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      3.409,
+      3.0
+    ],
+    "file": "portable/porchfold/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nested lattice stack",
+    "pivot": "ground",
+    "preview": "previews/porchfold/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b470f0950860e828c164cbb9423d3ebade7b719565238ac52715edd063f44186",
+    "sockets_m": {},
+    "source": "source/porchfold.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "storage",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.7135,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.7965,
+          -1.211
+        ],
+        "size": [
+          2.881,
+          1.793,
+          0.508
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.746,
+          -0.819
+        ],
+        "size": [
+          2.543,
+          0.122,
+          0.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drop leaf ledge from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      2.7135,
+      3.0
+    ],
+    "file": "portable/porchfold/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop leaf ledge",
+    "pivot": "ground",
+    "preview": "previews/porchfold/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a6934d8b115addd0a59844cde38eb35d81679140dbfb78273d48875e340db96",
+    "sockets_m": {},
+    "source": "source/porchfold.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "counter",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "porchfold.wicket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.9415,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.056,
+          1.281,
+          -1.183
+        ],
+        "size": [
+          0.7959999999999999,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          1.056,
+          1.281,
+          -1.183
+        ],
+        "size": [
+          0.7959999999999999,
+          2.261,
+          0.545
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.582,
+          -1.255
+        ],
+        "size": [
+          2.901,
+          0.262,
+          0.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinged wicket entrance from Convertible Porches and Screens",
+    "dimensions_m": [
+      3.0,
+      2.9415,
+      3.0
+    ],
+    "file": "portable/porchfold/wicket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinged wicket entrance",
+    "pivot": "ground",
+    "preview": "previews/porchfold/wicket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "715dba06d4ac97ad973a0708ae2794624c606437a65707da1f387fed6972f785",
+    "sockets_m": {},
+    "source": "source/porchfold.py#wicket",
+    "style": "stylized-low-poly",
+    "subcategory": "wicket",
+    "tags": [
+      "gate",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

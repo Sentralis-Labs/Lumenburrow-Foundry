@@ -991,3 +991,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Snow Drift Barriers and Slope Retention | source/driftguard.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
 | Glacial Runoff Crossings | source/meltarch.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
 | Mountain Pass Supply Caches | source/ridgecache.py, source/mesh.py | Original AI-assisted mountain pass scenery. No third-party material. |
+| Garden Apartment Entries and Split Level Courts | source/courtstep.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Townhouse Upper Courts and Garden Galleries | source/courtwalk.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Convertible Porches and Screens | source/porchfold.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Winter Garden Enclosures | source/glassporch.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Shared Vestibule Storage and Boot Care | source/entrybench.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Shared Courtyard Utilities | source/yardcoop.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Courtyard Propagation Fixtures | source/potledge.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Seasonal Courtyard Sun Shades | source/shadecloth.py, source/mesh.py | Original AI-assisted residential court fixtures. No third-party material. |
+| Dry Woodland Umbrella Trees and Spreading Crowns | source/drycrown.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Woodland Root Arches and Erosion Pedestals | source/dryroots.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Deciduous Thickets | source/sunthicket.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Woody Climbers on Deadwood | source/dryvine.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Forest Grasses and Sedges | source/ochregrass.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Forest Thorny Succulents | source/thornpad.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Forest Seeds and Burs | source/wingseed.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Dry Forest Pods and Capsules | source/dryfruit.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |

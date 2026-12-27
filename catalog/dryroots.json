@@ -1,0 +1,578 @@
+{
+  "dryroots.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.30304,
+        0,
+        -0.59106
+      ],
+      [
+        1.30304,
+        1.567,
+        0.95731
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3315,
+          0
+        ],
+        "size": [
+          1.924,
+          0.663,
+          0.691
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Natural root arch from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      2.60608,
+      1.567,
+      1.54837
+    ],
+    "file": "portable/dryroots/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Natural root arch",
+    "pivot": "ground",
+    "preview": "previews/dryroots/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6692e1d4f0e50da71f6ee3edc256b4835de4a12dc016fa92dd59b4e656522923",
+    "sockets_m": {},
+    "source": "source/dryroots.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "crossing",
+      "limb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.canopyfoot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0137,
+        0,
+        -1.14697
+      ],
+      [
+        1.253,
+        1.8,
+        1.14697
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.459,
+          0
+        ],
+        "size": [
+          1.725,
+          0.918,
+          1.533
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stilted scrub base from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      2.2667,
+      1.8,
+      2.29394
+    ],
+    "file": "portable/dryroots/canopyfoot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stilted scrub base",
+    "pivot": "ground",
+    "preview": "previews/dryroots/canopyfoot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49cdcf8760b4c58458609b8f6ac97248a6bf01894a4ebd08b9f3e37a447be999",
+    "sockets_m": {},
+    "source": "source/dryroots.py#canopyfoot",
+    "style": "stylized-low-poly",
+    "subcategory": "canopyfoot",
+    "tags": [
+      "stilt",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.claw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85515,
+        0,
+        -0.79739
+      ],
+      [
+        0.87267,
+        1.563,
+        0.90168
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5985,
+          0
+        ],
+        "size": [
+          1.381,
+          1.197,
+          1.252
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay bank root fingers from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      1.72782,
+      1.563,
+      1.69907
+    ],
+    "file": "portable/dryroots/claw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay bank root fingers",
+    "pivot": "ground",
+    "preview": "previews/dryroots/claw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0339808b227545c887faf764610849d86b4d967d71720681097992bd19c0afb6",
+    "sockets_m": {},
+    "source": "source/dryroots.py#claw",
+    "style": "stylized-low-poly",
+    "subcategory": "claw",
+    "tags": [
+      "erosion",
+      "fringe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.collar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.81176,
+        0,
+        -0.57826
+      ],
+      [
+        0.8284,
+        1.661,
+        0.62838
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6215,
+          0
+        ],
+        "size": [
+          1.248,
+          1.243,
+          0.968
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Girdled stone collar from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      1.64016,
+      1.661,
+      1.20664
+    ],
+    "file": "portable/dryroots/collar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Girdled stone collar",
+    "pivot": "ground",
+    "preview": "previews/dryroots/collar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "551094fd56ff3ec2fafc14875a2eedef40a814ff2c2e0092ecab288c2791da77",
+    "sockets_m": {},
+    "source": "source/dryroots.py#collar",
+    "style": "stylized-low-poly",
+    "subcategory": "collar",
+    "tags": [
+      "root",
+      "spiral"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 266,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.neck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.66606,
+        0,
+        -0.57999
+      ],
+      [
+        0.66606,
+        1.687,
+        0.57999
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6405,
+          0
+        ],
+        "size": [
+          0.933,
+          1.281,
+          0.949
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Narrow wash pedestal from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      1.33212,
+      1.687,
+      1.15998
+    ],
+    "file": "portable/dryroots/neck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Narrow wash pedestal",
+    "pivot": "ground",
+    "preview": "previews/dryroots/neck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc27664ba08ac2f3b094c78c40694bdfb14e80ec05de88974549112c05fb5c2e",
+    "sockets_m": {},
+    "source": "source/dryroots.py#neck",
+    "style": "stylized-low-poly",
+    "subcategory": "neck",
+    "tags": [
+      "soil",
+      "column"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 238,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.runner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.21798,
+        0,
+        -0.51819
+      ],
+      [
+        1.555,
+        1.32,
+        0.51819
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2455,
+          0
+        ],
+        "size": [
+          1.883,
+          0.491,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposed sucker runner from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      2.77298,
+      1.32,
+      1.03638
+    ],
+    "file": "portable/dryroots/runner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposed sucker runner",
+    "pivot": "ground",
+    "preview": "previews/dryroots/runner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed50981010cb691aa0f5a2c43c79459f351daac221a6c75f554ff940e115c545",
+    "sockets_m": {},
+    "source": "source/dryroots.py#runner",
+    "style": "stylized-low-poly",
+    "subcategory": "runner",
+    "tags": [
+      "regrowth",
+      "root"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 214,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.08974,
+        0,
+        -1.09118
+      ],
+      [
+        1.26479,
+        1.926,
+        1.03763
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.517,
+          0
+        ],
+        "size": [
+          1.54,
+          1.034,
+          1.22
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radiating root sails from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      2.35453,
+      1.926,
+      2.12881
+    ],
+    "file": "portable/dryroots/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radiating root sails",
+    "pivot": "ground",
+    "preview": "previews/dryroots/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0fadc49d9abf6051a62ac362b385162229dd9a498f94b1315cccddafc6aff350",
+    "sockets_m": {},
+    "source": "source/dryroots.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "flared",
+      "fins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 222,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dryroots.tripod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8595,
+        0,
+        -1.07993
+      ],
+      [
+        1.347,
+        1.951,
+        1.07993
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6495,
+          0
+        ],
+        "size": [
+          1.682,
+          1.299,
+          1.46
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three pillar pedestal from Dry Woodland Root Arches and Erosion Pedestals",
+    "dimensions_m": [
+      2.2065,
+      1.951,
+      2.15986
+    ],
+    "file": "portable/dryroots/tripod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three pillar pedestal",
+    "pivot": "ground",
+    "preview": "previews/dryroots/tripod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bf75465e9ed16cc632496ea91dde3336da55a1efb92322a03d95a67c6aee3a7",
+    "sockets_m": {},
+    "source": "source/dryroots.py#tripod",
+    "style": "stylized-low-poly",
+    "subcategory": "tripod",
+    "tags": [
+      "eroded",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "dry",
+      "savanna"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "shadecloth.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.16,
+        0.0,
+        -0.493
+      ],
+      [
+        1.16,
+        1.232,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.575,
+          0
+        ],
+        "size": [
+          2.18,
+          1.15,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spare fabric cradle from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.32,
+      1.232,
+      0.986
+    ],
+    "file": "portable/shadecloth/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spare fabric cradle",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e1838ba3c6f82cd3783c96bf63c118efdaebf1ed1494ef6cda4380ea9525b90",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "store"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.391,
+        0.0,
+        -1.072
+      ],
+      [
+        1.391,
+        2.898,
+        1.0825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          -1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.5255,
+          0
+        ],
+        "size": [
+          2.67,
+          0.7389999999999999,
+          2.097
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped gable canopy from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.782,
+      2.898,
+      2.1545
+    ],
+    "file": "portable/shadecloth/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped gable canopy",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d49a37ea9fb9eef85146e92e1a55a6e347436644f700e91c7d6b58776f430c0",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "awning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.louver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31,
+        0.0,
+        -1.061
+      ],
+      [
+        1.31,
+        2.613,
+        1.061
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          -1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.383,
+          0
+        ],
+        "size": [
+          2.67,
+          0.45399999999999974,
+          2.097
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Angled timber louvers from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.62,
+      2.613,
+      2.122
+    ],
+    "file": "portable/shadecloth/louver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Angled timber louvers",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/louver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b466578dd9c910b59e4d91d4c1390bc4ae1d8c166245f55aa278a4324362f84d",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#louver",
+    "style": "stylized-low-poly",
+    "subcategory": "louver",
+    "tags": [
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.parasol": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.24,
+        0,
+        -1.17931
+      ],
+      [
+        1.24,
+        2.858,
+        1.17931
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.071,
+          0
+        ],
+        "size": [
+          0.137,
+          2.142,
+          0.137
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.41,
+          0
+        ],
+        "size": [
+          2.27,
+          0.525,
+          2.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone foot parasol from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.48,
+      2.858,
+      2.35862
+    ],
+    "file": "portable/shadecloth/parasol.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone foot parasol",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/parasol.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0c1e59ce004125f4771bdbc763eb3638c514614678c39d04f1c8891536c9e0f",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#parasol",
+    "style": "stylized-low-poly",
+    "subcategory": "parasol",
+    "tags": [
+      "umbrella"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.378,
+        0.0,
+        -1.0665
+      ],
+      [
+        1.378,
+        2.828,
+        0.9855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.211,
+          1.124,
+          -0.927
+        ],
+        "size": [
+          0.145,
+          2.248,
+          0.145
+        ]
+      },
+      {
+        "center": [
+          1.211,
+          1.124,
+          -0.927
+        ],
+        "size": [
+          0.145,
+          2.248,
+          0.145
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.55,
+          0
+        ],
+        "size": [
+          2.71,
+          0.571,
+          1.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cantilever roller blind from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.756,
+      2.828,
+      2.052
+    ],
+    "file": "portable/shadecloth/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cantilever roller blind",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a63e7222044757ce5244757aa78e2c39878e7d0bdb8eca8f0192d5ae51cd51de",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.328,
+        0.0,
+        -1.1995
+      ],
+      [
+        1.328,
+        2.95,
+        1.0105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.187,
+          1.101,
+          0.871
+        ],
+        "size": [
+          0.157,
+          2.202,
+          0.157
+        ]
+      },
+      {
+        "center": [
+          1.187,
+          1.101,
+          0.871
+        ],
+        "size": [
+          0.157,
+          2.202,
+          0.157
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.101,
+          -1.06
+        ],
+        "size": [
+          0.157,
+          2.202,
+          0.157
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.566,
+          0
+        ],
+        "size": [
+          2.281,
+          0.608,
+          1.867
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triangular shade sail from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.656,
+      2.95,
+      2.21
+    ],
+    "file": "portable/shadecloth/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triangular shade sail",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d8a3d599f65bee04123c631b72cb4d6f47e44042f9356b0271a6c087630ac42",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "canvas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0615,
+        0.0,
+        -0.3835
+      ],
+      [
+        1.0615,
+        2.104,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.055,
+          0
+        ],
+        "size": [
+          2,
+          2.11,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted privacy shade from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.123,
+      2.104,
+      0.767
+    ],
+    "file": "portable/shadecloth/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted privacy shade",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "566f3e4310bc84a81cc0e1d0cd0a63fb1d68d87824f9b02171bd633475073821",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shadecloth.wave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31,
+        0.0,
+        -1.061
+      ],
+      [
+        1.31,
+        2.678,
+        1.061
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          -1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.169,
+          1.078,
+          -0.872
+        ],
+        "size": [
+          0.16,
+          2.156,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.4240000000000004,
+          0
+        ],
+        "size": [
+          2.67,
+          0.536,
+          2.097
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folded linen ceiling from Seasonal Courtyard Sun Shades",
+    "dimensions_m": [
+      2.62,
+      2.678,
+      2.122
+    ],
+    "file": "portable/shadecloth/wave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded linen ceiling",
+    "pivot": "ground",
+    "preview": "previews/shadecloth/wave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c83475e0e3f0922631a8b00a7728fd6e077c9629a525d1bb04e48ee5167b44e9",
+    "sockets_m": {},
+    "source": "source/shadecloth.py#wave",
+    "style": "stylized-low-poly",
+    "subcategory": "wave",
+    "tags": [
+      "pleat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "residential",
+      "courtyard",
+      "town"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
