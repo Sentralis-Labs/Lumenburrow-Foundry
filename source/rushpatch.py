@@ -16,6 +16,12 @@ def peat(r,h):
     pot(0,0,0,[(0,r),(.68*h,r*.81),(h,r*.685)],H,6)
 
 
+def tip(x,y,z,u,v,h,w,c):
+    loft([[(x+u*t+a*w*f,y+v*t+b*w*f,z+h*t)
+           for a,b in [(.7,0),(-.5,1),(-.5,-1)]]
+          for t,f in [(0,.42),(.45,1),(1,.081)]],c)
+
+
 def cotton():
     peat(.563,.331)
     for i in range(6):
@@ -43,14 +49,14 @@ def broken():
 
 def arrow():
     peat(.352,.181)
-    for i in range(5):
-        a=i*2*pi/5+.24
+    for i in range(4):
+        a=i*2*pi/4+.24
         x,y=.543*cos(a),.543*sin(a)
         z=.921+.354*sin(i*1.63)
         rod((0,0,.135),(x,y,z),.048,T,4)
         for j in (-1,0,1):
             b=a+1.789*j
-            rod((x,y,z-.031),(x+.256*cos(b),y+.256*sin(b),z+.397-.437*abs(j)),.119,I if j else K,3)
+            tip(x,y,z-.026,.318*cos(b),.318*sin(b),.398-.326*abs(j),.116,I if j else K)
 
 
 def mace():
@@ -91,20 +97,20 @@ def tassel():
             rod((s*(.132+.205*(z-.087)/1.696),.043,z),(x+.244,y,1.522+.097*i),.065,M if i%2 else O,4)
         for i in range(4):
             z=.277+.219*i
-            rod((s*(.132+.205*(z-.087)/1.696),.043,z),(x+.5*(-1)**i,0,z+.209),.078,T,4)
+            tip(s*(.132+.205*(z-.087)/1.696),.043,z,.498*(-1)**i,-.039,.234,.096,T)
 
 
 def spikerush():
     # Repeated joint rings on sparse upright marsh spikes.
     peat(.699,.164)
-    for i in range(6):
-        a=i*pi/3
+    for i in range(5):
+        a=i*2*pi/5
         x,y=.487*cos(a),.357*sin(a)
         z=.918+.334*sin(4.1*i)
-        rod((x,y,.062),(x,y,z),.051,I,5)
+        rod((x,y,.062),(x,y,z),.051,I,4)
         for j in (1,2):
-            pot(x,y,z*j/3,[(0,.067),(.069,.067)],F,3)
-        pot(x,y,z-.037,[(0,.066),(.24,.013)],R,3)
+            pot(x,y,z*j/3,[(0,.067),(.069,.067)],F,4)
+        pot(x,y,z-.037,[(0,.066),(.24,.013)],R,4)
 
 
 def edge():
