@@ -116,6 +116,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Archery Scoring Animations](showcase/arrowmark-v0.1.0-contact-sheet.png) · [Sprites](portable/arrowmark) · [Godot render](previews/arrowmark/arrowmark-v0.1.0-showcase.png) · [Setup](docs/ARROWMARK.md)
 
+[Archive Carriage Tracks and Shelf Drives](showcase/vaulttrack-v0.1.0-contact-sheet.png) · [Models](portable/vaulttrack) · [Demo](previews/vaulttrack/vaulttrack-v0.1.0-preview.png) · [Guide](docs/VAULTTRACK.md)
+
 [Archive Light Path Puzzles](showcase/mirrorverse-v0.1.0-contact-sheet.png) · [Models](portable/mirrorverse) · [Demo](previews/mirrorverse/mirrorverse-v0.1.0-preview.png) · [Guide](docs/MIRRORVERSE.md)
 
 [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
@@ -233,6 +235,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Buried Mountain Refuge and Tunnel Junctions](showcase/rimevault-v0.1.0-contact-sheet.png) · [Models](portable/rimevault) · [Demo](previews/rimevault/rimevault-v0.1.0-preview.png) · [Guide](docs/RIMEVAULT.md)
 
 [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) · [Models](portable/dunemouth) · [Demo](previews/dunemouth/dunemouth-v0.1.0-preview.png) · [Guide](docs/DUNEMOUTH.md)
+
+[Bus Boarding Alignment](showcase/busboard-v0.1.0-contact-sheet.png) · [Models](portable/busboard) · [Demo](previews/busboard/busboard-v0.1.0-preview.png) · [Guide](docs/BUSBOARD.md)
 
 [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) · [Models](portable/routebell) · [Demo](previews/routebell/routebell-v0.1.0-preview.png) · [Guide](docs/ROUTEBELL.md)
 
@@ -426,6 +430,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Charcoal Making Tools](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
 
+[Chart Viewing and Handling](showcase/chartrest-v0.1.0-contact-sheet.png) · [Models](portable/chartrest) · [Demo](previews/chartrest/chartrest-v0.1.0-preview.png) · [Guide](docs/CHARTREST.md)
+
 [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) · [Models](portable/curdwell) · [Demo](previews/curdwell/curdwell-v0.1.0-preview.png) · [Guide](docs/CURDWELL.md)
 
 [Cheese Rind Care](showcase/rindcare-v0.1.0-contact-sheet.png) · [Models](portable/rindcare) · [Demo](previews/rindcare/rindcare-v0.1.0-preview.png) · [Guide](docs/RINDCARE.md)
@@ -499,6 +505,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cliff Supply Cable and Landing](showcase/tidewinch-v0.1.0-contact-sheet.png) · [Models](portable/tidewinch) · [Demo](previews/tidewinch/tidewinch-v0.1.0-preview.png) · [Guide](docs/TIDEWINCH.md)
 
 [Cliffside Stair Runs](showcase/cliffstep-v0.1.0-contact-sheet.png) · [Models](portable/cliffstep) · [Demo](previews/cliffstep/cliffstep-v0.1.0-preview.png) · [Guide](docs/CLIFFSTEP.md)
+
+[Climate Controlled Stacks and Archival Enclosures](showcase/stackbay-v0.1.0-contact-sheet.png) · [Models](portable/stackbay) · [Demo](previews/stackbay/stackbay-v0.1.0-preview.png) · [Guide](docs/STACKBAY.md)
 
 [Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) · [Models](portable/briarwalk) · [Demo](previews/briarwalk/briarwalk-v0.1.0-preview.png) · [Guide](docs/BRIARWALK.md)
 
@@ -766,6 +774,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
 
+[Document Packet Routing and Dispatch](showcase/packetline-v0.1.0-contact-sheet.png) · [Models](portable/packetline) · [Demo](previews/packetline/packetline-v0.1.0-preview.png) · [Guide](docs/PACKETLINE.md)
+
 [Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) · [Models](portable/pupdash) · [Demo](previews/pupdash/pupdash-v0.1.0-preview.png) · [Guide](docs/PUPDASH.md)
 
 [Dog Agility Sprites](showcase/wagloop-v0.1.0-contact-sheet.png) · [Sprites](portable/wagloop) · [Godot render](previews/wagloop/wagloop-v0.1.0-showcase.png) · [Setup](docs/WAGLOOP.md)
@@ -939,6 +949,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/starvault) · [Godot render](previews/starvault/starvault-v0.1.0-showcase.png) · [Setup](docs/STARVAULT.md)
 
 [Fantasy Weather Instruments](showcase/thunderward-v0.1.0-contact-sheet.png) · [Models](portable/thunderward) · [Demo](previews/thunderward/thunderward-v0.1.0-preview.png) · [Guide](docs/THUNDERWARD.md)
+
+[Fare Review and Ticket Control](showcase/fareline-v0.1.0-contact-sheet.png) · [Models](portable/fareline) · [Demo](previews/fareline/fareline-v0.1.0-preview.png) · [Guide](docs/FARELINE.md)
+
+[Fare Zone Crossings and Passenger Flow Dividers](showcase/farebay-v0.1.0-contact-sheet.png) · [Models](portable/farebay) · [Demo](previews/farebay/farebay-v0.1.0-preview.png) · [Guide](docs/FAREBAY.md)
 
 [Farm Animal Feeding Animations](showcase/pasturetide-v0.1.0-contact-sheet.png) · [Sprites](portable/pasturetide) · [Godot render](previews/pasturetide/pasturetide-v0.1.0-showcase.png) · [Setup](docs/PASTURETIDE.md)
 
@@ -1464,6 +1478,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
 
+[Luggage Transfer and Mobility Aid Storage](showcase/transitbag-v0.1.0-contact-sheet.png) · [Models](portable/transitbag) · [Demo](previews/transitbag/transitbag-v0.1.0-preview.png) · [Guide](docs/TRANSITBAG.md)
+
 [Lunar Survey Sprites](showcase/lunascan-v0.1.0-contact-sheet.png) · [Sprites](portable/lunascan) · [Godot render](previews/lunascan/lunascan-v0.1.0-showcase.png) · [Setup](docs/LUNASCAN.md)
 
 ## M
@@ -1489,6 +1505,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/goldleaf) · [Godot render](previews/goldleaf/goldleaf-v0.1.0-showcase.png) · [Setup](docs/GOLDLEAF.md)
 
 [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) · [Models](portable/shellgold) · [Demo](previews/shellgold/shellgold-v0.1.0-preview.png) · [Guide](docs/SHELLGOLD.md)
+
+[Map Tube Storage and Dispatch](showcase/maptube-v0.1.0-contact-sheet.png) · [Models](portable/maptube) · [Demo](previews/maptube/maptube-v0.1.0-preview.png) · [Guide](docs/MAPTUBE.md)
 
 [Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) · [Sprites](portable/sapsong) · [Godot render](previews/sapsong/sapsong-v0.1.0-showcase.png) · [Setup](docs/SAPSONG.md)
 
@@ -1613,6 +1631,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Metro Passenger Car](showcase/looprail-v0.1.0-contact-sheet.png) · [Models](portable/looprail) · [Demo](previews/looprail/looprail-v0.1.0-preview.png) · [Guide](docs/LOOPRAIL.md)
 
 [Metro Station Furniture](showcase/northline-v0.1.0-contact-sheet.png) · [Models](portable/northline) · [Demo](previews/northline/northline-v0.1.0-preview.png) · [Guide](docs/NORTHLINE.md)
+
+[Microfilm Readers and Copy Equipment](showcase/filmreader-v0.1.0-contact-sheet.png) · [Models](portable/filmreader) · [Demo](previews/filmreader/filmreader-v0.1.0-preview.png) · [Guide](docs/FILMREADER.md)
 
 [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) · [Models](portable/campquill) · [Demo](previews/campquill/campquill-v0.1.0-preview.png) · [Guide](docs/CAMPQUILL.md)
 
@@ -2056,9 +2076,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pantry Food Icons](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
+[Paper Conservation and Drying Fixtures](showcase/mendpaper-v0.1.0-contact-sheet.png) · [Models](portable/mendpaper) · [Demo](previews/mendpaper/mendpaper-v0.1.0-preview.png) · [Guide](docs/MENDPAPER.md)
+
 [Parcel Sorting Line](showcase/parcelmill-v0.1.0-contact-sheet.png) · [Models](portable/parcelmill) · [Demo](previews/parcelmill/parcelmill-v0.1.0-preview.png) · [Guide](docs/PARCELMILL.md)
 
 [Parkour Obstacles](showcase/vaultstep-v0.1.0-contact-sheet.png) · [Models](portable/vaultstep) · [Demo](previews/vaultstep/vaultstep-v0.1.0-preview.png) · [Guide](docs/VAULTSTEP.md)
+
+[Passenger Assistance Counters](showcase/tickethelp-v0.1.0-contact-sheet.png) · [Models](portable/tickethelp) · [Demo](previews/tickethelp/tickethelp-v0.1.0-preview.png) · [Guide](docs/TICKETHELP.md)
 
 [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) · [Models](portable/nouvelle) · [Demo](previews/nouvelle/nouvelle-v0.1.0-preview.png) · [Guide](docs/NOUVELLE.md)
 
@@ -2241,6 +2265,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Reed Cutting and Dressing Tools](showcase/reedhook-v0.1.0-contact-sheet.png) · [Models](portable/reedhook) · [Demo](previews/reedhook/reedhook-v0.1.0-preview.png) · [Guide](docs/REEDHOOK.md)
 
 [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) · [Sprites](portable/finflow) · [Godot render](previews/finflow/finflow-v0.1.0-showcase.png) · [Setup](docs/FINFLOW.md)
+
+[Reel Storage and Film Inspection](showcase/filmstore-v0.1.0-contact-sheet.png) · [Models](portable/filmstore) · [Demo](previews/filmstore/filmstore-v0.1.0-preview.png) · [Guide](docs/FILMSTORE.md)
 
 [Restricted Vault Stacks and Access](showcase/vaultstacks-v0.1.0-contact-sheet.png) · [Models](portable/vaultstacks) · [Demo](previews/vaultstacks/vaultstacks-v0.1.0-preview.png) · [Guide](docs/VAULTSTACKS.md)
 
@@ -2834,6 +2860,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) · [Models](portable/tractionhill) · [Demo](previews/tractionhill/tractionhill-v0.1.0-preview.png) · [Guide](docs/TRACTIONHILL.md)
 
+[Transit Audio and Tactile Wayfinding](showcase/routeaudio-v0.1.0-contact-sheet.png) · [Models](portable/routeaudio) · [Demo](previews/routeaudio/routeaudio-v0.1.0-preview.png) · [Guide](docs/ROUTEAUDIO.md)
+
+[Transit Island Ends and Curb Extensions](showcase/curbisle-v0.1.0-contact-sheet.png) · [Models](portable/curbisle) · [Demo](previews/curbisle/curbisle-v0.1.0-preview.png) · [Guide](docs/CURBISLE.md)
+
 [Traveling Beekeeping Equipment](showcase/heatherhaul-v0.1.0-contact-sheet.png) · [Models](portable/heatherhaul) · [Demo](previews/heatherhaul/heatherhaul-v0.1.0-preview.png) · [Guide](docs/HEATHERHAUL.md)
 
 [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) · [Sprites](portable/cacheglow) · [Godot render](previews/cacheglow/cacheglow-v0.1.0-showcase.png) · [Setup](docs/CACHEGLOW.md)
@@ -2905,6 +2935,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Vanilla Orchid Supports and Tools](showcase/vanillabay-v0.1.0-contact-sheet.png) · [Models](portable/vanillabay) · [Demo](previews/vanillabay/vanillabay-v0.1.0-preview.png) · [Guide](docs/VANILLABAY.md)
 
 [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) · [Sprites](portable/jarvine) · [Godot render](previews/jarvine/jarvine-v0.1.0-showcase.png) · [Setup](docs/JARVINE.md)
+
+[Vehicle Bridging Plates](showcase/coachramp-v0.1.0-contact-sheet.png) · [Models](portable/coachramp) · [Demo](previews/coachramp/coachramp-v0.1.0-preview.png) · [Guide](docs/COACHRAMP.md)
 
 [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) · [Models](portable/vacrow) · [Demo](previews/vacrow/vacrow-v0.1.0-preview.png) · [Guide](docs/VACROW.md)
 

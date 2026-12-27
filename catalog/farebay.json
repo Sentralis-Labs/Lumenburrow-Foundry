@@ -1,0 +1,578 @@
+{
+  "farebay.baffle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.09,
+        0.0,
+        -0.1705
+      ],
+      [
+        1.09,
+        1.0205,
+        0.1705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5105,
+          0
+        ],
+        "size": [
+          2.18,
+          1.021,
+          0.341
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waving louver divider from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      2.18,
+      1.0205,
+      0.341
+    ],
+    "file": "portable/farebay/baffle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waving louver divider",
+    "pivot": "ground",
+    "preview": "previews/farebay/baffle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b19b34e23fca586abd12475507162dfd1debf90c6ff519c35a448dc89be56a8e",
+    "sockets_m": {},
+    "source": "source/farebay.py#baffle",
+    "style": "stylized-low-poly",
+    "subcategory": "baffle",
+    "tags": [
+      "lane",
+      "baffle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.fin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.917,
+        0.0,
+        -0.2195
+      ],
+      [
+        0.917,
+        2.1135,
+        0.2195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.912,
+          0
+        ],
+        "size": [
+          1.834,
+          1.824,
+          0.439
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rising divider fins from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      1.834,
+      2.1135,
+      0.439
+    ],
+    "file": "portable/farebay/fin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rising divider fins",
+    "pivot": "ground",
+    "preview": "previews/farebay/fin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e37403053fe2c90cbfa25528650d528997efa09e6db4542fb3f41dc4ab5e420",
+    "sockets_m": {},
+    "source": "source/farebay.py#fin",
+    "style": "stylized-low-poly",
+    "subcategory": "fin",
+    "tags": [
+      "lane",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.flow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.18,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inlaid flow arrows from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      3.0,
+      0.18,
+      3.0
+    ],
+    "file": "portable/farebay/flow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inlaid flow arrows",
+    "pivot": "ground",
+    "preview": "previews/farebay/flow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e497767b71630f46ce68e01a5f9eb8120caecbd288d9bf41140a6516741a50c1",
+    "sockets_m": {},
+    "source": "source/farebay.py#flow",
+    "style": "stylized-low-poly",
+    "subcategory": "flow",
+    "tags": [
+      "direction",
+      "tiles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.931,
+        0.0,
+        -0.161
+      ],
+      [
+        0.931,
+        1.1335,
+        0.161
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          0.812,
+          1.14,
+          0.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branching route blades from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      1.862,
+      1.1335,
+      0.322
+    ],
+    "file": "portable/farebay/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branching route blades",
+    "pivot": "ground",
+    "preview": "previews/farebay/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8061735968753b70bcb6970bd32ef2b4aecb1748978bfae197fd32a66dbe5954",
+    "sockets_m": {},
+    "source": "source/farebay.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "split",
+      "indicator"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.hoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.931,
+        0.0,
+        -0.1215
+      ],
+      [
+        0.931,
+        0.9355,
+        0.1215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4675,
+          0
+        ],
+        "size": [
+          1.864,
+          0.935,
+          0.243
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low return hoop from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      1.862,
+      0.9355,
+      0.243
+    ],
+    "file": "portable/farebay/hoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low return hoop",
+    "pivot": "ground",
+    "preview": "previews/farebay/hoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e23d47371473a9b9f840ad03bfba1b83b9f8e7073003fe6f75c53d30826c927",
+    "sockets_m": {},
+    "source": "source/farebay.py#hoop",
+    "style": "stylized-low-poly",
+    "subcategory": "hoop",
+    "tags": [
+      "lane",
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.reader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.245,
+        0.0,
+        -0.197
+      ],
+      [
+        0.245,
+        1.223,
+        0.197
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6115,
+          0
+        ],
+        "size": [
+          0.49,
+          1.223,
+          0.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tap out pedestal from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      0.49,
+      1.223,
+      0.394
+    ],
+    "file": "portable/farebay/reader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tap out pedestal",
+    "pivot": "ground",
+    "preview": "previews/farebay/reader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4359ac70f4c57b87282d3699695f946f03caabdd42c239e2b48e176e86e72749",
+    "sockets_m": {},
+    "source": "source/farebay.py#reader",
+    "style": "stylized-low-poly",
+    "subcategory": "reader",
+    "tags": [
+      "transfer",
+      "reader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 64,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.18,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alternating zone tiles from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      3.0,
+      0.18,
+      3.0
+    ],
+    "file": "portable/farebay/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alternating zone tiles",
+    "pivot": "ground",
+    "preview": "previews/farebay/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "586cca45f5063c8951e9fe2795fb9b7e2f10192b55d0aa83b8b2bfb0e10ef37a",
+    "sockets_m": {},
+    "source": "source/farebay.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "paid",
+      "border"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farebay.threshold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.18,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double inset threshold from Fare Zone Crossings and Passenger Flow Dividers",
+    "dimensions_m": [
+      3.0,
+      0.18,
+      3.0
+    ],
+    "file": "portable/farebay/threshold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double inset threshold",
+    "pivot": "ground",
+    "preview": "previews/farebay/threshold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fcadf0c843236be59541c7a1d041b6b8bfd5465407741f89110bc4d68e4d56e1",
+    "sockets_m": {},
+    "source": "source/farebay.py#threshold",
+    "style": "stylized-low-poly",
+    "subcategory": "threshold",
+    "tags": [
+      "fare",
+      "boundary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "platform"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

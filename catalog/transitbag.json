@@ -1,0 +1,570 @@
+{
+  "transitbag.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7815,
+        0.0,
+        -0.349
+      ],
+      [
+        0.819,
+        1.227,
+        0.349
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.475,
+          0
+        ],
+        "size": [
+          1.54,
+          0.95,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transfer tagging table from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.6005,
+      1.227,
+      0.698
+    ],
+    "file": "portable/transitbag/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transfer tagging table",
+    "pivot": "ground",
+    "preview": "previews/transitbag/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a7abf1e6072ec6e963cd06e8af9529c303e8ddc90560aac0fb72875286fc1a0",
+    "sockets_m": {},
+    "source": "source/transitbag.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "label"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.738,
+        0.0,
+        -0.461
+      ],
+      [
+        0.738,
+        1.10688,
+        0.461
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          1.47,
+          1.09,
+          0.89
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folded chair reserve from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.476,
+      1.10688,
+      0.922
+    ],
+    "file": "portable/transitbag/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded chair reserve",
+    "pivot": "ground",
+    "preview": "previews/transitbag/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c08cea8f715eac16eb0af334b034d8b15b0ff2b096dce31bada94533b43ab2d",
+    "sockets_m": {},
+    "source": "source/transitbag.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "mobility"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80912,
+        0.0,
+        -0.4305
+      ],
+      [
+        0.80912,
+        0.98638,
+        0.4305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.445,
+          0
+        ],
+        "size": [
+          1.57,
+          0.89,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined transfer chute from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.61824,
+      0.98638,
+      0.861
+    ],
+    "file": "portable/transitbag/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined transfer chute",
+    "pivot": "ground",
+    "preview": "previews/transitbag/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dae636604c4bee971db5fa6c5029dfe4ec3fd1f8137e41fe2212dbb5258f5508",
+    "sockets_m": {},
+    "source": "source/transitbag.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.poles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5335,
+        0.0,
+        -0.3115
+      ],
+      [
+        0.5335,
+        1.49735,
+        0.3115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          1.06,
+          1.39,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Walking pole sockets from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.067,
+      1.49735,
+      0.623
+    ],
+    "file": "portable/transitbag/poles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walking pole sockets",
+    "pivot": "ground",
+    "preview": "previews/transitbag/poles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "587598c14ddaa2239f115aa0a58dee17b1911b94c66b3c92cc10e3d752174e4e",
+    "sockets_m": {},
+    "source": "source/transitbag.py#poles",
+    "style": "stylized-low-poly",
+    "subcategory": "poles",
+    "tags": [
+      "cane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7015,
+        0.0,
+        -0.408
+      ],
+      [
+        0.7035,
+        1.273,
+        0.408
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.39,
+          1.25,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Baggage check scale from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.405,
+      1.273,
+      0.816
+    ],
+    "file": "portable/transitbag/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baggage check scale",
+    "pivot": "ground",
+    "preview": "previews/transitbag/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94d07d7920ad71497aba09134b8eb9bae3e4167f5e998420e7ec28ce80aba89e",
+    "sockets_m": {},
+    "source": "source/transitbag.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "weight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.812,
+        0.0,
+        -0.382
+      ],
+      [
+        0.812,
+        1.779,
+        0.383
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.56,
+          1.78,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Number plate bag bays from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.624,
+      1.779,
+      0.765
+    ],
+    "file": "portable/transitbag/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Number plate bag bays",
+    "pivot": "ground",
+    "preview": "previews/transitbag/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e41c232675a902c390954ec6f0c664a87948c4ab7a00be47509e353a2bc330e8",
+    "sockets_m": {},
+    "source": "source/transitbag.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "holding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8055,
+        0.0,
+        -0.351
+      ],
+      [
+        0.8055,
+        1.6535,
+        0.351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.815,
+          0
+        ],
+        "size": [
+          1.5,
+          1.63,
+          0.66
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended bag platform from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.611,
+      1.6535,
+      0.702
+    ],
+    "file": "portable/transitbag/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended bag platform",
+    "pivot": "ground",
+    "preview": "previews/transitbag/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46d8b54fe34b72a7e73a6b6a000b0ff4abc80872941ef638f9dc4aa69b5c7b04",
+    "sockets_m": {},
+    "source": "source/transitbag.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "transitbag.walker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7355,
+        0.0,
+        -0.401
+      ],
+      [
+        0.7355,
+        0.95327,
+        0.401
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.465,
+          0
+        ],
+        "size": [
+          1.46,
+          0.93,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Walking frame bay from Luggage Transfer and Mobility Aid Storage",
+    "dimensions_m": [
+      1.471,
+      0.95327,
+      0.802
+    ],
+    "file": "portable/transitbag/walker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walking frame bay",
+    "pivot": "ground",
+    "preview": "previews/transitbag/walker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4af733161ac49ec1e2ec67b822257ad98fc964b55e9706c2b4332e45bcb5a111",
+    "sockets_m": {},
+    "source": "source/transitbag.py#walker",
+    "style": "stylized-low-poly",
+    "subcategory": "walker",
+    "tags": [
+      "aid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "transit",
+      "service"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

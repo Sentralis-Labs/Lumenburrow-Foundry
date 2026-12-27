@@ -1,0 +1,714 @@
+{
+  "coachramp.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.188,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.163,
+          -1.094
+        ],
+        "size": [
+          1.855,
+          1.966,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridge panel cart from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      2.188,
+      3.0
+    ],
+    "file": "portable/coachramp/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridge panel cart",
+    "pivot": "ground",
+    "preview": "previews/coachramp/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d06be5e9f8cdd3bb4934153b5ef5d7bc14727acdeca4b3212def40415f8a3c3",
+    "sockets_m": {},
+    "source": "source/coachramp.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "stowed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.cassette": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.371,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27049999999999996,
+          -0.909
+        ],
+        "size": [
+          1.751,
+          0.181,
+          0.225
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27049999999999996,
+          0.909
+        ],
+        "size": [
+          1.751,
+          0.181,
+          0.225
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cassette bridge from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      0.371,
+      3.0
+    ],
+    "file": "portable/coachramp/cassette.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cassette bridge",
+    "pivot": "ground",
+    "preview": "previews/coachramp/cassette.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f7b6cdd2ae903293b5e5b6ceea68629877ed4cda35991f50355abd9eab9c9df",
+    "sockets_m": {},
+    "source": "source/coachramp.py#cassette",
+    "style": "stylized-low-poly",
+    "subcategory": "cassette",
+    "tags": [
+      "piston"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.folding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9205,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4545,
+          -0.909
+        ],
+        "size": [
+          1.751,
+          0.549,
+          0.225
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4545,
+          0.909
+        ],
+        "size": [
+          1.751,
+          0.549,
+          0.225
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinged boarding span from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      0.9205,
+      3.0
+    ],
+    "file": "portable/coachramp/folding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinged boarding span",
+    "pivot": "ground",
+    "preview": "previews/coachramp/folding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a440ab88c77ff0d2e5c340d3cb3a002ba046ed3ebbc098f9a8ced238c101bc1",
+    "sockets_m": {},
+    "source": "source/coachramp.py#folding",
+    "style": "stylized-low-poly",
+    "subcategory": "folding",
+    "tags": [
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.hitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.7395,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7685,
+          -1.094
+        ],
+        "size": [
+          1.611,
+          1.177,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ramp hitch cradle from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      1.7395,
+      3.0
+    ],
+    "file": "portable/coachramp/hitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ramp hitch cradle",
+    "pivot": "ground",
+    "preview": "previews/coachramp/hitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "911ee94f745be75a39fdccf8907b42859da358089f7dd95763edb50e26c2545a",
+    "sockets_m": {},
+    "source": "source/coachramp.py#hitch",
+    "style": "stylized-low-poly",
+    "subcategory": "hitch",
+    "tags": [
+      "hooks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.3155,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7184999999999999,
+          -0.909
+        ],
+        "size": [
+          1.751,
+          1.077,
+          0.225
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7184999999999999,
+          0.909
+        ],
+        "size": [
+          1.751,
+          1.077,
+          0.225
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Railed access lift from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      1.3155,
+      3.0
+    ],
+    "file": "portable/coachramp/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Railed access lift",
+    "pivot": "ground",
+    "preview": "previews/coachramp/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a056f360e29c57b28370cf70c4c81d6d1ca68b29c4ec55651607b376d20f331a",
+    "sockets_m": {},
+    "source": "source/coachramp.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "braces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.845,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.0045,
+          -1.094
+        ],
+        "size": [
+          2.266,
+          1.649,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spare bridge rack from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      1.845,
+      3.0
+    ],
+    "file": "portable/coachramp/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spare bridge rack",
+    "pivot": "ground",
+    "preview": "previews/coachramp/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78653d2f20cd4519503c6ca7db8d20068b5d3968ac4473cd1fef5c13fd6665ee",
+    "sockets_m": {},
+    "source": "source/coachramp.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.4655,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5655,
+          -1.094
+        ],
+        "size": [
+          2.379,
+          0.771,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plate feed rollers from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      1.4655,
+      3.0
+    ],
+    "file": "portable/coachramp/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plate feed rollers",
+    "pivot": "ground",
+    "preview": "previews/coachramp/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4c1199946823c500287f29fc0bda1c8cdb6c2b1691ad13158bc53a855c1178f",
+    "sockets_m": {},
+    "source": "source/coachramp.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coachramp.telescopic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.3995,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2895,
+          -0.909
+        ],
+        "size": [
+          1.751,
+          0.219,
+          0.225
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2895,
+          0.909
+        ],
+        "size": [
+          1.751,
+          0.219,
+          0.225
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Telescopic bridge from Vehicle Bridging Plates",
+    "dimensions_m": [
+      3.0,
+      0.3995,
+      3.0
+    ],
+    "file": "portable/coachramp/telescopic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telescopic bridge",
+    "pivot": "ground",
+    "preview": "previews/coachramp/telescopic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52185a55ef67735660d82e6e0a4c18bff14b81ee759d86e36e939f8472684236",
+    "sockets_m": {},
+    "source": "source/coachramp.py#telescopic",
+    "style": "stylized-low-poly",
+    "subcategory": "telescopic",
+    "tags": [
+      "tracks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "transit",
+      "bus",
+      "boarding"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

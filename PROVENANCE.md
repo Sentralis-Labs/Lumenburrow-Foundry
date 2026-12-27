@@ -1087,3 +1087,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cue Lights and Backstage Communications | source/cuebox.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
 | Touring Instrument and Stage Cases | source/roadcase.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
 | Scenic Cloth and Backdrop Painting | source/dropcloth.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Transit Island Ends and Curb Extensions | source/curbisle.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Fare Zone Crossings and Passenger Flow Dividers | source/farebay.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Vehicle Bridging Plates | source/coachramp.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Bus Boarding Alignment | source/busboard.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Passenger Assistance Counters | source/tickethelp.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Fare Review and Ticket Control | source/fareline.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Transit Audio and Tactile Wayfinding | source/routeaudio.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Luggage Transfer and Mobility Aid Storage | source/transitbag.py, source/mesh.py | Original AI-assisted passenger service equipment. No third-party material. |
+| Archive Carriage Tracks and Shelf Drives | source/vaulttrack.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Climate Controlled Stacks and Archival Enclosures | source/stackbay.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Map Tube Storage and Dispatch | source/maptube.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Chart Viewing and Handling | source/chartrest.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Microfilm Readers and Copy Equipment | source/filmreader.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Reel Storage and Film Inspection | source/filmstore.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Paper Conservation and Drying Fixtures | source/mendpaper.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Document Packet Routing and Dispatch | source/packetline.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |

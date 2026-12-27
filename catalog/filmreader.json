@@ -1,0 +1,570 @@
+{
+  "filmreader.duplicate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6175,
+        0.0,
+        -0.2645
+      ],
+      [
+        0.6175,
+        1.9205,
+        0.4945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.936,
+          0
+        ],
+        "size": [
+          1.147,
+          1.872,
+          0.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dual copy transport from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.235,
+      1.9205,
+      0.759
+    ],
+    "file": "portable/filmreader/duplicate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dual copy transport",
+    "pivot": "ground",
+    "preview": "previews/filmreader/duplicate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a117c755a23c343b4b8e8bfad9c4a8e040c189126efb795d4ae46a4232171b85",
+    "sockets_m": {},
+    "source": "source/filmreader.py#duplicate",
+    "style": "stylized-low-poly",
+    "subcategory": "duplicate",
+    "tags": [
+      "duplicate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.fiche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5155,
+        0.0,
+        -0.3775
+      ],
+      [
+        0.5155,
+        1.8185,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.856,
+          0
+        ],
+        "size": [
+          0.974,
+          1.712,
+          0.621
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding fiche reader from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.031,
+      1.8185,
+      0.7915
+    ],
+    "file": "portable/filmreader/fiche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding fiche reader",
+    "pivot": "ground",
+    "preview": "previews/filmreader/fiche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6101bb2747a9bebfd0db8009d584a3afe0c5648c6db8ea0348268cd71d15983a",
+    "sockets_m": {},
+    "source": "source/filmreader.py#fiche",
+    "style": "stylized-low-poly",
+    "subcategory": "fiche",
+    "tags": [
+      "microfiche"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.73153,
+        0.0,
+        -0.199
+      ],
+      [
+        0.73153,
+        1.572,
+        0.199
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.725,
+          0
+        ],
+        "size": [
+          1.029,
+          1.45,
+          0.405
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Film feed gate from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.46306,
+      1.572,
+      0.398
+    ],
+    "file": "portable/filmreader/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Film feed gate",
+    "pivot": "ground",
+    "preview": "previews/filmreader/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cc9ae9babc6a124f5c5bd48da970236cfd14ca0d0e0b8ecc4bf85347f5fe8d4",
+    "sockets_m": {},
+    "source": "source/filmreader.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "transport"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3695,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.3695,
+        1.83588,
+        0.361
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.769,
+          0
+        ],
+        "size": [
+          0.674,
+          1.538,
+          0.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binocular viewing hood from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      0.739,
+      1.83588,
+      0.7075
+    ],
+    "file": "portable/filmreader/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binocular viewing hood",
+    "pivot": "ground",
+    "preview": "previews/filmreader/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6be6f40361b2a5e413ecb0b263e934938fd62a6154a03f72c0c12b40fcdcb593",
+    "sockets_m": {},
+    "source": "source/filmreader.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "optics"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.lenses": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.459,
+        0,
+        -0.43653
+      ],
+      [
+        0.459,
+        1.7,
+        0.43653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.692,
+          0
+        ],
+        "size": [
+          0.743,
+          1.384,
+          0.746
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Magnifier turret from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      0.918,
+      1.7,
+      0.87306
+    ],
+    "file": "portable/filmreader/lenses.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Magnifier turret",
+    "pivot": "ground",
+    "preview": "previews/filmreader/lenses.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "213df17920bd49b6f398f0483072c6d6540d7bbb50d594cc0bcecfbb5fd7b3c0",
+    "sockets_m": {},
+    "source": "source/filmreader.py#lenses",
+    "style": "stylized-low-poly",
+    "subcategory": "lenses",
+    "tags": [
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.mask": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.343
+      ],
+      [
+        0.547,
+        1.628,
+        0.343
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7635,
+          0
+        ],
+        "size": [
+          0.888,
+          1.527,
+          0.407
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposure masking frame from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.094,
+      1.628,
+      0.686
+    ],
+    "file": "portable/filmreader/mask.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposure masking frame",
+    "pivot": "ground",
+    "preview": "previews/filmreader/mask.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f881598cee9b9d4b3687744df75c71cde70a88e37541ca9704977dff364c0596",
+    "sockets_m": {},
+    "source": "source/filmreader.py#mask",
+    "style": "stylized-low-poly",
+    "subcategory": "mask",
+    "tags": [
+      "aperture"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.printer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5275,
+        0.0,
+        -0.3905
+      ],
+      [
+        0.5275,
+        1.483,
+        0.7475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7065,
+          0
+        ],
+        "size": [
+          0.982,
+          1.413,
+          0.919
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reader print return from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.055,
+      1.483,
+      1.138
+    ],
+    "file": "portable/filmreader/printer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reader print return",
+    "pivot": "ground",
+    "preview": "previews/filmreader/printer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ae1ec31c2f48af4673f2a73919a9632960282cf8aee11b439ea59215e7f30448",
+    "sockets_m": {},
+    "source": "source/filmreader.py#printer",
+    "style": "stylized-low-poly",
+    "subcategory": "printer",
+    "tags": [
+      "copy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "filmreader.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6095,
+        0.0,
+        -0.416
+      ],
+      [
+        0.6095,
+        1.6775,
+        0.416
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7945,
+          0
+        ],
+        "size": [
+          1.051,
+          1.589,
+          0.713
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reel screen viewer from Microfilm Readers and Copy Equipment",
+    "dimensions_m": [
+      1.219,
+      1.6775,
+      0.832
+    ],
+    "file": "portable/filmreader/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reel screen viewer",
+    "pivot": "ground",
+    "preview": "previews/filmreader/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "891353ffcff3481a02ffadeaa8c4da22c35546120659e85a4f4c4625be08214e",
+    "sockets_m": {},
+    "source": "source/filmreader.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "reader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "microfilm",
+      "research",
+      "archive"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

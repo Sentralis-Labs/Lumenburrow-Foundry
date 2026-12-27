@@ -1,0 +1,574 @@
+{
+  "stackbay.cassette": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5635,
+        0.0,
+        -0.271
+      ],
+      [
+        0.5635,
+        0.502,
+        0.271
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.251,
+          0
+        ],
+        "size": [
+          1.127,
+          0.502,
+          0.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air baffle cassette from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.127,
+      0.502,
+      0.542
+    ],
+    "file": "portable/stackbay/cassette.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air baffle cassette",
+    "pivot": "ground",
+    "preview": "previews/stackbay/cassette.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b581e2be95257bbfc6f17162a7e327a92fb8527c2b4e68ad82c354f77169bc51",
+    "sockets_m": {},
+    "source": "source/stackbay.py#cassette",
+    "style": "stylized-low-poly",
+    "subcategory": "cassette",
+    "tags": [
+      "filters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.climate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.8,
+        2.346,
+        0.42349
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.173,
+          0
+        ],
+        "size": [
+          1.6,
+          2.346,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climate tower from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.6,
+      2.346,
+      0.79399
+    ],
+    "file": "portable/stackbay/climate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climate tower",
+    "pivot": "ground",
+    "preview": "previews/stackbay/climate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f910f70488f6ffa649c89f2bb9b058086be8f3084669fb15f6a1d3a1f21386e",
+    "sockets_m": {},
+    "source": "source/stackbay.py#climate",
+    "style": "stylized-low-poly",
+    "subcategory": "climate",
+    "tags": [
+      "air",
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.363,
+        0.0,
+        -0.245
+      ],
+      [
+        0.363,
+        0.777,
+        0.274
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.386,
+          0
+        ],
+        "size": [
+          0.726,
+          0.772,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Condensate cabinet from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      0.726,
+      0.777,
+      0.519
+    ],
+    "file": "portable/stackbay/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Condensate cabinet",
+    "pivot": "ground",
+    "preview": "previews/stackbay/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ca6604ad916a53b1bf2314ac1d987dac93412114e1fa11d330d736c52bed121",
+    "sockets_m": {},
+    "source": "source/stackbay.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "dryer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.folios": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.8,
+        2.346,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.173,
+          0
+        ],
+        "size": [
+          1.6,
+          2.346,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folio retention stack from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.6,
+      2.346,
+      0.741
+    ],
+    "file": "portable/stackbay/folios.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folio retention stack",
+    "pivot": "ground",
+    "preview": "previews/stackbay/folios.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61ba7bca9d88726292c738b361eca3d9823dce62a6edc15cf5317dae6eba4810",
+    "sockets_m": {},
+    "source": "source/stackbay.py#folios",
+    "style": "stylized-low-poly",
+    "subcategory": "folios",
+    "tags": [
+      "paper",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.logger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.22796,
+        0.0,
+        -0.152
+      ],
+      [
+        0.22796,
+        0.94596,
+        0.152
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.477,
+          0
+        ],
+        "size": [
+          0.46,
+          0.954,
+          0.304
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Humidity dial from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      0.45592,
+      0.94596,
+      0.304
+    ],
+    "file": "portable/stackbay/logger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Humidity dial",
+    "pivot": "ground",
+    "preview": "previews/stackbay/logger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e89cb9f998ceee783ce1a0565a3670ca73073f457d6e974abcebb24caaab99e",
+    "sockets_m": {},
+    "source": "source/stackbay.py#logger",
+    "style": "stylized-low-poly",
+    "subcategory": "logger",
+    "tags": [
+      "meter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 124,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.619,
+        0.0,
+        -0.2805
+      ],
+      [
+        0.619,
+        0.40215,
+        0.2805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.198,
+          0
+        ],
+        "size": [
+          1.238,
+          0.396,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded binding cradle from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.238,
+      0.40215,
+      0.561
+    ],
+    "file": "portable/stackbay/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded binding cradle",
+    "pivot": "ground",
+    "preview": "previews/stackbay/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5af1e85e63aa0a1e39c0fcc3b91e950875ce4dbf9a393dda016b82b4b509f17",
+    "sockets_m": {},
+    "source": "source/stackbay.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "book",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.seal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.8,
+        2.346,
+        0.413
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.173,
+          0
+        ],
+        "size": [
+          1.6,
+          2.346,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gasket door archive from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.6,
+      2.346,
+      0.7835
+    ],
+    "file": "portable/stackbay/seal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gasket door archive",
+    "pivot": "ground",
+    "preview": "previews/stackbay/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4b88cd519a41d4557e7c85c14b87e60a4fcc3dda93922a6a42b6fee56a0cdda",
+    "sockets_m": {},
+    "source": "source/stackbay.py#seal",
+    "style": "stylized-low-poly",
+    "subcategory": "seal",
+    "tags": [
+      "sealed",
+      "cases"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackbay.volumes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.8,
+        2.346,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.173,
+          0
+        ],
+        "size": [
+          1.6,
+          2.346,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ventilated binding case from Climate Controlled Stacks and Archival Enclosures",
+    "dimensions_m": [
+      1.6,
+      2.346,
+      0.741
+    ],
+    "file": "portable/stackbay/volumes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ventilated binding case",
+    "pivot": "ground",
+    "preview": "previews/stackbay/volumes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e868e2ab1aca80e2c84286f9c11659859c7c0bd4d0340212a6acb928f09f09bc",
+    "sockets_m": {},
+    "source": "source/stackbay.py#volumes",
+    "style": "stylized-low-poly",
+    "subcategory": "volumes",
+    "tags": [
+      "ledgers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "storage"
+    ],
+    "triangles": 1068,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
