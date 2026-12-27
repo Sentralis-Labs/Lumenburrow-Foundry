@@ -70,6 +70,7 @@ func steer(turn: float, throttle: float, delta: float) -> void:
     var next := (at+Vector2.UP.rotated(heading)*speed*delta).clamp(Vector2(-8.6,-5.1),Vector2(8.6,5.1))
     if (next.x < -.95 and next.y < -2.2) or (next.x > 6.85 and next.y < -2.7):
         speed = 0
+        draw_course()
         return
     if passed < 3:
         var gate: Vector2 = GATES[passed]
@@ -94,6 +95,8 @@ func taxi(point: Vector2) -> void:
         steer(clampf(error/.046,-1,1), 0, .02)
     for i in range(260):
         steer(0, .4 if at.distance_to(point) > .39 else 0.0, .02)
+        if point == BERTH and at.distance_to(point) < .94 and absf(speed)>LIMIT:
+            assert(not finished)
         if is_zero_approx(speed) or finished:
             break
     assert(at.distance_to(point)<1)

@@ -59,16 +59,17 @@ func field(color: String, edge: String, controls: String) -> void:
     world.environment.background_color = Color("0d1829")
     world.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
     world.environment.ambient_light_color = Color("f4edff")
-    world.environment.ambient_light_energy = .8
+    world.environment.ambient_light_energy = .52
     add_child(world)
     var sun := DirectionalLight3D.new()
     add_child(sun)
     sun.rotation_degrees = Vector3(-55, -30, 0)
     sun.shadow_enabled = true
+    sun.light_energy = .45
     var camera := Camera3D.new()
     add_child(camera)
     camera.projection = Camera3D.PROJECTION_ORTHOGONAL
-    camera.size = 14
+    camera.size = 14.2
     camera.position = Vector3(0, 20, 13)
     camera.look_at(Vector3.ZERO)
     camera.current = true

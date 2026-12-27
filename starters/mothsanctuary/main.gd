@@ -1,6 +1,6 @@
 extends "res://field.gd"
 
-const ROUTE := [Vector2(-9,2), Vector2(-6,2), Vector2(-1,-3), Vector2(-1,3), Vector2(5,3), Vector2(8,0)]
+const ROUTE := [Vector2(-8.7,2), Vector2(-6,2), Vector2(-1,-3), Vector2(-1,3), Vector2(5,3), Vector2(8,0)]
 const INITIAL := [0,4,7,5]
 var angles: Array = []
 var selected := 0
@@ -17,11 +17,11 @@ func _ready() -> void:
         for y in range(-5,6,2):
             box(Vector3(x,.015,y),Vector3(1.94,.03,1.94),"322d54" if (x+y)%4 == 0 else "39345d")
     for side in [-1,1]:
-        model("shrine",Vector2(8*side,-4.6),1.1)
+        model("shrine",Vector2(8*side,-4.1),1.0)
         for x in [3.5,5.5,9.5]:
-            model("lamp",Vector2(side*x,-4.7),.76)
+            model("lamp",Vector2(side*x,-4.25),.76)
             model("perch",Vector2(side*x,5.4),.67)
-    model("entry",ROUTE[0],.61).rotation.y = PI*.5
+    model("entry",ROUTE[0],.61).rotation.y = PI*.27
     model("pool",ROUTE.back(),1.1)
     tag(ROUTE.back(),"POOL",1.45)
     line(ROUTE[0],ROUTE[1],.59,.12,"ffca56")

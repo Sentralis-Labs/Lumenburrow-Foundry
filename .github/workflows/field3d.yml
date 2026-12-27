@@ -35,6 +35,7 @@ jobs:
           sha256sum -c "$KIT-v0.1.0.zip.sha256"
           unzip -q "$KIT-v0.1.0.zip" -d "play-$KIT"
           timeout 90 "$RUNNER_TEMP/$engine" --headless --path "play-$KIT" --import 2>&1 | tee import.log
+          if grep -q 'ERROR:' import.log; then exit 1; fi
           timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --audio-driver Dummy --path "play-$KIT" -- --verify 2>&1 | tee play.log
           grep -q 'FIELD PLAYTHROUGH OK' play.log
           if grep -q 'ERROR:' play.log import.log; then exit 1; fi

@@ -1,6 +1,6 @@
 extends "res://field.gd"
 
-const START := Vector2(-8, 5)
+const START := Vector2(-8, 5.6)
 const PICKUPS := [Vector2(-8, -3), Vector2(0, 4.5), Vector2(8, -3)]
 const LOCKERS := [Vector2(0, -3), Vector2(8, 4.5), Vector2(-8, 4.5)]
 var runner: Node3D
@@ -31,8 +31,9 @@ func _ready() -> void:
                 box(Vector3(x-3+i, .018, z), Vector3(.23, .035, 1.3), "98b3ce")
     for i in range(3):
         var stop: Vector2 = LOCKERS[i]
-        model("parcel", stop-Vector2(0, 1.65), 1.12)
-        tag(stop-Vector2(0, 1.65), str(i+1), 2.45)
+        var cabinet := stop+Vector2(1.77 if i == 1 else -1.77, -.15)
+        model("parcel", cabinet, 1.12)
+        tag(cabinet, str(i+1), 2.45)
         pads.append(box(xyz(stop,.05), Vector3(1.62,.08,1.62), "467696", true))
         var parcel := box(xyz(PICKUPS[i], .5), Vector3(.86,.86,.86), "ffb53e", true)
         for strip in [Vector3(.15,.9,.9), Vector3(.9,.9,.15)]:
@@ -64,7 +65,7 @@ func walk(move: Vector2, delta: float) -> void:
     if finished or move == Vector2.ZERO:
         return
     var offset := move * minf(.16, 5.6*delta)
-    for axis in [Vector2(offset.x,0), Vector2(0,offset.y)]:
+    for axis: Vector2 in [Vector2(offset.x,0), Vector2(0,offset.y)]:
         var next := (location+axis).clamp(Vector2(-9.7,-5.6),Vector2(9.7,5.9))
         if not islands[0].has_point(next) and not islands[1].has_point(next):
             location = next
