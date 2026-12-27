@@ -69,10 +69,10 @@ def helix():
 
 
 items = {
-    straight: ("Straight link","level",None,(-.55,.553,0,0)),
-    elbow: ("Quarter curve","corner",None,(-.254,.562,0,0)),
-    returnbend: ("Hairpin bend","return",None,(.083,.58,0,0)),
-    chicane: ("Offset chicane","shift",None,(.523,.561,0,0)),
+    straight: ("Straight link","level",None,[(-.65,.573,0,0),(-.45,.773,0,90)]),
+    elbow: ("Quarter curve","corner",None,[(-.55,.573,0,0),(-.45,.873,0,90)]),
+    returnbend: ("Hairpin bend","return",None,(.037,.691,0,0)),
+    chicane: ("Offset chicane","shift",None,(.523,.594,0,0)),
     bank: ("Eased descent","drop",None,(-.806,-.602,0,0)),
     valley: ("Valley channel","valley",None,(-.283,-.602,0,0)),
     bridge: ("Flyover hump","bridge",None,(.259,-.602,0,0)),
