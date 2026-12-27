@@ -161,7 +161,7 @@ items = {
     span: ("Truss walkway span","bridge rail",None,(0,0,2.4,0)),
     refuge: ("Seated recovery landing","bench landing",None,(2,0,2.4,0)),
     gate: ("Head clearance warning arch","alarm arch",None,(0,0,2.6,0)),
-    strop: ("Retractable lifeline davit","lifeline strop",None,(-2.763,-.459,2.6,0)),
+    strop: ("Retractable lifeline davit","lifeline strop",None,(-2.78,-.459,2.6,0)),
     stretcher: ("Vertical rescue board station","rescue stretcher",None,(2,.504,0,0)),
 }
 proxies = {
