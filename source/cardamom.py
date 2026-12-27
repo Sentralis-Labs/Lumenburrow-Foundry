@@ -18,26 +18,26 @@ title = "Cardamom Terraces and Curing House"
 
 def clump():
     pot(0,0,0,[(0,.41),(.122,.417),(.186,.33)],17,10)
-    for i in range(6):
-        t=i*pi/3
+    for i in range(4):
+        t=i*pi/2
         x,y=.185*cos(t),.185*sin(t)
         h=.851+.163*(i%3)
-        rod((x,y,.137),(x*1.54,y*1.54,h),.029,23,6)
-        for j in range(4):
-            leaf(x*(1.54-j*.09),y*(1.54-j*.09),h-j*.129-.033,t+(-1)**j*.693,.477,.085,.168-j*.092,22+j%3)
+        rod((x,y,.137),(x*1.54,y*1.54,h),.029,23,4)
+        for j in range(2):
+            leaf(x*(1.54-j*.148),y*(1.54-j*.09),h-j*.224-.033,t+(-1)**j*.693,.477,.085,.168-j*.092,22+j%3)
 
 
 def panicle():
-    pot(0,0,0,[(0,.171),(.136,.133)],18,10)
+    pot(0,0,0,[(0,.171),(.136,.133)],18,6)
     for i in range(3):
         t=i*pi*2/3
         x,y=cos(t)*.393,sin(t)*.393
-        rod((0,0,.063),(x,y,.204),.023,23,6)
-        for j in range(4):
-            f=.36+.192*j
-            pot(x*f,y*f,.053+.131*f,[(0,.022),(.058,.057),(.124,.018)],24-j%2,7)
-    for i in range(5):
-        leaf(0,0,.102,i*1.278,.22,.06,.423,22+i%2)
+        rod((0,0,.063),(x,y,.204),.023,23,4)
+        for j in range(3):
+            f=.36+.291*j
+            pot(x*f,y*f,.053+.131*f,[(0,.022),(.058,.057),(.124,.018)],24-j%2,4)
+    for i in range(3):
+        leaf(0,0,.102,i*2.094,.22,.06,.423,22+i%2)
 
 
 def terrace():
@@ -114,6 +114,7 @@ def grading():
         box((i-1.5)*.382,0,.406,.032,.603,.152,19)
 
 
+categories={"clump":"vegetation","panicle":"vegetation","rake":"tool","drum":"equipment"}
 items = {
     clump: ("Cardamom reed clump","crop",None,(-3.77,1.61,0,0)),
     panicle: ("Low pod cluster","seed",None,(-1.21,1.61,0,0)),
