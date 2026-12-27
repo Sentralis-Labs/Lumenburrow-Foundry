@@ -1,0 +1,586 @@
+{
+  "riverpress.corners": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.112,
+        0.0,
+        -0.589
+      ],
+      [
+        1.112,
+        0.7045,
+        0.622
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3495,
+          0
+        ],
+        "size": [
+          1.654,
+          0.699,
+          1.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner compression jig from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      2.224,
+      0.7045,
+      1.211
+    ],
+    "file": "portable/riverpress/corners.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner compression jig",
+    "pivot": "ground",
+    "preview": "previews/riverpress/corners.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b8633414be730bb4f9f56f1a03b151b2a4c1f25250e1393d3ece6e25eecee44",
+    "sockets_m": {},
+    "source": "source/riverpress.py#corners",
+    "style": "stylized-low-poly",
+    "subcategory": "corners",
+    "tags": [
+      "vise",
+      "clamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.5095
+      ],
+      [
+        1.096,
+        1.31293,
+        0.59895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6575,
+          0
+        ],
+        "size": [
+          1.451,
+          1.315,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rocking discharge tray from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      1.971,
+      1.31293,
+      1.10845
+    ],
+    "file": "portable/riverpress/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rocking discharge tray",
+    "pivot": "ground",
+    "preview": "previews/riverpress/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e012bbcbb24a594c2becba4630e944d876cb0937ac89375337d9d59cba126be",
+    "sockets_m": {},
+    "source": "source/riverpress.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "tilt",
+      "ejector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.feed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87,
+        0.0,
+        -0.464
+      ],
+      [
+        0.87,
+        1.6795,
+        0.6735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.837,
+          0
+        ],
+        "size": [
+          1.571,
+          1.674,
+          0.904
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fleece feed rollers from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      1.74,
+      1.6795,
+      1.1375
+    ],
+    "file": "portable/riverpress/feed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fleece feed rollers",
+    "pivot": "ground",
+    "preview": "previews/riverpress/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0eb78ff345c2808cfae63d23dd069ff3276d14c5587ff7a1e4304c84adb496c",
+    "sockets_m": {},
+    "source": "source/riverpress.py#feed",
+    "style": "stylized-low-poly",
+    "subcategory": "feed",
+    "tags": [
+      "wool",
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.lever": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.126,
+        0.0,
+        -0.404
+      ],
+      [
+        1.3195,
+        1.6985,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8355,
+          0
+        ],
+        "size": [
+          2.239,
+          1.671,
+          0.782
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weighted lever packer from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      2.4455,
+      1.6985,
+      0.872
+    ],
+    "file": "portable/riverpress/lever.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weighted lever packer",
+    "pivot": "ground",
+    "preview": "previews/riverpress/lever.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8668898fd563a60ad77bd3c41e955064efa1d14054b05f87863ff26547f779de",
+    "sockets_m": {},
+    "source": "source/riverpress.py#lever",
+    "style": "stylized-low-poly",
+    "subcategory": "lever",
+    "tags": [
+      "lever",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.mold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.856,
+        0.0,
+        -0.585
+      ],
+      [
+        0.856,
+        0.895,
+        0.643
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.447,
+          0
+        ],
+        "size": [
+          1.661,
+          0.894,
+          1.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slotted bale mold from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      1.712,
+      0.895,
+      1.228
+    ],
+    "file": "portable/riverpress/mold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slotted bale mold",
+    "pivot": "ground",
+    "preview": "previews/riverpress/mold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0a360de79b08b8a6226beba6110f14a66700e0d3770b7dcc35b026bb29da7d5",
+    "sockets_m": {},
+    "source": "source/riverpress.py#mold",
+    "style": "stylized-low-poly",
+    "subcategory": "mold",
+    "tags": [
+      "packing",
+      "former"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 1056,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.reels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.682,
+        0.0,
+        -0.446
+      ],
+      [
+        0.682,
+        2.1,
+        0.446
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.042,
+          0
+        ],
+        "size": [
+          1.319,
+          2.084,
+          0.889
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binding tape reels from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      1.364,
+      2.1,
+      0.892
+    ],
+    "file": "portable/riverpress/reels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binding tape reels",
+    "pivot": "ground",
+    "preview": "previews/riverpress/reels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3699abe85b0ee71325b6862b4d5bdb2265b78f32892bda4e76075c65810f8a00",
+    "sockets_m": {},
+    "source": "source/riverpress.py#reels",
+    "style": "stylized-low-poly",
+    "subcategory": "reels",
+    "tags": [
+      "straps",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.screws": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0765,
+        0.0,
+        -0.5165
+      ],
+      [
+        1.0765,
+        2.339,
+        0.5165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.163,
+          0
+        ],
+        "size": [
+          1.965,
+          2.326,
+          1.019
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin screw press from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      2.153,
+      2.339,
+      1.033
+    ],
+    "file": "portable/riverpress/screws.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin screw press",
+    "pivot": "ground",
+    "preview": "previews/riverpress/screws.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a58e65d7ad4cfb172a7fdb55a7801c6ce0db59ccd79177eb061eceb254b3cce7",
+    "sockets_m": {},
+    "source": "source/riverpress.py#screws",
+    "style": "stylized-low-poly",
+    "subcategory": "screws",
+    "tags": [
+      "platen",
+      "screws"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 784,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riverpress.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.727,
+        0.0,
+        -0.47
+      ],
+      [
+        0.8641,
+        1.27953,
+        0.47
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.621,
+          0
+        ],
+        "size": [
+          1.347,
+          1.242,
+          0.909
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap windlass from Bale Compression and Bundling Machinery",
+    "dimensions_m": [
+      1.5911,
+      1.27953,
+      0.94
+    ],
+    "file": "portable/riverpress/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap windlass",
+    "pivot": "ground",
+    "preview": "previews/riverpress/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd410197be42f92ab63da5f5a72d03ac2df74fc7e7175849de69d8e23293784d",
+    "sockets_m": {},
+    "source": "source/riverpress.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "winch",
+      "tension"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
