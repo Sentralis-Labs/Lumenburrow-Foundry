@@ -1,0 +1,674 @@
+{
+  "fenraft.breakup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.481,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial mat rupture from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.481,
+      3.0
+    ],
+    "file": "portable/fenraft/breakup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial mat rupture",
+    "pivot": "ground",
+    "preview": "previews/fenraft/breakup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc03dc9c3e1bb32e12ff3ee1c5dc40ba985eaca421112263f8a39e867c4393c6",
+    "sockets_m": {},
+    "source": "source/fenraft.py#breakup",
+    "style": "stylized-low-poly",
+    "subcategory": "breakup",
+    "tags": [
+      "sink",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.parted": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.431,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rafts with tear lines from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.431,
+      3.0
+    ],
+    "file": "portable/fenraft/parted.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rafts with tear lines",
+    "pivot": "ground",
+    "preview": "previews/fenraft/parted.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1003fd4242379739961bba51ee98a9e49e18c00535963218a1fa190e88c9c279",
+    "sockets_m": {},
+    "source": "source/fenraft.py#parted",
+    "style": "stylized-low-poly",
+    "subcategory": "parted",
+    "tags": [
+      "dividing",
+      "mats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.raft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.98971,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root bound raft from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.98971,
+      3.0
+    ],
+    "file": "portable/fenraft/raft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root bound raft",
+    "pivot": "ground",
+    "preview": "previews/fenraft/raft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64bbefb5be5256589ffc6bb0b1914e4f2bc2abbe576fd73c5e291ecae40b70e0",
+    "sockets_m": {},
+    "source": "source/fenraft.py#raft",
+    "style": "stylized-low-poly",
+    "subcategory": "raft",
+    "tags": [
+      "floating",
+      "island"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 490,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.sink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.598,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Submerged peat saddle from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.598,
+      3.0
+    ],
+    "file": "portable/fenraft/sink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Submerged peat saddle",
+    "pivot": "ground",
+    "preview": "previews/fenraft/sink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0de1c7b86bea1aef6a5212de412ded6d4e3a4f180477d5ad6f34c185add8786b",
+    "sockets_m": {},
+    "source": "source/fenraft.py#sink",
+    "style": "stylized-low-poly",
+    "subcategory": "sink",
+    "tags": [
+      "low",
+      "hummocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.spine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.50191,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floating peat spine from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.50191,
+      3.0
+    ],
+    "file": "portable/fenraft/spine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floating peat spine",
+    "pivot": "ground",
+    "preview": "previews/fenraft/spine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f30932db147bfa7e9277bdca769635bc3c8ca4563dac5356d117e740052b14b",
+    "sockets_m": {},
+    "source": "source/fenraft.py#spine",
+    "style": "stylized-low-poly",
+    "subcategory": "spine",
+    "tags": [
+      "wetland",
+      "branches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 1046,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.stitches": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.533,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stitched root margins from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.533,
+      3.0
+    ],
+    "file": "portable/fenraft/stitches.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stitched root margins",
+    "pivot": "ground",
+    "preview": "previews/fenraft/stitches.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "10a4b13f8d353661f01ddc99c9deb1c141311b946660a39c3fc582cc4efa1959",
+    "sockets_m": {},
+    "source": "source/fenraft.py#stitches",
+    "style": "stylized-low-poly",
+    "subcategory": "stitches",
+    "tags": [
+      "fibrous",
+      "edges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 1388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.stringer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.551,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trailing turf fragments from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.551,
+      3.0
+    ],
+    "file": "portable/fenraft/stringer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trailing turf fragments",
+    "pivot": "ground",
+    "preview": "previews/fenraft/stringer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7844b6969203e6e1985e9a5c8a4b037c8cac06f96a46b107f4065d43f01a236",
+    "sockets_m": {},
+    "source": "source/fenraft.py#stringer",
+    "style": "stylized-low-poly",
+    "subcategory": "stringer",
+    "tags": [
+      "broken",
+      "trail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fenraft.tongue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.452,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Attached turf tongue from Floating Peat Mats and Quaking Bog",
+    "dimensions_m": [
+      3.0,
+      0.452,
+      3.0
+    ],
+    "file": "portable/fenraft/tongue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Attached turf tongue",
+    "pivot": "ground",
+    "preview": "previews/fenraft/tongue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd5c7b8624316ea918cfaa1146e6d266faaf16f61d3f9a5a7bb54262ab82da11",
+    "sockets_m": {},
+    "source": "source/fenraft.py#tongue",
+    "style": "stylized-low-poly",
+    "subcategory": "tongue",
+    "tags": [
+      "bank",
+      "mat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 718,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
