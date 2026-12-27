@@ -1,0 +1,570 @@
+{
+  "sailhex.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.75115,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.311,
+          0
+        ],
+        "size": [
+          1.032,
+          0.622,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped fitting canopy from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.75115,
+      1.03924
+    ],
+    "file": "portable/sailhex/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped fitting canopy",
+    "pivot": "ground",
+    "preview": "previews/sailhex/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8891e499eb20a52fc45545f1f51044fc811e73df94fa1ed4c33f9418312b133c",
+    "sockets_m": {},
+    "source": "source/sailhex.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "tent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.canvas": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.569,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.236,
+          0
+        ],
+        "size": [
+          1.032,
+          0.472,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sail roll depot from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.569,
+      1.03924
+    ],
+    "file": "portable/sailhex/canvas.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sail roll depot",
+    "pivot": "ground",
+    "preview": "previews/sailhex/canvas.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1951e613ef47c6fe81c88721436d0836faea6db9ec566b0ede5f225dd8f09265",
+    "sockets_m": {},
+    "source": "source/sailhex.py#canvas",
+    "style": "stylized-low-poly",
+    "subcategory": "canvas",
+    "tags": [
+      "bolts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.drying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.828,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3455,
+          0
+        ],
+        "size": [
+          1.032,
+          0.691,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying line courtyard from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.828,
+      1.03924
+    ],
+    "file": "portable/sailhex/drying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying line courtyard",
+    "pivot": "ground",
+    "preview": "previews/sailhex/drying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f9187031a0ffd7a1fcb6e72eb2516e3468feb12aef9dd10874b54862f3c3ec4",
+    "sockets_m": {},
+    "source": "source/sailhex.py#drying",
+    "style": "stylized-low-poly",
+    "subcategory": "drying",
+    "tags": [
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.dye": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.77464,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.252,
+          0
+        ],
+        "size": [
+          1.032,
+          0.504,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canvas dye vats from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.77464,
+      1.03924
+    ],
+    "file": "portable/sailhex/dye.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canvas dye vats",
+    "pivot": "ground",
+    "preview": "previews/sailhex/dye.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fc3cdfd9ca8043717483c32632c299c74e23629eceec57ec157351ba47dcda9",
+    "sockets_m": {},
+    "source": "source/sailhex.py#dye",
+    "style": "stylized-low-poly",
+    "subcategory": "dye",
+    "tags": [
+      "color"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.lofts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.799,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3355,
+          0
+        ],
+        "size": [
+          1.032,
+          0.671,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Attached canvas lofts from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.799,
+      1.03924
+    ],
+    "file": "portable/sailhex/lofts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Attached canvas lofts",
+    "pivot": "ground",
+    "preview": "previews/sailhex/lofts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "492a42b6341ca59daa4b87d9c07836c4473c355825f9d55a371687de5b94e24a",
+    "sockets_m": {},
+    "source": "source/sailhex.py#lofts",
+    "style": "stylized-low-poly",
+    "subcategory": "lofts",
+    "tags": [
+      "studios"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.rig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.9045,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3205,
+          0
+        ],
+        "size": [
+          1.032,
+          0.641,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sail test mast from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.9045,
+      1.03924
+    ],
+    "file": "portable/sailhex/rig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sail test mast",
+    "pivot": "ground",
+    "preview": "previews/sailhex/rig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3abe7881e40ed468181a58dfb6d079721756b7ad7b319e921bd0cfa6802749df",
+    "sockets_m": {},
+    "source": "source/sailhex.py#rig",
+    "style": "stylized-low-poly",
+    "subcategory": "rig",
+    "tags": [
+      "rigging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.rope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.71,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2815,
+          0
+        ],
+        "size": [
+          1.032,
+          0.563,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolt rope winch from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.71,
+      1.03924
+    ],
+    "file": "portable/sailhex/rope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt rope winch",
+    "pivot": "ground",
+    "preview": "previews/sailhex/rope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c39a6360038a1aa24e085176b58e5986a0aa3a3b92472ee6d6af068c971b86d",
+    "sockets_m": {},
+    "source": "source/sailhex.py#rope",
+    "style": "stylized-low-poly",
+    "subcategory": "rope",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sailhex.stitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.55613,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.228,
+          0
+        ],
+        "size": [
+          1.032,
+          0.456,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open stitching table from Miniature Canvas Lofts and Sailyards",
+    "dimensions_m": [
+      1.2,
+      0.55613,
+      1.03924
+    ],
+    "file": "portable/sailhex/stitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open stitching table",
+    "pivot": "ground",
+    "preview": "previews/sailhex/stitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cdbdfebf6e14c785eaa621a9023e38143b7e9f3d442037f6023ea722181bd3c2",
+    "sockets_m": {},
+    "source": "source/sailhex.py#stitch",
+    "style": "stylized-low-poly",
+    "subcategory": "stitch",
+    "tags": [
+      "seams"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "sail",
+      "harbor"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
