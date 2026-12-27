@@ -127,10 +127,14 @@ def spool():
     jaw(0,-.634,.562,1)
 
 
+proxies = {"mast":[proxy(0,.104,0,1.259,.208,1.204),proxy(0,1.109,0,.667,1.93,.667),
+                   proxy(.436,2.119,0,1.821,.264,.497),proxy(1.109,1.473,0,.423,1.088,.41)]}
+
+
 items = {
     pincer: ("Opposing clamp cradle","jaw",(1.91,1.61,1.06),(-4.5,2.89,0,0)),
     cup: ("Four pad lift head","pad",(1.59,1.33,1.32),(-1.5,2.89,0,0)),
-    mast: ("Telescoping hook tower","hook",(1.24,2.21,1.19),(1.5,2.89,0,0)),
+    mast: ("Telescoping hook tower","hook",None,(1.5,2.89,0,0)),
     fork: ("Sliding fork carrier","fork",(1.79,1.73,1.96),(4.5,2.89,0,0)),
     iris: ("Radial docking grip","clutch",(1.47,1.84,1),(-4.5,-2.89,0,0)),
     swing: ("Turnover cradle","pivot",(1.89,1.73,1.07),(-1.5,-2.89,0,0)),
