@@ -1,0 +1,894 @@
+{
+  "forebay.baffle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.7525,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          1.59,
+          0.52,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Serpentine baffles from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.7525,
+      2.0
+    ],
+    "file": "portable/forebay/baffle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Serpentine baffles",
+    "pivot": "ground",
+    "preview": "previews/forebay/baffle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30a85e81146e5a2295f4c8c7188f5e52af473da181d7319a44041ea6350e735c",
+    "sockets_m": {},
+    "source": "source/forebay.py#baffle",
+    "style": "stylized-low-poly",
+    "subcategory": "baffle",
+    "tags": [
+      "settling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.894,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.46499999999999997,
+          0
+        ],
+        "size": [
+          1.59,
+          0.51,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Intake stone comb from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.894,
+      2.0
+    ],
+    "file": "portable/forebay/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Intake stone comb",
+    "pivot": "ground",
+    "preview": "previews/forebay/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "986a79365e0ea0dd5c5021a04327a225ddd550a480006c882419f7b7d0688809",
+    "sockets_m": {},
+    "source": "source/forebay.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.divide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.625,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.412,
+          0
+        ],
+        "size": [
+          0.261,
+          0.416,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.102,
+          0
+        ],
+        "size": [
+          1.626,
+          0.204,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin settling lanes from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.625,
+      2.0
+    ],
+    "file": "portable/forebay/divide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin settling lanes",
+    "pivot": "ground",
+    "preview": "previews/forebay/divide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e118fafecd5c13abafa130b3d708a19200c4292d0eca305d3f4eac66516503ee",
+    "sockets_m": {},
+    "source": "source/forebay.py#divide",
+    "style": "stylized-low-poly",
+    "subcategory": "divide",
+    "tags": [
+      "split"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.forepond": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.7295,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.131,
+          0.445
+        ],
+        "size": [
+          1.622,
+          0.261,
+          1.11
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.149,
+          -0.221
+        ],
+        "size": [
+          1.616,
+          0.298,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.218,
+          -0.442
+        ],
+        "size": [
+          1.616,
+          0.436,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.28700000000000003,
+          -0.663
+        ],
+        "size": [
+          1.616,
+          0.5740000000000001,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.356,
+          -0.884
+        ],
+        "size": [
+          1.616,
+          0.712,
+          0.222
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered inlet pool from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.7295,
+      2.0
+    ],
+    "file": "portable/forebay/forepond.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered inlet pool",
+    "pivot": "ground",
+    "preview": "previews/forebay/forepond.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11a97bb66f93a2eb328a0c18a83878059622addaef78b5a2cdfb60025bad6815",
+    "sockets_m": {},
+    "source": "source/forebay.py#forepond",
+    "style": "stylized-low-poly",
+    "subcategory": "forepond",
+    "tags": [
+      "cascade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.raft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.668,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4155,
+          0
+        ],
+        "size": [
+          1.59,
+          0.41100000000000003,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection float from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.668,
+      2.0
+    ],
+    "file": "portable/forebay/raft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection float",
+    "pivot": "ground",
+    "preview": "previews/forebay/raft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a240eaa62ded5cf0c5e4aba30845570d5076225de9f06a78ac9bb6359aa43116",
+    "sockets_m": {},
+    "source": "source/forebay.py#raft",
+    "style": "stylized-low-poly",
+    "subcategory": "raft",
+    "tags": [
+      "raft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.silt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.556,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3445,
+          0
+        ],
+        "size": [
+          1.59,
+          0.269,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sediment fans from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.556,
+      2.0
+    ],
+    "file": "portable/forebay/silt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sediment fans",
+    "pivot": "ground",
+    "preview": "previews/forebay/silt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f84d4c12b329a1f39b13f5f0e80600839ae5e7bf241cea286d836891e962aed",
+    "sockets_m": {},
+    "source": "source/forebay.py#silt",
+    "style": "stylized-low-poly",
+    "subcategory": "silt",
+    "tags": [
+      "silt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 486,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.skimmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.794,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.46449999999999997,
+          0
+        ],
+        "size": [
+          1.59,
+          0.509,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivoting surface rake from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.794,
+      2.0
+    ],
+    "file": "portable/forebay/skimmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivoting surface rake",
+    "pivot": "ground",
+    "preview": "previews/forebay/skimmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a250e818f0e4a6a15ec389e5ce945dc87fc87d4b234dc06f518047542865eff5",
+    "sockets_m": {},
+    "source": "source/forebay.py#skimmer",
+    "style": "stylized-low-poly",
+    "subcategory": "skimmer",
+    "tags": [
+      "skim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forebay.sump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.578,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.907,
+          0.231,
+          0
+        ],
+        "size": [
+          0.18,
+          0.462,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          1.638,
+          0.21,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3835,
+          0
+        ],
+        "size": [
+          1.59,
+          0.3470000000000001,
+          1.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Circular grit sump from Underground Settling Chambers",
+    "dimensions_m": [
+      2.0,
+      0.578,
+      2.0
+    ],
+    "file": "portable/forebay/sump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Circular grit sump",
+    "pivot": "ground",
+    "preview": "previews/forebay/sump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ed74305d5c906bbb72351404b9b3aa1da64b8cdaed6d4bc6c2702d91cbd3bef",
+    "sockets_m": {},
+    "source": "source/forebay.py#sump",
+    "style": "stylized-low-poly",
+    "subcategory": "sump",
+    "tags": [
+      "sump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

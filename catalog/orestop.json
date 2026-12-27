@@ -1,0 +1,590 @@
+{
+  "orestop.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.829,
+        0.0,
+        -0.753
+      ],
+      [
+        0.829,
+        0.271,
+        0.753
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1355,
+          0
+        ],
+        "size": [
+          1.554,
+          0.271,
+          1.501
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinged rail tongue from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.658,
+      0.271,
+      1.506
+    ],
+    "file": "portable/orestop/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinged rail tongue",
+    "pivot": "ground",
+    "preview": "previews/orestop/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec421cb45947510c0d4034a2c8e1b3ffbb3836a34477f5069c26c4a4543ab2e7",
+    "sockets_m": {},
+    "source": "source/orestop.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "transfer",
+      "bridge",
+      "hinge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.buffers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.886,
+        0.0,
+        -0.591
+      ],
+      [
+        0.886,
+        0.8,
+        0.591
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          1.754,
+          0.8,
+          1.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Impact buffer bed from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.772,
+      0.8,
+      1.182
+    ],
+    "file": "portable/orestop/buffers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Impact buffer bed",
+    "pivot": "ground",
+    "preview": "previews/orestop/buffers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a4ab0dd3a341ef5d4c10207a3b4eb554c999dcd3f033a8fb53b8de297d4b0a6",
+    "sockets_m": {},
+    "source": "source/orestop.py#buffers",
+    "style": "stylized-low-poly",
+    "subcategory": "buffers",
+    "tags": [
+      "springs",
+      "shock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.836,
+        0.0,
+        -0.6975
+      ],
+      [
+        0.836,
+        2.674,
+        0.6975
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.247,
+          0
+        ],
+        "size": [
+          1.614,
+          2.494,
+          1.298
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail deck shaft cage from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.672,
+      2.674,
+      1.395
+    ],
+    "file": "portable/orestop/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail deck shaft cage",
+    "pivot": "ground",
+    "preview": "previews/orestop/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70246e3491fd711d16183a4866052a4092557465ba94fb1a2553bdbf474292e2",
+    "sockets_m": {},
+    "source": "source/orestop.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "open",
+      "cage",
+      "guide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8615,
+        0.0,
+        -0.5315
+      ],
+      [
+        0.8615,
+        1.3475,
+        0.5815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5655,
+          0
+        ],
+        "size": [
+          1.68,
+          1.131,
+          0.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retractable landing chair from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.723,
+      1.3475,
+      1.113
+    ],
+    "file": "portable/orestop/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retractable landing chair",
+    "pivot": "ground",
+    "preview": "previews/orestop/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6affc88188b34828d219aa0593f1aa7ccc3722a810f5f1b3dd59acd2ddec062b",
+    "sockets_m": {},
+    "source": "source/orestop.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "seat",
+      "crosshead",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.chocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.814,
+        0.0,
+        -0.704
+      ],
+      [
+        0.951,
+        0.82575,
+        0.704
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3465,
+          0
+        ],
+        "size": [
+          1.556,
+          0.693,
+          1.383
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel retention pawls from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.765,
+      0.82575,
+      1.408
+    ],
+    "file": "portable/orestop/chocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel retention pawls",
+    "pivot": "ground",
+    "preview": "previews/orestop/chocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "446c2613435c0b9a508469c5da446a820cd845ba2ccc6ade0e2d8789c0b32510",
+    "sockets_m": {},
+    "source": "source/orestop.py#chocks",
+    "style": "stylized-low-poly",
+    "subcategory": "chocks",
+    "tags": [
+      "rail",
+      "chock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9365,
+        0.0,
+        -0.392
+      ],
+      [
+        0.9365,
+        2.206,
+        0.392
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0655,
+          0
+        ],
+        "size": [
+          1.696,
+          2.131,
+          0.378
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding loading barrier from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.873,
+      2.206,
+      0.784
+    ],
+    "file": "portable/orestop/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding loading barrier",
+    "pivot": "ground",
+    "preview": "previews/orestop/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbb05f8664baa2334e825c3dd0344a0d496dc8ed167b469d9e4301cfa109e93d",
+    "sockets_m": {},
+    "source": "source/orestop.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "lattice",
+      "interlock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.pusher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8465,
+        0.0,
+        -0.479
+      ],
+      [
+        0.8465,
+        1.189,
+        0.479
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5755,
+          0
+        ],
+        "size": [
+          1.675,
+          1.151,
+          0.929
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain dog loader from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.693,
+      1.189,
+      0.958
+    ],
+    "file": "portable/orestop/pusher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain dog loader",
+    "pivot": "ground",
+    "preview": "previews/orestop/pusher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "87fc409599d6f8a96858e97831b95877d8573bfe3c245e58be8a10327c9b6131",
+    "sockets_m": {},
+    "source": "source/orestop.py#pusher",
+    "style": "stylized-low-poly",
+    "subcategory": "pusher",
+    "tags": [
+      "pusher",
+      "face"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orestop.wedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5895,
+        0.0,
+        -0.452
+      ],
+      [
+        0.5895,
+        2.433,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1905,
+          0
+        ],
+        "size": [
+          1.003,
+          2.381,
+          0.752
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Opposed arrest wedges from Mine Cage Loading and Arrest Fixtures",
+    "dimensions_m": [
+      1.179,
+      2.433,
+      0.904
+    ],
+    "file": "portable/orestop/wedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Opposed arrest wedges",
+    "pivot": "ground",
+    "preview": "previews/orestop/wedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07b287ff36a0ecda72c493373a0664df3a82cd19f455ed3b70431246e08c2146",
+    "sockets_m": {},
+    "source": "source/orestop.py#wedge",
+    "style": "stylized-low-poly",
+    "subcategory": "wedge",
+    "tags": [
+      "brake",
+      "shoes",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mine",
+      "underground",
+      "shaft",
+      "loading"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

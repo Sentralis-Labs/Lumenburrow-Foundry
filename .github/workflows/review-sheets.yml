@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'showcase/**'
+      - 'catalog/*.json'
       - 'previews/*-contact-sheet.png'
       - 'previews/*-showcase.png'
       - 'tools/review_png.py'

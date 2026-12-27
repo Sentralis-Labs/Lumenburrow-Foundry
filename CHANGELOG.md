@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Underground Settling Chambers, Bypass Inspection Galleries, High Water Refuge Bays, Waterworks Debris Machinery, Waterworks Chain Lift Equipment, Counterweighted Hydraulic Linkages, Hydraulic Puzzle Consoles, Diving Bell Cargo Platform, Mine Shaft Access and Landings, Ore Skip Tipping Machinery, Mine Cage Loading and Arrest Fixtures, Mine Ventilation and Brattices, Mine Tool Service Stations, Rock Support and Convergence Monitors, Mine Pumping and Settling Equipment, Drill Core Sample Archive with GLBs, catalogs and demonstration layouts.
+
 - Added Vanilla Orchid Supports and Tools, Pepper Vine Harvest Equipment, Cinnamon Harvest and Drying Yard, Ginger and Turmeric Beds, Cardamom Terraces and Curing House, Clove Bud Harvest and Grading, Nutmeg Fruit and Mace Harvest, Sesame Sheaves and Seed Collection with GLBs, catalogs and demonstration layouts.
 
 - Added Plaster Room Niches and Beam Sockets, Stone Undercroft Vault Transitions, Oak Attic Frames and Dormers, Courtyard Drains and Rain Chains, Oak Stairwells and Gallery Landings, Timber Shop Service Counters, Tavern Dining Alcoves, Bakehouse Chimneys and Hoods with GLBs, catalogs and demonstration layouts.

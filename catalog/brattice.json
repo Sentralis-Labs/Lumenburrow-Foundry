@@ -1,0 +1,596 @@
+{
+  "brattice.airlock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1205
+      ],
+      [
+        1.0,
+        2.8,
+        0.41736
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.838,
+          1.4,
+          0.041
+        ],
+        "size": [
+          0.324,
+          2.8,
+          0.293
+        ]
+      },
+      {
+        "center": [
+          0.838,
+          1.4,
+          0.041
+        ],
+        "size": [
+          0.324,
+          2.8,
+          0.293
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.487,
+          0.115
+        ],
+        "size": [
+          1.352,
+          0.626,
+          0.531
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reeled crosscut door from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      2.8,
+      0.53786
+    ],
+    "file": "portable/brattice/airlock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reeled crosscut door",
+    "pivot": "ground",
+    "preview": "previews/brattice/airlock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c366d03adc34e9fd389e8b3b9e6aae4e08bdd9de7124b5f02d086d6284eaccfb",
+    "sockets_m": {},
+    "source": "source/brattice.py#airlock",
+    "style": "stylized-low-poly",
+    "subcategory": "airlock",
+    "tags": [
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.451
+      ],
+      [
+        1.0,
+        1.36159,
+        0.451
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.674,
+          0
+        ],
+        "size": [
+          2,
+          1.348,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flexible duct joint from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      1.36159,
+      0.902
+    ],
+    "file": "portable/brattice/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flexible duct joint",
+    "pivot": "ground",
+    "preview": "previews/brattice/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f5bf6c784add803182fede4ce68e34cb423a216e65828444f75d73ceb4a887b",
+    "sockets_m": {},
+    "source": "source/brattice.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "corrugated"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 844,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.cloth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1205
+      ],
+      [
+        1.0,
+        2.8,
+        0.209
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          2,
+          2.8,
+          0.263
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folded canvas brattice from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      2.8,
+      0.3295
+    ],
+    "file": "portable/brattice/cloth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded canvas brattice",
+    "pivot": "ground",
+    "preview": "previews/brattice/cloth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79251a603a673e5c2e5228e962f0a89f8afb6a14b462813e961aa14d9523f2d8",
+    "sockets_m": {},
+    "source": "source/brattice.py#cloth",
+    "style": "stylized-low-poly",
+    "subcategory": "cloth",
+    "tags": [
+      "air",
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.extractor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1205
+      ],
+      [
+        1.0,
+        2.8,
+        0.344
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          2,
+          2.8,
+          0.417
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guarded exhaust rotor from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      2.8,
+      0.4645
+    ],
+    "file": "portable/brattice/extractor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guarded exhaust rotor",
+    "pivot": "ground",
+    "preview": "previews/brattice/extractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fb7e787c180485e75ebe93e2a36d193dd383e307980e59ca0890bcf8181d9f1",
+    "sockets_m": {},
+    "source": "source/brattice.py#extractor",
+    "style": "stylized-low-poly",
+    "subcategory": "extractor",
+    "tags": [
+      "fan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.451
+      ],
+      [
+        1.0,
+        1.64437,
+        0.78131
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7095,
+          0
+        ],
+        "size": [
+          2,
+          1.419,
+          1.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Angled takeoff duct from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      1.64437,
+      1.23231
+    ],
+    "file": "portable/brattice/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Angled takeoff duct",
+    "pivot": "ground",
+    "preview": "previews/brattice/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa02a57f167fdc3c81fe8d5e84b7bc0984a7efee6b8973b46dda1e21219042c6",
+    "sockets_m": {},
+    "source": "source/brattice.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "branch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.louver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1205
+      ],
+      [
+        1.0,
+        2.8,
+        0.3485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          2,
+          2.8,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linked louver stopping from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      2.0,
+      2.8,
+      0.469
+    ],
+    "file": "portable/brattice/louver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linked louver stopping",
+    "pivot": "ground",
+    "preview": "previews/brattice/louver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a5f2b65dfed2e560495a52f35075d4befb982c63830f022303259c8dc80c871",
+    "sockets_m": {},
+    "source": "source/brattice.py#louver",
+    "style": "stylized-low-poly",
+    "subcategory": "louver",
+    "tags": [
+      "damper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.muffler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.56
+      ],
+      [
+        0.747,
+        1.883,
+        0.623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8755,
+          0
+        ],
+        "size": [
+          1.742,
+          1.751,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Baffle discharge box from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      1.747,
+      1.883,
+      1.183
+    ],
+    "file": "portable/brattice/muffler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baffle discharge box",
+    "pivot": "ground",
+    "preview": "previews/brattice/muffler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "079d59145b58aee80d455f55cce9cf0fd48db3f0a1fc477cf6bd13cf558d9be1",
+    "sockets_m": {},
+    "source": "source/brattice.py#muffler",
+    "style": "stylized-low-poly",
+    "subcategory": "muffler",
+    "tags": [
+      "silencer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brattice.scoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.915,
+        0.0,
+        -0.75729
+      ],
+      [
+        1.0,
+        1.71029,
+        0.75729
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.763,
+          0
+        ],
+        "size": [
+          1.887,
+          1.526,
+          1.247
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bellmouth intake from Mine Ventilation and Brattices",
+    "dimensions_m": [
+      1.915,
+      1.71029,
+      1.51458
+    ],
+    "file": "portable/brattice/scoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bellmouth intake",
+    "pivot": "ground",
+    "preview": "previews/brattice/scoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e6d8574dd45f9214fcc3a2295b76b2e4edb5523db16f8337aa9d8385d44bd93",
+    "sockets_m": {},
+    "source": "source/brattice.py#scoop",
+    "style": "stylized-low-poly",
+    "subcategory": "scoop",
+    "tags": [
+      "air",
+      "scoop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "ventilation"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

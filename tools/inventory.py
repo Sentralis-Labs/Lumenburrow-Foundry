@@ -372,6 +372,22 @@ cardamom
 clovefield
 nutmeghull
 sesameyard
+forebay
+bypassbay
+refugewall
+trashrake
+chainwater
+leverwell
+pressurehall
+bellquay
+shaftwalk
+skipdrive
+orestop
+brattice
+minebench
+rockbolt
+sumptrain
+corevault
 snowlab
 galeprobe
 grainhex
@@ -1019,6 +1035,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "corevault": ("corevault.json", "0.1.0"),
+    "sumptrain": ("sumptrain.json", "0.1.0"),
+    "rockbolt": ("rockbolt.json", "0.1.0"),
+    "minebench": ("minebench.json", "0.1.0"),
+    "brattice": ("brattice.json", "0.1.0"),
+    "orestop": ("orestop.json", "0.1.0"),
+    "skipdrive": ("skipdrive.json", "0.1.0"),
+    "shaftwalk": ("shaftwalk.json", "0.1.0"),
+    "bellquay": ("bellquay.json", "0.1.0"),
+    "pressurehall": ("pressurehall.json", "0.1.0"),
+    "leverwell": ("leverwell.json", "0.1.0"),
+    "chainwater": ("chainwater.json", "0.1.0"),
+    "trashrake": ("trashrake.json", "0.1.0"),
+    "refugewall": ("refugewall.json", "0.1.0"),
+    "bypassbay": ("bypassbay.json", "0.1.0"),
+    "forebay": ("forebay.json", "0.1.0"),
     "sesameyard": ("sesameyard.json", "0.1.0"),
     "nutmeghull": ("nutmeghull.json", "0.1.0"),
     "clovefield": ("clovefield.json", "0.1.0"),

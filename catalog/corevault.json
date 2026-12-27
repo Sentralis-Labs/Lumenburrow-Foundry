@@ -1,0 +1,570 @@
+{
+  "corevault.barrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5635,
+        0.0,
+        -0.423
+      ],
+      [
+        0.5635,
+        1.976,
+        0.423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.99,
+          0
+        ],
+        "size": [
+          1.13,
+          1.98,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drill tube stand from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.127,
+      1.976,
+      0.846
+    ],
+    "file": "portable/corevault/barrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drill tube stand",
+    "pivot": "ground",
+    "preview": "previews/corevault/barrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "276d2fa90cf08300acf4bf85636affc6b74a65fd70e0de1ecd265d22699baab8",
+    "sockets_m": {},
+    "source": "source/corevault.py#barrel",
+    "style": "stylized-low-poly",
+    "subcategory": "barrel",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.extractor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7285,
+        0.0,
+        -0.395
+      ],
+      [
+        0.745,
+        1.90944,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.46,
+          1.92,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core barrel ejector from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.4735,
+      1.90944,
+      0.79
+    ],
+    "file": "portable/corevault/extractor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core barrel ejector",
+    "pivot": "ground",
+    "preview": "previews/corevault/extractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "840210ab94473b10692441f5bc355490f2ad178e51265343152c7c3f1942ccbe",
+    "sockets_m": {},
+    "source": "source/corevault.py#extractor",
+    "style": "stylized-low-poly",
+    "subcategory": "extractor",
+    "tags": [
+      "extraction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.logbook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7285,
+        0.0,
+        -0.395
+      ],
+      [
+        0.7285,
+        1.168,
+        0.4005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.585,
+          0
+        ],
+        "size": [
+          1.46,
+          1.17,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core logging table from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.457,
+      1.168,
+      0.7955
+    ],
+    "file": "portable/corevault/logbook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core logging table",
+    "pivot": "ground",
+    "preview": "previews/corevault/logbook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12e9190f307fc1dbe92d4f9fb6e272563aaf722ab2462bfe900c73e2f07b3964",
+    "sockets_m": {},
+    "source": "source/corevault.py#logbook",
+    "style": "stylized-low-poly",
+    "subcategory": "logbook",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.loupe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7285,
+        0.0,
+        -0.395
+      ],
+      [
+        0.7285,
+        1.8582,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.93,
+          0
+        ],
+        "size": [
+          1.46,
+          1.86,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding hand lens from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.457,
+      1.8582,
+      0.79
+    ],
+    "file": "portable/corevault/loupe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding hand lens",
+    "pivot": "ground",
+    "preview": "previews/corevault/loupe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfed20e29e787c08e81bb165ca8dbec14bc229d89a11faad7fce8f8090ea4035",
+    "sockets_m": {},
+    "source": "source/corevault.py#loupe",
+    "style": "stylized-low-poly",
+    "subcategory": "loupe",
+    "tags": [
+      "examination"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.magazine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.735,
+        0.0,
+        -0.406
+      ],
+      [
+        0.735,
+        1.737,
+        0.406
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.87,
+          0
+        ],
+        "size": [
+          1.47,
+          1.74,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample pigeonholes from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.47,
+      1.737,
+      0.812
+    ],
+    "file": "portable/corevault/magazine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample pigeonholes",
+    "pivot": "ground",
+    "preview": "previews/corevault/magazine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e03ce1c94c55f043cf0693b6f93a58f42433b35086cd6c3b7c355ea3727d4905",
+    "sockets_m": {},
+    "source": "source/corevault.py#magazine",
+    "style": "stylized-low-poly",
+    "subcategory": "magazine",
+    "tags": [
+      "archive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.saw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7285,
+        0.0,
+        -0.395
+      ],
+      [
+        0.7285,
+        1.7815,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.46,
+          1.78,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond trim station from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.457,
+      1.7815,
+      0.79
+    ],
+    "file": "portable/corevault/saw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond trim station",
+    "pivot": "ground",
+    "preview": "previews/corevault/saw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02ccadd8f01beeadedb7120bad4f374b682068579027156b33a4a74550109ae4",
+    "sockets_m": {},
+    "source": "source/corevault.py#saw",
+    "style": "stylized-low-poly",
+    "subcategory": "saw",
+    "tags": [
+      "cutting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.tagger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7285,
+        0.0,
+        -0.395
+      ],
+      [
+        0.7285,
+        1.51109,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          1.46,
+          1.52,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Specimen label mill from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.457,
+      1.51109,
+      0.79
+    ],
+    "file": "portable/corevault/tagger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Specimen label mill",
+    "pivot": "ground",
+    "preview": "previews/corevault/tagger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc1d1a5199121fa1314a642f9ca89757ceab5173c40234d3a2d9e7a9326bce30",
+    "sockets_m": {},
+    "source": "source/corevault.py#tagger",
+    "style": "stylized-low-poly",
+    "subcategory": "tagger",
+    "tags": [
+      "marking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "corevault.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9152,
+        0.0,
+        -0.497
+      ],
+      [
+        0.694,
+        1.1962,
+        0.497
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.585,
+          0
+        ],
+        "size": [
+          1.42,
+          1.17,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tray transfer trolley from Drill Core Sample Archive",
+    "dimensions_m": [
+      1.6092,
+      1.1962,
+      0.994
+    ],
+    "file": "portable/corevault/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tray transfer trolley",
+    "pivot": "ground",
+    "preview": "previews/corevault/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9dc74604c8e91bacc053c6d385d74b71f7a1746bd24a02a31d851b928391cccd",
+    "sockets_m": {},
+    "source": "source/corevault.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "transport"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "industrial",
+      "underground"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

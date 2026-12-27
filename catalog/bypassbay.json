@@ -1,0 +1,666 @@
+{
+  "bypassbay.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.742,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.98,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.52,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Expansion coupling from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.742,
+      2.0
+    ],
+    "file": "portable/bypassbay/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Expansion coupling",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7539aaef21ab0775d4d0584ef42ba520e4a9e6552decc1f93c09b2de0098ddb6",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "flex"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.diverter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.812,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.02,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.6,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drop leg diverter from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.812,
+      2.0
+    ],
+    "file": "portable/bypassbay/diverter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop leg diverter",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/diverter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf369b001e30c0646639b6b63f99fd2d43d542a4d043eba14105a660474f62ce",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#diverter",
+    "style": "stylized-low-poly",
+    "subcategory": "diverter",
+    "tags": [
+      "redirect"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.6745,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.955,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.47,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rectangular cleanout from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.6745,
+      2.0
+    ],
+    "file": "portable/bypassbay/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rectangular cleanout",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f599679aa703be600d031bf171e2b203abf18e66f963c23fdfaddfa526692853",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "service"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.73438,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.98,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.52,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sight glass station from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.73438,
+      2.0
+    ],
+    "file": "portable/bypassbay/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sight glass station",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6df32954132e3a7c7c77d653cf911bb5b14f2487841be666b2424a375baeda65",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "port"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.patch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.639,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9299999999999999,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.42,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolted pipe splint from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.639,
+      2.0
+    ],
+    "file": "portable/bypassbay/patch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolted pipe splint",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/patch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6340c240844e8e1d7a2cbe7ee06782d4204bd2a4062c63f7c89987756771b1e",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#patch",
+    "style": "stylized-low-poly",
+    "subcategory": "patch",
+    "tags": [
+      "repair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.riser": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.339,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.28,
+          -0.527
+        ],
+        "size": [
+          2,
+          2.1199999999999997,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High relief branch from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      2.339,
+      2.0
+    ],
+    "file": "portable/bypassbay/riser.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High relief branch",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/riser.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d246f139b9391050825daa31395407e75a2508e5181db1d6880bcc6ea72af9cb",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#riser",
+    "style": "stylized-low-poly",
+    "subcategory": "riser",
+    "tags": [
+      "discharge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.sampler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.63682,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9349999999999999,
+          -0.527
+        ],
+        "size": [
+          2,
+          1.43,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three sample draws from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      1.63682,
+      2.0
+    ],
+    "file": "portable/bypassbay/sampler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three sample draws",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/sampler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "87e146fba759033725479bb2b4c999cd5b5ddb9abb2b722357afe9a93a30eb2c",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#sampler",
+    "style": "stylized-low-poly",
+    "subcategory": "sampler",
+    "tags": [
+      "testing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bypassbay.ventstack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.428,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3150000000000002,
+          -0.527
+        ],
+        "size": [
+          2,
+          2.19,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staggered air vents from Bypass Inspection Galleries",
+    "dimensions_m": [
+      2.0,
+      2.428,
+      2.0
+    ],
+    "file": "portable/bypassbay/ventstack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staggered air vents",
+    "pivot": "ground",
+    "preview": "previews/bypassbay/ventstack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de8fde516614d63a31681c20a74c26cdda697c6d6e63a99dcd9efb193ec6f30f",
+    "sockets_m": {},
+    "source": "source/bypassbay.py#ventstack",
+    "style": "stylized-low-poly",
+    "subcategory": "ventstack",
+    "tags": [
+      "exhaust"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

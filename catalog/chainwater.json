@@ -1,0 +1,746 @@
+{
+  "chainwater.branches": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5085
+      ],
+      [
+        1.0,
+        1.297,
+        0.6045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5655,
+          0
+        ],
+        "size": [
+          1.631,
+          1.131,
+          0.832
+        ]
+      },
+      {
+        "center": [
+          -0.9077500000000001,
+          0.72,
+          0
+        ],
+        "size": [
+          0.1845,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.9077500000000001,
+          0.72,
+          0
+        ],
+        "size": [
+          0.1845,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple hose branch from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      1.297,
+      1.113
+    ],
+    "file": "portable/chainwater/branches.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple hose branch",
+    "pivot": "ground",
+    "preview": "previews/chainwater/branches.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a46bca48ceab8f9bf883ef2e1bf3a5823145fd2282bcf8f1565ab6d2252f5a48",
+    "sockets_m": {},
+    "source": "source/chainwater.py#branches",
+    "style": "stylized-low-poly",
+    "subcategory": "branches",
+    "tags": [
+      "distribution",
+      "fittings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5895
+      ],
+      [
+        0.9305,
+        0.93098,
+        0.5895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4095,
+          0
+        ],
+        "size": [
+          1.819,
+          0.819,
+          1.097
+        ]
+      },
+      {
+        "center": [
+          -0.95475,
+          0.72,
+          0
+        ],
+        "size": [
+          0.09050000000000002,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outlet water curtain from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      1.9305,
+      0.93098,
+      1.179
+    ],
+    "file": "portable/chainwater/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outlet water curtain",
+    "pivot": "ground",
+    "preview": "previews/chainwater/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a4786ba00cdeeff7d7cc04a89d5208c14c42096c15b36a1f6113b2c03f3c310",
+    "sockets_m": {},
+    "source": "source/chainwater.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "spray",
+      "discharge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.cushion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -0.514
+      ],
+      [
+        1.0,
+        1.805,
+        0.514
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.809,
+          0
+        ],
+        "size": [
+          1.029,
+          1.618,
+          1.019
+        ]
+      },
+      {
+        "center": [
+          -0.75725,
+          0.72,
+          0
+        ],
+        "size": [
+          0.48550000000000004,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.75725,
+          0.72,
+          0
+        ],
+        "size": [
+          0.48550000000000004,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air cushion dome from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      1.805,
+      1.028
+    ],
+    "file": "portable/chainwater/cushion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air cushion dome",
+    "pivot": "ground",
+    "preview": "previews/chainwater/cushion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a055ab6f27a4a208e896c514d3d78b6ac026e7588b302bee6e6d4df2058995dc",
+    "sockets_m": {},
+    "source": "source/chainwater.py#cushion",
+    "style": "stylized-low-poly",
+    "subcategory": "cushion",
+    "tags": [
+      "pulse",
+      "chamber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.downcomer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.479
+      ],
+      [
+        1.0,
+        2.704,
+        0.479
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.309,
+          0
+        ],
+        "size": [
+          1.186,
+          2.618,
+          0.851
+        ]
+      },
+      {
+        "center": [
+          -0.7965,
+          2.45,
+          0
+        ],
+        "size": [
+          0.40700000000000003,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.7965,
+          0.72,
+          0
+        ],
+        "size": [
+          0.40700000000000003,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flanged delivery downcomer from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      2.704,
+      0.958
+    ],
+    "file": "portable/chainwater/downcomer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flanged delivery downcomer",
+    "pivot": "ground",
+    "preview": "previews/chainwater/downcomer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b0b8890764211f92851220618e6f3b9ce3dc285f849422cf5035c1a0ba8f1b5",
+    "sockets_m": {},
+    "source": "source/chainwater.py#downcomer",
+    "style": "stylized-low-poly",
+    "subcategory": "downcomer",
+    "tags": [
+      "drop",
+      "pipe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.drive": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.881,
+        0.0,
+        -0.806
+      ],
+      [
+        1.0,
+        1.69375,
+        0.806
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.784,
+          0
+        ],
+        "size": [
+          1.571,
+          1.568,
+          1.493
+        ]
+      },
+      {
+        "center": [
+          0.8927499999999999,
+          0.92,
+          0
+        ],
+        "size": [
+          0.21450000000000002,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Undershot paddle drum from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      1.881,
+      1.69375,
+      1.612
+    ],
+    "file": "portable/chainwater/drive.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Undershot paddle drum",
+    "pivot": "ground",
+    "preview": "previews/chainwater/drive.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b98c16fbc4417f50b08bb2fd929f9dbfa842a6f652f5e099014fcbd84bfb4f1e",
+    "sockets_m": {},
+    "source": "source/chainwater.py#drive",
+    "style": "stylized-low-poly",
+    "subcategory": "drive",
+    "tags": [
+      "rotor",
+      "current"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.elevator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.7935
+      ],
+      [
+        1.0,
+        3.16001,
+        0.7935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5545,
+          0
+        ],
+        "size": [
+          1.453,
+          3.109,
+          1.211
+        ]
+      },
+      {
+        "center": [
+          -0.8632500000000001,
+          2.82,
+          0
+        ],
+        "size": [
+          0.27349999999999997,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.8632500000000001,
+          2.45,
+          0
+        ],
+        "size": [
+          0.27349999999999997,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scoop chain elevator from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      3.16001,
+      1.587
+    ],
+    "file": "portable/chainwater/elevator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scoop chain elevator",
+    "pivot": "ground",
+    "preview": "previews/chainwater/elevator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8abbca2432e9f0fdb1df0a669c449d38107b6c1b4d66218065b7b26349341882",
+    "sockets_m": {},
+    "source": "source/chainwater.py#elevator",
+    "style": "stylized-low-poly",
+    "subcategory": "elevator",
+    "tags": [
+      "pinned",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 1212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.loop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.4105
+      ],
+      [
+        1.0,
+        1.829,
+        0.4105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8815,
+          0
+        ],
+        "size": [
+          1.373,
+          1.763,
+          0.623
+        ]
+      },
+      {
+        "center": [
+          -0.84325,
+          0.72,
+          0
+        ],
+        "size": [
+          0.3135,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.84325,
+          0.72,
+          0
+        ],
+        "size": [
+          0.3135,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pipe expansion saddle from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      1.829,
+      0.821
+    ],
+    "file": "portable/chainwater/loop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pipe expansion saddle",
+    "pivot": "ground",
+    "preview": "previews/chainwater/loop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9af773f457e5d2989d377bca09eb02d44d2fe9327bdfeb376fbd2033df5d4749",
+    "sockets_m": {},
+    "source": "source/chainwater.py#loop",
+    "style": "stylized-low-poly",
+    "subcategory": "loop",
+    "tags": [
+      "expansion",
+      "joint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainwater.transmission": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.594
+      ],
+      [
+        1.0,
+        3.1465,
+        0.594
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.552,
+          0
+        ],
+        "size": [
+          1.426,
+          3.104,
+          0.996
+        ]
+      },
+      {
+        "center": [
+          -0.8565,
+          0.92,
+          0
+        ],
+        "size": [
+          0.28700000000000003,
+          0.251,
+          0.251
+        ]
+      },
+      {
+        "center": [
+          0.8565,
+          2.82,
+          0
+        ],
+        "size": [
+          0.28700000000000003,
+          0.251,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised drive transmission from Waterworks Chain Lift Equipment",
+    "dimensions_m": [
+      2.0,
+      3.1465,
+      1.188
+    ],
+    "file": "portable/chainwater/transmission.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised drive transmission",
+    "pivot": "ground",
+    "preview": "previews/chainwater/transmission.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "edf209442032f7a3266921ef0b5dd0f35ae75bee34972256b45ee180eee40a06",
+    "sockets_m": {},
+    "source": "source/chainwater.py#transmission",
+    "style": "stylized-low-poly",
+    "subcategory": "transmission",
+    "tags": [
+      "belt",
+      "bearings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "waterworks",
+      "mining"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

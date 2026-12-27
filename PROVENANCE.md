@@ -935,3 +935,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Clove Bud Harvest and Grading | source/clovefield.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
 | Nutmeg Fruit and Mace Harvest | source/nutmeghull.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
 | Sesame Sheaves and Seed Collection | source/sesameyard.py, source/mesh.py | Original AI-assisted crop and harvest scenery. No third-party material. |
+| Underground Settling Chambers | source/forebay.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Bypass Inspection Galleries | source/bypassbay.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| High Water Refuge Bays | source/refugewall.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Waterworks Debris Machinery | source/trashrake.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Waterworks Chain Lift Equipment | source/chainwater.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Counterweighted Hydraulic Linkages | source/leverwell.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Hydraulic Puzzle Consoles | source/pressurehall.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Diving Bell Cargo Platform | source/bellquay.py, source/mesh.py | Original AI-assisted subterranean waterworks. No third-party material. |
+| Mine Shaft Access and Landings | source/shaftwalk.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Ore Skip Tipping Machinery | source/skipdrive.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Mine Cage Loading and Arrest Fixtures | source/orestop.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Mine Ventilation and Brattices | source/brattice.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Mine Tool Service Stations | source/minebench.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Rock Support and Convergence Monitors | source/rockbolt.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Mine Pumping and Settling Equipment | source/sumptrain.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Drill Core Sample Archive | source/corevault.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
