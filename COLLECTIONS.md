@@ -414,6 +414,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) · [Models](portable/vesperkey) · [Demo](previews/vesperkey/vesperkey-v0.1.0-preview.png) · [Guide](docs/VESPERKEY.md)
 
+[Cereal Field Conditions and Harvest Aftermath](showcase/oatfield-v0.1.0-contact-sheet.png) · [Models](portable/oatfield) · [Demo](previews/oatfield/oatfield-v0.1.0-preview.png) · [Guide](docs/OATFIELD.md)
+
 [Ceremonial Armory Displays](showcase/kestrel-v0.1.0-contact-sheet.png) · [Models](portable/kestrel) · [Demo](previews/kestrel/kestrel-v0.1.0-preview.png) · [Guide](docs/KESTREL.md)
 
 [Chained Communal Reading Bays](showcase/chainfolio-v0.1.0-contact-sheet.png) · [Models](portable/chainfolio) · [Demo](previews/chainfolio/chainfolio-v0.1.0-preview.png) · [Guide](docs/CHAINFOLIO.md)
@@ -766,6 +768,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
 
+[Draft Collars and Yoke Workshop](showcase/fieldyoke-v0.1.0-contact-sheet.png) · [Models](portable/fieldyoke) · [Demo](previews/fieldyoke/fieldyoke-v0.1.0-preview.png) · [Guide](docs/FIELDYOKE.md)
+
 [Dragon Air Race Tiles](showcase/skycourse-v0.1.0-contact-sheet.png) · [Tiles](portable/skycourse) · [Godot render](previews/skycourse/skycourse-v0.1.0-showcase.png) · [Setup](docs/SKYCOURSE.md)
 
 [Dragon Fruit Harvest Sprites](showcase/pitayapick-v0.1.0-contact-sheet.png) · [Sprites](portable/pitayapick) · [Godot render](previews/pitayapick/pitayapick-v0.1.0-showcase.png) · [Setup](docs/PITAYAPICK.md)
@@ -934,6 +938,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) · [Sprites](portable/hedgefield) · [Godot render](previews/hedgefield/hedgefield-v0.1.0-showcase.png) · [Setup](docs/HEDGEFIELD.md)
 
+[Feed Preparation and Transfer](showcase/feedfloor-v0.1.0-contact-sheet.png) · [Models](portable/feedfloor) · [Demo](previews/feedfloor/feedfloor-v0.1.0-preview.png) · [Guide](docs/FEEDFLOOR.md)
+
 [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) · [Models](portable/quillcap) · [Demo](previews/quillcap/quillcap-v0.1.0-preview.png) · [Guide](docs/QUILLCAP.md)
 
 [Fen Carr Shrubs and Wet Woodland](showcase/carrwood-v0.1.0-contact-sheet.png) · [Models](portable/carrwood) · [Demo](previews/carrwood/carrwood-v0.1.0-preview.png) · [Guide](docs/CARRWOOD.md)
@@ -1001,6 +1007,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) · [Sprite strips](portable/meadowflight) · [Godot frame capture](previews/meadowflight/meadowflight-v0.1.0-showcase.png) · [Animation guide](docs/MEADOWFLIGHT.md)
 
 [Flying Jellyfish Ferry](showcase/cloudmedusa-v0.1.0-contact-sheet.png) · [Models](portable/cloudmedusa) · [Demo](previews/cloudmedusa/cloudmedusa-v0.1.0-preview.png) · [Guide](docs/CLOUDMEDUSA.md)
+
+[Fodder Chopping and Mixing Machinery](showcase/foddercut-v0.1.0-contact-sheet.png) · [Models](portable/foddercut) · [Demo](previews/foddercut/foddercut-v0.1.0-preview.png) · [Guide](docs/FODDERCUT.md)
 
 [Forest Adventure Park Equipment](showcase/zipwake-v0.1.0-contact-sheet.png) · [Models](portable/zipwake) · [Demo](previews/zipwake/zipwake-v0.1.0-preview.png) · [Guide](docs/ZIPWAKE.md)
 
@@ -1158,6 +1166,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Vampire Manor](showcase/duskcourt-v0.1.0-contact-sheet.png) · [Models](portable/duskcourt) · [Demo](previews/duskcourt/duskcourt-v0.1.0-preview.png) · [Guide](docs/DUSKCOURT.md)
 
+[Grain Cleaning and Grading](showcase/grainclean-v0.1.0-contact-sheet.png) · [Models](portable/grainclean) · [Demo](previews/grainclean/grainclean-v0.1.0-preview.png) · [Guide](docs/GRAINCLEAN.md)
+
 [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
 
 [Grain Field Tractor Track Tiles](showcase/stubblelane-v0.1.0-contact-sheet.png) · [Tiles](portable/stubblelane) · [Godot render](previews/stubblelane/stubblelane-v0.1.0-showcase.png) · [Setup](docs/STUBBLELANE.md)
@@ -1209,6 +1219,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
 
 [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) · [Sprites](portable/fangroom) · [Godot render](previews/fangroom/fangroom-v0.1.0-showcase.png) · [Setup](docs/FANGROOM.md)
+
+[Hay Curing Frames and Covers](showcase/hayrack-v0.1.0-contact-sheet.png) · [Models](portable/hayrack) · [Demo](previews/hayrack/hayrack-v0.1.0-preview.png) · [Guide](docs/HAYRACK.md)
+
+[Hayloft Storage and Handling](showcase/hayloft-v0.1.0-contact-sheet.png) · [Models](portable/hayloft) · [Demo](previews/hayloft/hayloft-v0.1.0-preview.png) · [Guide](docs/HAYLOFT.md)
 
 [Hazel Coppice and Understory](showcase/hazelwood-v0.1.0-contact-sheet.png) · [Models](portable/hazelwood) · [Demo](previews/hazelwood/hazelwood-v0.1.0-preview.png) · [Guide](docs/HAZELWOOD.md)
 
@@ -1403,6 +1417,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Linen Processing Tools](showcase/bastwood-v0.1.0-contact-sheet.png) · [Models](portable/bastwood) · [Demo](previews/bastwood/bastwood-v0.1.0-preview.png) · [Guide](docs/BASTWOOD.md)
 
 [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) · [Models](portable/fellbeck) · [Demo](previews/fellbeck/fellbeck-v0.1.0-preview.png) · [Guide](docs/FELLBECK.md)
+
+[Livestock Transfer Lanes](showcase/stocklane-v0.1.0-contact-sheet.png) · [Models](portable/stocklane) · [Demo](previews/stocklane/stocklane-v0.1.0-preview.png) · [Guide](docs/STOCKLANE.md)
 
 [Living Furniture Mimics](showcase/bitewood-v0.1.0-contact-sheet.png) · [Models](portable/bitewood) · [Demo](previews/bitewood/bitewood-v0.1.0-preview.png) · [Guide](docs/BITEWOOD.md)
 
@@ -1908,11 +1924,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Owl Fortress Wall Tiles](showcase/leafhold-v0.1.0-contact-sheet.png) · [Tiles](portable/leafhold) · [Godot render](previews/leafhold/leafhold-v0.1.0-showcase.png) · [Setup](docs/LEAFHOLD.md)
 
+[Ox Team Shelter and Wide Yoke Bays](showcase/oxhouse-v0.1.0-contact-sheet.png) · [Models](portable/oxhouse) · [Demo](previews/oxhouse/oxhouse-v0.1.0-preview.png) · [Guide](docs/OXHOUSE.md)
+
 [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) · [Models](portable/oysterline) · [Demo](previews/oysterline/oysterline-v0.1.0-preview.png) · [Guide](docs/OYSTERLINE.md)
 
 ## P
 
 [Pack and Herd Goats](showcase/cragbleat-v0.1.0-contact-sheet.png) · [Models](portable/cragbleat) · [Demo](previews/cragbleat/cragbleat-v0.1.0-preview.png) · [Guide](docs/CRAGBLEAT.md)
+
+[Pack Mule Rest Bays and Saddle Clearance](showcase/mulebay-v0.1.0-contact-sheet.png) · [Models](portable/mulebay) · [Demo](previews/mulebay/mulebay-v0.1.0-preview.png) · [Guide](docs/MULEBAY.md)
 
 [Painted Alien Garden](showcase/xenobloom-v0.1.0-contact-sheet.png) · [Models](portable/xenobloom) · [Demo](previews/xenobloom/xenobloom-v0.1.0-preview.png) · [Guide](docs/XENOBLOOM.md)
 
@@ -2009,6 +2029,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Parkour Obstacles](showcase/vaultstep-v0.1.0-contact-sheet.png) · [Models](portable/vaultstep) · [Demo](previews/vaultstep/vaultstep-v0.1.0-preview.png) · [Guide](docs/VAULTSTEP.md)
 
 [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) · [Models](portable/nouvelle) · [Demo](previews/nouvelle/nouvelle-v0.1.0-preview.png) · [Guide](docs/NOUVELLE.md)
+
+[Pasture Drinking Stations](showcase/drinkpad-v0.1.0-contact-sheet.png) · [Models](portable/drinkpad) · [Demo](previews/drinkpad/drinkpad-v0.1.0-preview.png) · [Guide](docs/DRINKPAD.md)
+
+[Pasture Pond Access and Bank Protection](showcase/grazepond-v0.1.0-contact-sheet.png) · [Models](portable/grazepond) · [Demo](previews/grazepond/grazepond-v0.1.0-preview.png) · [Guide](docs/GRAZEPOND.md)
 
 [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) · [Models](portable/delfbloom) · [Demo](previews/delfbloom/delfbloom-v0.1.0-preview.png) · [Guide](docs/DELFBLOOM.md)
 
@@ -2288,6 +2312,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Roadside Motel Sprites](showcase/nightkey-v0.1.0-contact-sheet.png) · [Sprites](portable/nightkey) · [Godot render](previews/nightkey/nightkey-v0.1.0-showcase.png) · [Setup](docs/NIGHTKEY.md)
 
+[Roadside Rest Paddocks](showcase/restpen-v0.1.0-contact-sheet.png) · [Models](portable/restpen) · [Demo](previews/restpen/restpen-v0.1.0-preview.png) · [Guide](docs/RESTPEN.md)
+
 [Roadside Rest Stop](showcase/wayside-v0.1.0-contact-sheet.png) · [Models](portable/wayside) · [Demo](previews/wayside/wayside-v0.1.0-preview.png) · [Guide](docs/WAYSIDE.md)
 
 [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) · [Models](portable/boghitch) · [Demo](previews/boghitch/boghitch-v0.1.0-preview.png) · [Guide](docs/BOGHITCH.md)
@@ -2488,6 +2514,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) · [Sprites](portable/pawpost) · [Godot render](previews/pawpost/pawpost-v0.1.0-showcase.png) · [Setup](docs/PAWPOST.md)
 
+[Small Grain Stands and Seed Heads](showcase/grainpatch-v0.1.0-contact-sheet.png) · [Models](portable/grainpatch) · [Demo](previews/grainpatch/grainpatch-v0.1.0-preview.png) · [Guide](docs/GRAINPATCH.md)
+
+[Smallholder Grain Stores](showcase/grainbin-v0.1.0-contact-sheet.png) · [Models](portable/grainbin) · [Demo](previews/grainbin/grainbin-v0.1.0-preview.png) · [Guide](docs/GRAINBIN.md)
+
 [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) · [Models](portable/mossrein) · [Demo](previews/mossrein/mossrein-v0.1.0-preview.png) · [Guide](docs/MOSSREIN.md)
 
 [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) · [Sprites](portable/shellstride) · [Godot render](previews/shellstride/shellstride-v0.1.0-showcase.png) · [Setup](docs/SHELLSTRIDE.md)
@@ -2641,6 +2671,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Swan Ballet Sprites](showcase/swanbow-v0.1.0-contact-sheet.png) · [Sprites](portable/swanbow) · [Godot render](previews/swanbow/swanbow-v0.1.0-showcase.png) · [Setup](docs/SWANBOW.md)
 
 ## T
+
+[Tack Cleaning and Drying Fixtures](showcase/tackwash-v0.1.0-contact-sheet.png) · [Models](portable/tackwash) · [Demo](previews/tackwash/tackwash-v0.1.0-preview.png) · [Guide](docs/TACKWASH.md)
 
 [Tailor’s Fitting Room](showcase/hemshop-v0.1.0-contact-sheet.png) · [Models](portable/hemshop) · [Demo](previews/hemshop/hemshop-v0.1.0-preview.png) · [Guide](docs/HEMSHOP.md)
 

@@ -1039,3 +1039,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Orchard Wind and Wildlife Covers | source/fruitcloak.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
 | Orchard Scion Storage and Records | source/scioncase.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
 | Orchard Limb Supports and Braces | source/treebrace.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Small Grain Stands and Seed Heads | source/grainpatch.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Cereal Field Conditions and Harvest Aftermath | source/oatfield.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Hay Curing Frames and Covers | source/hayrack.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Hayloft Storage and Handling | source/hayloft.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Grain Cleaning and Grading | source/grainclean.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Feed Preparation and Transfer | source/feedfloor.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Fodder Chopping and Mixing Machinery | source/foddercut.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Smallholder Grain Stores | source/grainbin.py, source/mesh.py | Original AI-assisted grain and feed equipment. No third-party material. |
+| Ox Team Shelter and Wide Yoke Bays | source/oxhouse.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Pack Mule Rest Bays and Saddle Clearance | source/mulebay.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Livestock Transfer Lanes | source/stocklane.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Roadside Rest Paddocks | source/restpen.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Tack Cleaning and Drying Fixtures | source/tackwash.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Draft Collars and Yoke Workshop | source/fieldyoke.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Pasture Drinking Stations | source/drinkpad.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Pasture Pond Access and Bank Protection | source/grazepond.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |

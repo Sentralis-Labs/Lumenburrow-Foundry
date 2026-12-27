@@ -1,0 +1,570 @@
+{
+  "grainbin.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63507,
+        0,
+        -0.568
+      ],
+      [
+        0.63507,
+        1.365,
+        0.568
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.685,
+          0
+        ],
+        "size": [
+          1.08,
+          1.37,
+          1.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven grain hamper from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.27014,
+      1.365,
+      1.136
+    ],
+    "file": "portable/grainbin/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven grain hamper",
+    "pivot": "ground",
+    "preview": "previews/grainbin/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab3afbf00221ed90099b439371b831e645ec98a740aa114afa08ecf7fe83593f",
+    "sockets_m": {},
+    "source": "source/grainbin.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.binbank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7745,
+        0.0,
+        -0.3735
+      ],
+      [
+        0.7745,
+        1.528,
+        0.4745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.765,
+          0
+        ],
+        "size": [
+          1.55,
+          1.53,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three grain dispensers from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.549,
+      1.528,
+      0.848
+    ],
+    "file": "portable/grainbin/binbank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three grain dispensers",
+    "pivot": "ground",
+    "preview": "previews/grainbin/binbank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c949a2cef1ef7e3a1c9fbe4ef18a6dc75f700613dd858a027eabbfe32a8ca4a0",
+    "sockets_m": {},
+    "source": "source/grainbin.py#binbank",
+    "style": "stylized-low-poly",
+    "subcategory": "binbank",
+    "tags": [
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.crib": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8155,
+        0,
+        -0.63221
+      ],
+      [
+        0.8155,
+        2.012,
+        0.63221
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.005,
+          0
+        ],
+        "size": [
+          1.49,
+          2.01,
+          1.12
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vented corn crib from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.631,
+      2.012,
+      1.26442
+    ],
+    "file": "portable/grainbin/crib.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vented corn crib",
+    "pivot": "ground",
+    "preview": "previews/grainbin/crib.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32897a33b0e3474d98e1c132783ab6d53d6cf74d319f9c4d0183db82998b86ad",
+    "sockets_m": {},
+    "source": "source/grainbin.py#crib",
+    "style": "stylized-low-poly",
+    "subcategory": "crib",
+    "tags": [
+      "air"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 834,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.granary": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.884,
+        0,
+        -0.716
+      ],
+      [
+        0.884,
+        2.159,
+        0.716
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          1.45,
+          2.1,
+          1.12
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staddle stone granary from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.768,
+      2.159,
+      1.432
+    ],
+    "file": "portable/grainbin/granary.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staddle stone granary",
+    "pivot": "ground",
+    "preview": "previews/grainbin/granary.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf9e559b86329c9a4fea27e3698156cbadc71b22bcd05377e4c7ad675337a506",
+    "sockets_m": {},
+    "source": "source/grainbin.py#granary",
+    "style": "stylized-low-poly",
+    "subcategory": "granary",
+    "tags": [
+      "wood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.granpit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.901,
+        0,
+        -0.8569
+      ],
+      [
+        0.901,
+        0.608,
+        0.8569
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          1.74,
+          0.62,
+          1.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunken reserve lid from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.802,
+      0.608,
+      1.7138
+    ],
+    "file": "portable/grainbin/granpit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunken reserve lid",
+    "pivot": "ground",
+    "preview": "previews/grainbin/granpit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23569f7619b32c7b9d3c7fc2fbddcddd99a3d906e3e1de05d34c2b439c5d4d47",
+    "sockets_m": {},
+    "source": "source/grainbin.py#granpit",
+    "style": "stylized-low-poly",
+    "subcategory": "granpit",
+    "tags": [
+      "cache"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.jar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.69439,
+        0,
+        -0.601
+      ],
+      [
+        0.69439,
+        1.6,
+        0.601
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8,
+          0
+        ],
+        "size": [
+          1.12,
+          1.6,
+          1.12
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed storage jar from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.38878,
+      1.6,
+      1.202
+    ],
+    "file": "portable/grainbin/jar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed storage jar",
+    "pivot": "ground",
+    "preview": "previews/grainbin/jar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70f53723327969dd14d03ed94897fafbfbbf24f3f876b1d73e3a2db6817e9194",
+    "sockets_m": {},
+    "source": "source/grainbin.py#jar",
+    "style": "stylized-low-poly",
+    "subcategory": "jar",
+    "tags": [
+      "clay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.silo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.673,
+        0,
+        -0.673
+      ],
+      [
+        0.673,
+        2.355,
+        0.7315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.175,
+          0
+        ],
+        "size": [
+          1.14,
+          2.35,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed yard silo from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.346,
+      2.355,
+      1.4045
+    ],
+    "file": "portable/grainbin/silo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed yard silo",
+    "pivot": "ground",
+    "preview": "previews/grainbin/silo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eebb8f8835486e33bf50ab9f922e34c4cf135e249ec938462dfcb9a433976b7d",
+    "sockets_m": {},
+    "source": "source/grainbin.py#silo",
+    "style": "stylized-low-poly",
+    "subcategory": "silo",
+    "tags": [
+      "metal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainbin.silohood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.763,
+        0.0,
+        -0.763
+      ],
+      [
+        0.763,
+        2.117,
+        0.763
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.06,
+          0
+        ],
+        "size": [
+          1.42,
+          2.12,
+          1.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised gravity bin from Smallholder Grain Stores",
+    "dimensions_m": [
+      1.526,
+      2.117,
+      1.526
+    ],
+    "file": "portable/grainbin/silohood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised gravity bin",
+    "pivot": "ground",
+    "preview": "previews/grainbin/silohood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "794f6584c0ad74d11e32bb6e88bac7d0f351e696f46ffa2f80d3a95a41e2e005",
+    "sockets_m": {},
+    "source": "source/grainbin.py#silohood",
+    "style": "stylized-low-poly",
+    "subcategory": "silohood",
+    "tags": [
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "fodder"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
