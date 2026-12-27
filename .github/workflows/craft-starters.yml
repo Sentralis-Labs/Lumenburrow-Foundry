@@ -63,11 +63,10 @@ jobs:
           path=Path("build")/(mode+"-v0.1.0-showcase.png")
           path.write_bytes(compact(Path("build/play"+mode+"/review.png").read_bytes()))
           check(path)
-          if not (Path("showcase") / path.name).exists():
-              import base64
-              data=base64.b64encode(path.read_bytes()).decode()
-              for i in range(0,len(data),3000):
-                  print("REVIEW",mode,data[i:i+3000])
+          approved=Path("showcase") / path.name
+          check(approved)
+          if path.read_bytes() != approved.read_bytes():
+              raise ValueError(f"Review changed game screenshot: {path}")
           PY
           done
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
