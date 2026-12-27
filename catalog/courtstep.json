@@ -1,0 +1,734 @@
+{
+  "courtstep.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.3105
+      ],
+      [
+        1.5,
+        2.6435,
+        0.2065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.281,
+          1.191,
+          0
+        ],
+        "size": [
+          0.164,
+          2.38,
+          0.17
+        ]
+      },
+      {
+        "center": [
+          1.281,
+          1.191,
+          0
+        ],
+        "size": [
+          0.164,
+          2.38,
+          0.17
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.517,
+          -0.552
+        ],
+        "size": [
+          2.934,
+          0.197,
+          1.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lower arrival pergola from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      2.6435,
+      1.517
+    ],
+    "file": "portable/courtstep/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lower arrival pergola",
+    "pivot": "ground",
+    "preview": "previews/courtstep/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d0c6f196bd607eba53bc56da21aad3c09dcedc8658d9a9ac9067c88318d1e977",
+    "sockets_m": {},
+    "source": "source/courtstep.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "slatted",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.8227,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.2,
+          0.075,
+          0
+        ],
+        "size": [
+          0.6,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.2,
+          0.45,
+          0
+        ],
+        "size": [
+          0.6,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.72,
+          0.15,
+          0
+        ],
+        "size": [
+          0.36,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.36,
+          0.22499999999999998,
+          0
+        ],
+        "size": [
+          0.36,
+          0.44999999999999996,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.3,
+          0
+        ],
+        "size": [
+          0.36,
+          0.6,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.3600000000000001,
+          0.375,
+          0
+        ],
+        "size": [
+          0.36,
+          0.75,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.72,
+          0.44999999999999996,
+          0
+        ],
+        "size": [
+          0.36,
+          0.8999999999999999,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.171,
+          -1.27
+        ],
+        "size": [
+          1.763,
+          0.957,
+          0.118
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.171,
+          1.27
+        ],
+        "size": [
+          1.763,
+          0.957,
+          0.118
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double landing court flight from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      1.8227,
+      3.0
+    ],
+    "file": "portable/courtstep/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double landing court flight",
+    "pivot": "ground",
+    "preview": "previews/courtstep/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a1c038fad7ba3d36819a48778d7368209015929bebc230d0f7aafdb27b8e0fd",
+    "sockets_m": {},
+    "source": "source/courtstep.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "five",
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.mosaics": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.15,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garden tile threshold from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      0.15,
+      3.0
+    ],
+    "file": "portable/courtstep/mosaics.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garden tile threshold",
+    "pivot": "ground",
+    "preview": "previews/courtstep/mosaics.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b174f7fa12c94b9dcc2c6607a0093844b7025dc88da9e5b429372ac571a601b8",
+    "sockets_m": {},
+    "source": "source/courtstep.py#mosaics",
+    "style": "stylized-low-poly",
+    "subcategory": "mosaics",
+    "tags": [
+      "floor",
+      "border"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.numbers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3795,
+        0.0,
+        -0.219
+      ],
+      [
+        0.3795,
+        1.6705,
+        0.219
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.803,
+          0
+        ],
+        "size": [
+          0.439,
+          1.606,
+          0.316
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Apartment tally marker from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      0.759,
+      1.6705,
+      0.438
+    ],
+    "file": "portable/courtstep/numbers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Apartment tally marker",
+    "pivot": "ground",
+    "preview": "previews/courtstep/numbers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9bdb7e02b3217075c18a9d1432e378a8f66f1244a6f625d413984326ae7c7d49",
+    "sockets_m": {},
+    "source": "source/courtstep.py#numbers",
+    "style": "stylized-low-poly",
+    "subcategory": "numbers",
+    "tags": [
+      "number",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.oriel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.143
+      ],
+      [
+        1.5,
+        2.75,
+        0.659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          3,
+          2.75,
+          0.234
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.535,
+          0.369
+        ],
+        "size": [
+          2.12,
+          1.476,
+          0.467
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canted garden window from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.802
+    ],
+    "file": "portable/courtstep/oriel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canted garden window",
+    "pivot": "ground",
+    "preview": "previews/courtstep/oriel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b9b20dc1e65b61ed03e0c9c2a97eb3ff8825d4b0688c0177695566e19491e82",
+    "sockets_m": {},
+    "source": "source/courtstep.py#oriel",
+    "style": "stylized-low-poly",
+    "subcategory": "oriel",
+    "tags": [
+      "projecting",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.21
+      ],
+      [
+        1.5,
+        2.75,
+        0.267
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.116,
+          1.07,
+          0
+        ],
+        "size": [
+          0.76,
+          2.14,
+          0.361
+        ]
+      },
+      {
+        "center": [
+          1.116,
+          1.07,
+          0
+        ],
+        "size": [
+          0.76,
+          2.14,
+          0.361
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.445,
+          0
+        ],
+        "size": [
+          3,
+          0.61,
+          0.371
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pair of flower jambs from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.477
+    ],
+    "file": "portable/courtstep/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pair of flower jambs",
+    "pivot": "ground",
+    "preview": "previews/courtstep/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "baac179c58301692fbce0bbc81098d0eacec7bcae96436c08e7f880bb7c0bf09",
+    "sockets_m": {},
+    "source": "source/courtstep.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "door",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.seats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7955,
+        0.0,
+        -0.2505
+      ],
+      [
+        0.7955,
+        1.0075,
+        0.2505
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3105,
+          0
+        ],
+        "size": [
+          1.452,
+          0.621,
+          0.483
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Neighbor rail seat from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      1.591,
+      1.0075,
+      0.501
+    ],
+    "file": "portable/courtstep/seats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Neighbor rail seat",
+    "pivot": "ground",
+    "preview": "previews/courtstep/seats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18039c4bb653a93b52c13eab4c02e1b147e64cda58b2bc774838899089851023",
+    "sockets_m": {},
+    "source": "source/courtstep.py#seats",
+    "style": "stylized-low-poly",
+    "subcategory": "seats",
+    "tags": [
+      "rest",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtstep.undercroft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High vented plinth from Garden Apartment Entries and Split Level Courts",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      3.0
+    ],
+    "file": "portable/courtstep/undercroft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High vented plinth",
+    "pivot": "ground",
+    "preview": "previews/courtstep/undercroft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67f7a9bd236f0314c9a9dcde66172ee6e036f33ab2cbf2358f63459a57926a21",
+    "sockets_m": {},
+    "source": "source/courtstep.py#undercroft",
+    "style": "stylized-low-poly",
+    "subcategory": "undercroft",
+    "tags": [
+      "raised",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden",
+      "townhouse"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
