@@ -1,0 +1,570 @@
+{
+  "windtent.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.934,
+        0,
+        -0.88829
+      ],
+      [
+        0.934,
+        2.4996,
+        0.97
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0865,
+          0
+        ],
+        "size": [
+          1.591,
+          2.173,
+          1.647
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round steppe tent from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      1.868,
+      2.4996,
+      1.85829
+    ],
+    "file": "portable/windtent/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round steppe tent",
+    "pivot": "ground",
+    "preview": "previews/windtent/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ce3bc31e4d94d1126ae88e98d26b42c3cbd16d220bb55877a26d36da716446b",
+    "sockets_m": {},
+    "source": "source/windtent.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "radial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.guest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.334,
+        0,
+        -0.9185
+      ],
+      [
+        1.334,
+        2.307,
+        0.985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.092,
+          0
+        ],
+        "size": [
+          2.513,
+          2.184,
+          1.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped reception shade from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.668,
+      2.307,
+      1.9035
+    ],
+    "file": "portable/windtent/guest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped reception shade",
+    "pivot": "ground",
+    "preview": "previews/windtent/guest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58ea72a972ecdd07c896526fe175cd6b3e8aeb6118dc7db039956e893fb39275",
+    "sockets_m": {},
+    "source": "source/windtent.py#guest",
+    "style": "stylized-low-poly",
+    "subcategory": "guest",
+    "tags": [
+      "benches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.pavilion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0,
+        -0.914
+      ],
+      [
+        1.382,
+        2.921,
+        0.979
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2085,
+          0
+        ],
+        "size": [
+          2.523,
+          2.417,
+          1.626
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ceremonial guest tent from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.764,
+      2.921,
+      1.893
+    ],
+    "file": "portable/windtent/pavilion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ceremonial guest tent",
+    "pivot": "ground",
+    "preview": "previews/windtent/pavilion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08c09a04dcc8719da5f382e19f8e80b78b28ca8a9588a56ed17ec92f6bc69206",
+    "sockets_m": {},
+    "source": "source/windtent.py#pavilion",
+    "style": "stylized-low-poly",
+    "subcategory": "pavilion",
+    "tags": [
+      "pyramid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.281,
+        0,
+        -0.84732
+      ],
+      [
+        1.281,
+        1.8135,
+        0.866
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7355,
+          0
+        ],
+        "size": [
+          2.322,
+          1.471,
+          1.462
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open sky rest booth from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.562,
+      1.8135,
+      1.71332
+    ],
+    "file": "portable/windtent/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open sky rest booth",
+    "pivot": "ground",
+    "preview": "previews/windtent/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8a514d51766ebe4d23fea759645abdb607a74e900f1f2f70f91c16f14b46acb",
+    "sockets_m": {},
+    "source": "source/windtent.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.419,
+        0,
+        -0.913
+      ],
+      [
+        1.418,
+        2.795,
+        0.913
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.003,
+          0
+        ],
+        "size": [
+          2.597,
+          2.006,
+          1.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long ridge shelter from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.837,
+      2.795,
+      1.826
+    ],
+    "file": "portable/windtent/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long ridge shelter",
+    "pivot": "ground",
+    "preview": "previews/windtent/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50404f538ccb1e03fde78a81b9842c19bb4a79d746b83e88d691bfbec1191ab6",
+    "sockets_m": {},
+    "source": "source/windtent.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.27,
+        0.0,
+        -0.7185
+      ],
+      [
+        1.27,
+        2.328,
+        0.7185
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0355,
+          0
+        ],
+        "size": [
+          2.371,
+          2.071,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging wind strips from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.54,
+      2.328,
+      1.437
+    ],
+    "file": "portable/windtent/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging wind strips",
+    "pivot": "ground",
+    "preview": "previews/windtent/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "774cb381d5c959ac1655ecaa7c634671dad8ae2d29f9238d0ab0b9cf04c5dd8b",
+    "sockets_m": {},
+    "source": "source/windtent.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.shield": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4115,
+        0.0,
+        -0.5915
+      ],
+      [
+        1.4115,
+        1.74,
+        0.6595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.811,
+          0
+        ],
+        "size": [
+          2.651,
+          1.622,
+          0.937
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Faceted gust screen from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.823,
+      1.74,
+      1.251
+    ],
+    "file": "portable/windtent/shield.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Faceted gust screen",
+    "pivot": "ground",
+    "preview": "previews/windtent/shield.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d557af091d1bb5f16208f3b1ada286150fee9eea17dadd7cbaf4f9d3b2040d7",
+    "sockets_m": {},
+    "source": "source/windtent.py#shield",
+    "style": "stylized-low-poly",
+    "subcategory": "shield",
+    "tags": [
+      "props"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windtent.stake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2115,
+        0.0,
+        -0.659
+      ],
+      [
+        1.2115,
+        1.96141,
+        0.659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.828,
+          0
+        ],
+        "size": [
+          2.222,
+          1.656,
+          1.076
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raked wind baffle from Painted Guest Tents and Windbreaks",
+    "dimensions_m": [
+      2.423,
+      1.96141,
+      1.318
+    ],
+    "file": "portable/windtent/stake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raked wind baffle",
+    "pivot": "ground",
+    "preview": "previews/windtent/stake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a10c59297ffd645bf4079d52b34740e4bdca1c7e21f9d3d3d39793f5b1b20de",
+    "sockets_m": {},
+    "source": "source/windtent.py#stake",
+    "style": "stylized-low-poly",
+    "subcategory": "stake",
+    "tags": [
+      "stripes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "caravan",
+      "tent"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
