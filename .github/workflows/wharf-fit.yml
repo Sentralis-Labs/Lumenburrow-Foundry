@@ -1,0 +1,32 @@
+name: Fishing wharf fit
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/wharf-fit.yml'
+      - 'engines/roblox/wharf/**'
+      - 'catalog/brinehook.json'
+      - 'catalog/brinebell.json'
+      - 'portable/brinehook/**'
+      - 'portable/brinebell/**'
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install headless preview dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libegl1-mesa-dev libgl1-mesa-dri
+          python3 -m pip install --only-binary=:all: moderngl==5.12.0 glcontext==3.0.0 numpy==2.2.6 Pillow==11.3.0
+      - run: python3 engines/roblox/wharf/fit.py
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: fishing-wharf-fit
+          path: build/wharf-fit/
+          retention-days: 3
+          if-no-files-found: error
