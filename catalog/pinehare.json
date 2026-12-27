@@ -1,0 +1,570 @@
+{
+  "pinehare.doze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.213,
+        0.0,
+        -0.29195
+      ],
+      [
+        0.24778,
+        0.33487,
+        0.33017
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.118,
+          0
+        ],
+        "size": [
+          0.426,
+          0.236,
+          0.433
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curled sleeping hare from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.46078,
+      0.33487,
+      0.62212
+    ],
+    "file": "portable/pinehare/doze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curled sleeping hare",
+    "pivot": "ground",
+    "preview": "previews/pinehare/doze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d5a2077f68bea4735de4b2164475f4fd99a37a336c9c67f46841d1d5ec0e59e",
+    "sockets_m": {},
+    "source": "source/pinehare.py#doze",
+    "style": "stylized-low-poly",
+    "subcategory": "doze",
+    "tags": [
+      "asleep"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.guard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.183,
+        0.0,
+        -0.29195
+      ],
+      [
+        0.183,
+        1.03121,
+        0.31617
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.323,
+          0
+        ],
+        "size": [
+          0.327,
+          0.646,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sentinel hare from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.366,
+      1.03121,
+      0.60812
+    ],
+    "file": "portable/pinehare/guard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sentinel hare",
+    "pivot": "ground",
+    "preview": "previews/pinehare/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "960bcfbc6358e9eb0dae656fe793a6dd79f164874462a361f73b556d5c0f1f47",
+    "sockets_m": {},
+    "source": "source/pinehare.py#guard",
+    "style": "stylized-low-poly",
+    "subcategory": "guard",
+    "tags": [
+      "lookout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.leap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.15825,
+        0.0,
+        -0.54451
+      ],
+      [
+        0.23478,
+        0.66647,
+        0.44117
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          0.286,
+          0.432,
+          0.682
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hare pushing off from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.39303,
+      0.66647,
+      0.98568
+    ],
+    "file": "portable/pinehare/leap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hare pushing off",
+    "pivot": "ground",
+    "preview": "previews/pinehare/leap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2bee9a2dab21c43a032a6e3f5a43b60872804c1260b8d732e16b120436068476",
+    "sockets_m": {},
+    "source": "source/pinehare.py#leap",
+    "style": "stylized-low-poly",
+    "subcategory": "leap",
+    "tags": [
+      "leap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.leveret": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.23138,
+        0.0,
+        -0.24091
+      ],
+      [
+        0.15973,
+        0.49982,
+        0.29717
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1335,
+          0
+        ],
+        "size": [
+          0.253,
+          0.267,
+          0.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crouching leveret from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.39111,
+      0.49982,
+      0.53808
+    ],
+    "file": "portable/pinehare/leveret.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crouching leveret",
+    "pivot": "ground",
+    "preview": "previews/pinehare/leveret.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b5248247016dd06f967cbbce2daec7ffa62c2e83c8686c21c7aaa652690ff5d",
+    "sockets_m": {},
+    "source": "source/pinehare.py#leveret",
+    "style": "stylized-low-poly",
+    "subcategory": "leveret",
+    "tags": [
+      "juvenile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.listen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.214,
+        0.0,
+        -0.31077
+      ],
+      [
+        0.51674,
+        0.78341,
+        0.35617
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          0.418,
+          0.432,
+          0.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper hare listening from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.73074,
+      0.78341,
+      0.66694
+    ],
+    "file": "portable/pinehare/listen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper hare listening",
+    "pivot": "ground",
+    "preview": "previews/pinehare/listen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "86deb69ae471d965be1cb6c01c585381f6a3281ba1ffbe5f8aa21a2e157bbe85",
+    "sockets_m": {},
+    "source": "source/pinehare.py#listen",
+    "style": "stylized-low-poly",
+    "subcategory": "listen",
+    "tags": [
+      "ear"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.nibble": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25062,
+        0.0,
+        -0.35126
+      ],
+      [
+        0.23093,
+        0.42019,
+        0.48417
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          0.351,
+          0.25,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf nibbling hare from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.48155,
+      0.42019,
+      0.83543
+    ],
+    "file": "portable/pinehare/nibble.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf nibbling hare",
+    "pivot": "ground",
+    "preview": "previews/pinehare/nibble.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aec23d5f0585c78ffd6f26eeacfb4fb8c7ce91712dd3f7a395d166e0cd538343",
+    "sockets_m": {},
+    "source": "source/pinehare.py#nibble",
+    "style": "stylized-low-poly",
+    "subcategory": "nibble",
+    "tags": [
+      "forage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 976,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.stretch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27756,
+        0.0,
+        -0.3542
+      ],
+      [
+        0.30021,
+        0.48463,
+        0.41617
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1675,
+          0
+        ],
+        "size": [
+          0.312,
+          0.335,
+          0.565
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hare stretching forelegs from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.57777,
+      0.48463,
+      0.77037
+    ],
+    "file": "portable/pinehare/stretch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hare stretching forelegs",
+    "pivot": "ground",
+    "preview": "previews/pinehare/stretch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c8a501b7fb936f6b491e88402017688579f35a153d46681cb787ae3bcf3b7ab",
+    "sockets_m": {},
+    "source": "source/pinehare.py#stretch",
+    "style": "stylized-low-poly",
+    "subcategory": "stretch",
+    "tags": [
+      "stretch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehare.wash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.26986,
+        0.0,
+        -0.32969
+      ],
+      [
+        0.201,
+        0.82122,
+        0.34617
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2285,
+          0
+        ],
+        "size": [
+          0.339,
+          0.457,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow hare washing from Stylized Alpine Hares",
+    "dimensions_m": [
+      0.47086,
+      0.82122,
+      0.67586
+    ],
+    "file": "portable/pinehare/wash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow hare washing",
+    "pivot": "ground",
+    "preview": "previews/pinehare/wash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2dbfce1ee466fa6da99854f7a4827183b3c0f3999b91b28dc9c8034d5275fcd",
+    "sockets_m": {},
+    "source": "source/pinehare.py#wash",
+    "style": "stylized-low-poly",
+    "subcategory": "wash",
+    "tags": [
+      "groom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 848,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
