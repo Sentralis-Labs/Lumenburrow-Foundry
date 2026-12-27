@@ -1,0 +1,570 @@
+{
+  "cookchill.blast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.568,
+        0.0,
+        -0.518
+      ],
+      [
+        0.568,
+        1.994,
+        0.6955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.98,
+          0
+        ],
+        "size": [
+          1.121,
+          1.96,
+          1.104
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin fan blast chiller from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.136,
+      1.994,
+      1.2135
+    ],
+    "file": "portable/cookchill/blast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin fan blast chiller",
+    "pivot": "ground",
+    "preview": "previews/cookchill/blast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29878899e76c5841e6bd13a66cb8486d276e9ec4586be9ee69ebcfd96f0c7859",
+    "sockets_m": {},
+    "source": "source/cookchill.py#blast",
+    "style": "stylized-low-poly",
+    "subcategory": "blast",
+    "tags": [
+      "cooling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9365,
+        0.0,
+        -0.3865
+      ],
+      [
+        0.9365,
+        1.62,
+        0.3865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.747,
+          0
+        ],
+        "size": [
+          1.677,
+          1.494,
+          0.659
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Serving lamp bridge from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.873,
+      1.62,
+      0.773
+    ],
+    "file": "portable/cookchill/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Serving lamp bridge",
+    "pivot": "ground",
+    "preview": "previews/cookchill/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1564bf95a719942e505f3fa26964cd856ba93269ff72e9f9c2cbef62e30eb172",
+    "sockets_m": {},
+    "source": "source/cookchill.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.buffet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06,
+        0.0,
+        -0.449
+      ],
+      [
+        1.06,
+        1.0845,
+        0.497
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.526,
+          0
+        ],
+        "size": [
+          1.996,
+          1.052,
+          0.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple buffet wells from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      2.12,
+      1.0845,
+      0.946
+    ],
+    "file": "portable/cookchill/buffet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple buffet wells",
+    "pivot": "ground",
+    "preview": "previews/cookchill/buffet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dce3d0dedd0eb927a067f377d850373be24944a142183bfa22788272ab6dfecf",
+    "sockets_m": {},
+    "source": "source/cookchill.py#buffet",
+    "style": "stylized-low-poly",
+    "subcategory": "buffet",
+    "tags": [
+      "service"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.572,
+        0,
+        -0.531
+      ],
+      [
+        0.572,
+        1.281,
+        0.531
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.589,
+          0
+        ],
+        "size": [
+          0.761,
+          1.178,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered holding stand from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.144,
+      1.281,
+      1.062
+    ],
+    "file": "portable/cookchill/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered holding stand",
+    "pivot": "ground",
+    "preview": "previews/cookchill/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ded501c9a31ba3b32cc321a8e7b3e61b249db68eadfcc9f2274137ef501172dc",
+    "sockets_m": {},
+    "source": "source/cookchill.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "dome"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.grain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.594,
+        0,
+        -0.48504
+      ],
+      [
+        0.594,
+        1.212,
+        0.6205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.557,
+          0
+        ],
+        "size": [
+          0.921,
+          1.114,
+          0.945
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated grain holder from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.188,
+      1.212,
+      1.10554
+    ],
+    "file": "portable/cookchill/grain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated grain holder",
+    "pivot": "ground",
+    "preview": "previews/cookchill/grain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "567de6dc8bf979589cb250e9614262042c46738220085c73211bf56b791224fe",
+    "sockets_m": {},
+    "source": "source/cookchill.py#grain",
+    "style": "stylized-low-poly",
+    "subcategory": "grain",
+    "tags": [
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.plate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.442
+      ],
+      [
+        0.723,
+        1.053,
+        0.484
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4835,
+          0
+        ],
+        "size": [
+          1.298,
+          0.967,
+          0.822
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cold plate pans from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.446,
+      1.053,
+      0.926
+    ],
+    "file": "portable/cookchill/plate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cold plate pans",
+    "pivot": "ground",
+    "preview": "previews/cookchill/plate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02c2de6a909e064baaeabfcde952f0e90e5785258557a736929721af8ee56841",
+    "sockets_m": {},
+    "source": "source/cookchill.py#plate",
+    "style": "stylized-low-poly",
+    "subcategory": "plate",
+    "tags": [
+      "portion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.trays": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.572,
+        0.0,
+        -0.434
+      ],
+      [
+        0.572,
+        1.784,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.883,
+          0
+        ],
+        "size": [
+          1.093,
+          1.766,
+          0.813
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Separated tray warmer from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      1.144,
+      1.784,
+      0.902
+    ],
+    "file": "portable/cookchill/trays.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Separated tray warmer",
+    "pivot": "ground",
+    "preview": "previews/cookchill/trays.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9dc940f9a71efefb7b9e0353eef32fc3fd35c74778014be7f1d17b4a6e6f50d",
+    "sockets_m": {},
+    "source": "source/cookchill.py#trays",
+    "style": "stylized-low-poly",
+    "subcategory": "trays",
+    "tags": [
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cookchill.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2415,
+        0.0,
+        -0.458
+      ],
+      [
+        1.2415,
+        1.521,
+        0.523
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          2.062,
+          1.386,
+          0.821
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan cooling tunnel from Blast Chilling and Food Holding",
+    "dimensions_m": [
+      2.483,
+      1.521,
+      0.981
+    ],
+    "file": "portable/cookchill/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan cooling tunnel",
+    "pivot": "ground",
+    "preview": "previews/cookchill/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f64765d952c76e8fe2ec87ec6aa5ca576a6f5d0f3a9a8880a86c5820285649e6",
+    "sockets_m": {},
+    "source": "source/cookchill.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
