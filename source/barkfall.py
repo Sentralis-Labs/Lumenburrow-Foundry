@@ -35,7 +35,7 @@ def star():
 
 def hatch():
     # Paired larval tunnels depart from a long central gallery.
-    plate(1.171,.632,.216,D)
+    plate(1.17,.814,.216,D)
     box(0,0,.207,1.783,.782,.186,M)
     cut(-.784,.011,.79,.011)
     for i in range(6):
@@ -65,11 +65,12 @@ def holes():
         x=(i-1.5)*.306
         y=.104*abs(i-1.5)
         h=[.84,1.126,.912,.723][i]
-        box(x,y,h/2,.322,.422,h,R if i%2 else H)
-        for j in range(2):
-            z=.212+.096*(i%2)+.342*j
-            rod((x,y-.19,z),(x,y-.236,z),.104,O,4)
-            rod((x,y-.227,z),(x,y-.244,z),.072,D,4)
+        loft([[(x+u*r,y+v*.211,z) for u,v in [(-1,-1),(1,-1),(1,1),(-1,1)]]
+              for z,r in [(0,.209),(h,.129)]],R if i%2 else H)
+        for j in range(1+i%2):
+            z=.291+.135*sin(i*2)+.379*j
+            rod((x,y-.19,z),(x,y-.236,z),.098,O,6)
+            rod((x,y-.227,z),(x,y-.244,z),.073,D,6)
 
 
 def curl():
@@ -79,11 +80,9 @@ def curl():
         def seam(j):
             a=j*.313-1.396
             r=.528-j*.019
-            return r*cos(a),.555+r*sin(a)
-        x,z=seam(i)
-        u,h=seam(i+1)
-        loft([[(a+.024*p,.441*t,b) for p,t in [(-1,-1),(1,-1),(1,1),(-1,1)]]
-                  for a,b in sorted([(x,z),(u,h)],key=lambda pt:pt[1])],W if i%4 else M)
+            return [((r+.027*u)*cos(a),v*.441,.555+(r+.027*u)*sin(a))
+                    for u,v in [(-1,-1),(1,-1),(1,1),(-1,1)]]
+        loft([seam(i),seam(i+1)],W if i%4 else M)
     pot(-.432,-.204,.102,[(0,.201),(.134,.169)],S,6)
 
 
