@@ -2348,11 +2348,27 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) · [Models](portable/snowlab) · [Demo](previews/snowlab/snowlab-v0.1.0-preview.png) · [Guide](docs/SNOWLAB.md)
 
+[Realism Equipment Mounting Rails](showcase/gearmount-v0.1.0-contact-sheet.png) · [Models](portable/gearmount) · [Demo](previews/gearmount/gearmount-v0.1.0-preview.png) · [Guide](docs/GEARMOUNT.md)
+
+[Realism Expedition Packs and Forms](showcase/packforms-v0.1.0-contact-sheet.png) · [Models](portable/packforms) · [Demo](previews/packforms/packforms-v0.1.0-preview.png) · [Guide](docs/PACKFORMS.md)
+
 [Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) · [Models](portable/galeprobe) · [Demo](previews/galeprobe/galeprobe-v0.1.0-preview.png) · [Guide](docs/GALEPROBE.md)
+
+[Realism Footwear Fitting and Boot Storage](showcase/bootstand-v0.1.0-contact-sheet.png) · [Models](portable/bootstand) · [Demo](previews/bootstand/bootstand-v0.1.0-preview.png) · [Guide](docs/BOOTSTAND.md)
+
+[Realism Harness Fitting and Maintenance](showcase/harnessrail-v0.1.0-contact-sheet.png) · [Models](portable/harnessrail) · [Demo](previews/harnessrail/harnessrail-v0.1.0-preview.png) · [Guide](docs/HARNESSRAIL.md)
+
+[Realism Helmet Fitting Stations](showcase/helmrack-v0.1.0-contact-sheet.png) · [Models](portable/helmrack) · [Demo](previews/helmrack/helmrack-v0.1.0-preview.png) · [Guide](docs/HELMRACK.md)
+
+[Realism Loadout Preparation Walls](showcase/loadwall-v0.1.0-contact-sheet.png) · [Models](portable/loadwall) · [Demo](previews/loadwall/loadwall-v0.1.0-preview.png) · [Guide](docs/LOADWALL.md)
 
 [Realism Material Handling Fleet](showcase/yardlift-v0.1.0-contact-sheet.png) · [Models](portable/yardlift) · [Demo](previews/yardlift/yardlift-v0.1.0-preview.png) · [Guide](docs/YARDLIFT.md)
 
 [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) · [Models](portable/plantbay) · [Demo](previews/plantbay/plantbay-v0.1.0-preview.png) · [Guide](docs/PLANTBAY.md)
+
+[Realism Modular Kit Lockers](showcase/kitlocker-v0.1.0-contact-sheet.png) · [Models](portable/kitlocker) · [Demo](previews/kitlocker/kitlocker-v0.1.0-preview.png) · [Guide](docs/KITLOCKER.md)
+
+[Realism Outfitting Room Hanging Bays](showcase/hangerbay-v0.1.0-contact-sheet.png) · [Models](portable/hangerbay) · [Demo](previews/hangerbay/hangerbay-v0.1.0-preview.png) · [Guide](docs/HANGERBAY.md)
 
 [Realism Telehandler Articulation Kit](showcase/liftjaw-v0.1.0-contact-sheet.png) · [Models](portable/liftjaw) · [Demo](previews/liftjaw/liftjaw-v0.1.0-preview.png) · [Guide](docs/LIFTJAW.md)
 
@@ -2822,6 +2838,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Abyssal Jellyfish](showcase/silkbell-v0.1.0-contact-sheet.png) · [Models](portable/silkbell) · [Demo](previews/silkbell/silkbell-v0.1.0-preview.png) · [Guide](docs/SILKBELL.md)
 
+[Stylized Alpine Hare Shelters](showcase/hareholt-v0.1.0-contact-sheet.png) · [Models](portable/hareholt) · [Demo](previews/hareholt/hareholt-v0.1.0-preview.png) · [Guide](docs/HAREHOLT.md)
+
+[Stylized Alpine Hares](showcase/pinehare-v0.1.0-contact-sheet.png) · [Models](portable/pinehare) · [Demo](previews/pinehare/pinehare-v0.1.0-preview.png) · [Guide](docs/PINEHARE.md)
+
 [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) · [Models](portable/spicegate) · [Demo](previews/spicegate/spicegate-v0.1.0-preview.png) · [Guide](docs/SPICEGATE.md)
 
 [Stylized Coral Fan Gardens](showcase/fanbank-v0.1.0-contact-sheet.png) · [Models](portable/fanbank) · [Demo](previews/fanbank/fanbank-v0.1.0-preview.png) · [Guide](docs/FANBANK.md)
@@ -2830,11 +2850,17 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) · [Models](portable/basaltbay) · [Demo](previews/basaltbay/basaltbay-v0.1.0-preview.png) · [Guide](docs/BASALTBAY.md)
 
+[Stylized Forest Tapir Family](showcase/tapirpool-v0.1.0-contact-sheet.png) · [Models](portable/tapirpool) · [Demo](previews/tapirpool/tapirpool-v0.1.0-preview.png) · [Guide](docs/TAPIRPOOL.md)
+
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
 
 [Stylized Hydrothermal Vent Field](showcase/blacksmoke-v0.1.0-contact-sheet.png) · [Models](portable/blacksmoke) · [Demo](previews/blacksmoke/blacksmoke-v0.1.0-preview.png) · [Guide](docs/BLACKSMOKE.md)
 
 [Stylized Iceberg Coast](showcase/bluefloe-v0.1.0-contact-sheet.png) · [Models](portable/bluefloe) · [Demo](previews/bluefloe/bluefloe-v0.1.0-preview.png) · [Guide](docs/BLUEFLOE.md)
+
+[Stylized Meadow Fox Dens and Habitat](showcase/burrowfox-v0.1.0-contact-sheet.png) · [Models](portable/burrowfox) · [Demo](previews/burrowfox/burrowfox-v0.1.0-preview.png) · [Guide](docs/BURROWFOX.md)
+
+[Stylized Meadow Fox Family](showcase/meadowfox-v0.1.0-contact-sheet.png) · [Models](portable/meadowfox) · [Demo](previews/meadowfox/meadowfox-v0.1.0-preview.png) · [Guide](docs/MEADOWFOX.md)
 
 [Stylized Moonlit Willow Fen](showcase/moonfen-v0.1.0-contact-sheet.png) · [Models](portable/moonfen) · [Demo](previews/moonfen/moonfen-v0.1.0-preview.png) · [Guide](docs/MOONFEN.md)
 
@@ -2843,6 +2869,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Stylized Pearl Diving Outpost](showcase/pearldome-v0.1.0-contact-sheet.png) · [Models](portable/pearldome) · [Demo](previews/pearldome/pearldome-v0.1.0-preview.png) · [Guide](docs/PEARLDOME.md)
 
 [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) · [Models](portable/reedcall) · [Demo](previews/reedcall/reedcall-v0.1.0-preview.png) · [Guide](docs/REEDCALL.md)
+
+[Stylized Pond Heron Family](showcase/pondheron-v0.1.0-contact-sheet.png) · [Models](portable/pondheron) · [Demo](previews/pondheron/pondheron-v0.1.0-preview.png) · [Guide](docs/PONDHERON.md)
+
+[Stylized Reed Beds and Heron Nests](showcase/reedheron-v0.1.0-contact-sheet.png) · [Models](portable/reedheron) · [Demo](previews/reedheron/reedheron-v0.1.0-preview.png) · [Guide](docs/REEDHERON.md)
 
 [Stylized Reef Rays and Skates](showcase/shellfin-v0.1.0-contact-sheet.png) · [Models](portable/shellfin) · [Demo](previews/shellfin/shellfin-v0.1.0-preview.png) · [Guide](docs/SHELLFIN.md)
 
@@ -2853,6 +2883,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Stylized Shore Crabs](showcase/pinchwalk-v0.1.0-contact-sheet.png) · [Models](portable/pinchwalk) · [Demo](previews/pinchwalk/pinchwalk-v0.1.0-preview.png) · [Guide](docs/PINCHWALK.md)
 
 [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
+
+[Stylized Tapir Pools and River Margins](showcase/tapirbank-v0.1.0-contact-sheet.png) · [Models](portable/tapirbank) · [Demo](previews/tapirbank/tapirbank-v0.1.0-preview.png) · [Guide](docs/TAPIRBANK.md)
 
 [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) · [Models](portable/heatfin) · [Demo](previews/heatfin/heatfin-v0.1.0-preview.png) · [Guide](docs/HEATFIN.md)
 

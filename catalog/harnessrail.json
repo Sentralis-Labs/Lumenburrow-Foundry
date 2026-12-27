@@ -1,0 +1,570 @@
+{
+  "harnessrail.ascent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3185,
+        0.0,
+        -0.3335
+      ],
+      [
+        0.3185,
+        1.563,
+        0.3335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7165,
+          0
+        ],
+        "size": [
+          0.527,
+          1.433,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leg loop form from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      0.637,
+      1.563,
+      0.667
+    ],
+    "file": "portable/harnessrail/ascent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leg loop form",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/ascent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8283abd726821e73238f7d14a4a13b8a2df6168f7c72a2cc7b5e0ca30fd71a3",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#ascent",
+    "style": "stylized-low-poly",
+    "subcategory": "ascent",
+    "tags": [
+      "padding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.buckles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.3415
+      ],
+      [
+        0.547,
+        1.67,
+        0.3415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.788,
+          0
+        ],
+        "size": [
+          1.039,
+          1.576,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buckle sample board from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.094,
+      1.67,
+      0.683
+    ],
+    "file": "portable/harnessrail/buckles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buckle sample board",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/buckles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "640c4d1e7593dba6bcc47b6371259e1b9e3234a36b0f2bf2b6a1f0a16b811640",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#buckles",
+    "style": "stylized-low-poly",
+    "subcategory": "buckles",
+    "tags": [
+      "bins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3185,
+        0.0,
+        -0.3335
+      ],
+      [
+        0.3185,
+        1.563,
+        0.3335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.716,
+          0
+        ],
+        "size": [
+          0.518,
+          1.432,
+          0.486
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossed strap form from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      0.637,
+      1.563,
+      0.667
+    ],
+    "file": "portable/harnessrail/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossed strap form",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "192db535f8c7363ca034d4b42fd68320da0f9ecee92efdd2e50fd2f1749e6546",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "buckle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.hang": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0.0,
+        -0.314
+      ],
+      [
+        0.518,
+        1.7575,
+        0.314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8265,
+          0
+        ],
+        "size": [
+          0.949,
+          1.653,
+          0.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness airing frame from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.036,
+      1.7575,
+      0.628
+    ],
+    "file": "portable/harnessrail/hang.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness airing frame",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/hang.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72f22be300d4e6878ee235a930cfb928d70f5ca1b183504f7cfda879fea143cc",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#hang",
+    "style": "stylized-low-poly",
+    "subcategory": "hang",
+    "tags": [
+      "hangers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.punch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.3415
+      ],
+      [
+        0.547,
+        1.6855,
+        0.3415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.682,
+          0
+        ],
+        "size": [
+          1.037,
+          1.364,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Webbing punch bench from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.094,
+      1.6855,
+      0.683
+    ],
+    "file": "portable/harnessrail/punch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Webbing punch bench",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/punch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d4d77274a77802e34e2645c8c1e99bfcd75633878bb723fb06a82e4bb618dae",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#punch",
+    "style": "stylized-low-poly",
+    "subcategory": "punch",
+    "tags": [
+      "lever"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.spool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.3415
+      ],
+      [
+        0.547,
+        1.515,
+        0.3415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7095,
+          0
+        ],
+        "size": [
+          1.074,
+          1.419,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap payout stand from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.094,
+      1.515,
+      0.683
+    ],
+    "file": "portable/harnessrail/spool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap payout stand",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/spool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "492b6c5e3fe0d2d7f474dcfba8f8ffc572305a9a63bf1b2793161838f8416bf3",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#spool",
+    "style": "stylized-low-poly",
+    "subcategory": "spool",
+    "tags": [
+      "rolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.stitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.3415
+      ],
+      [
+        0.547,
+        1.4625,
+        0.3415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6655,
+          0
+        ],
+        "size": [
+          1.057,
+          1.331,
+          0.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Repair stitcher from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.094,
+      1.4625,
+      0.683
+    ],
+    "file": "portable/harnessrail/stitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Repair stitcher",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/stitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b8e9b35125253918fe02e394de475fd9ee8045d5fe519a6906e10578ea9b3c9",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#stitch",
+    "style": "stylized-low-poly",
+    "subcategory": "stitch",
+    "tags": [
+      "needle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "harnessrail.stretch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0.0,
+        -0.314
+      ],
+      [
+        0.518,
+        1.7575,
+        0.314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8345,
+          0
+        ],
+        "size": [
+          0.931,
+          1.669,
+          0.473
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap inspection fixture from Realism Harness Fitting and Maintenance",
+    "dimensions_m": [
+      1.036,
+      1.7575,
+      0.628
+    ],
+    "file": "portable/harnessrail/stretch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap inspection fixture",
+    "pivot": "ground",
+    "preview": "previews/harnessrail/stretch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "347c360091b73542a4b48ce0d50991c98429b3a9dc7768401321523cd761f6dd",
+    "sockets_m": {},
+    "source": "source/harnessrail.py#stretch",
+    "style": "stylized-low-poly",
+    "subcategory": "stretch",
+    "tags": [
+      "dial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "harness",
+      "outfitting"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

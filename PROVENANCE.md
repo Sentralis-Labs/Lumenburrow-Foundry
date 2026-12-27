@@ -1183,3 +1183,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Sample Capsule Carriers | source/capsulecar.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
 | Retro Orbital Cargo Inspection Drones | source/probetug.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
 | Retro Orbital Container Grapples | source/relaycrane.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Stylized Meadow Fox Family | source/meadowfox.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Meadow Fox Dens and Habitat | source/burrowfox.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Pond Heron Family | source/pondheron.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Reed Beds and Heron Nests | source/reedheron.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Alpine Hares | source/pinehare.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Alpine Hare Shelters | source/hareholt.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Forest Tapir Family | source/tapirpool.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Stylized Tapir Pools and River Margins | source/tapirbank.py, source/mesh.py | Original AI-assisted stylized wildlife families and habitat structures. No third-party material. |
+| Realism Equipment Mounting Rails | source/gearmount.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Outfitting Room Hanging Bays | source/hangerbay.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Expedition Packs and Forms | source/packforms.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Harness Fitting and Maintenance | source/harnessrail.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Modular Kit Lockers | source/kitlocker.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Helmet Fitting Stations | source/helmrack.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Footwear Fitting and Boot Storage | source/bootstand.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
+| Realism Loadout Preparation Walls | source/loadwall.py, source/mesh.py | Original AI-assisted modular player equipment, workshop stands and storage. No third-party material. |
