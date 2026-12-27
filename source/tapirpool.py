@@ -21,7 +21,7 @@ def tapir(pose):
     sleep=pose in ('snooze','rest')
     brown=20 if young else 18
     s=.578 if young else 1
-    z=.393 if sleep else .762
+    z=.41 if sleep else .762
     if pose=='stretch':
         z=.687
     if pose=='dash':
