@@ -60,6 +60,7 @@ title = "Realism Modular Kit Lockers"
 
 def patrol():
     shell(2.03)
+    box(0,-.227,1.073,1.141,.071,1.864,D)
     for i in range(-1,2):
         x=.372*i
         door(x,1.072,.363,1.804,F)
@@ -69,6 +70,7 @@ def patrol():
 
 def parcel():
     shell(1.828)
+    box(0,-.227,.919,1.141,.071,1.619,D)
     for i in sides:
         x=i*.278
         for j in range(4):
@@ -81,6 +83,7 @@ def parcel():
 
 def climate():
     shell(2.16)
+    box(0,-.227,1.113,1.141,.071,1.946,D)
     box(0,-.281,1.956,1.115,.053,.306,S)
     grille(-.099,1.86,.791,6)
     box(.417,-.318,1.966,.189,.052,.132,D)
@@ -95,6 +98,7 @@ def climate():
 
 def seat():
     shell(1.884)
+    box(0,-.227,1.169,1.141,.071,1.315,D)
     for i in sides:
         box(i*.487,-.268,.232,.056,.869,.394,I)
     box(0,-.223,.451,1.177,1.002,.073,H)
@@ -108,6 +112,7 @@ def seat():
 
 def archive():
     shell(1.101)
+    box(0,-.227,.591,1.141,.071,.84,D)
     for j in range(4):
         drawer(0,-.273,.271+.217*j,1.094,.205)
     for i in sides:
@@ -120,6 +125,7 @@ def archive():
 
 def returnbin():
     shell(1.633)
+    box(0,-.227,.877,1.141,.071,1.445,D)
     door(0,.623,1.103,.901,S)
     box(0,-.28,1.336,1.109,.048,.51,I)
     box(0,-.312,1.341,.894,.029,.265,D)
@@ -130,6 +136,7 @@ def returnbin():
 
 def battery():
     shell(1.977)
+    box(0,-.227,.426,1.141,.071,.512,D)
     for i in sides:
         door(.277*i,.426,.546,.506,O)
     for j in range(4):
@@ -145,6 +152,8 @@ def battery():
 
 def field():
     shell(2.022)
+    box(-.28,-.227,1.073,.576,.071,1.8,D)
+    box(.283,-.227,.552,.573,.071,.798,D)
     door(-.275,1.073,.545,1.8,S)
     grille(-.274,.308,.291,5)
     box(0,0,1.067,.034,.573,1.813,I)
