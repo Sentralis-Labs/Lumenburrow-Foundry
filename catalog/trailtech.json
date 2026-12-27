@@ -1,0 +1,570 @@
+{
+  "trailtech.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        1.375,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5625,
+          0
+        ],
+        "size": [
+          0.875,
+          1.125,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trail bearing dial from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.0,
+      1.375,
+      1.0
+    ],
+    "file": "portable/trailtech/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail bearing dial",
+    "pivot": "ground",
+    "preview": "previews/trailtech/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "675a2e1b8d8410ab954313e4dbb54b83b61f60fd6209761ff06acaf69e281473",
+    "sockets_m": {},
+    "source": "source/trailtech.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "compass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.375
+      ],
+      [
+        1.0,
+        2.375,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.5,
+          2,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ridge wind vane from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.875,
+      2.375,
+      0.75
+    ],
+    "file": "portable/trailtech/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ridge wind vane",
+    "pivot": "ground",
+    "preview": "previews/trailtech/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7b487d6f5885b98a1ce956054fb57e48c5da4f29845456ba26b4dd9de04ea56",
+    "sockets_m": {},
+    "source": "source/trailtech.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "wind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.printer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.375
+      ],
+      [
+        0.5,
+        1.875,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6875,
+          0
+        ],
+        "size": [
+          0.875,
+          1.375,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field map plotter from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.0,
+      1.875,
+      1.0
+    ],
+    "file": "portable/trailtech/printer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field map plotter",
+    "pivot": "ground",
+    "preview": "previews/trailtech/printer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5908bf3ffd99dbbdb7b44d9e2b0b349406f0fc847503a3ac5071cb50b03eac13",
+    "sockets_m": {},
+    "source": "source/trailtech.py#printer",
+    "style": "stylized-low-poly",
+    "subcategory": "printer",
+    "tags": [
+      "print"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.sight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.25
+      ],
+      [
+        0.875,
+        1.875,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8125,
+          0
+        ],
+        "size": [
+          1,
+          1.625,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped survey sight from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.5,
+      1.875,
+      0.5
+    ],
+    "file": "portable/trailtech/sight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped survey sight",
+    "pivot": "ground",
+    "preview": "previews/trailtech/sight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68681b167111410335ed750fa8daa3139fbc71ea9ab0cd326ee312d3527790ff",
+    "sockets_m": {},
+    "source": "source/trailtech.py#sight",
+    "style": "stylized-low-poly",
+    "subcategory": "sight",
+    "tags": [
+      "level"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.slope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.25
+      ],
+      [
+        0.625,
+        1.25,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4375,
+          0
+        ],
+        "size": [
+          1.125,
+          0.875,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slope pointer from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.25,
+      1.25,
+      0.5
+    ],
+    "file": "portable/trailtech/slope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slope pointer",
+    "pivot": "ground",
+    "preview": "previews/trailtech/slope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b1702dd295ea64b92f971c81cfca5d41f12e3c32f71466d86a7c0f03cb17b9a",
+    "sockets_m": {},
+    "source": "source/trailtech.py#slope",
+    "style": "stylized-low-poly",
+    "subcategory": "slope",
+    "tags": [
+      "grade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.staff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.25
+      ],
+      [
+        0.625,
+        2.5,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding survey staff from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.0,
+      2.5,
+      0.5
+    ],
+    "file": "portable/trailtech/staff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding survey staff",
+    "pivot": "ground",
+    "preview": "previews/trailtech/staff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc77665652877d21bc0917c268f6d6408b97a48cdcc987f8cb53184d390f7c19",
+    "sockets_m": {},
+    "source": "source/trailtech.py#staff",
+    "style": "stylized-low-poly",
+    "subcategory": "staff",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.target": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.25
+      ],
+      [
+        0.5,
+        2.125,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9375,
+          0
+        ],
+        "size": [
+          0.875,
+          1.875,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Range reference panel from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.0,
+      2.125,
+      0.625
+    ],
+    "file": "portable/trailtech/target.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Range reference panel",
+    "pivot": "ground",
+    "preview": "previews/trailtech/target.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6607e50a117cc68f4dd73387a8f2ed2452ad2a9663cbc7b6598e0d9f32b5745d",
+    "sockets_m": {},
+    "source": "source/trailtech.py#target",
+    "style": "stylized-low-poly",
+    "subcategory": "target",
+    "tags": [
+      "target"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trailtech.terrain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.5
+      ],
+      [
+        0.75,
+        1.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.375,
+          1.25,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Terrain relief board from Voxel Trail Survey Instruments",
+    "dimensions_m": [
+      1.5,
+      1.5,
+      1.0
+    ],
+    "file": "portable/trailtech/terrain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Terrain relief board",
+    "pivot": "ground",
+    "preview": "previews/trailtech/terrain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f94de4e20991a66faefceb3cdb0540c0b6598bceb5dcb0a08c23fbc3314d714",
+    "sockets_m": {},
+    "source": "source/trailtech.py#terrain",
+    "style": "stylized-low-poly",
+    "subcategory": "terrain",
+    "tags": [
+      "map"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "survey"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
