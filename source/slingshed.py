@@ -26,6 +26,8 @@ def pallet():
     # Four-point sling on a slatted pallet, with a joined crown ring.
     for x in (-.703,.703):
         box(x,0,.059,.162,1.161,.118,17)
+    for y in (-.429,.429):
+        box(0,y,.078,1.963,.14,.088,18)
     for i in range(7):
         box((i-3)*.287,0,.152,.267,1.133,.092,20 if i%2 else 19)
     for side in (-1,1):
