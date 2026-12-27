@@ -492,6 +492,22 @@ tackwash
 fieldyoke
 drinkpad
 grazepond
+curdcellar
+coolpass
+rindcare
+wheelturn
+wraproom
+cheesemart
+canroute
+chillcart
+railpit
+railshop
+railcrew
+ballastcar
+signalcabin
+switchframe
+railgauge
+wheelbench
 snowlab
 galeprobe
 grainhex
@@ -1139,6 +1155,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "wheelbench": ("wheelbench.json", "0.1.0"),
+    "railgauge": ("railgauge.json", "0.1.0"),
+    "switchframe": ("switchframe.json", "0.1.0"),
+    "signalcabin": ("signalcabin.json", "0.1.0"),
+    "ballastcar": ("ballastcar.json", "0.1.0"),
+    "railcrew": ("railcrew.json", "0.1.0"),
+    "railshop": ("railshop.json", "0.1.0"),
+    "railpit": ("railpit.json", "0.1.0"),
+    "chillcart": ("chillcart.json", "0.1.0"),
+    "canroute": ("canroute.json", "0.1.0"),
+    "cheesemart": ("cheesemart.json", "0.1.0"),
+    "wraproom": ("wraproom.json", "0.1.0"),
+    "wheelturn": ("wheelturn.json", "0.1.0"),
+    "rindcare": ("rindcare.json", "0.1.0"),
+    "coolpass": ("coolpass.json", "0.1.0"),
+    "curdcellar": ("curdcellar.json", "0.1.0"),
     "grazepond": ("grazepond.json", "0.1.0"),
     "drinkpad": ("drinkpad.json", "0.1.0"),
     "fieldyoke": ("fieldyoke.json", "0.1.0"),

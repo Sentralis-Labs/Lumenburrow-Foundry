@@ -1,0 +1,606 @@
+{
+  "signalcabin.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -0.1115
+      ],
+      [
+        1.1,
+        2.65,
+        0.49
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.325,
+          0
+        ],
+        "size": [
+          2.2,
+          2.65,
+          0.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Projected lookout bay from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      2.65,
+      0.6015
+    ],
+    "file": "portable/signalcabin/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Projected lookout bay",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72a1d80cae4264a302ad9539f64e16226d762195eff1cbd4cec2c4b01d46ee10",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -0.1115
+      ],
+      [
+        1.1,
+        2.65,
+        0.152
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.9,
+          1.125,
+          0
+        ],
+        "size": [
+          0.4,
+          2.25,
+          0.213
+        ]
+      },
+      {
+        "center": [
+          0.9,
+          1.125,
+          0
+        ],
+        "size": [
+          0.4,
+          2.25,
+          0.213
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.45,
+          0
+        ],
+        "size": [
+          2.2,
+          0.4,
+          0.213
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open cabin entrance from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      2.65,
+      0.2635
+    ],
+    "file": "portable/signalcabin/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open cabin entrance",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ef511455de51bbd96455c724c91ab893b02eb48a810459ef02967709060d5c3",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -1.1
+      ],
+      [
+        1.1,
+        0.2125,
+        1.1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          2.2,
+          0.18,
+          2.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable hatch floor from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      0.2125,
+      2.2
+    ],
+    "file": "portable/signalcabin/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable hatch floor",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6041edb72d8df2f16e3ac37dd12b8d5ee9cfe66e17f8acb67b62593b8e69ec20",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -0.486
+      ],
+      [
+        1.1,
+        1.208,
+        0.486
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.081,
+          0
+        ],
+        "size": [
+          2.2,
+          0.162,
+          0.972
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.683,
+          0.391
+        ],
+        "size": [
+          2.2,
+          1.042,
+          0.123
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection gallery from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      1.208,
+      0.972
+    ],
+    "file": "portable/signalcabin/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection gallery",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18ca060e64ef5bfad1431b11652ad3a3b10ebd3c2b8c6fda42de30bcf381abe9",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.locking": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -1.097
+      ],
+      [
+        1.1,
+        1.2,
+        1.097
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          2.2,
+          1.2,
+          2.194
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Locking room plinth from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      1.2,
+      2.194
+    ],
+    "file": "portable/signalcabin/locking.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Locking room plinth",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/locking.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b0fc4dcff8165444a8ba950f3c7a821711f3405396a0be0decb54fb5eecf553",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#locking",
+    "style": "stylized-low-poly",
+    "subcategory": "locking",
+    "tags": [
+      "base"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.louver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -0.1115
+      ],
+      [
+        1.1,
+        2.65,
+        0.203
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.325,
+          0
+        ],
+        "size": [
+          2.2,
+          2.65,
+          0.287
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin louver panel from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      2.65,
+      0.3145
+    ],
+    "file": "portable/signalcabin/louver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin louver panel",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/louver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4b05bf6e0f2b8c3b6e923f59af734a27c22ee74ca11983945a92e3ad8f1a8ac",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#louver",
+    "style": "stylized-low-poly",
+    "subcategory": "louver",
+    "tags": [
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0,
+        -1.1
+      ],
+      [
+        1.1,
+        1.011,
+        1.1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          2.2,
+          0.492,
+          2.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chimney roof section from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      1.011,
+      2.2
+    ],
+    "file": "portable/signalcabin/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chimney roof section",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c24f925e3966f58ecbc8b5137dfaabf49648340faa15a3ba85899627fcdf3352",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "ridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "signalcabin.wires": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1,
+        0.0,
+        -0.1115
+      ],
+      [
+        1.1,
+        2.65,
+        0.31
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.325,
+          0
+        ],
+        "size": [
+          2.2,
+          2.65,
+          0.326
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rodding conduit wall from Signal Cabin Building Elements",
+    "dimensions_m": [
+      2.2,
+      2.65,
+      0.4215
+    ],
+    "file": "portable/signalcabin/wires.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rodding conduit wall",
+    "pivot": "ground",
+    "preview": "previews/signalcabin/wires.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e74abeba78767cd6129cb7087e22b0cba07ec22e699f61cedc131b0c0461999",
+    "sockets_m": {},
+    "source": "source/signalcabin.py#wires",
+    "style": "stylized-low-poly",
+    "subcategory": "wires",
+    "tags": [
+      "wire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

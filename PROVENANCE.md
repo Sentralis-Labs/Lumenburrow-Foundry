@@ -1055,3 +1055,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Draft Collars and Yoke Workshop | source/fieldyoke.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
 | Pasture Drinking Stations | source/drinkpad.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
 | Pasture Pond Access and Bank Protection | source/grazepond.py, source/mesh.py | Original AI-assisted working animal and pasture equipment. No third-party material. |
+| Stone Cheese Cellar and Aging Bays | source/curdcellar.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Insulated Dairy Entrances and Cold Air Passages | source/coolpass.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Cheese Rind Care | source/rindcare.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Cheese Wheel Turning and Handling | source/wheelturn.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Cheese Wrapping and Labeling Stations | source/wraproom.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Mountain Dairy Market Fixtures | source/cheesemart.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Alpine Milk Collection and Receiving | source/canroute.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Insulated Dairy Freight and Delivery | source/chillcart.py, source/mesh.py | Original AI-assisted mountain dairy equipment. No third-party material. |
+| Rail Inspection Pits and Protected Crossings | source/railpit.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Engine Shed Repair Platforms and Access Bridges | source/railshop.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Rail Crew and Inspection Trolleys | source/railcrew.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Ballast and Track Works Wagons | source/ballastcar.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Signal Cabin Building Elements | source/signalcabin.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Signal Levers and Route Boards | source/switchframe.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Rail Alignment and Survey Instruments | source/railgauge.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Rail Wheel Shop and Axle Service | source/wheelbench.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |

@@ -1,0 +1,601 @@
+{
+  "coolpass.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2175
+      ],
+      [
+        1.5,
+        2.6,
+        0.3565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.111,
+          1.149,
+          0
+        ],
+        "size": [
+          0.766,
+          2.298,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.111,
+          1.149,
+          0
+        ],
+        "size": [
+          0.766,
+          2.298,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.462,
+          0
+        ],
+        "size": [
+          3,
+          0.276,
+          0.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drawn thermal curtains from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.574
+    ],
+    "file": "portable/coolpass/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drawn thermal curtains",
+    "pivot": "ground",
+    "preview": "previews/coolpass/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "537a372126e8c496ea68660ff98191ed69eac415a3b98554e5fd2048aa513995",
+    "sockets_m": {},
+    "source": "source/coolpass.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.fleece": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.149
+      ],
+      [
+        1.5,
+        2.6,
+        0.229
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded cold wall from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.378
+    ],
+    "file": "portable/coolpass/fleece.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded cold wall",
+    "pivot": "ground",
+    "preview": "previews/coolpass/fleece.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d9736b980da6a6ad56073f8dbf877edff905c91cc1f4441f95f5d548df5453d",
+    "sockets_m": {},
+    "source": "source/coolpass.py#fleece",
+    "style": "stylized-low-poly",
+    "subcategory": "fleece",
+    "tags": [
+      "insulation",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.frost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.22,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          3,
+          0.22,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ventilated sleeper walk from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      3.0,
+      0.22,
+      3.0
+    ],
+    "file": "portable/coolpass/frost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ventilated sleeper walk",
+    "pivot": "ground",
+    "preview": "previews/coolpass/frost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc29cca5c983010cbdac0d1586f3c7181e37851b38ad4cf9e1ba526182196ff5",
+    "sockets_m": {},
+    "source": "source/coolpass.py#frost",
+    "style": "stylized-low-poly",
+    "subcategory": "frost",
+    "tags": [
+      "spruce",
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.044,
+        0.0,
+        -0.284
+      ],
+      [
+        1.044,
+        0.226,
+        0.284
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.109,
+          0
+        ],
+        "size": [
+          2.079,
+          0.218,
+          0.493
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cold return grate from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      2.088,
+      0.226,
+      0.568
+    ],
+    "file": "portable/coolpass/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cold return grate",
+    "pivot": "ground",
+    "preview": "previews/coolpass/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f3ee293c24d9ff3fd003312fdda92fe7b50e05c19a4c6f4d563e64d00814a55",
+    "sockets_m": {},
+    "source": "source/coolpass.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "air",
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.handwheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42071,
+        0.0,
+        -0.2135
+      ],
+      [
+        0.42071,
+        1.4843,
+        0.2135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6805,
+          0
+        ],
+        "size": [
+          0.694,
+          1.361,
+          0.372
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Damper control wheel from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      0.84142,
+      1.4843,
+      0.427
+    ],
+    "file": "portable/coolpass/handwheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Damper control wheel",
+    "pivot": "ground",
+    "preview": "previews/coolpass/handwheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64fd000a67b6517c52764b60e43ad4a9d573b7852e07d9a5ab938c7f283a4244",
+    "sockets_m": {},
+    "source": "source/coolpass.py#handwheel",
+    "style": "stylized-low-poly",
+    "subcategory": "handwheel",
+    "tags": [
+      "draft",
+      "adjustment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.plenum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2505
+      ],
+      [
+        1.5,
+        0.363,
+        0.2525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1815,
+          0
+        ],
+        "size": [
+          3,
+          0.363,
+          0.464
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead bypass duct from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      3.0,
+      0.363,
+      0.503
+    ],
+    "file": "portable/coolpass/plenum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead bypass duct",
+    "pivot": "ground",
+    "preview": "previews/coolpass/plenum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "734b59a115d30d915fc788e6756bb9796d4a905162f5ab58122a898f3d70e055",
+    "sockets_m": {},
+    "source": "source/coolpass.py#plenum",
+    "style": "stylized-low-poly",
+    "subcategory": "plenum",
+    "tags": [
+      "vent",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.scoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7235,
+        0.0,
+        -0.2665
+      ],
+      [
+        0.7235,
+        0.9505,
+        0.2665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4665,
+          0
+        ],
+        "size": [
+          1.34,
+          0.933,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low air scoop bank from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      1.447,
+      0.9505,
+      0.533
+    ],
+    "file": "portable/coolpass/scoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low air scoop bank",
+    "pivot": "ground",
+    "preview": "previews/coolpass/scoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "428e64f2e3b75db10e2885d5de5e7788c32d86b9ffc087963cddf75d3627ba7d",
+    "sockets_m": {},
+    "source": "source/coolpass.py#scoop",
+    "style": "stylized-low-poly",
+    "subcategory": "scoop",
+    "tags": [
+      "air",
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolpass.shaft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.156
+      ],
+      [
+        1.5,
+        2.6,
+        0.273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloped inlet slats from Insulated Dairy Entrances and Cold Air Passages",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.429
+    ],
+    "file": "portable/coolpass/shaft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloped inlet slats",
+    "pivot": "ground",
+    "preview": "previews/coolpass/shaft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b627945f771a2db5e0463ad286b13aec223968f235f277bfd092cda454a25d9",
+    "sockets_m": {},
+    "source": "source/coolpass.py#shaft",
+    "style": "stylized-low-poly",
+    "subcategory": "shaft",
+    "tags": [
+      "intake",
+      "side"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

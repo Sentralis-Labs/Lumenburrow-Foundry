@@ -1,0 +1,733 @@
+{
+  "railshop.caged": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.0
+      ],
+      [
+        2.2,
+        2.6465,
+        1.016
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          4.4,
+          1.54,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.075,
+          -0.874
+        ],
+        "size": [
+          4.318,
+          1.073,
+          0.088
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mesh backed platform from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      4.4,
+      2.6465,
+      2.016
+    ],
+    "file": "portable/railshop/caged.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mesh backed platform",
+    "pivot": "ground",
+    "preview": "previews/railshop/caged.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4e30be8c5719eadc05fb989751560cd2cb41e6222ddc51b6f437dfbca32a9ba",
+    "sockets_m": {},
+    "source": "source/railshop.py#caged",
+    "style": "stylized-low-poly",
+    "subcategory": "caged",
+    "tags": [
+      "work",
+      "ledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2395,
+        0.0,
+        -1.84974
+      ],
+      [
+        0.2395,
+        2.408,
+        0.204
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1815,
+          0
+        ],
+        "size": [
+          0.359,
+          2.363,
+          0.338
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shed swivel jib from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      0.479,
+      2.408,
+      2.05374
+    ],
+    "file": "portable/railshop/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shed swivel jib",
+    "pivot": "ground",
+    "preview": "previews/railshop/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1278896a42ccf4402a4c42295a2d63dda8c82d068200a3206d3ea073a30fa71c",
+    "sockets_m": {},
+    "source": "source/railshop.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "line",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5245,
+        0.0,
+        -0.971
+      ],
+      [
+        0.5245,
+        0.347,
+        0.971
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1705,
+          0
+        ],
+        "size": [
+          1.019,
+          0.341,
+          1.826
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gangway dock plate from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      1.049,
+      0.347,
+      1.942
+    ],
+    "file": "portable/railshop/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gangway dock plate",
+    "pivot": "ground",
+    "preview": "previews/railshop/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3641287ef6c0cf222a2045feea29fe5f0860f899fa9328eae35c2722766100cb",
+    "sockets_m": {},
+    "source": "source/railshop.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "bridge",
+      "landing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.0
+      ],
+      [
+        2.2,
+        2.652,
+        1.016
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          4.4,
+          1.54,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.652,
+          2.077,
+          -0.842
+        ],
+        "size": [
+          0.877,
+          1.052,
+          0.079
+        ]
+      },
+      {
+        "center": [
+          1.652,
+          2.077,
+          -0.842
+        ],
+        "size": [
+          0.877,
+          1.052,
+          0.079
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridge receiving bay from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      4.4,
+      2.652,
+      2.016
+    ],
+    "file": "portable/railshop/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridge receiving bay",
+    "pivot": "ground",
+    "preview": "previews/railshop/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "deffe37f267b00488f9578075b58ea62a8ba485b2c3c0d742e560781c6e18757",
+    "sockets_m": {},
+    "source": "source/railshop.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "service",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.openbay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.0
+      ],
+      [
+        2.2,
+        2.6455,
+        1.016
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          4.4,
+          1.54,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.086,
+          -0.823
+        ],
+        "size": [
+          3.212,
+          1.093,
+          0.092
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead warning rail from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      4.4,
+      2.6455,
+      2.016
+    ],
+    "file": "portable/railshop/openbay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead warning rail",
+    "pivot": "ground",
+    "preview": "previews/railshop/openbay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ef1477bd7f236fbcd88e97d6a38bfc5ce52e185b78dcc94623e673f91d0b887",
+    "sockets_m": {},
+    "source": "source/railshop.py#openbay",
+    "style": "stylized-low-poly",
+    "subcategory": "openbay",
+    "tags": [
+      "clearance",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3165,
+        0.0,
+        -0.192
+      ],
+      [
+        1.3165,
+        1.165,
+        0.192
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.582,
+          0
+        ],
+        "size": [
+          2.411,
+          1.164,
+          0.216
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable deck railing from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      2.633,
+      1.165,
+      0.384
+    ],
+    "file": "portable/railshop/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable deck railing",
+    "pivot": "ground",
+    "preview": "previews/railshop/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de6d7ee14a16592ff1015fc9ff242e45760a19b6045df19732e812a9c708db21",
+    "sockets_m": {},
+    "source": "source/railshop.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "edge",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.stepbridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.005,
+        0.0,
+        -0.641
+      ],
+      [
+        2.005,
+        2.5186,
+        0.6284
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.8045,
+          0.077,
+          0
+        ],
+        "size": [
+          0.401,
+          0.154,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          -1.4035000000000002,
+          0.154,
+          0
+        ],
+        "size": [
+          0.401,
+          0.308,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          -1.0025,
+          0.23099999999999998,
+          0
+        ],
+        "size": [
+          0.401,
+          0.46199999999999997,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          -0.6015,
+          0.308,
+          0
+        ],
+        "size": [
+          0.401,
+          0.616,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          -0.2005,
+          0.385,
+          0
+        ],
+        "size": [
+          0.401,
+          0.77,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0.2005,
+          0.46199999999999997,
+          0
+        ],
+        "size": [
+          0.401,
+          0.9239999999999999,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0.6015,
+          0.539,
+          0
+        ],
+        "size": [
+          0.401,
+          1.078,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          1.0025,
+          0.616,
+          0
+        ],
+        "size": [
+          0.401,
+          1.232,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          1.4035000000000002,
+          0.693,
+          0
+        ],
+        "size": [
+          0.401,
+          1.386,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          1.8045,
+          0.77,
+          0
+        ],
+        "size": [
+          0.401,
+          1.54,
+          1.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Platform end stair from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      4.01,
+      2.5186,
+      1.2694
+    ],
+    "file": "portable/railshop/stepbridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Platform end stair",
+    "pivot": "ground",
+    "preview": "previews/railshop/stepbridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fc20400420bc72d4b6535c57456b32b536146a859b7e6584384da083fd39645",
+    "sockets_m": {},
+    "source": "source/railshop.py#stepbridge",
+    "style": "stylized-low-poly",
+    "subcategory": "stepbridge",
+    "tags": [
+      "stairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshop.toolboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8385,
+        0.0,
+        -0.173
+      ],
+      [
+        0.8385,
+        1.641,
+        0.1795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.808,
+          0
+        ],
+        "size": [
+          1.531,
+          1.616,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trackside tool carrier from Engine Shed Repair Platforms and Access Bridges",
+    "dimensions_m": [
+      1.677,
+      1.641,
+      0.3525
+    ],
+    "file": "portable/railshop/toolboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trackside tool carrier",
+    "pivot": "ground",
+    "preview": "previews/railshop/toolboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eccf30401897daa87d9f068311f64fe664184444328df5db482d3c4cd26e5a5b",
+    "sockets_m": {},
+    "source": "source/railshop.py#toolboard",
+    "style": "stylized-low-poly",
+    "subcategory": "toolboard",
+    "tags": [
+      "service",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

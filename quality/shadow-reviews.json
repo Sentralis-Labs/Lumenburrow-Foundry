@@ -6,6 +6,7 @@
   "decision": "Cast shadow reaches the sand-plane boundary. The complete model silhouette remains visible.",
   "previews": {
     "aeriecliff.gannet": "4bb8a5e491a8b6d01d667221483797fda856d2e2405524eafaaa53570f234c60",
+    "ballastcar.tank": "7c3e629494a8cbdd3abbcf5f810c48e8c3e4c70d290ca90372bfcc10da7730b3",
     "blushrow.sling": "f3f5bc68bf07f2b344b12d3b597402a148a64ed25de2b2f2caee4bf143f750cc",
     "bowhollow.clamps": "6a5162216a010950d87356c16abf7b8e5fbcb35ba67eb5f443bf31bee7ca0815",
     "brassdeep.tank": "e0750bd43bdcd1781047d20acd14e207e18fcc5ddac31593ad0f30346ecd6547",
@@ -30,6 +31,7 @@
     "crumbkin.whisk": "95e8dcd265d86da0dd057f2716f861f9c34829108adb76f23a51e1288ed04528",
     "curbcrew.popper": "7e8de4bf388a563e4d6732bd923276d029b6011eff62e7e0b3637e67369f146c",
     "curbfleet.pickup": "c3a813e0b9f8766feaf6b01dfb622daef1ffbb3326c4f840599cc313d09637df",
+    "curdcellar.alcoves": "bc4f081d26051aed19845f18edf90e6f31369d1370e838dc8b0f588c42f5391a",
     "cutbank.buttress": "01cdc92e1b9e0d62d26d38e7227284ab08de6d8636cfaf958dfda326791492a0",
     "cutbank.face": "517bdfb255751eae8fdac763165414307d4c8a94d63bfc6cb1d4322ff720c07d",
     "cutstone.stock": "1f6249235921a87f7de7116cba89b961673eddb92aa57353e8c6b81e34fd1b2c",
@@ -110,6 +112,7 @@
     "reefspire.nursery": "f21a7939d004b40972ea75a2feff51c1f332934b256749345f362f2774d9c40a",
     "ridgehex.lake": "601046bd72d5c4b66026793f3f0de10f1d3d4b2e2f8f0606f9cfe270acfe2924",
     "rillmark.rack": "98a597a2a41f95bb52e2acba6cf3f79a9a437e3b00a3e236edb391876bbeb1ed",
+    "rindcare.salt": "1586fbd3456dfbff2b040e5ebd0c6f707515463e88aba1e9e2598edae386bdd9",
     "rootwick.clamp": "7a5ce8cce316817170b9d5d6c12917875408b843dea75c4a9d48625d74fb9570",
     "roseling.carapace": "b3e8b1d822ff5e077d49d976946d383508101a07e7195b82792e5111240972bc",
     "rotturn.caddy": "c6422a96a40dff427e23c05218706ccec8fa2c451ee995a29439cf21b24609aa",
@@ -688,6 +691,27 @@
         "tackwash.buff"
       ],
       "decision": "The crank and buffing wheel, support and base have visible margin. Only the plinth shadow reaches the right edge."
+    },
+    {
+      "inspection_run": 52059720367,
+      "ids": [
+        "rindcare.salt"
+      ],
+      "decision": "Bowl, chute and plinth are fully visible with over 100 pixels of right margin. Only cast shadow reaches that edge."
+    },
+    {
+      "inspection_run": 52060258890,
+      "ids": [
+        "ballastcar.tank"
+      ],
+      "decision": "Both couplers, tank and wheelset are fully visible. Only cast shadow reaches the right edge."
+    },
+    {
+      "inspection_run": 52059967709,
+      "ids": [
+        "curdcellar.alcoves"
+      ],
+      "decision": "Both grilles and all four corners of the stone wall lie inside the frame. Only the ground shadow meets the right edge."
     }
   ]
 }

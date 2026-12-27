@@ -60,6 +60,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Alpine Hay Harvest](showcase/highswath-v0.1.0-contact-sheet.png) · [Models](portable/highswath) · [Demo](previews/highswath/highswath-v0.1.0-preview.png) · [Guide](docs/HIGHSWATH.md)
 
+[Alpine Milk Collection and Receiving](showcase/canroute-v0.1.0-contact-sheet.png) · [Models](portable/canroute) · [Demo](previews/canroute/canroute-v0.1.0-preview.png) · [Guide](docs/CANROUTE.md)
+
 [Alpine Rescue Icons](showcase/alpenguard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/alpenguard) · [Godot render](previews/alpenguard/alpenguard-v0.1.0-showcase.png) · [Setup](docs/ALPENGUARD.md)
 
 [Alpine Terrain Tiles](showcase/frostpass-v0.1.0-contact-sheet.png) · [Terrain atlas](portable/frostpass) · [Godot view](previews/frostpass/frostpass-v0.1.0-showcase.png) · [Corner matching](docs/FROSTPASS.md)
@@ -155,6 +157,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Balcony Garden Sprites](showcase/potglen-v0.1.0-contact-sheet.png) · [Sprites](portable/potglen) · [Godot render](previews/potglen/potglen-v0.1.0-showcase.png) · [Setup](docs/POTGLEN.md)
 
 [Bale Compression and Bundling Machinery](showcase/riverpress-v0.1.0-contact-sheet.png) · [Models](portable/riverpress) · [Demo](previews/riverpress/riverpress-v0.1.0-preview.png) · [Guide](docs/RIVERPRESS.md)
+
+[Ballast and Track Works Wagons](showcase/ballastcar-v0.1.0-contact-sheet.png) · [Models](portable/ballastcar) · [Demo](previews/ballastcar/ballastcar-v0.1.0-preview.png) · [Guide](docs/BALLASTCAR.md)
 
 [Balloon Flight Sprites](showcase/flarerise-v0.1.0-contact-sheet.png) · [Sprites](portable/flarerise) · [Godot render](previews/flarerise/flarerise-v0.1.0-showcase.png) · [Setup](docs/FLARERISE.md)
 
@@ -423,6 +427,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Charcoal Making Tools](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
 
 [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) · [Models](portable/curdwell) · [Demo](previews/curdwell/curdwell-v0.1.0-preview.png) · [Guide](docs/CURDWELL.md)
+
+[Cheese Rind Care](showcase/rindcare-v0.1.0-contact-sheet.png) · [Models](portable/rindcare) · [Demo](previews/rindcare/rindcare-v0.1.0-preview.png) · [Guide](docs/RINDCARE.md)
+
+[Cheese Wheel Turning and Handling](showcase/wheelturn-v0.1.0-contact-sheet.png) · [Models](portable/wheelturn) · [Demo](previews/wheelturn/wheelturn-v0.1.0-preview.png) · [Guide](docs/WHEELTURN.md)
+
+[Cheese Wrapping and Labeling Stations](showcase/wraproom-v0.1.0-contact-sheet.png) · [Models](portable/wraproom) · [Demo](previews/wraproom/wraproom-v0.1.0-preview.png) · [Guide](docs/WRAPROOM.md)
 
 [Cherry Courtyard Sprites](showcase/pinkwind-v0.1.0-contact-sheet.png) · [Sprites](portable/pinkwind) · [Godot render](previews/pinkwind/pinkwind-v0.1.0-showcase.png) · [Setup](docs/PINKWIND.md)
 
@@ -894,6 +904,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 
+[Engine Shed Repair Platforms and Access Bridges](showcase/railshop-v0.1.0-contact-sheet.png) · [Models](portable/railshop) · [Demo](previews/railshop/railshop-v0.1.0-preview.png) · [Guide](docs/RAILSHOP.md)
+
 [Eucalyptus Bush Track Tiles](showcase/gumtrail-v0.1.0-contact-sheet.png) · [Tiles](portable/gumtrail) · [Godot render](previews/gumtrail/gumtrail-v0.1.0-showcase.png) · [Setup](docs/GUMTRAIL.md)
 
 [Eucalyptus Woodland Sprites](showcase/bushtrail-v0.1.0-contact-sheet.png) · [Sprites](portable/bushtrail) · [Godot render](previews/bushtrail/bushtrail-v0.1.0-showcase.png) · [Setup](docs/BUSHTRAIL.md)
@@ -1340,6 +1352,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
 
+[Insulated Dairy Entrances and Cold Air Passages](showcase/coolpass-v0.1.0-contact-sheet.png) · [Models](portable/coolpass) · [Demo](previews/coolpass/coolpass-v0.1.0-preview.png) · [Guide](docs/COOLPASS.md)
+
+[Insulated Dairy Freight and Delivery](showcase/chillcart-v0.1.0-contact-sheet.png) · [Models](portable/chillcart) · [Demo](previews/chillcart/chillcart-v0.1.0-preview.png) · [Guide](docs/CHILLCART.md)
+
 [Intertidal Access Pontoons](showcase/cavejetty-v0.1.0-contact-sheet.png) · [Models](portable/cavejetty) · [Demo](previews/cavejetty/cavejetty-v0.1.0-preview.png) · [Guide](docs/CAVEJETTY.md)
 
 ## J
@@ -1727,6 +1743,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mountain Caravan Sprites](showcase/trekcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/trekcrest) · [Godot render](previews/trekcrest/trekcrest-v0.1.0-showcase.png) · [Setup](docs/TREKCREST.md)
 
 [Mountain Courier Walk Cycles](showcase/ridgepost-v0.1.0-contact-sheet.png) · [Sprites](portable/ridgepost) · [Godot render](previews/ridgepost/ridgepost-v0.1.0-showcase.png) · [Setup](docs/RIDGEPOST.md)
+
+[Mountain Dairy Market Fixtures](showcase/cheesemart-v0.1.0-contact-sheet.png) · [Models](portable/cheesemart) · [Demo](previews/cheesemart/cheesemart-v0.1.0-preview.png) · [Guide](docs/CHEESEMART.md)
 
 [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) · [Models](portable/cragline) · [Demo](previews/cragline/cragline-v0.1.0-preview.png) · [Guide](docs/CRAGLINE.md)
 
@@ -2146,7 +2164,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rabbit Burrow Sprites](showcase/burrowwink-v0.1.0-contact-sheet.png) · [Sprites](portable/burrowwink) · [Godot render](previews/burrowwink/burrowwink-v0.1.0-showcase.png) · [Setup](docs/BURROWWINK.md)
 
+[Rail Alignment and Survey Instruments](showcase/railgauge-v0.1.0-contact-sheet.png) · [Models](portable/railgauge) · [Demo](previews/railgauge/railgauge-v0.1.0-preview.png) · [Guide](docs/RAILGAUGE.md)
+
+[Rail Crew and Inspection Trolleys](showcase/railcrew-v0.1.0-contact-sheet.png) · [Models](portable/railcrew) · [Demo](previews/railcrew/railcrew-v0.1.0-preview.png) · [Guide](docs/RAILCREW.md)
+
+[Rail Inspection Pits and Protected Crossings](showcase/railpit-v0.1.0-contact-sheet.png) · [Models](portable/railpit) · [Demo](previews/railpit/railpit-v0.1.0-preview.png) · [Guide](docs/RAILPIT.md)
+
 [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) · [Models](portable/deepbore) · [Demo](previews/deepbore/deepbore-v0.1.0-preview.png) · [Guide](docs/DEEPBORE.md)
+
+[Rail Wheel Shop and Axle Service](showcase/wheelbench-v0.1.0-contact-sheet.png) · [Models](portable/wheelbench) · [Demo](previews/wheelbench/wheelbench-v0.1.0-preview.png) · [Guide](docs/WHEELBENCH.md)
 
 [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) · [Models](portable/branchpin) · [Demo](previews/branchpin/branchpin-v0.1.0-preview.png) · [Guide](docs/BRANCHPIN.md)
 
@@ -2484,6 +2510,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sidewalk Construction Modules](showcase/freshwalk-v0.1.0-contact-sheet.png) · [Models](portable/freshwalk) · [Demo](previews/freshwalk/freshwalk-v0.1.0-preview.png) · [Guide](docs/FRESHWALK.md)
 
+[Signal Cabin Building Elements](showcase/signalcabin-v0.1.0-contact-sheet.png) · [Models](portable/signalcabin) · [Demo](previews/signalcabin/signalcabin-v0.1.0-preview.png) · [Guide](docs/SIGNALCABIN.md)
+
+[Signal Levers and Route Boards](showcase/switchframe-v0.1.0-contact-sheet.png) · [Models](portable/switchframe) · [Demo](previews/switchframe/switchframe-v0.1.0-preview.png) · [Guide](docs/SWITCHFRAME.md)
+
 [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) · [Sprites](portable/loomvale) · [Godot render](previews/loomvale/loomvale-v0.1.0-showcase.png) · [Setup](docs/LOOMVALE.md)
 
 [Silk Reeling Workshop](showcase/softreel-v0.1.0-contact-sheet.png) · [Models](portable/softreel) · [Demo](previews/softreel/softreel-v0.1.0-preview.png) · [Guide](docs/SOFTREEL.md)
@@ -2585,6 +2615,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Steam Locomotive and Rail Cars](showcase/thistleline-v0.1.0-contact-sheet.png) · [Models](portable/thistleline) · [Demo](previews/thistleline/thistleline-v0.1.0-preview.png) · [Guide](docs/THISTLELINE.md)
 
 [Steel Fire Escape Modules](showcase/ironzig-v0.1.0-contact-sheet.png) · [Models](portable/ironzig) · [Demo](previews/ironzig/ironzig-v0.1.0-preview.png) · [Guide](docs/IRONZIG.md)
+
+[Stone Cheese Cellar and Aging Bays](showcase/curdcellar-v0.1.0-contact-sheet.png) · [Models](portable/curdcellar) · [Demo](previews/curdcellar/curdcellar-v0.1.0-preview.png) · [Guide](docs/CURDCELLAR.md)
 
 [Stone Orchard Terraces](showcase/pipledge-v0.1.0-contact-sheet.png) · [Models](portable/pipledge) · [Demo](previews/pipledge/pipledge-v0.1.0-preview.png) · [Guide](docs/PIPLEDGE.md)
 

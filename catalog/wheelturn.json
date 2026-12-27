@@ -1,0 +1,585 @@
+{
+  "wheelturn.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.958,
+        0.0,
+        -0.544
+      ],
+      [
+        0.958,
+        2.2105,
+        0.544
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0755,
+          0
+        ],
+        "size": [
+          1.871,
+          2.151,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended lifting plate from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.916,
+      2.2105,
+      1.088
+    ],
+    "file": "portable/wheelturn/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended lifting plate",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60af67b4c1c5e08be38cd804d3c856ac60b6dd0e679f428ebbec6a23e9655c94",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "hoist",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6385,
+        0.0,
+        -0.649
+      ],
+      [
+        0.6385,
+        1.312,
+        0.647
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5885,
+          0
+        ],
+        "size": [
+          1.262,
+          1.177,
+          0.967
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Edge rolling stand from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.277,
+      1.312,
+      1.296
+    ],
+    "file": "portable/wheelturn/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Edge rolling stand",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf745b546e6252004b5e7d5fc99fc412f8bf19b21813d5f7ea3c781d731ac98e",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "twin",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.dolly": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6915,
+        0.0,
+        -0.664
+      ],
+      [
+        0.9931,
+        1.367,
+        0.664
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.576,
+          0
+        ],
+        "size": [
+          1.377,
+          1.152,
+          1.051
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel lift dolly from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.6846,
+      1.367,
+      1.328
+    ],
+    "file": "portable/wheelturn/dolly.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel lift dolly",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/dolly.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c53120c472f9de321a556881736c0cd89a61c3778f892a54ab6e27e1163b83ac",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#dolly",
+    "style": "stylized-low-poly",
+    "subcategory": "dolly",
+    "tags": [
+      "lift",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.flip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.804,
+        0.0,
+        -0.577
+      ],
+      [
+        1.148,
+        1.123,
+        0.577
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.556,
+          0
+        ],
+        "size": [
+          1.486,
+          1.112,
+          1.121
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cranked inversion frame from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.952,
+      1.123,
+      1.154
+    ],
+    "file": "portable/wheelturn/flip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cranked inversion frame",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/flip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3eb83daba9a4e89e49d5292f8bccd2d043bd5ddb101597c34edfc0c09e0cea00",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#flip",
+    "style": "stylized-low-poly",
+    "subcategory": "flip",
+    "tags": [
+      "turning",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.989,
+        0.0,
+        -0.691
+      ],
+      [
+        0.989,
+        1.09876,
+        0.691
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.446,
+          0
+        ],
+        "size": [
+          1.936,
+          0.892,
+          0.871
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright wheel divider from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.978,
+      1.09876,
+      1.382
+    ],
+    "file": "portable/wheelturn/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright wheel divider",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca931bfaefb354fb9dc6989870cd99eefef6280cc111dfaef59e47bae2bd5616",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "vertical",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.137,
+        0.0,
+        -0.60851
+      ],
+      [
+        1.137,
+        1.01196,
+        0.60851
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.391,
+          0
+        ],
+        "size": [
+          2.206,
+          0.782,
+          1.081
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined roller transfer from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      2.274,
+      1.01196,
+      1.21702
+    ],
+    "file": "portable/wheelturn/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined roller transfer",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6622a45c1125694d8e4d02d76c894e0712d9de9575fc72fccb6bc66fdb5e461f",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "load",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.swivel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.787,
+        0,
+        -0.787
+      ],
+      [
+        0.787,
+        1.184,
+        0.787
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5835,
+          0
+        ],
+        "size": [
+          1.179,
+          1.167,
+          1.148
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial turntable from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.574,
+      1.184,
+      1.574
+    ],
+    "file": "portable/wheelturn/swivel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial turntable",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/swivel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3cb873ecd9084c70f4d4d82912cc3be6fbbb1070984ada9fdfc1fff8b4f04a3e",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#swivel",
+    "style": "stylized-low-poly",
+    "subcategory": "swivel",
+    "tags": [
+      "hand",
+      "grips"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wheelturn.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98402,
+        0.0,
+        -0.488
+      ],
+      [
+        0.98402,
+        0.577,
+        0.488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2265,
+          0
+        ],
+        "size": [
+          1.592,
+          0.453,
+          0.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired carrying handles from Cheese Wheel Turning and Handling",
+    "dimensions_m": [
+      1.96804,
+      0.577,
+      0.976
+    ],
+    "file": "portable/wheelturn/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired carrying handles",
+    "pivot": "ground",
+    "preview": "previews/wheelturn/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8253d658698bbd0a1236c32e67adc0b24690546e8b5a63dfbbc699351dae0923",
+    "sockets_m": {},
+    "source": "source/wheelturn.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "carriers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
