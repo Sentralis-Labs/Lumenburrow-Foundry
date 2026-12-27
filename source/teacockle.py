@@ -1,4 +1,4 @@
-"""Cozy Waterside Tea Furniture. Original Classic scenery."""
+"""Cozy Waterside Tea Furniture. Original Foundry scenery."""
 from math import sin, cos, pi
 from source.mesh import box, palette, pot, rod, loft
 
@@ -45,7 +45,7 @@ def lotus():
     pot(0,0,.628,[(0,.488),(.102,.544)],T,12)
     for i in range(7):
         a=2*pi*i/7
-        pillow(.411*cos(a),.411*sin(a),.712,.458,.422,.107,B if i%2 else F)
+        pillow(.411*cos(a),.411*sin(a),.712,.458,.422,.094+.0027*i,B if i%2 else F)
     pot(0,0,.727,[(0,.35),(.103,.352)],W,12)
     cup(0,0,.821,.115,C)
 
