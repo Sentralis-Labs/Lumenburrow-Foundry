@@ -15,7 +15,7 @@ title = "Dune Shorebirds and Nest Scrapes"
 from source.mesh import loft
 
 
-def oval(x,y,z,w,d,h,c,n=8):
+def oval(x,y,z,w,d,h,c,n=7):
     loft([[(x+w*r*cos(tau*i/n),y+d*r*sin(tau*i/n),z+h*t) for i in range(n)]
           for t,r in ((-1,.31),(-.31,.956),(.33,.963),(1,.34))],c)
 
@@ -41,8 +41,8 @@ def head(y,z,r,c,b):
     oval(0,y,z,r,r*1.137,r*.915,c)
     oval(0,y+.003,z+r*.539,r*.91,r,r*.48,b)
     for s in (-1,1):
-        oval(s*r*.841,y-r*.422,z+.009,r*.16,r*.129,r*.151,16,6)
-        oval(s*r*.948,y-r*.48,z+.013,.002,.002,.002,23,5)
+        oval(s*r*.777,y-r*.422,z+.009,r*.194,r*.158,r*.17,16,6)
+        oval(s*r*.915,y-r*.461,z+.012,.002,.002,.002,23,5)
 
 
 def plover():
@@ -81,8 +81,8 @@ def catcher():
     rod((0,-.184,.291),(0,-.293,.287),.018,27,6)
     for s in (-1,1):
         oval(s*.091,.047,.192,.014,.063,.027,23)
-        oval(s*.053,-.174,.301,.012,.012,.012,27,6)
-        oval(s*.061,-.175,.302,.007,.007,.007,16,6)
+        oval(s*.048,-.174,.301,.012,.012,.012,27,6)
+        oval(s*.057,-.175,.302,.007,.007,.007,16,6)
 
 
 def avocet():
