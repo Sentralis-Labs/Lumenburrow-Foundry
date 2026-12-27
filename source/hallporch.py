@@ -22,7 +22,7 @@ title = "Gothic Civic Portals and Public Stair Porches"
 def floor():
     box(0,0,.08,3,3,.16,19)
     for s in sides:
-        box(0,s*1.49,.097,3,.02,.071,30)
+        box(0,s*1.449,.152,3,.04,.03,30)
 
 
 def square():
@@ -109,3 +109,4 @@ proxies = {"arch":[proxy(s*1.182,1.38,0,.555,2.76,.551) for s in sides]+[proxy(0
            "stairs":[proxy(0,.08*(i+1),(.8-i*.32),2.234,.16*(i+1),.32) for i in range(6)]}
 route = [(-4.128,0),(4.128,0)]
 route_height = 1.070
+proxies["center"] = [proxy(0,.08,0,3,.16,3)]+[proxy(s*1.278,.59,1.131,.28,.86,.56) for s in sides]
