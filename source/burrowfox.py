@@ -5,7 +5,7 @@ from source.mesh import box, loft, palette, pot, rod
 from source.collision import box as proxy
 
 category = "structure"
-palette.extend("251c2e 432537 763437 a83e2b c65427 ed7d32 ffaa43 ffce77 29482c 447345 95ad50 ced96a 9a6244 cb9769 ffe3ac fff9e6".split())
+palette.extend("251c2e 432537 763437 a83e2b c65427 ed7d32 ffaa43 ffce77 29482c 447345 95ad50 ced96a 9a6244 cb9769 ffe3ac fff9e6 68bfd3".split())
 theme = ["stylized","fox","meadow"]
 
 
@@ -38,7 +38,7 @@ def hill():
 def roots():
     rings([(0,0,0,.408,.328),(0,.05,.406,.388,.29),(0,.12,.627,.217,.18)],16)
     for j in sides:
-        rod((.82*j,-.437,.111),(.483*j,-.186,.67),.158,28,7)
+        rod((.82*j,-.437,.139),(.483*j,-.186,.67),.158,28,7)
         rod((.47*j,-.19,.615),(0,.04,.87),.233,28,7)
         pot(.812*j,-.432,0,[(0,.192),(.167,.177)],28,7)
         tuft(j*.535,-.324,.316,.211)
