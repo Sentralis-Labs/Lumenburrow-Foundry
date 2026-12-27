@@ -34,10 +34,10 @@ def eye():
     path()
     for i in range(9):
         a = i*tau/9
-        hummock(.963*cos(a),-.943+.346*sin(a),.355,.171,.372+i%3*.044,25+i%3)
+        hummock(.963*cos(a),-.993+.309*sin(a),.355,.171,.372+i%3*.044,25+i%3)
     hummock(0,-.941,.698,.177,.258,28)
     for x in (-.725,0,.728):
-        hummock(x,.739,.546,.317,.398,26)
+        hummock(x,.851,.546,.317,.398,26)
 
 
 def fingers():
@@ -45,7 +45,7 @@ def fingers():
     for i in range(7):
         x = (i-3)*.422
         s = (-1)**i
-        hummock(x,s*.885,.187,.574,.383+i%3*.062,24+i%3)
+        hummock(x,s*.977,.187,.452,.383+i%3*.062,24+i%3)
         hummock(x,s*1.254,.153,.182,.533,27 if i%2 else 26)
 
 
@@ -62,9 +62,9 @@ def chain():
 def divide():
     path()
     for s in (-1,1):
-        hummock(s*.636,s*.928,.807,.559,.411,24)
+        hummock(s*.636,s*.987,.807,.479,.411,24)
         for i in range(5):
-            hummock(s*(.196+i*.25),s*(1.19-i*.136),.16,.247,.514+i*.046,25+i%3)
+            hummock(s*(.196+i*.25),s*(1.209-i*.099),.16,.247,.514+i*.046,25+i%3)
 
 
 def kettle():
