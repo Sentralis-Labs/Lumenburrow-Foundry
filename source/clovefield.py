@@ -17,16 +17,15 @@ title = "Clove Bud Harvest and Grading"
 
 
 def tree():
-    pot(0,0,0,[(0,.201),(.313,.122),(1.656,.081)],17,8)
-    for i in range(7):
+    pot(0,0,0,[(0,.201),(1.656,.081)],17,6)
+    for i in range(5):
         t=i*2.4
-        z=1.117+i*.134
+        z=1.117+i*.194
         r=.706-.054*i
         x,y=r*cos(t),r*sin(t)
-        rod((0,0,z-.31),(x,y,z+.21),.051,18,6)
-        pot(x,y,z+.063,[(0,.129),(.173,.432),(.436,.281),(.559,.032)],22+i%2,8)
-        for j in (-1,1):
-            pot(x+.207*j,y,z+.409,[(0,.053),(.124,.041),(.171,.069)],25,6)
+        rod((0,0,z-.31),(x,y,z+.21),.051,18,4)
+        pot(x,y,z+.063,[(0,.129),(.218,.512),(.559,.063)],22+i%2,6)
+        pot(x+.172,y,z+.396,[(0,.036),(.127,.068)],25,4)
 
 
 def spray():
@@ -107,6 +106,7 @@ def measure():
         pot(x,0,.083+h,[(0,.099),(.027,.099)],16,10)
 
 
+categories={"tree":"vegetation","comb":"tool","measure":"tool","sling":"furniture","sieve":"furniture"}
 items = {
     tree: ("Clove crown tree","canopy",(0.22,1.67,0.22),(-3.77,1.61,0,0)),
     spray: ("Crimson bud spray","botanical",None,(-1.21,1.61,0,0)),
