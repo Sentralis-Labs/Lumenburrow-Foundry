@@ -1119,3 +1119,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Bulk Food Preparation and Portioning | source/prepbank.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
 | Food Dock Crate Exchange | source/cratepass.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
 | Insulated Meal Dispatch Stations | source/hotroute.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Water Main Junctions and Bypass Fittings | source/mainjoint.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Vertical Water Connections and Riser Supports | source/pipedrop.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| District Heat Distribution | source/districtheat.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Heat Exchanger Stations | source/heatswap.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Walkable Utility Galleries | source/ductwalk.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Utility Gallery Bends and Access | source/ductbend.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Water Metering and Leak Survey Fixtures | source/mainwatch.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Tunnel Drainage and Crew Equipment | source/draincrew.py, source/mesh.py | Original AI-assisted urban infrastructure service fixtures. No third-party material. |
+| Suspended Root Vessels and Enchanted Planters | source/rootflask.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Moonwater Collectors and Dew Catchers | source/dewcoil.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Magical Plant Growth Alcoves | source/growthbay.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Sun and Moon Lamp Stands | source/lampseed.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Arcane Seed Library Storage | source/seedvault.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Enchanted Seed Loan Desks | source/sproutdesk.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Enchanted Pollen Observatories | source/sporeglass.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Magical Herbarium and Botanical Diagrams | source/herbchart.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |

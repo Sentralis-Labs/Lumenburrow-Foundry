@@ -1,0 +1,573 @@
+{
+  "mainjoint.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        1.132,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.562,
+          0
+        ],
+        "size": [
+          4,
+          1.124,
+          0.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed coupling from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.132,
+      0.557
+    ],
+    "file": "portable/mainjoint/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed coupling",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbcff87cbd67836fb74a2ac0eba0d94fec33827c5b0847f55b769078185c79e1",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "flexible",
+      "joint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.468
+      ],
+      [
+        2.0,
+        1.132,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5615,
+          0
+        ],
+        "size": [
+          4,
+          1.123,
+          0.936
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anchored thrust block from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.132,
+      0.936
+    ],
+    "file": "portable/mainjoint/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anchored thrust block",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "57f2b24b496fbae2e4d978317abadb8fdf1ba1ef56dba16e6a0b4c39c5aab6f3",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "pipe",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.bypass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        1.7155,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.856,
+          0
+        ],
+        "size": [
+          4,
+          1.712,
+          0.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised bypass loop from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.7155,
+      0.557
+    ],
+    "file": "portable/mainjoint/bypass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised bypass loop",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/bypass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c181518b11ffc8a6f8f5d23aa1d1467c51cf95a95f4ce97715aaa3b99d0fb297",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#bypass",
+    "style": "stylized-low-poly",
+    "subcategory": "bypass",
+    "tags": [
+      "diversion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.59425
+      ],
+      [
+        2.0,
+        1.172,
+        0.59425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.585,
+          0
+        ],
+        "size": [
+          4,
+          1.17,
+          1.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Skew four way branch from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.172,
+      1.1885
+    ],
+    "file": "portable/mainjoint/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skew four way branch",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7e8ec29bdf7fecfc9e32a0cd62e3edea3f0dbb1c4ef157b0460485d8f38e8e2",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.double": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.46991
+      ],
+      [
+        2.0,
+        1.043,
+        0.46991
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5175,
+          0
+        ],
+        "size": [
+          4,
+          1.035,
+          0.957
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parallel branch loop from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.043,
+      0.93982
+    ],
+    "file": "portable/mainjoint/double.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parallel branch loop",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/double.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18900f2a39db1553d995b1ebaa914655ac7ee3774cb3de47bd0d3b7701b464db",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#double",
+    "style": "stylized-low-poly",
+    "subcategory": "double",
+    "tags": [
+      "splitter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.3122
+      ],
+      [
+        2.0,
+        1.777,
+        0.3122
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8885,
+          0
+        ],
+        "size": [
+          4,
+          1.777,
+          0.681
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three spoke gate from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.777,
+      0.6244
+    ],
+    "file": "portable/mainjoint/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three spoke gate",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47e374d767cd96e49765a75c7ce0918b7e1a0fc39c1564f8e2e519d4b4ac4a19",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "valve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.manifold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        1.30877,
+        0.51926
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6585,
+          0
+        ],
+        "size": [
+          4,
+          1.317,
+          1.03
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five outlet branch from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.30877,
+      0.79776
+    ],
+    "file": "portable/mainjoint/manifold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five outlet branch",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/manifold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f237d4f99f6b294ce53337bb4259bedde4d93a9c76ae9a29c5d92acbc29117ad",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#manifold",
+    "style": "stylized-low-poly",
+    "subcategory": "manifold",
+    "tags": [
+      "outlet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainjoint.tee": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.52
+      ],
+      [
+        2.0,
+        1.132,
+        0.52
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.562,
+          0
+        ],
+        "size": [
+          4,
+          1.124,
+          1.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin flanged cross tee from Water Main Junctions and Bypass Fittings",
+    "dimensions_m": [
+      4.0,
+      1.132,
+      1.04
+    ],
+    "file": "portable/mainjoint/tee.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin flanged cross tee",
+    "pivot": "ground",
+    "preview": "previews/mainjoint/tee.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afe5f0c641ec2f7c64e2aab04ce89b0dbf5147402e0856a7ca717579ef81f4ac",
+    "sockets_m": {},
+    "source": "source/mainjoint.py#tee",
+    "style": "stylized-low-poly",
+    "subcategory": "tee",
+    "tags": [
+      "branch",
+      "fitting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

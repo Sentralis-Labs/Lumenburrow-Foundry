@@ -1,0 +1,798 @@
+{
+  "ductwalk.cables": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.744,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4549999999999998,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.59,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4549999999999998,
+          1.52
+        ],
+        "size": [
+          4,
+          2.59,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered cable gallery from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.744,
+      4.0
+    ],
+    "file": "portable/ductwalk/cables.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered cable gallery",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/cables.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16feb1445da708d3aa1824efb67e8055b2d17f0452ca956a492c86bdc65832dd",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#cables",
+    "style": "stylized-low-poly",
+    "subcategory": "cables",
+    "tags": [
+      "conduit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.high": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.113,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.658,
+          0
+        ],
+        "size": [
+          4,
+          0.352,
+          2.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead pipe bridge from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      3.113,
+      4.0
+    ],
+    "file": "portable/ductwalk/high.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead pipe bridge",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/high.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "def1e1d338c44e92efa8f3464f48b587e509095ca261ef15ad07d4b62932d32e",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#high",
+    "style": "stylized-low-poly",
+    "subcategory": "high",
+    "tags": [
+      "header"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.joint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.42404,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8150000000000001,
+          -1.52
+        ],
+        "size": [
+          4,
+          1.31,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8150000000000001,
+          1.52
+        ],
+        "size": [
+          4,
+          1.31,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Expansion joint bay from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      1.42404,
+      4.0
+    ],
+    "file": "portable/ductwalk/joint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Expansion joint bay",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/joint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4a19a507acf68df47e71d798794243c3d728cf625a3aa2a401694c4748d84b1",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#joint",
+    "style": "stylized-low-poly",
+    "subcategory": "joint",
+    "tags": [
+      "compensator"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 1316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.lamps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.8015,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4349999999999998,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.55,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4349999999999998,
+          1.52
+        ],
+        "size": [
+          4,
+          2.55,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.658,
+          0
+        ],
+        "size": [
+          4,
+          0.352,
+          2.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection light frames from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.8015,
+      4.0
+    ],
+    "file": "portable/ductwalk/lamps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection light frames",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db3d9b75e234b16193795e39974dd5924da048ccc9ca305d553f9284e597922e",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#lamps",
+    "style": "stylized-low-poly",
+    "subcategory": "lamps",
+    "tags": [
+      "lighting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.openbay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.7305,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.658,
+          0
+        ],
+        "size": [
+          4,
+          0.352,
+          2.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open service bay from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.7305,
+      4.0
+    ],
+    "file": "portable/ductwalk/openbay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open service bay",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/openbay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5ed403b2e4bf0339c4309b8fa4089b1ee528df327fe5f84948c15a0a98e5f03",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#openbay",
+    "style": "stylized-low-poly",
+    "subcategory": "openbay",
+    "tags": [
+      "mounting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.7255,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.44,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.56,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.44,
+          1.52
+        ],
+        "size": [
+          4,
+          2.56,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Empty bracket gallery from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.7255,
+      4.0
+    ],
+    "file": "portable/ductwalk/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Empty bracket gallery",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84ceece12f5ae99c1a33f3553335d1a5d35ed7127aa5594e528579fe6bd8c567",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.returnbay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.701,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heat return header from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.701,
+      4.0
+    ],
+    "file": "portable/ductwalk/returnbay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heat return header",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/returnbay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e18925d6ebc482d937c7f1d9becd15289b898618962bda23daa44b64e16a2ba9",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#returnbay",
+    "style": "stylized-low-poly",
+    "subcategory": "returnbay",
+    "tags": [
+      "bypass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductwalk.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.701,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          -1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.43,
+          1.52
+        ],
+        "size": [
+          4,
+          2.54,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired main gallery from Walkable Utility Galleries",
+    "dimensions_m": [
+      4.0,
+      2.701,
+      4.0
+    ],
+    "file": "portable/ductwalk/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired main gallery",
+    "pivot": "ground",
+    "preview": "previews/ductwalk/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81638d6b6423f2494e6e7d3010e90d1a49e5a97eb25a12a8e329a3b7b0865c01",
+    "sockets_m": {},
+    "source": "source/ductwalk.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "pipes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

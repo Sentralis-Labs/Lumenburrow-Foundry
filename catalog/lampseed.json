@@ -1,0 +1,570 @@
+{
+  "lampseed.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.861,
+        0,
+        -0.861
+      ],
+      [
+        0.861,
+        2.37,
+        0.861
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.596,
+          0
+        ],
+        "size": [
+          1.419,
+          1.192,
+          1.434
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Celestial dial lamp from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.722,
+      2.37,
+      1.722
+    ],
+    "file": "portable/lampseed/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Celestial dial lamp",
+    "pivot": "ground",
+    "preview": "previews/lampseed/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ec61bf1044a3f0d0e603f339cb4eaec8d4086863a67dec06253e5a31aa84ad7",
+    "sockets_m": {},
+    "source": "source/lampseed.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "gnomon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.flower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6975,
+        0,
+        -0.70431
+      ],
+      [
+        0.749,
+        1.758,
+        0.70431
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.785,
+          0
+        ],
+        "size": [
+          1.155,
+          1.57,
+          1.104
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun bloom lamp from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.4465,
+      1.758,
+      1.40862
+    ],
+    "file": "portable/lampseed/flower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun bloom lamp",
+    "pivot": "ground",
+    "preview": "previews/lampseed/flower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bfb7484f885229bbb50a8f9fda7bc596d5a1976ed7e870b826e81c0fb37841b",
+    "sockets_m": {},
+    "source": "source/lampseed.py#flower",
+    "style": "stylized-low-poly",
+    "subcategory": "flower",
+    "tags": [
+      "petals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.moon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93134,
+        0,
+        -0.536
+      ],
+      [
+        0.60355,
+        2.46748,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.085,
+          0
+        ],
+        "size": [
+          0.992,
+          2.17,
+          0.801
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crescent pendant from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.53489,
+      2.46748,
+      1.072
+    ],
+    "file": "portable/lampseed/moon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crescent pendant",
+    "pivot": "ground",
+    "preview": "previews/lampseed/moon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e9c377ba8ab47834b643924a1788068e6bf9080fa1f39bb79e54590d67e2f7f",
+    "sockets_m": {},
+    "source": "source/lampseed.py#moon",
+    "style": "stylized-low-poly",
+    "subcategory": "moon",
+    "tags": [
+      "moon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.orbit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.845,
+        0,
+        -0.536
+      ],
+      [
+        0.845,
+        2.71468,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1875,
+          0
+        ],
+        "size": [
+          1.05,
+          2.375,
+          0.879
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orbital moon beads from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.69,
+      2.71468,
+      1.072
+    ],
+    "file": "portable/lampseed/orbit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orbital moon beads",
+    "pivot": "ground",
+    "preview": "previews/lampseed/orbit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "206cbbbe84ae6748502885980eda24e2e55c05cc6cf8abeaeac27257aac5093e",
+    "sockets_m": {},
+    "source": "source/lampseed.py#orbit",
+    "style": "stylized-low-poly",
+    "subcategory": "orbit",
+    "tags": [
+      "rings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.536,
+        0,
+        -0.536
+      ],
+      [
+        0.536,
+        2.619,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2495,
+          0
+        ],
+        "size": [
+          0.89,
+          2.499,
+          0.891
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moonstone prism from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.072,
+      2.619,
+      1.072
+    ],
+    "file": "portable/lampseed/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moonstone prism",
+    "pivot": "ground",
+    "preview": "previews/lampseed/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c07c82c65cc833ddab6ec43eefe1bab5958adb231c1bfd5dd53e2f6cc1591ff9",
+    "sockets_m": {},
+    "source": "source/lampseed.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.spill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7389,
+        0,
+        -0.80729
+      ],
+      [
+        0.868,
+        2.541,
+        0.80729
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1025,
+          0
+        ],
+        "size": [
+          1.331,
+          2.205,
+          1.242
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun shower lamp from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.6069,
+      2.541,
+      1.61458
+    ],
+    "file": "portable/lampseed/spill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun shower lamp",
+    "pivot": "ground",
+    "preview": "previews/lampseed/spill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6188955d90ca20e2b48f7466705707265a78a8829bacdcff3c860a4d63b1b1f",
+    "sockets_m": {},
+    "source": "source/lampseed.py#spill",
+    "style": "stylized-low-poly",
+    "subcategory": "spill",
+    "tags": [
+      "drops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.823,
+        0,
+        -0.536
+      ],
+      [
+        0.823,
+        2.389,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.02,
+          0
+        ],
+        "size": [
+          1.139,
+          2.04,
+          0.789
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar ray lamp from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      1.646,
+      2.389,
+      1.072
+    ],
+    "file": "portable/lampseed/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar ray lamp",
+    "pivot": "ground",
+    "preview": "previews/lampseed/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebcbdb06bbe6ace41efecd5b8a542a8568dd27a086be8048e3e0a69663136eae",
+    "sockets_m": {},
+    "source": "source/lampseed.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "star"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lampseed.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.01795,
+        0,
+        -0.536
+      ],
+      [
+        1.01795,
+        2.26579,
+        0.536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0305,
+          0
+        ],
+        "size": [
+          1.462,
+          2.061,
+          0.764
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twilight paired lamp from Sun and Moon Lamp Stands",
+    "dimensions_m": [
+      2.0359,
+      2.26579,
+      1.072
+    ],
+    "file": "portable/lampseed/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twilight paired lamp",
+    "pivot": "ground",
+    "preview": "previews/lampseed/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fcbf5dde64064a72daf913bb0ab37d18afa864677f2b82dd3709c2f440ab28a",
+    "sockets_m": {},
+    "source": "source/lampseed.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "orbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "light"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

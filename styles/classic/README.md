@@ -310,6 +310,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | --- | --- | --- |
 | [Airship Boarding Tower](../../showcase/bellmoor-v0.1.0-contact-sheet.png) | [Models](../../portable/bellmoor) | [Guide](../../docs/BELLMOOR.md) |
 | [Ant Nest Tunnels and Nursery](../../showcase/sapburrow-v0.1.0-contact-sheet.png) | [Models](../../portable/sapburrow) | [Guide](../../docs/SAPBURROW.md) |
+| [Arcane Seed Library Storage](../../showcase/seedvault-v0.1.0-contact-sheet.png) | [Models](../../portable/seedvault) | [Guide](../../docs/SEEDVAULT.md) |
 | [Archive Light Path Puzzles](../../showcase/mirrorverse-v0.1.0-contact-sheet.png) | [Models](../../portable/mirrorverse) | [Guide](../../docs/MIRRORVERSE.md) |
 | [Basalt Dungeon Bridge and Floors](../../showcase/nightspan-v0.1.0-contact-sheet.png) | [Models](../../portable/nightspan) | [Guide](../../docs/NIGHTSPAN.md) |
 | [Canopy Workshop and Beetle Tack](../../showcase/sapstitch-v0.1.0-contact-sheet.png) | [Models](../../portable/sapstitch) | [Guide](../../docs/SAPSTITCH.md) |
@@ -325,6 +326,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dwarven Furnace Gallery](../../showcase/hammerdeep-v0.1.0-contact-sheet.png) | [Models](../../portable/hammerdeep) | [Guide](../../docs/HAMMERDEEP.md) |
 | [Emberwing Dragon Nursery](../../showcase/embernest-v0.1.0-contact-sheet.png) | [Models](../../portable/embernest) | [Guide](../../docs/EMBERNEST.md) |
 | [Emberwing Hatchlings](../../showcase/whelpwing-v0.1.0-contact-sheet.png) | [Models](../../portable/whelpwing) | [Guide](../../docs/WHELPWING.md) |
+| [Enchanted Pollen Observatories](../../showcase/sporeglass-v0.1.0-contact-sheet.png) | [Models](../../portable/sporeglass) | [Guide](../../docs/SPOREGLASS.md) |
+| [Enchanted Seed Loan Desks](../../showcase/sproutdesk-v0.1.0-contact-sheet.png) | [Models](../../portable/sproutdesk) | [Guide](../../docs/SPROUTDESK.md) |
 | [Fantasy Apothecary Furniture](../../showcase/asterhall-v0.1.0-contact-sheet.png) | [Models](../../portable/asterhall) | [Guide](../../docs/ASTERHALL.md) |
 | [Fantasy Mushroom Cellar](../../showcase/capcellar-v0.1.0-contact-sheet.png) | [Models](../../portable/capcellar) | [Guide](../../docs/CAPCELLAR.md) |
 | [Fantasy Weather Instruments](../../showcase/thunderward-v0.1.0-contact-sheet.png) | [Models](../../portable/thunderward) | [Guide](../../docs/THUNDERWARD.md) |
@@ -346,6 +349,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Library Folio Transport](../../showcase/pagehoist-v0.1.0-contact-sheet.png) | [Models](../../portable/pagehoist) | [Guide](../../docs/PAGEHOIST.md) |
 | [Living Furniture Mimics](../../showcase/bitewood-v0.1.0-contact-sheet.png) | [Models](../../portable/bitewood) | [Guide](../../docs/BITEWOOD.md) |
 | [Magic Mirrors and Portal](../../showcase/lumeniris-v0.1.0-contact-sheet.png) | [Models](../../portable/lumeniris) | [Guide](../../docs/LUMENIRIS.md) |
+| [Magical Herbarium and Botanical Diagrams](../../showcase/herbchart-v0.1.0-contact-sheet.png) | [Models](../../portable/herbchart) | [Guide](../../docs/HERBCHART.md) |
+| [Magical Plant Growth Alcoves](../../showcase/growthbay-v0.1.0-contact-sheet.png) | [Models](../../portable/growthbay) | [Guide](../../docs/GROWTHBAY.md) |
 | [Magical Storm Plants](../../showcase/voltpetal-v0.1.0-contact-sheet.png) | [Models](../../portable/voltpetal) | [Guide](../../docs/VOLTPETAL.md) |
 | [Mail Airship Cabin Furnishings](../../showcase/postloft-v0.1.0-contact-sheet.png) | [Models](../../portable/postloft) | [Guide](../../docs/POSTLOFT.md) |
 | [Mail Delivery Airship](../../showcase/sealwind-v0.1.0-contact-sheet.png) | [Models](../../portable/sealwind) | [Guide](../../docs/SEALWIND.md) |
@@ -353,6 +358,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Modular Crypt Passages](../../showcase/hushvault-v0.1.0-contact-sheet.png) | [Models](../../portable/hushvault) | [Guide](../../docs/HUSHVAULT.md) |
 | [Modular Mushroom House](../../showcase/gillsong-v0.1.0-contact-sheet.png) | [Models](../../portable/gillsong) | [Guide](../../docs/GILLSONG.md) |
 | [Modular Tree Bark House](../../showcase/boughshell-v0.1.0-contact-sheet.png) | [Models](../../portable/boughshell) | [Guide](../../docs/BOUGHSHELL.md) |
+| [Moonwater Collectors and Dew Catchers](../../showcase/dewcoil-v0.1.0-contact-sheet.png) | [Models](../../portable/dewcoil) | [Guide](../../docs/DEWCOIL.md) |
 | [Mountain Shrine Ruins](../../showcase/cragvow-v0.1.0-contact-sheet.png) | [Models](../../portable/cragvow) | [Guide](../../docs/CRAGVOW.md) |
 | [Mushroom Garden Tools](../../showcase/sporevale-v0.1.0-contact-sheet.png) | [Models](../../portable/sporevale) | [Guide](../../docs/SPOREVALE.md) |
 | [Musical Dungeon Mechanisms](../../showcase/chordsink-v0.1.0-contact-sheet.png) | [Models](../../portable/chordsink) | [Guide](../../docs/CHORDSINK.md) |
@@ -362,7 +368,9 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Snail Caravan Camp](../../showcase/mossrein-v0.1.0-contact-sheet.png) | [Models](../../portable/mossrein) | [Guide](../../docs/MOSSREIN.md) |
 | [Sound Cave Creatures](../../showcase/pingkin-v0.1.0-contact-sheet.png) | [Models](../../portable/pingkin) | [Guide](../../docs/PINGKIN.md) |
 | [Speaking Archive Index](../../showcase/echoindex-v0.1.0-contact-sheet.png) | [Models](../../portable/echoindex) | [Guide](../../docs/ECHOINDEX.md) |
+| [Sun and Moon Lamp Stands](../../showcase/lampseed-v0.1.0-contact-sheet.png) | [Models](../../portable/lampseed) | [Guide](../../docs/LAMPSEED.md) |
 | [Sun Dial Tomb Puzzle](../../showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](../../portable/flarelock) | [Guide](../../docs/FLARELOCK.md) |
+| [Suspended Root Vessels and Enchanted Planters](../../showcase/rootflask-v0.1.0-contact-sheet.png) | [Models](../../portable/rootflask) | [Guide](../../docs/ROOTFLASK.md) |
 | [Underwater Market Stalls](../../showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](../../portable/shellbarter) | [Guide](../../docs/SHELLBARTER.md) |
 | [Underwater Shell Cottages](../../showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](../../portable/reefspire) | [Guide](../../docs/REEFSPIRE.md) |
 | [Webbed Cave Crossing](../../showcase/snareway-v0.1.0-contact-sheet.png) | [Models](../../portable/snareway) | [Guide](../../docs/SNAREWAY.md) |
@@ -682,6 +690,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Courtroom Furniture](../../showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](../../portable/oakcircuit) | [Guide](../../docs/OAKCIRCUIT.md) |
 | [Courtyard Laundry Equipment](../../showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](../../portable/linenwake) | [Guide](../../docs/LINENWAKE.md) |
 | [Dental Treatment Room](../../showcase/dental-v0.1.0-contact-sheet.png) | [Models](../../portable/dental) | [Guide](../../docs/DENTAL.md) |
+| [District Heat Distribution](../../showcase/districtheat-v0.1.0-contact-sheet.png) | [Models](../../portable/districtheat) | [Guide](../../docs/DISTRICTHEAT.md) |
 | [Document Packet Routing and Dispatch](../../showcase/packetline-v0.1.0-contact-sheet.png) | [Models](../../portable/packetline) | [Guide](../../docs/PACKETLINE.md) |
 | [Dolphin Fountain Plaza](../../showcase/foamcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/foamcourt) | [Guide](../../docs/FOAMCOURT.md) |
 | [Drain Maintenance Tools](../../showcase/latchtail-v0.1.0-contact-sheet.png) | [Models](../../portable/latchtail) | [Guide](../../docs/LATCHTAIL.md) |
@@ -689,6 +698,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Fire Engine and Rescue Gear](../../showcase/bellrun-v0.1.0-contact-sheet.png) | [Models](../../portable/bellrun) | [Guide](../../docs/BELLRUN.md) |
 | [Fire Station Interior](../../showcase/turncall-v0.1.0-contact-sheet.png) | [Models](../../portable/turncall) | [Guide](../../docs/TURNCALL.md) |
 | [Garden Compost Station](../../showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](../../portable/rotturn) | [Guide](../../docs/ROTTURN.md) |
+| [Heat Exchanger Stations](../../showcase/heatswap-v0.1.0-contact-sheet.png) | [Models](../../portable/heatswap) | [Guide](../../docs/HEATSWAP.md) |
 | [Hospital Imaging Equipment](../../showcase/scanbay-v0.1.0-contact-sheet.png) | [Models](../../portable/scanbay) | [Guide](../../docs/SCANBAY.md) |
 | [Hospital Pharmacy Fixtures](../../showcase/dispensary-v0.1.0-contact-sheet.png) | [Models](../../portable/dispensary) | [Guide](../../docs/DISPENSARY.md) |
 | [Hospital Reception Area](../../showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](../../portable/bluewing) | [Guide](../../docs/BLUEWING.md) |
@@ -734,15 +744,21 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Sound and Resonance Exhibits](../../showcase/soundhall-v0.1.0-contact-sheet.png) | [Models](../../portable/soundhall) | [Guide](../../docs/SOUNDHALL.md) |
 | [Television Newsroom Set](../../showcase/onair-v0.1.0-contact-sheet.png) | [Models](../../portable/onair) | [Guide](../../docs/ONAIR.md) |
 | [Town Water and Drainage Systems](../../showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](../../portable/spoutlane) | [Guide](../../docs/SPOUTLANE.md) |
+| [Tunnel Drainage and Crew Equipment](../../showcase/draincrew-v0.1.0-contact-sheet.png) | [Models](../../portable/draincrew) | [Guide](../../docs/DRAINCREW.md) |
 | [Underground Flood Controls](../../showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](../../portable/drownwell) | [Guide](../../docs/DROWNWELL.md) |
 | [Urban Rain Garden](../../showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](../../portable/rainsill) | [Guide](../../docs/RAINSILL.md) |
 | [Urban Recycling Station](../../showcase/dropoff-v0.1.0-contact-sheet.png) | [Models](../../portable/dropoff) | [Guide](../../docs/DROPOFF.md) |
 | [Urban Rooftop Utilities](../../showcase/skyrail-v0.1.0-contact-sheet.png) | [Models](../../portable/skyrail) | [Guide](../../docs/SKYRAIL.md) |
 | [Urban Street Furniture](../../showcase/crosswalk-v0.1.0-contact-sheet.png) | [Models](../../portable/crosswalk) | [Guide](../../docs/CROSSWALK.md) |
+| [Utility Gallery Bends and Access](../../showcase/ductbend-v0.1.0-contact-sheet.png) | [Models](../../portable/ductbend) | [Guide](../../docs/DUCTBEND.md) |
 | [Vehicle Detailing Station](../../showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](../../portable/vacrow) | [Guide](../../docs/VACROW.md) |
+| [Vertical Water Connections and Riser Supports](../../showcase/pipedrop-v0.1.0-contact-sheet.png) | [Models](../../portable/pipedrop) | [Guide](../../docs/PIPEDROP.md) |
 | [Veterinary Surgery Equipment](../../showcase/vetward-v0.1.0-contact-sheet.png) | [Models](../../portable/vetward) | [Guide](../../docs/VETWARD.md) |
 | [Village Guard Room and Cell](../../showcase/keywatch-v0.1.0-contact-sheet.png) | [Models](../../portable/keywatch) | [Guide](../../docs/KEYWATCH.md) |
 | [Village Washhouse](../../showcase/ashlaunder-v0.1.0-contact-sheet.png) | [Models](../../portable/ashlaunder) | [Guide](../../docs/ASHLAUNDER.md) |
+| [Walkable Utility Galleries](../../showcase/ductwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/ductwalk) | [Guide](../../docs/DUCTWALK.md) |
+| [Water Main Junctions and Bypass Fittings](../../showcase/mainjoint-v0.1.0-contact-sheet.png) | [Models](../../portable/mainjoint) | [Guide](../../docs/MAINJOINT.md) |
+| [Water Metering and Leak Survey Fixtures](../../showcase/mainwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/mainwatch) | [Guide](../../docs/MAINWATCH.md) |
 | [Wetland Survey Equipment](../../showcase/rillmark-v0.1.0-contact-sheet.png) | [Models](../../portable/rillmark) | [Guide](../../docs/RILLMARK.md) |
 | [Wind Pump and Cistern](../../showcase/kitespur-v0.1.0-contact-sheet.png) | [Models](../../portable/kitespur) | [Guide](../../docs/KITESPUR.md) |
 | [Woodland Mail Room](../../showcase/nutletter-v0.1.0-contact-sheet.png) | [Models](../../portable/nutletter) | [Guide](../../docs/NUTLETTER.md) |

@@ -1,0 +1,570 @@
+{
+  "districtheat.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.72805
+      ],
+      [
+        1.382,
+        1.354,
+        0.72805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.614,
+          0
+        ],
+        "size": [
+          2.498,
+          1.228,
+          1.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pipe anchor frame from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.354,
+      1.4561
+    ],
+    "file": "portable/districtheat/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pipe anchor frame",
+    "pivot": "ground",
+    "preview": "previews/districtheat/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aea745cbc6ef37c0573ad8b0d705f19d60b61c8abb57ebcb92897840c82f5437",
+    "sockets_m": {},
+    "source": "source/districtheat.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "braces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        1.16023,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.559,
+          0
+        ],
+        "size": [
+          2.549,
+          1.118,
+          1.346
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bellows compensators from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.16023,
+      1.453
+    ],
+    "file": "portable/districtheat/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bellows compensators",
+    "pivot": "ground",
+    "preview": "previews/districtheat/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cb31274c6d7745f32debf39ffc9ebf128035948ecb349f18f947a1911ce040a",
+    "sockets_m": {},
+    "source": "source/districtheat.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.booster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        1.978,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9095,
+          0
+        ],
+        "size": [
+          2.536,
+          1.819,
+          1.313
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin booster set from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.978,
+      1.453
+    ],
+    "file": "portable/districtheat/booster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin booster set",
+    "pivot": "ground",
+    "preview": "previews/districtheat/booster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ede0ff7eeed2da1b64ee297135e2d75ee4e6bce0cbb57880a758a7a4be64ea3",
+    "sockets_m": {},
+    "source": "source/districtheat.py#booster",
+    "style": "stylized-low-poly",
+    "subcategory": "booster",
+    "tags": [
+      "motors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.branch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        1.731,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8205,
+          0
+        ],
+        "size": [
+          2.534,
+          1.641,
+          1.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin service manifold from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.731,
+      1.453
+    ],
+    "file": "portable/districtheat/branch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin service manifold",
+    "pivot": "ground",
+    "preview": "previews/districtheat/branch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f23861ca8d59a879dedce5f7227d312455fb1f7047c7e4d3c53116320a630a82",
+    "sockets_m": {},
+    "source": "source/districtheat.py#branch",
+    "style": "stylized-low-poly",
+    "subcategory": "branch",
+    "tags": [
+      "branches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.expansion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        2.055,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.908,
+          0
+        ],
+        "size": [
+          2.516,
+          1.816,
+          1.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised expansion loop from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      2.055,
+      1.453
+    ],
+    "file": "portable/districtheat/expansion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised expansion loop",
+    "pivot": "ground",
+    "preview": "previews/districtheat/expansion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c683504309e8aed438e8cbdee3acd44ba48d67478d5fa7fae2b0262d112d60c",
+    "sockets_m": {},
+    "source": "source/districtheat.py#expansion",
+    "style": "stylized-low-poly",
+    "subcategory": "expansion",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.lagging": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        1.272,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5655,
+          0
+        ],
+        "size": [
+          2.557,
+          1.131,
+          1.353
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated mains from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.272,
+      1.453
+    ],
+    "file": "portable/districtheat/lagging.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated mains",
+    "pivot": "ground",
+    "preview": "previews/districtheat/lagging.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c5a327c1f15195983116c4ee75e46c77cebbbedc7bba6f73ed14eaeb2205e14",
+    "sockets_m": {},
+    "source": "source/districtheat.py#lagging",
+    "style": "stylized-low-poly",
+    "subcategory": "lagging",
+    "tags": [
+      "bands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.relief": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        2.40221,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          2.517,
+          1.52,
+          1.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heat vent stack from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      2.40221,
+      1.453
+    ],
+    "file": "portable/districtheat/relief.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heat vent stack",
+    "pivot": "ground",
+    "preview": "previews/districtheat/relief.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "874b5188a0bc33ce1dda72f66866844d73ba6cbfb280b0843670a70b05f5834f",
+    "sockets_m": {},
+    "source": "source/districtheat.py#relief",
+    "style": "stylized-low-poly",
+    "subcategory": "relief",
+    "tags": [
+      "outlet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "districtheat.valves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.382,
+        0.0,
+        -0.7265
+      ],
+      [
+        1.382,
+        1.616,
+        0.7265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7085,
+          0
+        ],
+        "size": [
+          2.523,
+          1.417,
+          1.339
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Supply and return valves from District Heat Distribution",
+    "dimensions_m": [
+      2.764,
+      1.616,
+      1.453
+    ],
+    "file": "portable/districtheat/valves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Supply and return valves",
+    "pivot": "ground",
+    "preview": "previews/districtheat/valves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "403d1c157fb5bb09092ae2297d6071155aff3489afca7379f2fcc2266c73803f",
+    "sockets_m": {},
+    "source": "source/districtheat.py#valves",
+    "style": "stylized-low-poly",
+    "subcategory": "valves",
+    "tags": [
+      "handwheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "district",
+      "heat",
+      "network"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

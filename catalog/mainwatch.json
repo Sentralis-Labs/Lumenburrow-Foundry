@@ -1,0 +1,570 @@
+{
+  "mainwatch.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4455,
+        0.0,
+        -0.3845
+      ],
+      [
+        0.4455,
+        1.154,
+        0.3845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          0.88,
+          1.14,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drum chart logger from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      0.891,
+      1.154,
+      0.769
+    ],
+    "file": "portable/mainwatch/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drum chart logger",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e77f1811fb398f9261218a6bbb020850675bf1787f65e782c69efa778d547e6",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "graph"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.collar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.262
+      ],
+      [
+        1.0,
+        1.3415,
+        0.262
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          2,
+          1.32,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clamp sensor bridge from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      2.0,
+      1.3415,
+      0.524
+    ],
+    "file": "portable/mainwatch/collar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clamp sensor bridge",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/collar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa14c8c16c934f03516b8b1f3fd99e6dd99cde9222add1ef3cbea2d94893d604",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#collar",
+    "style": "stylized-low-poly",
+    "subcategory": "collar",
+    "tags": [
+      "flow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.262
+      ],
+      [
+        1.0,
+        1.54407,
+        0.262
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.72,
+          0
+        ],
+        "size": [
+          2,
+          1.44,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inline volume dial from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      2.0,
+      1.54407,
+      0.524
+    ],
+    "file": "portable/mainwatch/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inline volume dial",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b767bad3ae0acf2dd5dcf20373fd2182e8e68e03cca365d535d22ee7c7e781e",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.listen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.313,
+        0,
+        -0.26725
+      ],
+      [
+        0.313,
+        1.547,
+        0.26725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.745,
+          0
+        ],
+        "size": [
+          0.51,
+          1.49,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Listening spike from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      0.626,
+      1.547,
+      0.5345
+    ],
+    "file": "portable/mainwatch/listen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Listening spike",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/listen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48e5509f827490af81567ba18c89cae6b136127ea11baa50a067894a8937fa96",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#listen",
+    "style": "stylized-low-poly",
+    "subcategory": "listen",
+    "tags": [
+      "acoustic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.probe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.589,
+        0.0,
+        -0.368
+      ],
+      [
+        0.589,
+        0.9395,
+        0.3975
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.445,
+          0
+        ],
+        "size": [
+          1.17,
+          0.89,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey probe case from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      1.178,
+      0.9395,
+      0.7655
+    ],
+    "file": "portable/mainwatch/probe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey probe case",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/probe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9b06b36b9e9b2af63b34c732b0e6c4bdb4865b1f7e028838532e8d943677461",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#probe",
+    "style": "stylized-low-poly",
+    "subcategory": "probe",
+    "tags": [
+      "kit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.recorder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.336,
+        0.0,
+        -0.262
+      ],
+      [
+        0.336,
+        1.824,
+        0.262
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          0.66,
+          1.29,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Remote leak logger from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      0.672,
+      1.824,
+      0.524
+    ],
+    "file": "portable/mainwatch/recorder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Remote leak logger",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/recorder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17ff251e292252d05bf88e79a5a8b126476de3a0990263022f76aa50ecb6862b",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#recorder",
+    "style": "stylized-low-poly",
+    "subcategory": "recorder",
+    "tags": [
+      "antenna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.tube": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4195,
+        0.0,
+        -0.2415
+      ],
+      [
+        0.4195,
+        1.5605,
+        0.2415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.775,
+          0
+        ],
+        "size": [
+          0.83,
+          1.55,
+          0.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin sight columns from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      0.839,
+      1.5605,
+      0.483
+    ],
+    "file": "portable/mainwatch/tube.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin sight columns",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5da3dd2e6e5e31515d71fe08914baf7ee2710c2f3cfda98a21fc748d96e4822b",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#tube",
+    "style": "stylized-low-poly",
+    "subcategory": "tube",
+    "tags": [
+      "level"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mainwatch.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.262
+      ],
+      [
+        1.0,
+        1.59998,
+        0.262
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          2,
+          1.54,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Differential meter pair from Water Metering and Leak Survey Fixtures",
+    "dimensions_m": [
+      2.0,
+      1.59998,
+      0.524
+    ],
+    "file": "portable/mainwatch/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Differential meter pair",
+    "pivot": "ground",
+    "preview": "previews/mainwatch/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f1131e658ca5d0079bb177a74549af92169aa72d932af958ce3435bed720c4b",
+    "sockets_m": {},
+    "source": "source/mainwatch.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "reading"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "dewcoil.antler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.65878,
+        0,
+        -0.49668
+      ],
+      [
+        0.667,
+        1.70097,
+        0.49668
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.857,
+          0
+        ],
+        "size": [
+          1.31,
+          1.714,
+          0.981
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pendant drop branches from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      1.32578,
+      1.70097,
+      0.99336
+    ],
+    "file": "portable/dewcoil/antler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pendant drop branches",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/antler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2223909ee8f7811dbde89c42fca03b9c1beb7ed46ccb7c92f74af745500edebc",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#antler",
+    "style": "stylized-low-poly",
+    "subcategory": "antler",
+    "tags": [
+      "dew",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.descent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67563,
+        0.0,
+        -0.24883
+      ],
+      [
+        0.67563,
+        0.705,
+        0.24883
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3525,
+          0
+        ],
+        "size": [
+          1.32,
+          0.705,
+          0.496
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spillway bowls from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      1.35126,
+      0.705,
+      0.49766
+    ],
+    "file": "portable/dewcoil/descent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spillway bowls",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/descent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d7266617a4999c3e422dd96bf16353da3855f9f8278d84d7fe8dab065503c5f",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#descent",
+    "style": "stylized-low-poly",
+    "subcategory": "descent",
+    "tags": [
+      "cascade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.funnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38389,
+        0,
+        -0.4231
+      ],
+      [
+        0.45116,
+        0.7686,
+        0.41199
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.387,
+          0
+        ],
+        "size": [
+          0.817,
+          0.774,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bloom funnel from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      0.83505,
+      0.7686,
+      0.83509
+    ],
+    "file": "portable/dewcoil/funnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bloom funnel",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/funnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce3f9e7f2a122f59d5b38ed2bda0adc2407781497291648aaecfd32577b11cdd",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#funnel",
+    "style": "stylized-low-poly",
+    "subcategory": "funnel",
+    "tags": [
+      "petal",
+      "cup"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 302,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55022,
+        0,
+        -0.42573
+      ],
+      [
+        0.55022,
+        1.96655,
+        0.42573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.978,
+          0
+        ],
+        "size": [
+          1.096,
+          1.956,
+          0.853
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moon lens and catch from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      1.10044,
+      1.96655,
+      0.85146
+    ],
+    "file": "portable/dewcoil/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon lens and catch",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bdd12d053e0de464626de5dfb88e21837b7857c2d3292b820a60f3b79f06845",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "lunar",
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61001,
+        0,
+        -0.45586
+      ],
+      [
+        0.61001,
+        1.95363,
+        0.45586
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.977,
+          0
+        ],
+        "size": [
+          1.19,
+          1.954,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilded dew mesh from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      1.22002,
+      1.95363,
+      0.91172
+    ],
+    "file": "portable/dewcoil/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilded dew mesh",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38770bb4e6fc77fad0a5919380e847a027b3d0a7d432d75dc1246a4b764735fa",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "dew",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.46,
+        0.0,
+        -0.231
+      ],
+      [
+        0.46,
+        0.691,
+        0.231
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3455,
+          0
+        ],
+        "size": [
+          0.92,
+          0.691,
+          0.462
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prism drain from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      0.92,
+      0.691,
+      0.462
+    ],
+    "file": "portable/dewcoil/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prism drain",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03a2752195ffe398185f17c3b5b95feedc33dd36533038f770e29e966a84fab8",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "moon",
+      "prism"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 106,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45377,
+        0,
+        -0.43156
+      ],
+      [
+        0.45377,
+        1.12579,
+        0.43156
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          0.892,
+          1.11,
+          0.882
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral dew gutter from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      0.90754,
+      1.12579,
+      0.86312
+    ],
+    "file": "portable/dewcoil/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral dew gutter",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c81eb7adeb05333f05e1c2d883ef30871fe2bad7c8dfe1926d2e00c64c09d7a",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "winding",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dewcoil.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56517,
+        0,
+        -0.5375
+      ],
+      [
+        0.56517,
+        1.97024,
+        0.5375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9815,
+          0
+        ],
+        "size": [
+          1.104,
+          1.963,
+          1.069
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered petal fountain from Moonwater Collectors and Dew Catchers",
+    "dimensions_m": [
+      1.13034,
+      1.97024,
+      1.075
+    ],
+    "file": "portable/dewcoil/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered petal fountain",
+    "pivot": "ground",
+    "preview": "previews/dewcoil/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbced53d7cbe252eebf7880f6d1bb842a2cdb35d53e3799953b1ed36157b2e45",
+    "sockets_m": {},
+    "source": "source/dewcoil.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "moonwater"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden",
+      "enchanted"
+    ],
+    "triangles": 686,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
