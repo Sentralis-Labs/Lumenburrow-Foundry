@@ -1,0 +1,738 @@
+{
+  "heraldloft.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        3.108,
+        1.161
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          -1.194,
+          2.105,
+          0.928
+        ],
+        "size": [
+          0.412,
+          1.773,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          1.194,
+          2.105,
+          0.928
+        ],
+        "size": [
+          0.412,
+          1.773,
+          0.413
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin lantern gallery from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      3.108,
+      2.268
+    ],
+    "file": "portable/heraldloft/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin lantern gallery",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be8596161200e015e305a6a4ac12b9766cfeb2a290cf99426567b4d1585200bf",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.chime": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        3.12704,
+        1.18658
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.988,
+          0.928
+        ],
+        "size": [
+          2.722,
+          1.451,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Town crier bell bay from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      3.12704,
+      2.29358
+    ],
+    "file": "portable/heraldloft/chime.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Town crier bell bay",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/chime.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f66be05ab50e0f1a6c36c07ee06115f8ffd392bd80e0f81ecdfd7de0ce92cff",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#chime",
+    "style": "stylized-low-poly",
+    "subcategory": "chime",
+    "tags": [
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.crest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        2.23853,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Civic crest balcony from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      2.23853,
+      2.214
+    ],
+    "file": "portable/heraldloft/crest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Civic crest balcony",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/crest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "504b5a6620f67148bb5a04245c49867270c5b4e8330b3d8e5bf3441fb7e20c44",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#crest",
+    "style": "stylized-low-poly",
+    "subcategory": "crest",
+    "tags": [
+      "shield"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.drape": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        1.741,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scalloped state hanging from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      1.741,
+      2.214
+    ],
+    "file": "portable/heraldloft/drape.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scalloped state hanging",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/drape.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "77cf93ce95e110226dea2c1d88e05fac3711de0b536c2300de2a876729a89e16",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#drape",
+    "style": "stylized-low-poly",
+    "subcategory": "drape",
+    "tags": [
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.pennants": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        3.222,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.988,
+          0.928
+        ],
+        "size": [
+          2.722,
+          1.451,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Standard gallery from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      3.222,
+      2.214
+    ],
+    "file": "portable/heraldloft/pennants.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Standard gallery",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/pennants.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a66a9fc694dab55af66c50274289e6ddcb4f934dfedcb06f15223048ee998f6d",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#pennants",
+    "style": "stylized-low-poly",
+    "subcategory": "pennants",
+    "tags": [
+      "flags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.proclaim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        1.41,
+        1.1995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "City proclamation desk from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      1.41,
+      2.3065
+    ],
+    "file": "portable/heraldloft/proclaim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "City proclamation desk",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/proclaim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "befde44e63c880d0964cda7bbda3fe37c3883be9c8cf5254ab15cfb270dafeb6",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#proclaim",
+    "style": "stylized-low-poly",
+    "subcategory": "proclaim",
+    "tags": [
+      "lectern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.scroll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        3.072,
+        1.11569
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.988,
+          0.928
+        ],
+        "size": [
+          2.722,
+          1.451,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Charter scroll display from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      3.072,
+      2.22269
+    ],
+    "file": "portable/heraldloft/scroll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Charter scroll display",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/scroll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec8060936478f64ea6e3984feb1773dd30a5d4ebebac5177eaebf4063700fe6b",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#scroll",
+    "style": "stylized-low-poly",
+    "subcategory": "scroll",
+    "tags": [
+      "notice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heraldloft.trumpet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        2.107,
+        1.157
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.91
+        ],
+        "size": [
+          2.974,
+          1.092,
+          0.427
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.988,
+          0.928
+        ],
+        "size": [
+          2.722,
+          1.451,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fanfare horn mounts from Gothic Herald Galleries",
+    "dimensions_m": [
+      3.0,
+      2.107,
+      2.264
+    ],
+    "file": "portable/heraldloft/trumpet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fanfare horn mounts",
+    "pivot": "ground",
+    "preview": "previews/heraldloft/trumpet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58a3884cee5db50e83b68ccb834f92a68064f3eb605c23e99ea0bf7541dcc051",
+    "sockets_m": {},
+    "source": "source/heraldloft.py#trumpet",
+    "style": "stylized-low-poly",
+    "subcategory": "trumpet",
+    "tags": [
+      "brass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
