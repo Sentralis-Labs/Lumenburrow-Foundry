@@ -1,0 +1,687 @@
+{
+  "hoistbay.banner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9975,
+        0.0,
+        -0.175
+      ],
+      [
+        0.9975,
+        2.559,
+        0.23279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1595,
+          0
+        ],
+        "size": [
+          1.842,
+          2.319,
+          0.265
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guild landing standard from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      1.995,
+      2.559,
+      0.40779
+    ],
+    "file": "portable/hoistbay/banner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guild landing standard",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/banner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0910c17859757a62ffae23fe20f47e9312a7c9871c2a2c42291dbbddfb218513",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#banner",
+    "style": "stylized-low-poly",
+    "subcategory": "banner",
+    "tags": [
+      "banner",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.flush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.2,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flush twin hatch from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      3.0,
+      0.2,
+      3.0
+    ],
+    "file": "portable/hoistbay/flush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flush twin hatch",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/flush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "656197ccc5e54baac7dd7aabe55624093ac6e000cebb56929c2be3173a99ff6c",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#flush",
+    "style": "stylized-low-poly",
+    "subcategory": "flush",
+    "tags": [
+      "hatch",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.loading": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.177
+      ],
+      [
+        1.5,
+        2.66277,
+        0.2045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.249,
+          1.21,
+          0
+        ],
+        "size": [
+          0.479,
+          2.42,
+          0.258
+        ]
+      },
+      {
+        "center": [
+          1.249,
+          1.21,
+          0
+        ],
+        "size": [
+          0.479,
+          2.42,
+          0.258
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.517,
+          0
+        ],
+        "size": [
+          3,
+          0.202,
+          0.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight gallery portal from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      3.0,
+      2.66277,
+      0.3815
+    ],
+    "file": "portable/hoistbay/loading.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight gallery portal",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/loading.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12e11ddbade49d751e87b70b399cecfae0d948a9b2101ede688febb5bb158568",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#loading",
+    "style": "stylized-low-poly",
+    "subcategory": "loading",
+    "tags": [
+      "lintel",
+      "striped"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3825,
+        0.0,
+        -0.085
+      ],
+      [
+        1.3825,
+        1.174,
+        0.085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5765,
+          0
+        ],
+        "size": [
+          2.713,
+          1.153,
+          0.152
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross stay edge rail from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      2.765,
+      1.174,
+      0.17
+    ],
+    "file": "portable/hoistbay/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross stay edge rail",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6ef65f1df83146464918b1e8ec649f9c3bdefcbee18d7933b8d366b30748b58",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "gallery",
+      "guard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.raised": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.2845,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          -0.625
+        ],
+        "size": [
+          3,
+          0.2,
+          1.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1,
+          1.423
+        ],
+        "size": [
+          1.432,
+          0.2,
+          0.154
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.73,
+          0.336
+        ],
+        "size": [
+          1.432,
+          1.06,
+          0.157
+        ]
+      },
+      {
+        "center": [
+          -1.108,
+          0.1,
+          0.875
+        ],
+        "size": [
+          0.784,
+          0.2,
+          1.25
+        ]
+      },
+      {
+        "center": [
+          1.108,
+          0.1,
+          0.875
+        ],
+        "size": [
+          0.784,
+          0.2,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open cargo well from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      3.0,
+      1.2845,
+      3.0
+    ],
+    "file": "portable/hoistbay/raised.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open cargo well",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/raised.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "465ea20e219d7790bf42cd5ffe604bf99fc25062dd9530da7e9bcd46412678ab",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#raised",
+    "style": "stylized-low-poly",
+    "subcategory": "raised",
+    "tags": [
+      "hatch",
+      "raised",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.rollers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.2,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight roller floor from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      3.0,
+      0.2,
+      3.0
+    ],
+    "file": "portable/hoistbay/rollers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight roller floor",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/rollers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e69114d0a1e9df7dd53bdbfd3dc75af1d3eead55b4c2b1a093cc85e53e2148b6",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#rollers",
+    "style": "stylized-low-poly",
+    "subcategory": "rollers",
+    "tags": [
+      "deck",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98,
+        0.0,
+        -0.288
+      ],
+      [
+        0.98,
+        0.6335,
+        0.288
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          1.936,
+          0.62,
+          0.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roller end arrestor from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      1.96,
+      0.6335,
+      0.576
+    ],
+    "file": "portable/hoistbay/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roller end arrestor",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "732a668897d3fd329211619f9c057ffd02086036a407139d75dcadcd873bc3bb",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "freight",
+      "bumper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoistbay.windlass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.456,
+        0.0,
+        -0.3705
+      ],
+      [
+        1.157,
+        2.478,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.975,
+          1.135,
+          0
+        ],
+        "size": [
+          0.228,
+          2.27,
+          0.285
+        ]
+      },
+      {
+        "center": [
+          0.975,
+          1.135,
+          0
+        ],
+        "size": [
+          0.228,
+          2.27,
+          0.285
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.064,
+          0
+        ],
+        "size": [
+          1.677,
+          0.765,
+          0.492
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.796,
+          0.197
+        ],
+        "size": [
+          0.67,
+          0.172,
+          0.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand wound lifting frame from Warehouse Lifting Galleries and Floor Hatches",
+    "dimensions_m": [
+      2.613,
+      2.478,
+      0.741
+    ],
+    "file": "portable/hoistbay/windlass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand wound lifting frame",
+    "pivot": "ground",
+    "preview": "previews/hoistbay/windlass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c3266f13e9af62a78670648ac72e57d58fd1db5e70b393f93e8c86f612fa006",
+    "sockets_m": {},
+    "source": "source/hoistbay.py#windlass",
+    "style": "stylized-low-poly",
+    "subcategory": "windlass",
+    "tags": [
+      "winch",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "river",
+      "warehouse"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
