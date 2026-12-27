@@ -44,7 +44,7 @@ def gable():
 
 def gallery():
     for s in (-1,1):
-        truss(.921*s)
+        truss(.908*s)
         for x in (.319,.687):
             box(s*x,0,1.15-x*1.116,.131,2,.129,19)
     box(0,0,1.116,.128,2,.119,17)
