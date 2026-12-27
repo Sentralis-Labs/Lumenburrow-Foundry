@@ -80,7 +80,7 @@ def wicket():
 
 
 def marker():
-    pot(0,0,0,[(0,.181),(.156,.201),(.279,.114),(.924,.122),(1.02,.188)],17,8)
+    pot(0,0,0,[(0,.181),(.156,.201),(.279,.114),(.924,.122),(1.02,.15)],17,8)
     pot(0,0,.992,[(0,.194),(.254,.166),(.583,.037)],26,6)
     pot(0,0,1.172,[(0,.191),(.071,.183)],30,8)
 
@@ -96,17 +96,17 @@ def stairs():
         rod((1.018*s,-.858,.887),(1.018*s,.858,1.745),.081,29,6)
 
 items = {
-    square: ("Recessed entry slab","porch",(3,.16,3),(-3,0,0,0)),
-    center: ("Ceremonial landing","entry step",(3,.16,3),(0,0,0,0)),
-    returnbay: ("Garnet return slab","porch end",(3,.16,3),(3,0,0,0)),
-    gate: ("Closed council doors","doors",(3,3,.554),(-3,1.14,0.16,0)),
-    arch: ("Open brass portal","gate",None,(0,1.14,0.16,0)),
-    wicket: ("Civic shutter bay","shutter",(3,3,.55),(3,1.14,0.16,0)),
-    marker: ("Red stone finial","marker",(.397,1.576,.396),[(x,-1.013,0.16,0) for x in (-3,3)]),
-    stairs: ("Processional stair","steps",None,(0,-2.46,-.8,0)),
+    square: ("Recessed entry slab","porch",(3,.16,3),(-3,0,.8,0)),
+    center: ("Ceremonial landing","entry step",(3,.16,3),(0,0,.8,0)),
+    returnbay: ("Garnet return slab","porch end",(3,.16,3),(3,0,.8,0)),
+    gate: ("Closed council doors","doors",(3,3,.554),(-3,1.14,.96,0)),
+    arch: ("Open brass portal","gate",None,(0,1.14,.96,0)),
+    wicket: ("Civic shutter bay","shutter",(3,3,.55),(3,1.14,.96,0)),
+    marker: ("Red stone finial","marker",(.397,1.576,.396),[(x,-1.013,.96,0) for x in (-3,3)]),
+    stairs: ("Processional stair","steps",None,(0,-2.46,0,0)),
 }
 proxies = {"arch":[proxy(s*1.182,1.38,0,.555,2.76,.551) for s in sides]+[proxy(0,2.66,0,2.987,.68,.501)],
            "stairs":[proxy(0,.08*(i+1),(.8-i*.32),2.234,.16*(i+1),.32) for i in range(6)]}
 route = [(-4.128,0),(4.128,0)]
-route_height = 1.070
+route_height = 1.870
 proxies["center"] = [proxy(0,.08,0,3,.16,3)]+[proxy(s*1.278,.59,1.131,.28,.86,.56) for s in sides]
