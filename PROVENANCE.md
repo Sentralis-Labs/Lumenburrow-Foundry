@@ -959,3 +959,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cliff Supply Cable and Landing | source/tidewinch.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
 | Sea Cave Acoustic Survey | source/seaecho.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
 | High Tide Cave Debris | source/wrackline.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Chained Communal Reading Bays | source/chainfolio.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Restricted Vault Stacks and Access | source/vaultstacks.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Library Folio Transport | source/pagehoist.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Ink Flow Combination Puzzles | source/inklock.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Archive Light Path Puzzles | source/mirrorverse.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Rotating Manuscript Comparators | source/codexwheel.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Dungeon Oath Seal Stations | source/oathpress.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Speaking Archive Index | source/echoindex.py, source/mesh.py | Original AI-assisted dungeon archive furniture and mechanisms. No third-party material. |
+| Infirmary Visitor Entrance and Transfer Hatches | source/wardpass.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Infirmary Quiet Rooms and Isolation Bays | source/wardhush.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Mountain Rescue Carriers and Rests | source/hilllitter.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Infirmary Heating and Bed Warmers | source/wardheat.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Infirmary Laundry and Drying Fixtures | source/linenboil.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Salve and Lozenge Shop Fixtures | source/balmworks.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Infirmary Herb Grinding Equipment | source/herbmill.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |
+| Infirmary Meal Service | source/wardsupper.py, source/mesh.py | Original AI-assisted infirmary annex and shop fittings. No third-party material. |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Chained Communal Reading Bays, Restricted Vault Stacks and Access, Library Folio Transport, Ink Flow Combination Puzzles, Archive Light Path Puzzles, Rotating Manuscript Comparators, Dungeon Oath Seal Stations, Speaking Archive Index, Infirmary Visitor Entrance and Transfer Hatches, Infirmary Quiet Rooms and Isolation Bays, Mountain Rescue Carriers and Rests, Infirmary Heating and Bed Warmers, Infirmary Laundry and Drying Fixtures, Salve and Lozenge Shop Fixtures, Infirmary Herb Grinding Equipment, Infirmary Meal Service with GLBs, catalogs and demonstration layouts.
+
 - Added Wave-Cut Cave Passages, Sea Cave Blowholes and Skylights, Tidal Sandstone Walkways, Intertidal Access Pontoons, Sea Cave Bivouac Fixtures, Cliff Supply Cable and Landing, Sea Cave Acoustic Survey, High Tide Cave Debris with GLBs, catalogs and demonstration layouts.
 
 - Added Underground Settling Chambers, Bypass Inspection Galleries, High Water Refuge Bays, Waterworks Debris Machinery, Waterworks Chain Lift Equipment, Counterweighted Hydraulic Linkages, Hydraulic Puzzle Consoles, Diving Bell Cargo Platform, Mine Shaft Access and Landings, Ore Skip Tipping Machinery, Mine Cage Loading and Arrest Fixtures, Mine Ventilation and Brattices, Mine Tool Service Stations, Rock Support and Convergence Monitors, Mine Pumping and Settling Equipment, Drill Core Sample Archive with GLBs, catalogs and demonstration layouts.

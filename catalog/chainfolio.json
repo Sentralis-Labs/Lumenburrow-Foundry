@@ -1,0 +1,592 @@
+{
+  "chainfolio.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.648,
+        0,
+        -0.63782
+      ],
+      [
+        0.648,
+        0.654,
+        0.63782
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          0.959,
+          0.59,
+          0.917
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four way tether anchor from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.296,
+      0.654,
+      1.27564
+    ],
+    "file": "portable/chainfolio/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four way tether anchor",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4f2cae1c6e1b15ce3b0f1b32768ab80891472892a148053f77fb372b399829c",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "hook",
+      "floor",
+      "chain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.chorus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.895,
+        0.0,
+        -0.729
+      ],
+      [
+        0.895,
+        1.57694,
+        0.729
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.551,
+          0
+        ],
+        "size": [
+          1.73,
+          1.102,
+          1.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped choir reading bay from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.79,
+      1.57694,
+      1.458
+    ],
+    "file": "portable/chainfolio/chorus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped choir reading bay",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/chorus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b70113c7ae115e13f710f866848c43a3d60c2346971b13215a9b21641d56663",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#chorus",
+    "style": "stylized-low-poly",
+    "subcategory": "chorus",
+    "tags": [
+      "choral",
+      "seating",
+      "tether"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.circle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.874,
+        0,
+        -0.874
+      ],
+      [
+        0.874,
+        1.756,
+        0.874
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6685,
+          0
+        ],
+        "size": [
+          1.627,
+          1.337,
+          1.616
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four reader carousel from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.748,
+      1.756,
+      1.748
+    ],
+    "file": "portable/chainfolio/circle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four reader carousel",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/circle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "486aefa6e16d714b057ae1262b1efd815a46374a0469a895f90bb3efcb42837e",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#circle",
+    "style": "stylized-low-poly",
+    "subcategory": "circle",
+    "tags": [
+      "round",
+      "station",
+      "chain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.duet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8155,
+        0.0,
+        -0.844
+      ],
+      [
+        0.8155,
+        1.562,
+        0.844
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.649,
+          0
+        ],
+        "size": [
+          1.602,
+          1.298,
+          1.401
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Facing reader pair from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.631,
+      1.562,
+      1.688
+    ],
+    "file": "portable/chainfolio/duet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Facing reader pair",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/duet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9ed9b547a0700fdee5a5d4611ee25f538d93f6c9fb746e98af8c5c07a7281f1",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#duet",
+    "style": "stylized-low-poly",
+    "subcategory": "duet",
+    "tags": [
+      "tether",
+      "shared",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 752,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97543,
+        0,
+        -0.345
+      ],
+      [
+        0.97543,
+        1.651,
+        0.345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.734,
+          0
+        ],
+        "size": [
+          1.608,
+          1.468,
+          0.271
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding hush fan from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.95086,
+      1.651,
+      0.69
+    ],
+    "file": "portable/chainfolio/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding hush fan",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3be04ec6a041ed6ed8db17bd4d08d5bb9a66cf4ffc69d1cffdec7f013ce1dbb1",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "silence",
+      "privacy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.index": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7045,
+        0.0,
+        -0.2785
+      ],
+      [
+        0.7045,
+        1.934,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8605,
+          0
+        ],
+        "size": [
+          1.29,
+          1.721,
+          0.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tether assignment board from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.409,
+      1.934,
+      0.557
+    ],
+    "file": "portable/chainfolio/index.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tether assignment board",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/index.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a79983cfc313f5dae6b6cbcd149be7837a534a1c4d1f026aaf3418fdecb6c673",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#index",
+    "style": "stylized-low-poly",
+    "subcategory": "index",
+    "tags": [
+      "token",
+      "reader",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.967,
+        0.0,
+        -0.3035
+      ],
+      [
+        0.967,
+        1.927,
+        0.3035
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8695,
+          0
+        ],
+        "size": [
+          1.771,
+          1.739,
+          0.263
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding clasp exchange from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.934,
+      1.927,
+      0.607
+    ],
+    "file": "portable/chainfolio/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding clasp exchange",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bfae68e31650da417efa4b6006edeabc81f63e2091d58c1a33ccb6133222cc78",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "chain",
+      "swap",
+      "selection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 1496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainfolio.takeup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5835,
+        0.0,
+        -0.3825
+      ],
+      [
+        0.5835,
+        1.841,
+        0.3825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8655,
+          0
+        ],
+        "size": [
+          1.039,
+          1.731,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain slack counterweight from Chained Communal Reading Bays",
+    "dimensions_m": [
+      1.167,
+      1.841,
+      0.765
+    ],
+    "file": "portable/chainfolio/takeup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain slack counterweight",
+    "pivot": "ground",
+    "preview": "previews/chainfolio/takeup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c836665de9c835a786473f3143ccffa14b76b481aa75960af179ab905157cf8c",
+    "sockets_m": {},
+    "source": "source/chainfolio.py#takeup",
+    "style": "stylized-low-poly",
+    "subcategory": "takeup",
+    "tags": [
+      "tension",
+      "spool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

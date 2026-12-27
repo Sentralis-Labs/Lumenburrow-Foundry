@@ -1,0 +1,570 @@
+{
+  "oathpress.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.643,
+        0.0,
+        -0.3685
+      ],
+      [
+        0.643,
+        1.297,
+        0.3685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          1.28,
+          1.29,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four rank tally from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.286,
+      1.297,
+      0.737
+    ],
+    "file": "portable/oathpress/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four rank tally",
+    "pivot": "ground",
+    "preview": "previews/oathpress/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7d3f046de62ad23b817a001b83b434d2f6a23e852e973d67290c0371503f55b",
+    "sockets_m": {},
+    "source": "source/oathpress.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "account"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.key": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0,
+        -0.581
+      ],
+      [
+        0.581,
+        2.16666,
+        0.581
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.09,
+          0
+        ],
+        "size": [
+          1.13,
+          2.18,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended vault key from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.162,
+      2.16666,
+      1.162
+    ],
+    "file": "portable/oathpress/key.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended vault key",
+    "pivot": "ground",
+    "preview": "previews/oathpress/key.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36db41420722a385213d8839afdc206b0f14acb2957846149df22780ba035205",
+    "sockets_m": {},
+    "source": "source/oathpress.py#key",
+    "style": "stylized-low-poly",
+    "subcategory": "key",
+    "tags": [
+      "unlock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.oathbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5545,
+        0.0,
+        -0.385
+      ],
+      [
+        0.5545,
+        1.015,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          1.11,
+          1.02,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed petition slot from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.109,
+      1.015,
+      0.799
+    ],
+    "file": "portable/oathpress/oathbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed petition slot",
+    "pivot": "ground",
+    "preview": "previews/oathpress/oathbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1aba405d3b44f7e46b331e0a8fbbe1e4d24e3a74fe44871b6bbb86bde69bc1d9",
+    "sockets_m": {},
+    "source": "source/oathpress.py#oathbox",
+    "style": "stylized-low-poly",
+    "subcategory": "oathbox",
+    "tags": [
+      "offering"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.palm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0,
+        -0.581
+      ],
+      [
+        0.581,
+        1.79035,
+        0.581
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9,
+          0
+        ],
+        "size": [
+          1.11,
+          1.8,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Witness hand plate from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.162,
+      1.79035,
+      1.162
+    ],
+    "file": "portable/oathpress/palm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Witness hand plate",
+    "pivot": "ground",
+    "preview": "previews/oathpress/palm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30886fbb7e7ea1040d0b67d3ad95f459bcd59e91f2a9170372d8ef793f7c24b9",
+    "sockets_m": {},
+    "source": "source/oathpress.py#palm",
+    "style": "stylized-low-poly",
+    "subcategory": "palm",
+    "tags": [
+      "vow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.reliquary": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0,
+        -0.581
+      ],
+      [
+        0.581,
+        2.09,
+        0.581
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.045,
+          0
+        ],
+        "size": [
+          1.13,
+          2.09,
+          1.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bond crystal cradle from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.162,
+      2.09,
+      1.162
+    ],
+    "file": "portable/oathpress/reliquary.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bond crystal cradle",
+    "pivot": "ground",
+    "preview": "previews/oathpress/reliquary.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89fec0ee8bdac212b20d23e0e4321057bf7730e51dd6c51db2f6a3ae95d21f11",
+    "sockets_m": {},
+    "source": "source/oathpress.py#reliquary",
+    "style": "stylized-low-poly",
+    "subcategory": "reliquary",
+    "tags": [
+      "pledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.774,
+        0,
+        -0.581
+      ],
+      [
+        0.774,
+        1.968,
+        0.581
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          1.4,
+          1.97,
+          1.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Truth balance from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.548,
+      1.968,
+      1.162
+    ],
+    "file": "portable/oathpress/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Truth balance",
+    "pivot": "ground",
+    "preview": "previews/oathpress/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6e96403e2075006ed1e5f10436a551a1b41ff9a8f9626d5ef3ee35af89d811c",
+    "sockets_m": {},
+    "source": "source/oathpress.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "oath"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.sealwheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6285,
+        0.0,
+        -0.351
+      ],
+      [
+        0.6285,
+        1.54053,
+        0.351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.775,
+          0
+        ],
+        "size": [
+          1.24,
+          1.55,
+          0.7
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Authority dial from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.257,
+      1.54053,
+      0.702
+    ],
+    "file": "portable/oathpress/sealwheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Authority dial",
+    "pivot": "ground",
+    "preview": "previews/oathpress/sealwheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e95066f0daf9516e67fbd43d17b590a3c1e198ee0f791d1cb7e60fc5e69d2c1c",
+    "sockets_m": {},
+    "source": "source/oathpress.py#sealwheel",
+    "style": "stylized-low-poly",
+    "subcategory": "sealwheel",
+    "tags": [
+      "permission"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathpress.wax": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0,
+        -0.581
+      ],
+      [
+        0.581,
+        2.08659,
+        0.581
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.045,
+          0
+        ],
+        "size": [
+          1.13,
+          2.09,
+          1.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wax seal plunger from Dungeon Oath Seal Stations",
+    "dimensions_m": [
+      1.162,
+      2.08659,
+      1.162
+    ],
+    "file": "portable/oathpress/wax.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wax seal plunger",
+    "pivot": "ground",
+    "preview": "previews/oathpress/wax.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ee0b6766caf91bec1c6a8eede7459d7058e0016c48ee8f70c5788507ea9417a",
+    "sockets_m": {},
+    "source": "source/oathpress.py#wax",
+    "style": "stylized-low-poly",
+    "subcategory": "wax",
+    "tags": [
+      "stamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "library",
+      "dungeon"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

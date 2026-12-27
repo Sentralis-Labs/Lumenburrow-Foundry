@@ -1,0 +1,581 @@
+{
+  "wardhush.baffle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.112,
+        0.0,
+        -0.855
+      ],
+      [
+        0.112,
+        2.645,
+        0.855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.31,
+          0
+        ],
+        "size": [
+          0.159,
+          2.62,
+          1.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded return partition from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      0.224,
+      2.645,
+      1.71
+    ],
+    "file": "portable/wardhush/baffle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded return partition",
+    "pivot": "ground",
+    "preview": "previews/wardhush/baffle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "532e8a67d4c7fa816ce8e2dfb6316a5ab2b55c62ab599f757f39fde4382a5591",
+    "sockets_m": {},
+    "source": "source/wardhush.py#baffle",
+    "style": "stylized-low-poly",
+    "subcategory": "baffle",
+    "tags": [
+      "green",
+      "baffle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.mat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.125,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0625,
+          0
+        ],
+        "size": [
+          3,
+          0.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven quiet floor from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      3.0,
+      0.125,
+      3.0
+    ],
+    "file": "portable/wardhush/mat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven quiet floor",
+    "pivot": "ground",
+    "preview": "previews/wardhush/mat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be3d3aa63d75a34f23761244a4086d85f3afdba80cd179dca0b1671ebe9e9d91",
+    "sockets_m": {},
+    "source": "source/wardhush.py#mat",
+    "style": "stylized-low-poly",
+    "subcategory": "mat",
+    "tags": [
+      "rug",
+      "module"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.observation": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.14
+      ],
+      [
+        1.5,
+        2.826,
+        0.269
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.413,
+          0
+        ],
+        "size": [
+          3,
+          2.826,
+          0.245
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shuttered watch window from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.409
+    ],
+    "file": "portable/wardhush/observation.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shuttered watch window",
+    "pivot": "ground",
+    "preview": "previews/wardhush/observation.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37dce8de5ce41c5882b71375a215067b06050b580f11e832bbf0d587a7910d56",
+    "sockets_m": {},
+    "source": "source/wardhush.py#observation",
+    "style": "stylized-low-poly",
+    "subcategory": "observation",
+    "tags": [
+      "inspection",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.pelmet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3955,
+        0.0,
+        -0.098
+      ],
+      [
+        1.3955,
+        0.5545,
+        0.135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2645,
+          0
+        ],
+        "size": [
+          2.782,
+          0.529,
+          0.201
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scalloped quiet bay valance from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      2.791,
+      0.5545,
+      0.233
+    ],
+    "file": "portable/wardhush/pelmet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scalloped quiet bay valance",
+    "pivot": "ground",
+    "preview": "previews/wardhush/pelmet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a02fcd6bb39fb1cded664e92a1d1b8d79ab56fd92eab25edc126a3d2e5ced86",
+    "sockets_m": {},
+    "source": "source/wardhush.py#pelmet",
+    "style": "stylized-low-poly",
+    "subcategory": "pelmet",
+    "tags": [
+      "linen",
+      "brass",
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.recess": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.14
+      ],
+      [
+        1.5,
+        2.826,
+        0.356
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.413,
+          0
+        ],
+        "size": [
+          3,
+          2.826,
+          0.278
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Closed observation door from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.496
+    ],
+    "file": "portable/wardhush/recess.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Closed observation door",
+    "pivot": "ground",
+    "preview": "previews/wardhush/recess.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0cebf302c8a6fab380795ece897cca1b85c7186922408f5a3ee3766f2dcedc8",
+    "sockets_m": {},
+    "source": "source/wardhush.py#recess",
+    "style": "stylized-low-poly",
+    "subcategory": "recess",
+    "tags": [
+      "quiet",
+      "door",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4705,
+        0.0,
+        -0.2295
+      ],
+      [
+        0.4705,
+        1.83,
+        0.2295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.814,
+          0
+        ],
+        "size": [
+          0.298,
+          1.628,
+          0.274
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silent request paddles from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      0.941,
+      1.83,
+      0.459
+    ],
+    "file": "portable/wardhush/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silent request paddles",
+    "pivot": "ground",
+    "preview": "previews/wardhush/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7f2a2c093cce1cbad8f88c3919e24e4b9b158427410c601efa49667811dcb41",
+    "sockets_m": {},
+    "source": "source/wardhush.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "flag",
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.skylight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.14
+      ],
+      [
+        1.5,
+        2.826,
+        0.291
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.413,
+          0
+        ],
+        "size": [
+          3,
+          2.826,
+          0.242
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High louver ward bay from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.431
+    ],
+    "file": "portable/wardhush/skylight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High louver ward bay",
+    "pivot": "ground",
+    "preview": "previews/wardhush/skylight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a862a905d35271a562ffcdd887e0ebeaf5745b28a155e90dbbdf85b9aabba7e8",
+    "sockets_m": {},
+    "source": "source/wardhush.py#skylight",
+    "style": "stylized-low-poly",
+    "subcategory": "skylight",
+    "tags": [
+      "shaded",
+      "high",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardhush.slate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6285,
+        0.0,
+        -0.341
+      ],
+      [
+        0.6285,
+        1.4645,
+        0.341
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          1.094,
+          1.426,
+          0.308
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Written message easel from Infirmary Quiet Rooms and Isolation Bays",
+    "dimensions_m": [
+      1.257,
+      1.4645,
+      0.682
+    ],
+    "file": "portable/wardhush/slate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Written message easel",
+    "pivot": "ground",
+    "preview": "previews/wardhush/slate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fcd71c4251600d1a4726d3f1fa18be1f722a0297b4689bd15009942d1baedcf5",
+    "sockets_m": {},
+    "source": "source/wardhush.py#slate",
+    "style": "stylized-low-poly",
+    "subcategory": "slate",
+    "tags": [
+      "slate",
+      "chalk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

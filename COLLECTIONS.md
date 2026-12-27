@@ -114,6 +114,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Archery Scoring Animations](showcase/arrowmark-v0.1.0-contact-sheet.png) · [Sprites](portable/arrowmark) · [Godot render](previews/arrowmark/arrowmark-v0.1.0-showcase.png) · [Setup](docs/ARROWMARK.md)
 
+[Archive Light Path Puzzles](showcase/mirrorverse-v0.1.0-contact-sheet.png) · [Models](portable/mirrorverse) · [Demo](previews/mirrorverse/mirrorverse-v0.1.0-preview.png) · [Guide](docs/MIRRORVERSE.md)
+
 [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
 
 [Art Deco Hotel Lobby](showcase/fancrest-v0.1.0-contact-sheet.png) · [Models](portable/fancrest) · [Demo](previews/fancrest/fancrest-v0.1.0-preview.png) · [Guide](docs/FANCREST.md)
@@ -405,6 +407,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) · [Models](portable/vesperkey) · [Demo](previews/vesperkey/vesperkey-v0.1.0-preview.png) · [Guide](docs/VESPERKEY.md)
 
 [Ceremonial Armory Displays](showcase/kestrel-v0.1.0-contact-sheet.png) · [Models](portable/kestrel) · [Demo](previews/kestrel/kestrel-v0.1.0-preview.png) · [Guide](docs/KESTREL.md)
+
+[Chained Communal Reading Bays](showcase/chainfolio-v0.1.0-contact-sheet.png) · [Models](portable/chainfolio) · [Demo](previews/chainfolio/chainfolio-v0.1.0-preview.png) · [Guide](docs/CHAINFOLIO.md)
 
 [Charcoal Making Tools](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
 
@@ -789,6 +793,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dungeon Masonry and Minerals](showcase/vaultdeep-v0.1.0-contact-sheet.png) · [Models](portable/vaultdeep) · [Demo](previews/vaultdeep/vaultdeep-v0.1.0-preview.png) · [Guide](docs/VAULTDEEP.md)
 
 [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/latchwell) · [Godot render](previews/latchwell/latchwell-v0.1.0-showcase.png) · [Setup](docs/LATCHWELL.md)
+
+[Dungeon Oath Seal Stations](showcase/oathpress-v0.1.0-contact-sheet.png) · [Models](portable/oathpress) · [Demo](previews/oathpress/oathpress-v0.1.0-preview.png) · [Guide](docs/OATHPRESS.md)
 
 [Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) · [Tiles](portable/deepweir) · [Godot render](previews/deepweir/deepweir-v0.1.0-showcase.png) · [Setup](docs/DEEPWEIR.md)
 
@@ -1240,9 +1246,23 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Industrial Walker Sprites](showcase/servodash-v0.1.0-contact-sheet.png) · [Sprites](portable/servodash) · [Godot render](previews/servodash/servodash-v0.1.0-showcase.png) · [Setup](docs/SERVODASH.md)
 
+[Infirmary Heating and Bed Warmers](showcase/wardheat-v0.1.0-contact-sheet.png) · [Models](portable/wardheat) · [Demo](previews/wardheat/wardheat-v0.1.0-preview.png) · [Guide](docs/WARDHEAT.md)
+
+[Infirmary Herb Grinding Equipment](showcase/herbmill-v0.1.0-contact-sheet.png) · [Models](portable/herbmill) · [Demo](previews/herbmill/herbmill-v0.1.0-preview.png) · [Guide](docs/HERBMILL.md)
+
 [Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) · [Sprites](portable/wardglow) · [Godot render](previews/wardglow/wardglow-v0.1.0-showcase.png) · [Setup](docs/WARDGLOW.md)
 
+[Infirmary Laundry and Drying Fixtures](showcase/linenboil-v0.1.0-contact-sheet.png) · [Models](portable/linenboil) · [Demo](previews/linenboil/linenboil-v0.1.0-preview.png) · [Guide](docs/LINENBOIL.md)
+
+[Infirmary Meal Service](showcase/wardsupper-v0.1.0-contact-sheet.png) · [Models](portable/wardsupper) · [Demo](previews/wardsupper/wardsupper-v0.1.0-preview.png) · [Guide](docs/WARDSUPPER.md)
+
+[Infirmary Quiet Rooms and Isolation Bays](showcase/wardhush-v0.1.0-contact-sheet.png) · [Models](portable/wardhush) · [Demo](previews/wardhush/wardhush-v0.1.0-preview.png) · [Guide](docs/WARDHUSH.md)
+
+[Infirmary Visitor Entrance and Transfer Hatches](showcase/wardpass-v0.1.0-contact-sheet.png) · [Models](portable/wardpass) · [Demo](previews/wardpass/wardpass-v0.1.0-preview.png) · [Guide](docs/WARDPASS.md)
+
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
+
+[Ink Flow Combination Puzzles](showcase/inklock-v0.1.0-contact-sheet.png) · [Models](portable/inklock) · [Demo](previews/inklock/inklock-v0.1.0-preview.png) · [Guide](docs/INKLOCK.md)
 
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
 
@@ -1305,6 +1325,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Lemonade Kiosk](showcase/coolzest-v0.1.0-contact-sheet.png) · [Models](portable/coolzest) · [Demo](previews/coolzest/coolzest-v0.1.0-preview.png) · [Guide](docs/COOLZEST.md)
 
 [Library Checkout Desk and Entrance](showcase/loanbridge-v0.1.0-contact-sheet.png) · [Models](portable/loanbridge) · [Demo](previews/loanbridge/loanbridge-v0.1.0-preview.png) · [Guide](docs/LOANBRIDGE.md)
+
+[Library Folio Transport](showcase/pagehoist-v0.1.0-contact-sheet.png) · [Models](portable/pagehoist) · [Demo](previews/pagehoist/pagehoist-v0.1.0-preview.png) · [Guide](docs/PAGEHOIST.md)
 
 [Library Reading Gallery](showcase/codexmere-v0.1.0-contact-sheet.png) · [Models](portable/codexmere) · [Demo](previews/codexmere/codexmere-v0.1.0-preview.png) · [Guide](docs/CODEXMERE.md)
 
@@ -1633,6 +1655,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) · [Models](portable/cairnwatch) · [Demo](previews/cairnwatch/cairnwatch-v0.1.0-preview.png) · [Guide](docs/CAIRNWATCH.md)
 
 [Mountain Path and Stair Tiles](showcase/cragroute-v0.1.0-contact-sheet.png) · [Mountain trails](portable/cragroute) · [Godot render](previews/cragroute/cragroute-v0.1.0-showcase.png) · [Setup](docs/CRAGROUTE.md)
+
+[Mountain Rescue Carriers and Rests](showcase/hilllitter-v0.1.0-contact-sheet.png) · [Models](portable/hilllitter) · [Demo](previews/hilllitter/hilllitter-v0.1.0-preview.png) · [Guide](docs/HILLLITTER.md)
 
 [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) · [Models](portable/cragwatch) · [Demo](previews/cragwatch/cragwatch-v0.1.0-preview.png) · [Guide](docs/CRAGWATCH.md)
 
@@ -2062,6 +2086,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) · [Sprites](portable/finflow) · [Godot render](previews/finflow/finflow-v0.1.0-showcase.png) · [Setup](docs/FINFLOW.md)
 
+[Restricted Vault Stacks and Access](showcase/vaultstacks-v0.1.0-contact-sheet.png) · [Models](portable/vaultstacks) · [Demo](previews/vaultstacks/vaultstacks-v0.1.0-preview.png) · [Guide](docs/VAULTSTACKS.md)
+
 [Retro Asteroid Refinery](showcase/oregate-v0.1.0-contact-sheet.png) · [Models](portable/oregate) · [Demo](previews/oregate/oregate-v0.1.0-preview.png) · [Guide](docs/OREGATE.md)
 
 [Retro Asteroid Tug Fleet](showcase/rockhaul-v0.1.0-contact-sheet.png) · [Models](portable/rockhaul) · [Demo](previews/rockhaul/rockhaul-v0.1.0-preview.png) · [Guide](docs/ROCKHAUL.md)
@@ -2198,6 +2224,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rose Embroidery Workshop](showcase/rosethread-v0.1.0-contact-sheet.png) · [Models](portable/rosethread) · [Demo](previews/rosethread/rosethread-v0.1.0-preview.png) · [Guide](docs/ROSETHREAD.md)
 
+[Rotating Manuscript Comparators](showcase/codexwheel-v0.1.0-contact-sheet.png) · [Models](portable/codexwheel) · [Demo](previews/codexwheel/codexwheel-v0.1.0-preview.png) · [Guide](docs/CODEXWHEEL.md)
+
 [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) · [Models](portable/reinwake) · [Demo](previews/reinwake/reinwake-v0.1.0-preview.png) · [Guide](docs/REINWAKE.md)
 
 [Royal Feast Service](showcase/feastware-v0.1.0-contact-sheet.png) · [Models](portable/feastware) · [Demo](previews/feastware/feastware-v0.1.0-preview.png) · [Guide](docs/FEASTWARE.md)
@@ -2249,6 +2277,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Salt Flat Road Tiles](showcase/brinetrace-v0.1.0-contact-sheet.png) · [Terrain tiles](portable/brinetrace) · [Godot render](previews/brinetrace/brinetrace-v0.1.0-showcase.png) · [Setup](docs/BRINETRACE.md)
 
 [Salt Transport Wagon](showcase/salttrace-v0.1.0-contact-sheet.png) · [Models](portable/salttrace) · [Demo](previews/salttrace/salttrace-v0.1.0-preview.png) · [Guide](docs/SALTTRACE.md)
+
+[Salve and Lozenge Shop Fixtures](showcase/balmworks-v0.1.0-contact-sheet.png) · [Models](portable/balmworks) · [Demo](previews/balmworks/balmworks-v0.1.0-preview.png) · [Guide](docs/BALMWORKS.md)
 
 [Sandstone Canyon Modules](showcase/ochregap-v0.1.0-contact-sheet.png) · [Models](portable/ochregap) · [Demo](previews/ochregap/ochregap-v0.1.0-preview.png) · [Guide](docs/OCHREGAP.md)
 
@@ -2381,6 +2411,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) · [Models](portable/australis) · [Demo](previews/australis/australis-v0.1.0-preview.png) · [Guide](docs/AUSTRALIS.md)
 
 [Spaceport Robot Sprites](showcase/botcharge-v0.1.0-contact-sheet.png) · [Sprites](portable/botcharge) · [Godot render](previews/botcharge/botcharge-v0.1.0-showcase.png) · [Setup](docs/BOTCHARGE.md)
+
+[Speaking Archive Index](showcase/echoindex-v0.1.0-contact-sheet.png) · [Models](portable/echoindex) · [Demo](previews/echoindex/echoindex-v0.1.0-preview.png) · [Guide](docs/ECHOINDEX.md)
 
 [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) · [Sprites](portable/cloverow) · [Godot render](previews/cloverow/cloverow-v0.1.0-showcase.png) · [Setup](docs/CLOVEROW.md)
 

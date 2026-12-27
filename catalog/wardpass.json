@@ -1,0 +1,677 @@
+{
+  "wardpass.aisle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.125,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0625,
+          0
+        ],
+        "size": [
+          3,
+          0.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inlaid slate entry path from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      3.0,
+      0.125,
+      3.0
+    ],
+    "file": "portable/wardpass/aisle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inlaid slate entry path",
+    "pivot": "ground",
+    "preview": "previews/wardpass/aisle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a7f792f6c6657eb77b7948aa2e6a5aa023b679ea7c5b96cf97b65e54a7589e7",
+    "sockets_m": {},
+    "source": "source/wardpass.py#aisle",
+    "style": "stylized-low-poly",
+    "subcategory": "aisle",
+    "tags": [
+      "floor",
+      "threshold"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.408,
+        0.0,
+        -0.936
+      ],
+      [
+        1.408,
+        2.65,
+        0.214
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.204,
+          1.283,
+          0
+        ],
+        "size": [
+          0.169,
+          2.538,
+          0.21
+        ]
+      },
+      {
+        "center": [
+          1.204,
+          1.283,
+          0
+        ],
+        "size": [
+          0.169,
+          2.538,
+          0.21
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.514,
+          -0.424
+        ],
+        "size": [
+          2.647,
+          0.122,
+          1.054
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped visitor canopy from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      2.816,
+      2.65,
+      1.15
+    ],
+    "file": "portable/wardpass/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped visitor canopy",
+    "pivot": "ground",
+    "preview": "previews/wardpass/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "44c07307a01f8640aad276ea91f2ab83644b328ba7c132498d95c338d24cac3f",
+    "sockets_m": {},
+    "source": "source/wardpass.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "porch",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.cloak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.705,
+        0.0,
+        -0.2685
+      ],
+      [
+        0.705,
+        1.9865,
+        0.2685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.965,
+          0
+        ],
+        "size": [
+          1.294,
+          1.93,
+          0.379
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guest cloak deposits from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      1.41,
+      1.9865,
+      0.537
+    ],
+    "file": "portable/wardpass/cloak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guest cloak deposits",
+    "pivot": "ground",
+    "preview": "previews/wardpass/cloak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36e3aa3f1e7d700ac35ab395173f0b28ef263e76ad17137ec2047d4a0ca14e95",
+    "sockets_m": {},
+    "source": "source/wardpass.py#cloak",
+    "style": "stylized-low-poly",
+    "subcategory": "cloak",
+    "tags": [
+      "garment",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.66685
+      ],
+      [
+        1.5,
+        2.826,
+        0.66685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.407,
+          0
+        ],
+        "size": [
+          3,
+          2.814,
+          0.229
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.56,
+          0.39
+        ],
+        "size": [
+          1.103,
+          1.063,
+          0.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotating parcel transfer drum from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      1.3337
+    ],
+    "file": "portable/wardpass/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotating parcel transfer drum",
+    "pivot": "ground",
+    "preview": "previews/wardpass/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eeb82a669f63a7214a2c4662d8b66e3180971a40ae77a81929605402b1208719",
+    "sockets_m": {},
+    "source": "source/wardpass.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "hatch",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.hours": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.40114,
+        0.0,
+        -0.245
+      ],
+      [
+        0.6695,
+        2.064,
+        0.275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.748,
+          2.0,
+          0.364
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Visiting hour pennant from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      1.07064,
+      2.064,
+      0.52
+    ],
+    "file": "portable/wardpass/hours.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Visiting hour pennant",
+    "pivot": "ground",
+    "preview": "previews/wardpass/hours.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a00d912eae343177ea7ae6ad80bbcfd4d13f5853197c66728ee10ec530dd08f",
+    "sockets_m": {},
+    "source": "source/wardpass.py#hours",
+    "style": "stylized-low-poly",
+    "subcategory": "hours",
+    "tags": [
+      "clock",
+      "banner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.speaking": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2245
+      ],
+      [
+        1.5,
+        2.826,
+        0.4725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.407,
+          0
+        ],
+        "size": [
+          3,
+          2.814,
+          0.259
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.995,
+          0.32
+        ],
+        "size": [
+          1.742,
+          0.097,
+          0.226
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Message slot grille from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.697
+    ],
+    "file": "portable/wardpass/speaking.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Message slot grille",
+    "pivot": "ground",
+    "preview": "previews/wardpass/speaking.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2266c3ce3ee7c71abbb99a576c80e73ea1890de3becab420f98f0f9f460d8217",
+    "sockets_m": {},
+    "source": "source/wardpass.py#speaking",
+    "style": "stylized-low-poly",
+    "subcategory": "speaking",
+    "tags": [
+      "hatch",
+      "speaking",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.tokens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.659,
+        0.0,
+        -0.234
+      ],
+      [
+        0.659,
+        1.683,
+        0.234
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8175,
+          0
+        ],
+        "size": [
+          1.211,
+          1.635,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Visitor token exchange from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      1.318,
+      1.683,
+      0.468
+    ],
+    "file": "portable/wardpass/tokens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Visitor token exchange",
+    "pivot": "ground",
+    "preview": "previews/wardpass/tokens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "710576fa59de06cc999d594cb54d41e941fadbfb93db063373197e68766af21e",
+    "sockets_m": {},
+    "source": "source/wardpass.py#tokens",
+    "style": "stylized-low-poly",
+    "subcategory": "tokens",
+    "tags": [
+      "brass",
+      "tally",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardpass.visiting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.168
+      ],
+      [
+        1.5,
+        2.826,
+        1.1945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.17,
+          1.101,
+          0
+        ],
+        "size": [
+          0.652,
+          2.202,
+          0.266
+        ]
+      },
+      {
+        "center": [
+          1.17,
+          1.101,
+          0
+        ],
+        "size": [
+          0.652,
+          2.202,
+          0.266
+        ]
+      },
+      {
+        "center": [
+          -0.917,
+          1.068,
+          0.669
+        ],
+        "size": [
+          0.142,
+          2.133,
+          1.017
+        ]
+      },
+      {
+        "center": [
+          0.917,
+          1.068,
+          0.669
+        ],
+        "size": [
+          0.142,
+          2.133,
+          1.017
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.52,
+          0
+        ],
+        "size": [
+          2.981,
+          0.612,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open paired visiting doors from Infirmary Visitor Entrance and Transfer Hatches",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      1.3625
+    ],
+    "file": "portable/wardpass/visiting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open paired visiting doors",
+    "pivot": "ground",
+    "preview": "previews/wardpass/visiting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47cc4b564bc3ec38c1d26be4ff990084b25902faf18e92deae1c3de71e8fd5a2",
+    "sockets_m": {},
+    "source": "source/wardpass.py#visiting",
+    "style": "stylized-low-poly",
+    "subcategory": "visiting",
+    "tags": [
+      "oak",
+      "doors",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "highland"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

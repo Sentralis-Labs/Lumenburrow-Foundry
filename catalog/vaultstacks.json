@@ -1,0 +1,589 @@
+{
+  "vaultstacks.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8435,
+        0.0,
+        -0.368
+      ],
+      [
+        0.8435,
+        1.962,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.904,
+          0
+        ],
+        "size": [
+          1.621,
+          1.808,
+          0.659
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossbar scroll cell from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.687,
+      1.962,
+      0.782
+    ],
+    "file": "portable/vaultstacks/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossbar scroll cell",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e2f6d415acdedb7fb3c3506356446cbf97a58ac8a9521880e43022ae26227f1",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "scroll",
+      "restraint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.928,
+        0.0,
+        -0.3355
+      ],
+      [
+        0.928,
+        1.683,
+        0.3355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.686,
+          0
+        ],
+        "size": [
+          1.781,
+          1.372,
+          0.604
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rising access comb from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.856,
+      1.683,
+      0.671
+    ],
+    "file": "portable/vaultstacks/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rising access comb",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fe7546d398c7e959b9e3177d45ee5cc1bec5ee43da4bc7412116d928b2b3a4a",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "floor",
+      "lock",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.758,
+        0,
+        -0.7209
+      ],
+      [
+        0.758,
+        2.613,
+        0.7535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1395,
+          0
+        ],
+        "size": [
+          1.431,
+          2.279,
+          1.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Single port rotary archive from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.516,
+      2.613,
+      1.4744
+    ],
+    "file": "portable/vaultstacks/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Single port rotary archive",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25605770712a50acd2bed0ea731eeb14a27062db393b771cdd3ec9498dba7c14",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "rotating",
+      "access"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8285,
+        0.0,
+        -0.364
+      ],
+      [
+        0.8285,
+        2.277,
+        0.492
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.049,
+          0
+        ],
+        "size": [
+          1.446,
+          2.098,
+          0.453
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Screened handoff window from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.657,
+      2.277,
+      0.856
+    ],
+    "file": "portable/vaultstacks/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Screened handoff window",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0cbadaa8494682a38466181ee87b44d90e84d68f744ae8875c71bf472b2f050f",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "grille",
+      "pass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.iris": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88479,
+        0.0,
+        -0.327
+      ],
+      [
+        0.88479,
+        2.00979,
+        0.534
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9835,
+          0
+        ],
+        "size": [
+          1.689,
+          1.967,
+          0.667
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial vault lock from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.76958,
+      2.00979,
+      0.861
+    ],
+    "file": "portable/vaultstacks/iris.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial vault lock",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/iris.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c135c5aeb132bc8087ab568d9c50e64a17cc94152ecefc7efbda3eb3fad9bbb7",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#iris",
+    "style": "stylized-low-poly",
+    "subcategory": "iris",
+    "tags": [
+      "door",
+      "bolt",
+      "pin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.port": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7235,
+        0.0,
+        -0.482
+      ],
+      [
+        0.7235,
+        1.2565,
+        0.834
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6125,
+          0
+        ],
+        "size": [
+          1.404,
+          1.225,
+          0.801
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quarantine return drawer from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.447,
+      1.2565,
+      1.316
+    ],
+    "file": "portable/vaultstacks/port.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quarantine return drawer",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/port.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdc4b3893b8f08f6c3172a5296a5471904ecd9b50909d90fa9aba2bfd6426389",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#port",
+    "style": "stylized-low-poly",
+    "subcategory": "port",
+    "tags": [
+      "deposit",
+      "screening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.827,
+        0.0,
+        -0.5385
+      ],
+      [
+        0.827,
+        2.486,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.178,
+          0
+        ],
+        "size": [
+          1.551,
+          2.356,
+          0.704
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Band locked shutter stack from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.654,
+      2.486,
+      0.8695
+    ],
+    "file": "portable/vaultstacks/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Band locked shutter stack",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42ac58c42811f147fc337f50b6c5399bc81e5193a1a46681aa3be1c76ac825f3",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "access",
+      "shutter",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstacks.tumbler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5805,
+        0.0,
+        -0.381
+      ],
+      [
+        0.5805,
+        1.115,
+        0.381
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.529,
+          0
+        ],
+        "size": [
+          1.108,
+          1.058,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cipher spindle bank from Restricted Vault Stacks and Access",
+    "dimensions_m": [
+      1.161,
+      1.115,
+      0.762
+    ],
+    "file": "portable/vaultstacks/tumbler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cipher spindle bank",
+    "pivot": "ground",
+    "preview": "previews/vaultstacks/tumbler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbb0244024b6face05ed097d50d48c837ab669a2c13aa612fbd7ef3335feed57",
+    "sockets_m": {},
+    "source": "source/vaultstacks.py#tumbler",
+    "style": "stylized-low-poly",
+    "subcategory": "tumbler",
+    "tags": [
+      "combination",
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "library",
+      "magic",
+      "vault",
+      "medieval"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
