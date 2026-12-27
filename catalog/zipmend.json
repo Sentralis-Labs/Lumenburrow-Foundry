@@ -1,0 +1,570 @@
+{
+  "zipmend.caster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.358,
+        0,
+        -0.358
+      ],
+      [
+        0.358,
+        1.34488,
+        0.358
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6265,
+          0
+        ],
+        "size": [
+          0.554,
+          1.253,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caster swivel jig from Luggage and Zipper Repair",
+    "dimensions_m": [
+      0.716,
+      1.34488,
+      0.716
+    ],
+    "file": "portable/zipmend/caster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caster swivel jig",
+    "pivot": "ground",
+    "preview": "previews/zipmend/caster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d291ad00dc1d2aca7fcf241cf2eddb1dfafe10dfec9d7c0d3a6a941d181ea2a1",
+    "sockets_m": {},
+    "source": "source/zipmend.py#caster",
+    "style": "stylized-low-poly",
+    "subcategory": "caster",
+    "tags": [
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6415,
+        0.0,
+        -0.436
+      ],
+      [
+        0.6415,
+        1.1225,
+        0.52951
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4815,
+          0
+        ],
+        "size": [
+          1.217,
+          0.963,
+          0.835
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Case corner repair bed from Luggage and Zipper Repair",
+    "dimensions_m": [
+      1.283,
+      1.1225,
+      0.96551
+    ],
+    "file": "portable/zipmend/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Case corner repair bed",
+    "pivot": "ground",
+    "preview": "previews/zipmend/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16504e3386ed488a2fdcd0a53ffe96c2d5ee726971076e9f86edb9f27e7a7a86",
+    "sockets_m": {},
+    "source": "source/zipmend.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "guards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.grip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.562,
+        0.0,
+        -0.272
+      ],
+      [
+        0.562,
+        1.47183,
+        0.272
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.578,
+          0
+        ],
+        "size": [
+          0.933,
+          1.156,
+          0.519
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage handle former from Luggage and Zipper Repair",
+    "dimensions_m": [
+      1.124,
+      1.47183,
+      0.544
+    ],
+    "file": "portable/zipmend/grip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage handle former",
+    "pivot": "ground",
+    "preview": "previews/zipmend/grip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d086d5fabde40257346125a648877e4b53994646aebb5575f42673dab2560a25",
+    "sockets_m": {},
+    "source": "source/zipmend.py#grip",
+    "style": "stylized-low-poly",
+    "subcategory": "grip",
+    "tags": [
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.slider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3605,
+        0.0,
+        -0.291
+      ],
+      [
+        0.44099,
+        1.63492,
+        0.291
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6135,
+          0
+        ],
+        "size": [
+          0.621,
+          1.227,
+          0.501
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slider setting lever from Luggage and Zipper Repair",
+    "dimensions_m": [
+      0.80149,
+      1.63492,
+      0.582
+    ],
+    "file": "portable/zipmend/slider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slider setting lever",
+    "pivot": "ground",
+    "preview": "previews/zipmend/slider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e3e9ad0792d894dd7d99cada5e2785722a7d040b9129c45acc79adaa44bdf82",
+    "sockets_m": {},
+    "source": "source/zipmend.py#slider",
+    "style": "stylized-low-poly",
+    "subcategory": "slider",
+    "tags": [
+      "repair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.tapes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2785,
+        0.0,
+        -0.3455
+      ],
+      [
+        0.2785,
+        1.9775,
+        0.3455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9705,
+          0
+        ],
+        "size": [
+          0.468,
+          1.941,
+          0.497
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tape spool post from Luggage and Zipper Repair",
+    "dimensions_m": [
+      0.557,
+      1.9775,
+      0.691
+    ],
+    "file": "portable/zipmend/tapes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tape spool post",
+    "pivot": "ground",
+    "preview": "previews/zipmend/tapes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f49f3f05c601743506d3e85737479b6e2da6a1bcf887ad138b47d6cdb5d864eb",
+    "sockets_m": {},
+    "source": "source/zipmend.py#tapes",
+    "style": "stylized-low-poly",
+    "subcategory": "tapes",
+    "tags": [
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.teeth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5645,
+        0.0,
+        -0.277
+      ],
+      [
+        0.5645,
+        0.9635,
+        0.277
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4765,
+          0
+        ],
+        "size": [
+          1.027,
+          0.953,
+          0.485
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Zipper tooth guide from Luggage and Zipper Repair",
+    "dimensions_m": [
+      1.129,
+      0.9635,
+      0.554
+    ],
+    "file": "portable/zipmend/teeth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Zipper tooth guide",
+    "pivot": "ground",
+    "preview": "previews/zipmend/teeth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef91ec5a814ed8530a32d3a3a16bb86e84f6a81ae583f30b07abc36aaaf1607f",
+    "sockets_m": {},
+    "source": "source/zipmend.py#teeth",
+    "style": "stylized-low-poly",
+    "subcategory": "teeth",
+    "tags": [
+      "sizing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.tension": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.841,
+        0.0,
+        -0.282
+      ],
+      [
+        0.87266,
+        0.88166,
+        0.41966
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3415,
+          0
+        ],
+        "size": [
+          1.568,
+          0.683,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap tension fixture from Luggage and Zipper Repair",
+    "dimensions_m": [
+      1.71366,
+      0.88166,
+      0.70166
+    ],
+    "file": "portable/zipmend/tension.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap tension fixture",
+    "pivot": "ground",
+    "preview": "previews/zipmend/tension.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e0221071e2b2d94d99037dfdecf7911577f7d4a24c402cf68bf34fb35f3a581",
+    "sockets_m": {},
+    "source": "source/zipmend.py#tension",
+    "style": "stylized-low-poly",
+    "subcategory": "tension",
+    "tags": [
+      "buckle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipmend.zipper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3825,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.3825,
+        1.6825,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.742,
+          0
+        ],
+        "size": [
+          0.625,
+          1.484,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split zipper clamp from Luggage and Zipper Repair",
+    "dimensions_m": [
+      0.765,
+      1.6825,
+      0.591
+    ],
+    "file": "portable/zipmend/zipper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split zipper clamp",
+    "pivot": "ground",
+    "preview": "previews/zipmend/zipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afd30d1d53fcca34448b12ee6cc95cb238c7705a132c91e92eeaf9bf3011130f",
+    "sockets_m": {},
+    "source": "source/zipmend.py#zipper",
+    "style": "stylized-low-poly",
+    "subcategory": "zipper",
+    "tags": [
+      "slider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
