@@ -1,0 +1,570 @@
+{
+  "draincrew.bin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78,
+        0.0,
+        -0.43
+      ],
+      [
+        0.78,
+        0.909,
+        0.43
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.435,
+          0
+        ],
+        "size": [
+          1.55,
+          0.87,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sludge bucket carrier from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.56,
+      0.909,
+      0.86
+    ],
+    "file": "portable/draincrew/bin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sludge bucket carrier",
+    "pivot": "ground",
+    "preview": "previews/draincrew/bin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47e1e6b744ea9d4162243b2432dcab00020e0efc71a3d26d50953c125d0d95c6",
+    "sockets_m": {},
+    "source": "source/draincrew.py#bin",
+    "style": "stylized-low-poly",
+    "subcategory": "bin",
+    "tags": [
+      "silt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6185,
+        0.0,
+        -0.397
+      ],
+      [
+        0.6185,
+        1.25033,
+        0.397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          1.23,
+          1.24,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tunnel air mover from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.237,
+      1.25033,
+      0.794
+    ],
+    "file": "portable/draincrew/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tunnel air mover",
+    "pivot": "ground",
+    "preview": "previews/draincrew/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21a589c22ba6d940c07ebaa6278a26f9c92868d83d781990da6c6f61729dc1aa",
+    "sockets_m": {},
+    "source": "source/draincrew.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.96,
+        0.0,
+        -0.3155
+      ],
+      [
+        0.96,
+        1.4275,
+        0.3155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          1.92,
+          1.41,
+          0.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Temporary stop board from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.92,
+      1.4275,
+      0.631
+    ],
+    "file": "portable/draincrew/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Temporary stop board",
+    "pivot": "ground",
+    "preview": "previews/draincrew/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef7dd83b832edb19002c6899b2de0aeae9446c6d895b44f052a31356b41dfa76",
+    "sockets_m": {},
+    "source": "source/draincrew.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.jet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93,
+        0.0,
+        -0.3395
+      ],
+      [
+        0.93,
+        0.64601,
+        0.3395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          1.85,
+          0.65,
+          0.67
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jet lance cradle from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.86,
+      0.64601,
+      0.679
+    ],
+    "file": "portable/draincrew/jet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jet lance cradle",
+    "pivot": "ground",
+    "preview": "previews/draincrew/jet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ac1f2ee8d6721fba67fe3287fd90d25e0dd6e24f61cf5c6c67dc43c1b4d94e63",
+    "sockets_m": {},
+    "source": "source/draincrew.py#jet",
+    "style": "stylized-low-poly",
+    "subcategory": "jet",
+    "tags": [
+      "lance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.line": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.599,
+        0.0,
+        -0.438
+      ],
+      [
+        0.68752,
+        1.02065,
+        0.44183
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          1.18,
+          1.02,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain hose reel from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.28652,
+      1.02065,
+      0.87983
+    ],
+    "file": "portable/draincrew/line.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain hose reel",
+    "pivot": "ground",
+    "preview": "previews/draincrew/line.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2c939650de284de0a4549480b943e08b4fedf1937fcca75223ead8caddcb880",
+    "sockets_m": {},
+    "source": "source/draincrew.py#line",
+    "style": "stylized-low-poly",
+    "subcategory": "line",
+    "tags": [
+      "hose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5445,
+        0.0,
+        -0.3935
+      ],
+      [
+        0.5445,
+        2.019,
+        0.3935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          0.87,
+          1.97,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mobile floodlight mast from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.089,
+      2.019,
+      0.787
+    ],
+    "file": "portable/draincrew/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mobile floodlight mast",
+    "pivot": "ground",
+    "preview": "previews/draincrew/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71a703b45b2d6f7f12611f6b55a14f5fa8e995e93493f339621d53cfde3d0418",
+    "sockets_m": {},
+    "source": "source/draincrew.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.strainer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47,
+        0.0,
+        -0.403
+      ],
+      [
+        0.47,
+        1.54771,
+        0.403
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.56,
+          0
+        ],
+        "size": [
+          0.93,
+          1.12,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift out debris basket from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      0.94,
+      1.54771,
+      0.806
+    ],
+    "file": "portable/draincrew/strainer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift out debris basket",
+    "pivot": "ground",
+    "preview": "previews/draincrew/strainer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6b0e555d92c8ecc52a52735df027c02b9ea41f91e39b2cd9fbacc1839af23ba",
+    "sockets_m": {},
+    "source": "source/draincrew.py#strainer",
+    "style": "stylized-low-poly",
+    "subcategory": "strainer",
+    "tags": [
+      "filter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "draincrew.sump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.73,
+        0.0,
+        -0.4355
+      ],
+      [
+        0.73,
+        1.342,
+        0.4355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          1.45,
+          1.14,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable sump skid from Tunnel Drainage and Crew Equipment",
+    "dimensions_m": [
+      1.46,
+      1.342,
+      0.871
+    ],
+    "file": "portable/draincrew/sump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable sump skid",
+    "pivot": "ground",
+    "preview": "previews/draincrew/sump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd40f11ad0083245be66e20a98a29f00048e089d33fa634a571682c0e0b1683e",
+    "sockets_m": {},
+    "source": "source/draincrew.py#sump",
+    "style": "stylized-low-poly",
+    "subcategory": "sump",
+    "tags": [
+      "pump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "public",
+      "scenery"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

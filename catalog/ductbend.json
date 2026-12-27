@@ -1,0 +1,930 @@
+{
+  "ductbend.alcove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.7925,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.405,
+          -1.883
+        ],
+        "size": [
+          3.921,
+          2.49,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          -1.143,
+          1.33,
+          -1.351
+        ],
+        "size": [
+          0.261,
+          2.33,
+          0.976
+        ]
+      },
+      {
+        "center": [
+          1.143,
+          1.33,
+          -1.351
+        ],
+        "size": [
+          0.261,
+          2.33,
+          0.976
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.343,
+          -1.575
+        ],
+        "size": [
+          1.45,
+          0.936,
+          0.428
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.667,
+          0
+        ],
+        "size": [
+          2.28,
+          0.302,
+          2.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection recess from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.7925,
+      4.0
+    ],
+    "file": "portable/ductbend/alcove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection recess",
+    "pivot": "ground",
+    "preview": "previews/ductbend/alcove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1806a1c7490add55ba14c3773b2c7a2d9dbba82ee66587800bd23bc3e6e5748b",
+    "sockets_m": {},
+    "source": "source/ductbend.py#alcove",
+    "style": "stylized-low-poly",
+    "subcategory": "alcove",
+    "tags": [
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.503,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          -1.486,
+          1.467,
+          -1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          1.486,
+          1.467,
+          -1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.667,
+          0
+        ],
+        "size": [
+          2.28,
+          0.302,
+          2.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grade separated headers from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      3.503,
+      4.0
+    ],
+    "file": "portable/ductbend/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grade separated headers",
+    "pivot": "ground",
+    "preview": "previews/ductbend/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c7b8af45f7336d75946c8a3fb8b7a1a48132360917ab5fe2c7114da33fba539",
+    "sockets_m": {},
+    "source": "source/ductbend.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "crossing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.8,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.405,
+          -1.552
+        ],
+        "size": [
+          3.96,
+          2.49,
+          0.761
+        ]
+      },
+      {
+        "center": [
+          -1.579,
+          1.405,
+          0
+        ],
+        "size": [
+          0.811,
+          2.49,
+          3.938
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Square water elbow from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.8,
+      4.0
+    ],
+    "file": "portable/ductbend/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Square water elbow",
+    "pivot": "ground",
+    "preview": "previews/ductbend/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0fb9cd055974e2fc3aaddde925034957479758383f352bce32b52231199b9831",
+    "sockets_m": {},
+    "source": "source/ductbend.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "turn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.917,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.391,
+          -1.391
+        ],
+        "size": [
+          0.65,
+          2.459,
+          1.133
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.391,
+          1.391
+        ],
+        "size": [
+          0.65,
+          2.459,
+          1.133
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.667,
+          0
+        ],
+        "size": [
+          0.733,
+          0.302,
+          2.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open isolation gate from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.917,
+      4.0
+    ],
+    "file": "portable/ductbend/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open isolation gate",
+    "pivot": "ground",
+    "preview": "previews/ductbend/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00e5524bef1d4f0d09e41e8cebf688d69a26b1d3071562b3ccb2f2d1d75ce881",
+    "sockets_m": {},
+    "source": "source/ductbend.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "access"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.911,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.405,
+          -1.883
+        ],
+        "size": [
+          3.921,
+          2.49,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          -1.891,
+          1.391,
+          0
+        ],
+        "size": [
+          0.195,
+          2.512,
+          3.626
+        ]
+      },
+      {
+        "center": [
+          1.891,
+          1.391,
+          0
+        ],
+        "size": [
+          0.195,
+          2.512,
+          3.626
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.528,
+          -1.531
+        ],
+        "size": [
+          0.937,
+          2.721,
+          0.128
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ladder terminus from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.911,
+      4.0
+    ],
+    "file": "portable/ductbend/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ladder terminus",
+    "pivot": "ground",
+    "preview": "previews/ductbend/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "615a245715e8ff8d538022e914c0060a0f4833108fe52e5dfe0be564e83986a2",
+    "sockets_m": {},
+    "source": "source/ductbend.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "end"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.overhead": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.35,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.391,
+          -1.391
+        ],
+        "size": [
+          2.326,
+          2.459,
+          1.133
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.391,
+          1.391
+        ],
+        "size": [
+          2.326,
+          2.459,
+          1.133
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.667,
+          0
+        ],
+        "size": [
+          2.28,
+          0.302,
+          2.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service overpass from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      3.35,
+      4.0
+    ],
+    "file": "portable/ductbend/overhead.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service overpass",
+    "pivot": "ground",
+    "preview": "previews/ductbend/overhead.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91548fe165611e58f908d43eda4bf6901b5d7587c9866d76269d6987fdaa5695",
+    "sockets_m": {},
+    "source": "source/ductbend.py#overhead",
+    "style": "stylized-low-poly",
+    "subcategory": "overhead",
+    "tags": [
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.sweep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.8,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.405,
+          -1.552
+        ],
+        "size": [
+          3.96,
+          2.49,
+          0.761
+        ]
+      },
+      {
+        "center": [
+          -1.579,
+          1.405,
+          0
+        ],
+        "size": [
+          0.811,
+          2.49,
+          3.938
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swept heat corner from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.8,
+      4.0
+    ],
+    "file": "portable/ductbend/sweep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swept heat corner",
+    "pivot": "ground",
+    "preview": "previews/ductbend/sweep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01aaa3d9e80f132044596fcdfec7df7c655e3cbf8fb164b0ab8e5aa5dfa3f774",
+    "sockets_m": {},
+    "source": "source/ductbend.py#sweep",
+    "style": "stylized-low-poly",
+    "subcategory": "sweep",
+    "tags": [
+      "bend"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ductbend.tee": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.8,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          1.486,
+          1.467,
+          1.489
+        ],
+        "size": [
+          0.541,
+          2.606,
+          0.541
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.405,
+          -1.552
+        ],
+        "size": [
+          3.96,
+          2.49,
+          0.761
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.667,
+          0
+        ],
+        "size": [
+          2.28,
+          0.302,
+          2.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three way gallery from Utility Gallery Bends and Access",
+    "dimensions_m": [
+      4.0,
+      2.8,
+      4.0
+    ],
+    "file": "portable/ductbend/tee.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three way gallery",
+    "pivot": "ground",
+    "preview": "previews/ductbend/tee.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d89c9a8ff94b8d26058af9b0715f4b66679ec7051c14954534204d23190f47ab",
+    "sockets_m": {},
+    "source": "source/ductbend.py#tee",
+    "style": "stylized-low-poly",
+    "subcategory": "tee",
+    "tags": [
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gallery",
+      "pipe",
+      "service"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

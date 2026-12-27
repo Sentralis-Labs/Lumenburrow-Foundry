@@ -1,0 +1,576 @@
+{
+  "pipedrop.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diagonal riser support from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diagonal riser support",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45546ee0d12e45199e55d5fed3005e81842c069a58ed0b2e7dade3eb68f0e4f4",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.buried": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.40039
+      ],
+      [
+        2.0,
+        1.043,
+        0.40039
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5175,
+          0
+        ],
+        "size": [
+          4,
+          1.035,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floor collar drop from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      1.043,
+      0.80078
+    ],
+    "file": "portable/pipedrop/buried.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor collar drop",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/buried.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a170a39e551b04bd7b1b67117364571ee29099097732e6b5621aaaf6846709b",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#buried",
+    "style": "stylized-low-poly",
+    "subcategory": "buried",
+    "tags": [
+      "drop",
+      "flange"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.cluster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four bore bundle from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/cluster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four bore bundle",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/cluster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ddb0dd449413fc53fe9ed2a3990d70500c80a910fdffe7547a8b977b6f3628a",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#cluster",
+    "style": "stylized-low-poly",
+    "subcategory": "cluster",
+    "tags": [
+      "pipe",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offset upper outlet from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offset upper outlet",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4607be7e0007342d5814c8a8569faec7e4d96c2fe2034f592f1ae27c1d7535d",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "elbow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.riser": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banded supply riser from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/riser.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banded supply riser",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/riser.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ea531df58971a809a0dea745027274e198be0ca79dc2fb3a97a493e0d9aa054",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#riser",
+    "style": "stylized-low-poly",
+    "subcategory": "riser",
+    "tags": [
+      "vertical",
+      "socket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portal guide connection from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portal guide connection",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e921c996c2db4f330a79b9543a959b9f95f0aeffb3b50a65ef4e82209f9fa6ab",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "guide",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.3,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          4,
+          2.3,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forked riser pair from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.3,
+      0.557
+    ],
+    "file": "portable/pipedrop/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forked riser pair",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "86fcb30f90f46b4c7d96f1dcdf581b0bf9b400f5fcf544d99cc7a7afa877eeaf",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "branch",
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipedrop.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2785
+      ],
+      [
+        2.0,
+        2.137,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.07,
+          0
+        ],
+        "size": [
+          4,
+          2.14,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Expansion air chamber from Vertical Water Connections and Riser Supports",
+    "dimensions_m": [
+      4.0,
+      2.137,
+      0.557
+    ],
+    "file": "portable/pipedrop/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Expansion air chamber",
+    "pivot": "ground",
+    "preview": "previews/pipedrop/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e355c3fbac117490b47c2bfd89106d7474952c1b34b1e4519b28c037afe619f",
+    "sockets_m": {},
+    "source": "source/pipedrop.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "air",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "utility",
+      "tunnel",
+      "water"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

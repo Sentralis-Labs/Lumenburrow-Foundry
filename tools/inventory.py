@@ -556,6 +556,22 @@ cookchill
 prepbank
 cratepass
 hotroute
+mainjoint
+pipedrop
+districtheat
+heatswap
+ductwalk
+ductbend
+mainwatch
+draincrew
+rootflask
+dewcoil
+growthbay
+lampseed
+seedvault
+sproutdesk
+sporeglass
+herbchart
 snowlab
 galeprobe
 grainhex
@@ -1203,6 +1219,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "herbchart": ("herbchart.json", "0.1.0"),
+    "sporeglass": ("sporeglass.json", "0.1.0"),
+    "sproutdesk": ("sproutdesk.json", "0.1.0"),
+    "seedvault": ("seedvault.json", "0.1.0"),
+    "lampseed": ("lampseed.json", "0.1.0"),
+    "growthbay": ("growthbay.json", "0.1.0"),
+    "dewcoil": ("dewcoil.json", "0.1.0"),
+    "rootflask": ("rootflask.json", "0.1.0"),
+    "draincrew": ("draincrew.json", "0.1.0"),
+    "mainwatch": ("mainwatch.json", "0.1.0"),
+    "ductbend": ("ductbend.json", "0.1.0"),
+    "ductwalk": ("ductwalk.json", "0.1.0"),
+    "heatswap": ("heatswap.json", "0.1.0"),
+    "districtheat": ("districtheat.json", "0.1.0"),
+    "pipedrop": ("pipedrop.json", "0.1.0"),
+    "mainjoint": ("mainjoint.json", "0.1.0"),
     "hotroute": ("hotroute.json", "0.1.0"),
     "cratepass": ("cratepass.json", "0.1.0"),
     "prepbank": ("prepbank.json", "0.1.0"),

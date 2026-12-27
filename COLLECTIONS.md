@@ -106,6 +106,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/prizepin) · [Godot render](previews/prizepin/prizepin-v0.1.0-showcase.png) · [Setup](docs/PRIZEPIN.md)
 
+[Arcane Seed Library Storage](showcase/seedvault-v0.1.0-contact-sheet.png) · [Models](portable/seedvault) · [Demo](previews/seedvault/seedvault-v0.1.0-preview.png) · [Guide](docs/SEEDVAULT.md)
+
 [Arcane Ward Animations](showcase/runeveil-v0.1.0-contact-sheet.png) · [Sprites](portable/runeveil) · [Godot render](previews/runeveil/runeveil-v0.1.0-showcase.png) · [Setup](docs/RUNEVEIL.md)
 
 [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthvale) · [Godot render](previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Setup](docs/HEARTHVALE.md)
@@ -774,6 +776,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dish Conveyors and Dryers](showcase/dishbelt-v0.1.0-contact-sheet.png) · [Models](portable/dishbelt) · [Demo](previews/dishbelt/dishbelt-v0.1.0-preview.png) · [Guide](docs/DISHBELT.md)
 
+[District Heat Distribution](showcase/districtheat-v0.1.0-contact-sheet.png) · [Models](portable/districtheat) · [Demo](previews/districtheat/districtheat-v0.1.0-preview.png) · [Guide](docs/DISTRICTHEAT.md)
+
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
 [Diving Bell Cargo Platform](showcase/bellquay-v0.1.0-contact-sheet.png) · [Models](portable/bellquay) · [Demo](previews/bellquay/bellquay-v0.1.0-preview.png) · [Guide](docs/BELLQUAY.md)
@@ -922,7 +926,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Enchanted Library Shelf Tiles](showcase/bookmaze-v0.1.0-contact-sheet.png) · [Tiles](portable/bookmaze) · [Godot render](previews/bookmaze/bookmaze-v0.1.0-showcase.png) · [Setup](docs/BOOKMAZE.md)
 
+[Enchanted Pollen Observatories](showcase/sporeglass-v0.1.0-contact-sheet.png) · [Models](portable/sporeglass) · [Demo](previews/sporeglass/sporeglass-v0.1.0-preview.png) · [Guide](docs/SPOREGLASS.md)
+
 [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
+
+[Enchanted Seed Loan Desks](showcase/sproutdesk-v0.1.0-contact-sheet.png) · [Models](portable/sproutdesk) · [Demo](previews/sproutdesk/sproutdesk-v0.1.0-preview.png) · [Guide](docs/SPROUTDESK.md)
 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 
@@ -1282,6 +1290,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Hazel Coppice and Understory](showcase/hazelwood-v0.1.0-contact-sheet.png) · [Models](portable/hazelwood) · [Demo](previews/hazelwood/hazelwood-v0.1.0-preview.png) · [Guide](docs/HAZELWOOD.md)
 
+[Heat Exchanger Stations](showcase/heatswap-v0.1.0-contact-sheet.png) · [Models](portable/heatswap) · [Demo](previews/heatswap/heatswap-v0.1.0-preview.png) · [Guide](docs/HEATSWAP.md)
+
 [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) · [Sprites](portable/briarbell) · [Godot render](previews/briarbell/briarbell-v0.1.0-showcase.png) · [Setup](docs/BRIARBELL.md)
 
 [Heathland Plants and Rocks](showcase/bellheath-v0.1.0-contact-sheet.png) · [Models](portable/bellheath) · [Demo](previews/bellheath/bellheath-v0.1.0-preview.png) · [Guide](docs/BELLHEATH.md)
@@ -1511,6 +1521,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) · [Models](portable/vellumstar) · [Demo](previews/vellumstar/vellumstar-v0.1.0-preview.png) · [Guide](docs/VELLUMSTAR.md)
 
 [Magic Mirrors and Portal](showcase/lumeniris-v0.1.0-contact-sheet.png) · [Models](portable/lumeniris) · [Demo](previews/lumeniris/lumeniris-v0.1.0-preview.png) · [Guide](docs/LUMENIRIS.md)
+
+[Magical Herbarium and Botanical Diagrams](showcase/herbchart-v0.1.0-contact-sheet.png) · [Models](portable/herbchart) · [Demo](previews/herbchart/herbchart-v0.1.0-preview.png) · [Guide](docs/HERBCHART.md)
+
+[Magical Plant Growth Alcoves](showcase/growthbay-v0.1.0-contact-sheet.png) · [Models](portable/growthbay) · [Demo](previews/growthbay/growthbay-v0.1.0-preview.png) · [Guide](docs/GROWTHBAY.md)
 
 [Magical Storm Plants](showcase/voltpetal-v0.1.0-contact-sheet.png) · [Models](portable/voltpetal) · [Demo](previews/voltpetal/voltpetal-v0.1.0-preview.png) · [Guide](docs/VOLTPETAL.md)
 
@@ -1783,6 +1797,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Moonlit Fen Channel Tiles](showcase/rushway-v0.1.0-contact-sheet.png) · [Tiles](portable/rushway) · [Godot render](previews/rushway/rushway-v0.1.0-showcase.png) · [Setup](docs/RUSHWAY.md)
 
 [Moonlit Willow Fen Sprites](showcase/pondsong-v0.1.0-contact-sheet.png) · [Sprites](portable/pondsong) · [Godot render](previews/pondsong/pondsong-v0.1.0-showcase.png) · [Setup](docs/PONDSONG.md)
+
+[Moonwater Collectors and Dew Catchers](showcase/dewcoil-v0.1.0-contact-sheet.png) · [Models](portable/dewcoil) · [Demo](previews/dewcoil/dewcoil-v0.1.0-preview.png) · [Guide](docs/DEWCOIL.md)
 
 [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
 
@@ -2776,6 +2792,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Summer Vegetable Garden](showcase/tendrilrow-v0.1.0-contact-sheet.png) · [Models](portable/tendrilrow) · [Demo](previews/tendrilrow/tendrilrow-v0.1.0-preview.png) · [Guide](docs/TENDRILROW.md)
 
+[Sun and Moon Lamp Stands](showcase/lampseed-v0.1.0-contact-sheet.png) · [Models](portable/lampseed) · [Demo](previews/lampseed/lampseed-v0.1.0-preview.png) · [Guide](docs/LAMPSEED.md)
+
 [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) · [Models](portable/flarelock) · [Demo](previews/flarelock/flarelock-v0.1.0-preview.png) · [Guide](docs/FLARELOCK.md)
 
 [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) · [Sprites](portable/sonarring) · [Godot render](previews/sonarring/sonarring-v0.1.0-showcase.png) · [Setup](docs/SONARRING.md)
@@ -2783,6 +2801,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) · [Models](portable/bunlane) · [Demo](previews/bunlane/bunlane-v0.1.0-preview.png) · [Guide](docs/BUNLANE.md)
 
 [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) · [Models](portable/brinebreak) · [Demo](previews/brinebreak/brinebreak-v0.1.0-preview.png) · [Guide](docs/BRINEBREAK.md)
+
+[Suspended Root Vessels and Enchanted Planters](showcase/rootflask-v0.1.0-contact-sheet.png) · [Models](portable/rootflask) · [Demo](previews/rootflask/rootflask-v0.1.0-preview.png) · [Guide](docs/ROOTFLASK.md)
 
 [Swan Ballet Sprites](showcase/swanbow-v0.1.0-contact-sheet.png) · [Sprites](portable/swanbow) · [Godot render](previews/swanbow/swanbow-v0.1.0-showcase.png) · [Setup](docs/SWANBOW.md)
 
@@ -2918,6 +2938,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Tudor Bookshop Sprites](showcase/vellumshop-v0.1.0-contact-sheet.png) · [Sprites](portable/vellumshop) · [Godot render](previews/vellumshop/vellumshop-v0.1.0-showcase.png) · [Setup](docs/VELLUMSHOP.md)
 
+[Tunnel Drainage and Crew Equipment](showcase/draincrew-v0.1.0-contact-sheet.png) · [Models](portable/draincrew) · [Demo](previews/draincrew/draincrew-v0.1.0-preview.png) · [Guide](docs/DRAINCREW.md)
+
 [Turf Roof Cottage Exterior](showcase/rootbank-v0.1.0-contact-sheet.png) · [Models](portable/rootbank) · [Demo](previews/rootbank/rootbank-v0.1.0-preview.png) · [Guide](docs/ROOTBANK.md)
 
 [Turf Roof Longhouse](showcase/hearthpine-v0.1.0-contact-sheet.png) · [Models](portable/hearthpine) · [Demo](previews/hearthpine/hearthpine-v0.1.0-preview.png) · [Guide](docs/HEARTHPINE.md)
@@ -2956,6 +2978,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Urban Transit Sign Icons](showcase/cityway-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/cityway) · [Godot render](previews/cityway/cityway-v0.1.0-showcase.png) · [Setup](docs/CITYWAY.md)
 
+[Utility Gallery Bends and Access](showcase/ductbend-v0.1.0-contact-sheet.png) · [Models](portable/ductbend) · [Demo](previews/ductbend/ductbend-v0.1.0-preview.png) · [Guide](docs/DUCTBEND.md)
+
 ## V
 
 [Vampire Manor Effects](showcase/veillight-v0.1.0-contact-sheet.png) · [Sprites](portable/veillight) · [Godot render](previews/veillight/veillight-v0.1.0-showcase.png) · [Setup](docs/VEILLIGHT.md)
@@ -2971,6 +2995,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Vehicle Bridging Plates](showcase/coachramp-v0.1.0-contact-sheet.png) · [Models](portable/coachramp) · [Demo](previews/coachramp/coachramp-v0.1.0-preview.png) · [Guide](docs/COACHRAMP.md)
 
 [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) · [Models](portable/vacrow) · [Demo](previews/vacrow/vacrow-v0.1.0-preview.png) · [Guide](docs/VACROW.md)
+
+[Vertical Water Connections and Riser Supports](showcase/pipedrop-v0.1.0-contact-sheet.png) · [Models](portable/pipedrop) · [Demo](previews/pipedrop/pipedrop-v0.1.0-preview.png) · [Guide](docs/PIPEDROP.md)
 
 [Veterinary Surgery Equipment](showcase/vetward-v0.1.0-contact-sheet.png) · [Models](portable/vetward) · [Demo](previews/vetward/vetward-v0.1.0-preview.png) · [Guide](docs/VETWARD.md)
 
@@ -3084,6 +3110,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## W
 
+[Walkable Utility Galleries](showcase/ductwalk-v0.1.0-contact-sheet.png) · [Models](portable/ductwalk) · [Demo](previews/ductwalk/ductwalk-v0.1.0-preview.png) · [Guide](docs/DUCTWALK.md)
+
 [Warehouse Aisle Tiles](showcase/stockpath-v0.1.0-contact-sheet.png) · [Tiles](portable/stockpath) · [Godot render](previews/stockpath/stockpath-v0.1.0-showcase.png) · [Setup](docs/STOCKPATH.md)
 
 [Warehouse Lifting Galleries and Floor Hatches](showcase/hoistbay-v0.1.0-contact-sheet.png) · [Models](portable/hoistbay) · [Demo](previews/hoistbay/hoistbay-v0.1.0-preview.png) · [Guide](docs/HOISTBAY.md)
@@ -3091,6 +3119,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Warehouse Logistics Sprites](showcase/forkbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forkbeat) · [Godot render](previews/forkbeat/forkbeat-v0.1.0-showcase.png) · [Setup](docs/FORKBEAT.md)
 
 [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)
+
+[Water Main Junctions and Bypass Fittings](showcase/mainjoint-v0.1.0-contact-sheet.png) · [Models](portable/mainjoint) · [Demo](previews/mainjoint/mainjoint-v0.1.0-preview.png) · [Guide](docs/MAINJOINT.md)
+
+[Water Metering and Leak Survey Fixtures](showcase/mainwatch-v0.1.0-contact-sheet.png) · [Models](portable/mainwatch) · [Demo](previews/mainwatch/mainwatch-v0.1.0-preview.png) · [Guide](docs/MAINWATCH.md)
 
 [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) · [Models](portable/feltstream) · [Demo](previews/feltstream/feltstream-v0.1.0-preview.png) · [Guide](docs/FELTSTREAM.md)
 
