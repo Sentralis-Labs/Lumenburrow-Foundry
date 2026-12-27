@@ -364,6 +364,14 @@ stairbay
 hatchbay
 alebooth
 fluebay
+vanillabay
+pepperhill
+quillyard
+rootcrop
+cardamom
+clovefield
+nutmeghull
+sesameyard
 snowlab
 galeprobe
 grainhex
@@ -1011,6 +1019,14 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "sesameyard": ("sesameyard.json", "0.1.0"),
+    "nutmeghull": ("nutmeghull.json", "0.1.0"),
+    "clovefield": ("clovefield.json", "0.1.0"),
+    "cardamom": ("cardamom.json", "0.1.0"),
+    "rootcrop": ("rootcrop.json", "0.1.0"),
+    "quillyard": ("quillyard.json", "0.1.0"),
+    "pepperhill": ("pepperhill.json", "0.1.0"),
+    "vanillabay": ("vanillabay.json", "0.1.0"),
     "fluebay": ("fluebay.json", "0.1.0"),
     "alebooth": ("alebooth.json", "0.1.0"),
     "hatchbay": ("hatchbay.json", "0.1.0"),

@@ -290,6 +290,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Caravanserai Guest Furnishings](showcase/courtguest-v0.1.0-contact-sheet.png) · [Models](portable/courtguest) · [Demo](previews/courtguest/courtguest-v0.1.0-preview.png) · [Guide](docs/COURTGUEST.md)
 
+[Cardamom Terraces and Curing House](showcase/cardamom-v0.1.0-contact-sheet.png) · [Models](portable/cardamom) · [Demo](previews/cardamom/cardamom-v0.1.0-preview.png) · [Guide](docs/CARDAMOM.md)
+
 [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) · [Sprites](portable/mawfen) · [Godot render](previews/mawfen/mawfen-v0.1.0-showcase.png) · [Setup](docs/MAWFEN.md)
 
 [Carnivorous Wetland Plants](showcase/dewsnare-v0.1.0-contact-sheet.png) · [Models](portable/dewsnare) · [Demo](previews/dewsnare/dewsnare-v0.1.0-preview.png) · [Guide](docs/DEWSNARE.md)
@@ -430,6 +432,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cinema Auditorium Seating](showcase/staraisle-v0.1.0-contact-sheet.png) · [Models](portable/staraisle) · [Demo](previews/staraisle/staraisle-v0.1.0-preview.png) · [Guide](docs/STARAISLE.md)
 
+[Cinnamon Harvest and Drying Yard](showcase/quillyard-v0.1.0-contact-sheet.png) · [Models](portable/quillyard) · [Demo](previews/quillyard/quillyard-v0.1.0-preview.png) · [Guide](docs/QUILLYARD.md)
+
 [Circus Performance Props](showcase/vaultsilk-v0.1.0-contact-sheet.png) · [Models](portable/vaultsilk) · [Demo](previews/vaultsilk/vaultsilk-v0.1.0-preview.png) · [Guide](docs/VAULTSILK.md)
 
 [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) · [Models](portable/giltstripe) · [Demo](previews/giltstripe/giltstripe-v0.1.0-preview.png) · [Guide](docs/GILTSTRIPE.md)
@@ -485,6 +489,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) · [Models](portable/pinlane) · [Demo](previews/pinlane/pinlane-v0.1.0-preview.png) · [Guide](docs/PINLANE.md)
 
 [Cloud Candy Shop](showcase/puffwhirl-v0.1.0-contact-sheet.png) · [Models](portable/puffwhirl) · [Demo](previews/puffwhirl/puffwhirl-v0.1.0-preview.png) · [Guide](docs/PUFFWHIRL.md)
+
+[Clove Bud Harvest and Grading](showcase/clovefield-v0.1.0-contact-sheet.png) · [Models](portable/clovefield) · [Demo](previews/clovefield/clovefield-v0.1.0-preview.png) · [Guide](docs/CLOVEFIELD.md)
 
 [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) · [Models](portable/foxrelay) · [Demo](previews/foxrelay/foxrelay-v0.1.0-preview.png) · [Guide](docs/FOXRELAY.md)
 
@@ -1001,6 +1007,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Giant’s Hillside Cottage](showcase/mossheel-v0.1.0-contact-sheet.png) · [Models](portable/mossheel) · [Demo](previews/mossheel/mossheel-v0.1.0-preview.png) · [Guide](docs/MOSSHEEL.md)
 
 [Giant’s Kitchen and Cookware](showcase/brothbarrel-v0.1.0-contact-sheet.png) · [Models](portable/brothbarrel) · [Demo](previews/brothbarrel/brothbarrel-v0.1.0-preview.png) · [Guide](docs/BROTHBARREL.md)
+
+[Ginger and Turmeric Beds](showcase/rootcrop-v0.1.0-contact-sheet.png) · [Models](portable/rootcrop) · [Demo](previews/rootcrop/rootcrop-v0.1.0-preview.png) · [Guide](docs/ROOTCROP.md)
 
 [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) · [Models](portable/ginkgowalk) · [Demo](previews/ginkgowalk/ginkgowalk-v0.1.0-preview.png) · [Guide](docs/GINKGOWALK.md)
 
@@ -1684,6 +1692,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Nordic Longhouse Meal Icons](showcase/feastboard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/feastboard) · [Godot render](previews/feastboard/feastboard-v0.1.0-showcase.png) · [Setup](docs/FEASTBOARD.md)
 
+[Nutmeg Fruit and Mace Harvest](showcase/nutmeghull-v0.1.0-contact-sheet.png) · [Models](portable/nutmeghull) · [Demo](previews/nutmeghull/nutmeghull-v0.1.0-preview.png) · [Guide](docs/NUTMEGHULL.md)
+
 ## O
 
 [Oak Attic Frames and Dormers](showcase/oakattic-v0.1.0-contact-sheet.png) · [Models](portable/oakattic) · [Demo](previews/oakattic/oakattic-v0.1.0-preview.png) · [Guide](docs/OAKATTIC.md)
@@ -1879,6 +1889,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
 
 [Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) · [Models](portable/walklight) · [Demo](previews/walklight/walklight-v0.1.0-preview.png) · [Guide](docs/WALKLIGHT.md)
+
+[Pepper Vine Harvest Equipment](showcase/pepperhill-v0.1.0-contact-sheet.png) · [Models](portable/pepperhill) · [Demo](previews/pepperhill/pepperhill-v0.1.0-preview.png) · [Guide](docs/PEPPERHILL.md)
 
 [Phoenix Rebirth Effects](showcase/fireplume-v0.1.0-contact-sheet.png) · [Sprites](portable/fireplume) · [Godot render](previews/fireplume/fireplume-v0.1.0-showcase.png) · [Setup](docs/FIREPLUME.md)
 
@@ -2244,6 +2256,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) · [Models](portable/tidestrip) · [Demo](previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Guide](docs/TIDESTRIP.md)
 
+[Sesame Sheaves and Seed Collection](showcase/sesameyard-v0.1.0-contact-sheet.png) · [Models](portable/sesameyard) · [Demo](previews/sesameyard/sesameyard-v0.1.0-preview.png) · [Guide](docs/SESAMEYARD.md)
+
 [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
 
 [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
@@ -2603,6 +2617,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Vampire Manor Runner Tiles](showcase/garnetrun-v0.1.0-contact-sheet.png) · [Tiles](portable/garnetrun) · [Godot render](previews/garnetrun/garnetrun-v0.1.0-showcase.png) · [Setup](docs/GARNETRUN.md)
 
 [Vampire Manor Sprites](showcase/fangcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/fangcrest) · [Godot render](previews/fangcrest/fangcrest-v0.1.0-showcase.png) · [Setup](docs/FANGCREST.md)
+
+[Vanilla Orchid Supports and Tools](showcase/vanillabay-v0.1.0-contact-sheet.png) · [Models](portable/vanillabay) · [Demo](previews/vanillabay/vanillabay-v0.1.0-preview.png) · [Guide](docs/VANILLABAY.md)
 
 [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) · [Sprites](portable/jarvine) · [Godot render](previews/jarvine/jarvine-v0.1.0-showcase.png) · [Setup](docs/JARVINE.md)
 

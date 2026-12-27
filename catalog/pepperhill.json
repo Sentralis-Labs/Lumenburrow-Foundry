@@ -1,0 +1,606 @@
+{
+  "pepperhill.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.827,
+        0.0,
+        -0.694
+      ],
+      [
+        0.827,
+        0.5945,
+        0.654
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.516,
+          0.269,
+          -0.026
+        ],
+        "size": [
+          0.586,
+          0.538,
+          1.268
+        ]
+      },
+      {
+        "center": [
+          0.516,
+          0.269,
+          -0.026
+        ],
+        "size": [
+          0.586,
+          0.538,
+          1.268
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.251,
+          0.475
+        ],
+        "size": [
+          0.443,
+          0.502,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split berry catch apron from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.654,
+      0.5945,
+      1.348
+    ],
+    "file": "portable/pepperhill/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split berry catch apron",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f06913c0b7f61c86c268466648f95ab4db16b97beb0a84df7a5d6a1177286fd8",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "woven",
+      "collar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.683,
+        0.0,
+        -0.4255
+      ],
+      [
+        0.683,
+        1.19423,
+        0.4525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.537,
+          0
+        ],
+        "size": [
+          1.316,
+          1.074,
+          0.739
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pepper spike stripping comb from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.366,
+      1.19423,
+      0.878
+    ],
+    "file": "portable/pepperhill/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pepper spike stripping comb",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af65c687b618f61a188da278e9b157e1f89e28101db27efe654d0344c2ae215f",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "stripper",
+      "teeth",
+      "berries"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 916,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.flume": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.994,
+        0.0,
+        -0.489
+      ],
+      [
+        1.178,
+        1.41215,
+        0.623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.376,
+          0
+        ],
+        "size": [
+          1.936,
+          0.752,
+          0.734
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floating berry wash flume from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      2.172,
+      1.41215,
+      1.112
+    ],
+    "file": "portable/pepperhill/flume.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floating berry wash flume",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/flume.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a1db3583fb575ceffafd8fd7e9757f41f452fec424cabc8082c203e4058af1c",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#flume",
+    "style": "stylized-low-poly",
+    "subcategory": "flume",
+    "tags": [
+      "paddle",
+      "skimmer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.picker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2935,
+        0.0,
+        -0.231
+      ],
+      [
+        0.568,
+        2.37228,
+        0.24284
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1315,
+          0
+        ],
+        "size": [
+          0.406,
+          2.263,
+          0.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corded spike picker from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      0.8615,
+      2.37228,
+      0.47384
+    ],
+    "file": "portable/pepperhill/picker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corded spike picker",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/picker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fc4fbe1debd408fc258550d24dc17112bdfef743f5ec34f73160493d28c3c25",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#picker",
+    "style": "stylized-low-poly",
+    "subcategory": "picker",
+    "tags": [
+      "clipping",
+      "jaw",
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.runners": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9835,
+        0.0,
+        -0.348
+      ],
+      [
+        0.9835,
+        0.54864,
+        0.348
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1605,
+          0
+        ],
+        "size": [
+          1.946,
+          0.321,
+          0.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pepper runner layering bed from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.967,
+      0.54864,
+      0.696
+    ],
+    "file": "portable/pepperhill/runners.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pepper runner layering bed",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/runners.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14669b3cba60f8ce45abf0ccaab00213a96f3234e64c564e69168f4ff59123a8",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#runners",
+    "style": "stylized-low-poly",
+    "subcategory": "runners",
+    "tags": [
+      "ground",
+      "pegs",
+      "vine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.66008,
+        0,
+        -0.64089
+      ],
+      [
+        0.61192,
+        2.85037,
+        0.57694
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.317,
+          0
+        ],
+        "size": [
+          0.304,
+          2.634,
+          0.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climbing pepper standard from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.272,
+      2.85037,
+      1.21783
+    ],
+    "file": "portable/pepperhill/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing pepper standard",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c1fe64275a32cea024352859b0551dda0d8a2cee889225c546c89b93f6e425b1",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "ripe",
+      "peppercorn",
+      "spikes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 1456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.treadle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.593,
+        0.0,
+        -0.553
+      ],
+      [
+        0.593,
+        1.474,
+        0.735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.654,
+          0
+        ],
+        "size": [
+          1.097,
+          1.308,
+          1.128
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pepper husking treadle from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.186,
+      1.474,
+      1.288
+    ],
+    "file": "portable/pepperhill/treadle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pepper husking treadle",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/treadle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e188d1303388da11e616e490fee893485ef45043e52db0fa8fb20dbe62a90c4",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#treadle",
+    "style": "stylized-low-poly",
+    "subcategory": "treadle",
+    "tags": [
+      "rollers",
+      "pedal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 896,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pepperhill.winnower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84553,
+        0.0,
+        -0.426
+      ],
+      [
+        0.662,
+        1.932,
+        0.511
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.858,
+          0
+        ],
+        "size": [
+          1.254,
+          1.716,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peppercorn air separator from Pepper Vine Harvest Equipment",
+    "dimensions_m": [
+      1.50753,
+      1.932,
+      0.937
+    ],
+    "file": "portable/pepperhill/winnower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peppercorn air separator",
+    "pivot": "ground",
+    "preview": "previews/pepperhill/winnower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b94e1146027fd9919c54bd8854451fe69e47e67f21439b7e5944040bb6dcc361",
+    "sockets_m": {},
+    "source": "source/pepperhill.py#winnower",
+    "style": "stylized-low-poly",
+    "subcategory": "winnower",
+    "tags": [
+      "fan",
+      "flue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "black pepper",
+      "spice farm"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

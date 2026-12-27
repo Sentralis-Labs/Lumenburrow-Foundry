@@ -1,0 +1,505 @@
+{
+  "sesameyard.boxfan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6645,
+        0.0,
+        -0.3115
+      ],
+      [
+        0.511,
+        1.1505,
+        0.562
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          1.014,
+          0.984,
+          0.599
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cranked seed fan from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      1.1755,
+      1.1505,
+      0.8735
+    ],
+    "file": "portable/sesameyard/boxfan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cranked seed fan",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/boxfan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab7ce68db4e68b6e4e474c3140285db8940596537a471c49f3dda004299a2f1c",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#boxfan",
+    "style": "stylized-low-poly",
+    "subcategory": "boxfan",
+    "tags": [
+      "winnow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.cloth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7105,
+        0.0,
+        -0.46304
+      ],
+      [
+        0.7105,
+        0.12,
+        0.46304
+      ]
+    ],
+    "category": "equipment",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Weighted seed cloth from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      1.421,
+      0.12,
+      0.92608
+    ],
+    "file": "portable/sesameyard/cloth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weighted seed cloth",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/cloth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89f546a1aad17d68408c3472b82e2fd9c54c113c6a0c50190181a5cb57d6a0c1",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#cloth",
+    "style": "stylized-low-poly",
+    "subcategory": "cloth",
+    "tags": [
+      "gathering"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.flail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.674,
+        -0.0,
+        -0.39861
+      ],
+      [
+        0.56149,
+        0.086,
+        0.046
+      ]
+    ],
+    "category": "tool",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pod beating flail from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      1.23549,
+      0.086,
+      0.44461
+    ],
+    "file": "portable/sesameyard/flail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pod beating flail",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/flail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b9611f80a7f95bdd6ca536e1f82e7a80ab3eaf7f37b518b05609e556bf639121",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#flail",
+    "style": "stylized-low-poly",
+    "subcategory": "flail",
+    "tags": [
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.funnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.331,
+        0.0,
+        -0.331
+      ],
+      [
+        0.331,
+        1.081,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4595,
+          0
+        ],
+        "size": [
+          0.628,
+          0.919,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seed bagging stand from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      0.662,
+      1.081,
+      0.662
+    ],
+    "file": "portable/sesameyard/funnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed bagging stand",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/funnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ecf15e09546613180205ddf4a5e1b71a5e042e0d56123ef201fa76e5e5b754ea",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#funnel",
+    "style": "stylized-low-poly",
+    "subcategory": "funnel",
+    "tags": [
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.jars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3655,
+        0.0,
+        -0.1455
+      ],
+      [
+        0.3655,
+        0.298,
+        0.1455
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Seed sample jars from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      0.731,
+      0.298,
+      0.291
+    ],
+    "file": "portable/sesameyard/jars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed sample jars",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/jars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "403b86be813ac6e69c859f0dd7066d8295b40b9f19a07413d0fa6a9c16d3dc05",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#jars",
+    "style": "stylized-low-poly",
+    "subcategory": "jars",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.pods": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55,
+        0.0,
+        -0.25479
+      ],
+      [
+        0.55,
+        1.19106,
+        0.25215
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sesame capsule row from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      1.1,
+      1.19106,
+      0.50694
+    ],
+    "file": "portable/sesameyard/pods.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sesame capsule row",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/pods.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d59ce5252686b3cab33f23ad5b2848ff0d29be0c1185fdc68ce744cb0e8360b6",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#pods",
+    "style": "stylized-low-poly",
+    "subcategory": "pods",
+    "tags": [
+      "seedlings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.sheaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.17,
+        0,
+        -0.16534
+      ],
+      [
+        0.172,
+        1.032,
+        0.16534
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bound sesame sheaf from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      0.342,
+      1.032,
+      0.33068
+    ],
+    "file": "portable/sesameyard/sheaf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound sesame sheaf",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/sheaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdfd83f283efb6dc1cbb51a9c56818e61fd48561ffe14ce47a55a77948345cbf",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#sheaf",
+    "style": "stylized-low-poly",
+    "subcategory": "sheaf",
+    "tags": [
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sesameyard.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.979,
+        0.0,
+        -0.4065
+      ],
+      [
+        0.979,
+        1.48671,
+        0.4065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.711,
+          0
+        ],
+        "size": [
+          1.738,
+          1.422,
+          0.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inverted drying bundles from Sesame Sheaves and Seed Collection",
+    "dimensions_m": [
+      1.958,
+      1.48671,
+      0.813
+    ],
+    "file": "portable/sesameyard/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inverted drying bundles",
+    "pivot": "ground",
+    "preview": "previews/sesameyard/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92dd6add7880631143cc96ee54b71f9c82628f2d9b64eef3a7cd872e7c043ac5",
+    "sockets_m": {},
+    "source": "source/sesameyard.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm",
+      "spice"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

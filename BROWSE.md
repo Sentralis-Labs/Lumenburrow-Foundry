@@ -12,7 +12,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [78](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [101](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [43](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
@@ -753,12 +753,15 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cacao Fermentation and Drying Yard](showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](portable/beanrise) | [Guide](docs/BEANRISE.md) |
 | [Cacao Orchard](showcase/podgrove-v0.1.0-contact-sheet.png) | [Models](portable/podgrove) | [Guide](docs/PODGROVE.md) |
 | [Calf Nursery](showcase/cloverpail-v0.1.0-contact-sheet.png) | [Models](portable/cloverpail) | [Guide](docs/CLOVERPAIL.md) |
+| [Cardamom Terraces and Curing House](showcase/cardamom-v0.1.0-contact-sheet.png) | [Models](portable/cardamom) | [Guide](docs/CARDAMOM.md) |
 | [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) | [Models](portable/curdwell) | [Guide](docs/CURDWELL.md) |
 | [Chestnut Drying House and Stall](showcase/nuthearth-v0.1.0-contact-sheet.png) | [Models](portable/nuthearth) | [Guide](docs/NUTHEARTH.md) |
 | [Chestnut Orchard](showcase/burrvale-v0.1.0-contact-sheet.png) | [Models](portable/burrvale) | [Guide](docs/BURRVALE.md) |
 | [Cider Mill Machinery](showcase/pipwell-v0.1.0-contact-sheet.png) | [Models](portable/pipwell) | [Guide](docs/PIPWELL.md) |
 | [Cider Orchard Harvest](showcase/pearwain-v0.1.0-contact-sheet.png) | [Models](portable/pearwain) | [Guide](docs/PEARWAIN.md) |
+| [Cinnamon Harvest and Drying Yard](showcase/quillyard-v0.1.0-contact-sheet.png) | [Models](portable/quillyard) | [Guide](docs/QUILLYARD.md) |
 | [Citrus Orchard](showcase/goldrind-v0.1.0-contact-sheet.png) | [Models](portable/goldrind) | [Guide](docs/GOLDRIND.md) |
+| [Clove Bud Harvest and Grading](showcase/clovefield-v0.1.0-contact-sheet.png) | [Models](portable/clovefield) | [Guide](docs/CLOVEFIELD.md) |
 | [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
 | [Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](portable/beanwheel) | [Guide](docs/BEANWHEEL.md) |
@@ -783,6 +786,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Buildings and Equipment](showcase/millbank-v0.1.0-contact-sheet.png) | [Models](portable/millbank) | [Guide](docs/MILLBANK.md) |
 | [Farmhouse Pickling Equipment](showcase/dillhouse-v0.1.0-contact-sheet.png) | [Models](portable/dillhouse) | [Guide](docs/DILLHOUSE.md) |
 | [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) | [Models](portable/flaxfen) | [Guide](docs/FLAXFEN.md) |
+| [Ginger and Turmeric Beds](showcase/rootcrop-v0.1.0-contact-sheet.png) | [Models](portable/rootcrop) | [Guide](docs/ROOTCROP.md) |
 | [Glass Orangery](showcase/sunpane-v0.1.0-contact-sheet.png) | [Models](portable/sunpane) | [Guide](docs/SUNPANE.md) |
 | [Goat Dairy and Play Yard](showcase/cragkid-v0.1.0-contact-sheet.png) | [Models](portable/cragkid) | [Guide](docs/CRAGKID.md) |
 | [Grain Mill and Sails](showcase/oatwatch-v0.1.0-contact-sheet.png) | [Models](portable/oatwatch) | [Guide](docs/OATWATCH.md) |
@@ -809,6 +813,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](portable/berryspindle) | [Guide](docs/BERRYSPINDLE.md) |
 | [Mushroom Growing Cellar](showcase/sporevault-v0.1.0-contact-sheet.png) | [Models](portable/sporevault) | [Guide](docs/SPOREVAULT.md) |
 | [Night Pollination Equipment](showcase/moonbrush-v0.1.0-contact-sheet.png) | [Models](portable/moonbrush) | [Guide](docs/MOONBRUSH.md) |
+| [Nutmeg Fruit and Mace Harvest](showcase/nutmeghull-v0.1.0-contact-sheet.png) | [Models](portable/nutmeghull) | [Guide](docs/NUTMEGHULL.md) |
 | [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) | [Models](portable/ringrill) | [Guide](docs/RINGRILL.md) |
 | [Olive Grove and Harvest Tools](showcase/olivefold-v0.1.0-contact-sheet.png) | [Models](portable/olivefold) | [Guide](docs/OLIVEFOLD.md) |
 | [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) | [Models](portable/matstone) | [Guide](docs/MATSTONE.md) |
@@ -820,6 +825,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Saffron Crocus Farm](showcase/crocusrow-v0.1.0-contact-sheet.png) | [Models](portable/crocusrow) | [Guide](docs/CROCUSROW.md) |
 | [Painted Saffron Processing Room](showcase/stigmatray-v0.1.0-contact-sheet.png) | [Models](portable/stigmatray) | [Guide](docs/STIGMATRAY.md) |
 | [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
+| [Pepper Vine Harvest Equipment](showcase/pepperhill-v0.1.0-contact-sheet.png) | [Models](portable/pepperhill) | [Guide](docs/PEPPERHILL.md) |
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) | [Models](portable/rubypress) | [Guide](docs/RUBYPRESS.md) |
 | [Pomegranate Orchard](showcase/redcrown-v0.1.0-contact-sheet.png) | [Models](portable/redcrown) | [Guide](docs/REDCROWN.md) |
@@ -827,6 +833,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
 | [Rice Terraces and Harvest Sled](showcase/paddygold-v0.1.0-contact-sheet.png) | [Models](portable/paddygold) | [Guide](docs/PADDYGOLD.md) |
 | [Root Vegetable Harvest](showcase/ridgecrop-v0.1.0-contact-sheet.png) | [Models](portable/ridgecrop) | [Guide](docs/RIDGECROP.md) |
+| [Sesame Sheaves and Seed Collection](showcase/sesameyard-v0.1.0-contact-sheet.png) | [Models](portable/sesameyard) | [Guide](docs/SESAMEYARD.md) |
 | [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) | [Models](portable/fleecebay) | [Guide](docs/FLEECEBAY.md) |
 | [Stone Sheep Pens](showcase/gritfold-v0.1.0-contact-sheet.png) | [Models](portable/gritfold) | [Guide](docs/GRITFOLD.md) |
 | [Sugar Cane Fields](showcase/caneshade-v0.1.0-contact-sheet.png) | [Models](portable/caneshade) | [Guide](docs/CANESHADE.md) |
@@ -838,6 +845,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Traveling Beekeeping Equipment](showcase/heatherhaul-v0.1.0-contact-sheet.png) | [Models](portable/heatherhaul) | [Guide](docs/HEATHERHAUL.md) |
 | [Underground Root Cellar](showcase/bankroot-v0.1.0-contact-sheet.png) | [Models](portable/bankroot) | [Guide](docs/BANKROOT.md) |
 | [Upland Sheepfold Gate and Gear](showcase/woolgate-v0.1.0-contact-sheet.png) | [Models](portable/woolgate) | [Guide](docs/WOOLGATE.md) |
+| [Vanilla Orchid Supports and Tools](showcase/vanillabay-v0.1.0-contact-sheet.png) | [Models](portable/vanillabay) | [Guide](docs/VANILLABAY.md) |
 | [Vineyard and Tasting Equipment](showcase/vespervine-v0.1.0-contact-sheet.png) | [Models](portable/vespervine) | [Guide](docs/VESPERVINE.md) |
 | [Wetland Herb Harvest](showcase/rushmere-v0.1.0-contact-sheet.png) | [Models](portable/rushmere) | [Guide](docs/RUSHMERE.md) |
 | [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) | [Models](portable/westmere) | [Guide](docs/WESTMERE.md) |
