@@ -13,8 +13,16 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | [Gothic Abbey Cloister](../../showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultarch) | [Guide](../../docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](../../showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](../../portable/vitriol) | [Guide](../../docs/VITRIOL.md) |
 | [Gothic Canal Map House](../../showcase/quillhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhouse) | [Guide](../../docs/QUILLHOUSE.md) |
+| [Gothic Charter and Seal Ceremony Furnishings](../../showcase/townseal-v0.1.0-contact-sheet.png) | [Models](../../portable/townseal) | [Guide](../../docs/TOWNSEAL.md) |
+| [Gothic Civic Clockwork](../../showcase/tollroom-v0.1.0-contact-sheet.png) | [Models](../../portable/tollroom) | [Guide](../../docs/TOLLROOM.md) |
+| [Gothic Civic Portals and Public Stair Porches](../../showcase/hallporch-v0.1.0-contact-sheet.png) | [Models](../../portable/hallporch) | [Guide](../../docs/HALLPORCH.md) |
+| [Gothic Council Ribs and Ceiling Bays](../../showcase/civicrib-v0.1.0-contact-sheet.png) | [Models](../../portable/civicrib) | [Guide](../../docs/CIVICRIB.md) |
 | [Gothic Drowned Archive](../../showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](../../portable/tidevault) | [Guide](../../docs/TIDEVAULT.md) |
+| [Gothic Herald Galleries](../../showcase/heraldloft-v0.1.0-contact-sheet.png) | [Models](../../portable/heraldloft) | [Guide](../../docs/HERALDLOFT.md) |
+| [Gothic Judicial Benches and Witness Stands](../../showcase/judgebench-v0.1.0-contact-sheet.png) | [Models](../../portable/judgebench) | [Guide](../../docs/JUDGEBENCH.md) |
 | [Gothic Masquerade Ballroom](../../showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](../../portable/masquehall) | [Guide](../../docs/MASQUEHALL.md) |
+| [Gothic Oath Chairs and Court Seating](../../showcase/oathseat-v0.1.0-contact-sheet.png) | [Models](../../portable/oathseat) | [Guide](../../docs/OATHSEAT.md) |
+| [Gothic Processional Rails and Dividers](../../showcase/ritualrail-v0.1.0-contact-sheet.png) | [Models](../../portable/ritualrail) | [Guide](../../docs/RITUALRAIL.md) |
 | [Gothic Thornwood Ruins](../../showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](../../portable/thorncourt) | [Guide](../../docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](../../showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultsleep) | [Guide](../../docs/VAULTSLEEP.md) |
 | [Gothic Vampire Manor](../../showcase/duskcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/duskcourt) | [Guide](../../docs/DUSKCOURT.md) |
