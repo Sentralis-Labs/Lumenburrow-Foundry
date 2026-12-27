@@ -1,0 +1,570 @@
+{
+  "nooklamp.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.804,
+        0,
+        -0.15069
+      ],
+      [
+        0.804,
+        1.23903,
+        0.15069
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.528,
+          0
+        ],
+        "size": [
+          1.368,
+          1.056,
+          0.341
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridge lantern string from Cozy Canal Lanterns",
+    "dimensions_m": [
+      1.608,
+      1.23903,
+      0.30138
+    ],
+    "file": "portable/nooklamp/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridge lantern string",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a373d9d7f5fee27ce638be3aa349bbe512474e327b62d6d6e1a8bc59bea4a66",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "arc"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.garland": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.615,
+        0.0,
+        -0.183
+      ],
+      [
+        0.615,
+        1.19396,
+        0.183
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4845,
+          0
+        ],
+        "size": [
+          1.083,
+          0.969,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Window light garland from Cozy Canal Lanterns",
+    "dimensions_m": [
+      1.23,
+      1.19396,
+      0.366
+    ],
+    "file": "portable/nooklamp/garland.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Window light garland",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/garland.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "592af5ebe43956a6fee092e45c30afb5049dca9e7f2e260ba7b99d5ed9e271a5",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#garland",
+    "style": "stylized-low-poly",
+    "subcategory": "garland",
+    "tags": [
+      "bulb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.lotus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.35757,
+        0.0,
+        -0.39524
+      ],
+      [
+        0.4015,
+        0.5935,
+        0.39524
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.156,
+          0
+        ],
+        "size": [
+          0.606,
+          0.312,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floating lotus flame from Cozy Canal Lanterns",
+    "dimensions_m": [
+      0.75907,
+      0.5935,
+      0.79048
+    ],
+    "file": "portable/nooklamp/lotus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floating lotus flame",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/lotus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a85002e76bec5bc079925b62eb9763d77e708d7fe667c7098877b750d59039a",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#lotus",
+    "style": "stylized-low-poly",
+    "subcategory": "lotus",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.mooring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.297,
+        0,
+        -0.25721
+      ],
+      [
+        0.297,
+        1.51056,
+        0.25721
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.647,
+          0
+        ],
+        "size": [
+          0.412,
+          1.294,
+          0.423
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hooded mooring light from Cozy Canal Lanterns",
+    "dimensions_m": [
+      0.594,
+      1.51056,
+      0.51442
+    ],
+    "file": "portable/nooklamp/mooring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hooded mooring light",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/mooring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa2cdca10927e1701a4f9c7c4ed4e2c2ad6d1efc8f142eb5bfafed2e443c4011",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#mooring",
+    "style": "stylized-low-poly",
+    "subcategory": "mooring",
+    "tags": [
+      "edge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.potlight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47615,
+        0.0,
+        -0.3185
+      ],
+      [
+        0.474,
+        0.71886,
+        0.3185
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2725,
+          0
+        ],
+        "size": [
+          0.701,
+          0.545,
+          0.567
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Teapot night light from Cozy Canal Lanterns",
+    "dimensions_m": [
+      0.95015,
+      0.71886,
+      0.637
+    ],
+    "file": "portable/nooklamp/potlight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Teapot night light",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/potlight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89499627cec0037b3156030c09bd3cf4b96ecb50a1508c691ffaab8f3e345b07",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#potlight",
+    "style": "stylized-low-poly",
+    "subcategory": "potlight",
+    "tags": [
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.reading": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3425,
+        0.0,
+        -0.236
+      ],
+      [
+        0.429,
+        0.81811,
+        0.236
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          0.6,
+          0.624,
+          0.401
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reading shade from Cozy Canal Lanterns",
+    "dimensions_m": [
+      0.7715,
+      0.81811,
+      0.472
+    ],
+    "file": "portable/nooklamp/reading.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reading shade",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/reading.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea7d337cc245f48d1afd3be579ea6148018d0d732e97a871da64fe271109c071",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#reading",
+    "style": "stylized-low-poly",
+    "subcategory": "reading",
+    "tags": [
+      "night"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.shell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4405,
+        0.0,
+        -0.246
+      ],
+      [
+        0.4405,
+        0.77208,
+        0.246
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2685,
+          0
+        ],
+        "size": [
+          0.771,
+          0.537,
+          0.418
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shell pearl light from Cozy Canal Lanterns",
+    "dimensions_m": [
+      0.881,
+      0.77208,
+      0.492
+    ],
+    "file": "portable/nooklamp/shell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell pearl light",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/shell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "786753d5dce127c860ffd63f238746288c7bf8a2e7379670132d0dec64627662",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#shell",
+    "style": "stylized-low-poly",
+    "subcategory": "shell",
+    "tags": [
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nooklamp.vine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.295,
+        0,
+        -0.25548
+      ],
+      [
+        0.916,
+        2.10027,
+        0.25548
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9285,
+          0
+        ],
+        "size": [
+          0.56,
+          1.857,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ivy lamp post from Cozy Canal Lanterns",
+    "dimensions_m": [
+      1.211,
+      2.10027,
+      0.51096
+    ],
+    "file": "portable/nooklamp/vine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ivy lamp post",
+    "pivot": "ground",
+    "preview": "previews/nooklamp/vine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15ae7b9cdc508647bc4212b64aa6b8c38416ad8f2f3ad9daa34ac74de295d04a",
+    "sockets_m": {},
+    "source": "source/nooklamp.py#vine",
+    "style": "stylized-low-poly",
+    "subcategory": "vine",
+    "tags": [
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "tea",
+      "canal"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

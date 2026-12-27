@@ -62,7 +62,15 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Voxel Cable Crossings and Ropeways](../../showcase/ropegrid-v0.1.0-contact-sheet.png) | [Models](../../portable/ropegrid) | [Guide](../../docs/ROPEGRID.md) |
 | [Voxel Cycad Valley](../../showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](../../portable/cycadvale) | [Guide](../../docs/CYCADVALE.md) |
+| [Voxel Expedition Base Camp Facilities](../../showcase/gridcamp-v0.1.0-contact-sheet.png) | [Models](../../portable/gridcamp) | [Guide](../../docs/GRIDCAMP.md) |
+| [Voxel Expedition Field Supplies](../../showcase/boxridge-v0.1.0-contact-sheet.png) | [Models](../../portable/boxridge) | [Guide](../../docs/BOXRIDGE.md) |
+| [Voxel Expedition Supply Caches](../../showcase/cellcache-v0.1.0-contact-sheet.png) | [Models](../../portable/cellcache) | [Guide](../../docs/CELLCACHE.md) |
+| [Voxel Portable Shelter Equipment](../../showcase/tentpack-v0.1.0-contact-sheet.png) | [Models](../../portable/tentpack) | [Guide](../../docs/TENTPACK.md) |
+| [Voxel Ridge Route Markers](../../showcase/postridge-v0.1.0-contact-sheet.png) | [Models](../../portable/postridge) | [Guide](../../docs/POSTRIDGE.md) |
+| [Voxel Survey Shelter Bays](../../showcase/surveyhut-v0.1.0-contact-sheet.png) | [Models](../../portable/surveyhut) | [Guide](../../docs/SURVEYHUT.md) |
+| [Voxel Trail Survey Instruments](../../showcase/trailtech-v0.1.0-contact-sheet.png) | [Models](../../portable/trailtech) | [Guide](../../docs/TRAILTECH.md) |
 
 ## Animals and characters
 

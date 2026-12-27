@@ -1151,3 +1151,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Miniature Coastal Beacons | source/lamphex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
 | Miniature Tide Mills and Waterfront Industry | source/cliffmill.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
 | Miniature Shipwright Slips and Boatyards | source/hexboatyard.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Cozy Canal Row House Fronts | source/canalroom.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Quayside Gables and Roof Windows | source/gablelock.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Canal Window Seats | source/sillseat.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Houseboat Cabin Furnishings | source/housebarge.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Waterside Tea Furniture | source/teacockle.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Canal Lanterns | source/nooklamp.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Canal Bedroom Furniture | source/reedbed.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Cozy Laundry and Linen Corners | source/linenlock.py, source/mesh.py | Original AI-assisted cozy canal homes and waterside furniture. No third-party material. |
+| Voxel Survey Shelter Bays | source/surveyhut.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Expedition Base Camp Facilities | source/gridcamp.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Expedition Supply Caches | source/cellcache.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Cable Crossings and Ropeways | source/ropegrid.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Trail Survey Instruments | source/trailtech.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Portable Shelter Equipment | source/tentpack.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Ridge Route Markers | source/postridge.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Voxel Expedition Field Supplies | source/boxridge.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |

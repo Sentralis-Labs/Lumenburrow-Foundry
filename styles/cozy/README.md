@@ -35,9 +35,17 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Beekeeper Cottage Furniture](../../showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](../../portable/honeynook) | [Guide](../../docs/HONEYNOOK.md) |
 | [Cozy Beekeeper Cottage Modules](../../showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](../../portable/waxcote) | [Guide](../../docs/WAXCOTE.md) |
+| [Cozy Canal Bedroom Furniture](../../showcase/reedbed-v0.1.0-contact-sheet.png) | [Models](../../portable/reedbed) | [Guide](../../docs/REEDBED.md) |
+| [Cozy Canal Lanterns](../../showcase/nooklamp-v0.1.0-contact-sheet.png) | [Models](../../portable/nooklamp) | [Guide](../../docs/NOOKLAMP.md) |
+| [Cozy Canal Row House Fronts](../../showcase/canalroom-v0.1.0-contact-sheet.png) | [Models](../../portable/canalroom) | [Guide](../../docs/CANALROOM.md) |
+| [Cozy Canal Window Seats](../../showcase/sillseat-v0.1.0-contact-sheet.png) | [Models](../../portable/sillseat) | [Guide](../../docs/SILLSEAT.md) |
+| [Cozy Houseboat Cabin Furnishings](../../showcase/housebarge-v0.1.0-contact-sheet.png) | [Models](../../portable/housebarge) | [Guide](../../docs/HOUSEBARGE.md) |
+| [Cozy Laundry and Linen Corners](../../showcase/linenlock-v0.1.0-contact-sheet.png) | [Models](../../portable/linenlock) | [Guide](../../docs/LINENLOCK.md) |
 | [Cozy Mouse Village](../../showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](../../portable/thimbleton) | [Guide](../../docs/THIMBLETON.md) |
 | [Cozy Nordic Fishing Cabins](../../showcase/redstilt-v0.1.0-contact-sheet.png) | [Models](../../portable/redstilt) | [Guide](../../docs/REDSTILT.md) |
+| [Cozy Quayside Gables and Roof Windows](../../showcase/gablelock-v0.1.0-contact-sheet.png) | [Models](../../portable/gablelock) | [Guide](../../docs/GABLELOCK.md) |
 | [Cozy Rabbit Burrow](../../showcase/mossden-v0.1.0-contact-sheet.png) | [Models](../../portable/mossden) | [Guide](../../docs/MOSSDEN.md) |
+| [Cozy Waterside Tea Furniture](../../showcase/teacockle-v0.1.0-contact-sheet.png) | [Models](../../portable/teacockle) | [Guide](../../docs/TEACOCKLE.md) |
 | [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |
 | [Lock Keeper Furnishings](../../showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](../../portable/watchroom) | [Guide](../../docs/WATCHROOM.md) |
 
