@@ -15,6 +15,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          sparse-checkout: |
+            engines/godot
+            source
+            tools
+            quality
       - name: Export and test original models in Godot 4.8 stable
         run: |
           python3 -m tools.collection dispensary build
