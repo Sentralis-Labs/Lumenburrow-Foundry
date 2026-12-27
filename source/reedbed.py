@@ -3,7 +3,7 @@ from source.collision import box as proxy
 
 palette.extend("392e3c 603a39 955638 bd7956 e0aa71 f2dbaf fff0cf 255458 51867b 96bda0 cddb9f bb5959 e48978 e8b961 537795 9ac4c7".split())
 theme = ["cozy","canal","scenery"]
-category = "structure"
+category = "furniture"
 
 
 title = "Cozy Canal Bedroom Furniture"
@@ -14,14 +14,13 @@ def soft(x,y,z,w,d,h,c):
     def ring(z,a,b):
         return [(x+u,y+v,z) for u,v in ((r-a,-b),(a-r,-b),(a,r-b),(a,b-r),(a-r,b),(r-a,b),(-a,b-r),(-a,r-b))]
     a,b=w*.5,d*.5
-    f=min(r*.344,h*.203)
-    loft([ring(z,a-f,b-f),ring(z+f,a,b),ring(z+h-f,a,b),ring(z+h,a-f,b-f)],c)
+    loft([ring(z,a,b),ring(z+h,a,b)],c)
 
 
 def bloom(x,y,z):
     for i,j in ((0,1),(1,0),(0,-1),(-1,0)):
-        rod((x+.059*i,y,z+.059*j),(x+.059*i,y-.043,z+.059*j),.048,22,6)
-    rod((x,y,z),(x,y-.055,z),.047,29,8)
+        rod((x+.059*i,y,z+.059*j),(x+.059*i,y-.043,z+.059*j),.048,22,4)
+    rod((x,y,z),(x,y-.055,z),.047,29,4)
 
 
 def bed():
@@ -30,10 +29,10 @@ def bed():
     soft(0,-.321,.537,1.632,1.391,.132,25)
     for x in (-.381,.381):
         soft(x,.611,.539,.692,.394,.166,21)
-    for i in range(9):
-        x=(i-4)*.177
+    for i in range(7):
+        x=(i-3)*.217
         h=1.219-.371*x*x
-        pot(x,.964,.267,[(0,.094),(h-.342,.094),(h-.274,.057)],19,8)
+        pot(x,.964,.267,[(0,.113),(h-.342,.113),(h-.274,.066)],19,5)
     bloom(0,.874,1.063)
     for x in (-.544,0,.544):
         soft(x,-.931,.658,.109,.137,.031,22)
