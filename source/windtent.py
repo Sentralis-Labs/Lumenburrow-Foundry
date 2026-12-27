@@ -68,6 +68,7 @@ def guest():
 
 
 def shield():
+    box(0,0,.097,2.394,.161,.194,17)
     for i in range(5):
         x=(i-2)*.56
         y=.09*(i-2)**2-.214
