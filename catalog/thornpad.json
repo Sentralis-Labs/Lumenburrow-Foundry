@@ -1,0 +1,536 @@
+{
+  "thornpad.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.69683,
+        0,
+        -0.22257
+      ],
+      [
+        0.69683,
+        1.271,
+        0.22257
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4765,
+          0
+        ],
+        "size": [
+          1.023,
+          0.953,
+          0.269
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Red spine fan from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.39366,
+      1.271,
+      0.44514
+    ],
+    "file": "portable/thornpad/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Red spine fan",
+    "pivot": "ground",
+    "preview": "previews/thornpad/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5419159944c162ab2ae2215033ddfab776ae2d26a068f55d76a5573a3c9bbb04",
+    "sockets_m": {},
+    "source": "source/thornpad.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45206,
+        0,
+        -0.44332
+      ],
+      [
+        0.48498,
+        1.517,
+        0.45733
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5685,
+          0
+        ],
+        "size": [
+          0.392,
+          1.137,
+          0.395
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thorn crown caudex from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      0.93704,
+      1.517,
+      0.90065
+    ],
+    "file": "portable/thornpad/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thorn crown caudex",
+    "pivot": "ground",
+    "preview": "previews/thornpad/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "40b463a99bc76238a8f091da1f85b5c364f715c93655321edfed7d6c2b15d953",
+    "sockets_m": {},
+    "source": "source/thornpad.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "tuft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.70398,
+        0,
+        -0.213
+      ],
+      [
+        0.70398,
+        1.422,
+        0.213
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5635,
+          0
+        ],
+        "size": [
+          0.89,
+          1.127,
+          0.272
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forked rib succulent from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.40796,
+      1.422,
+      0.426
+    ],
+    "file": "portable/thornpad/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forked rib succulent",
+    "pivot": "ground",
+    "preview": "previews/thornpad/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51e4b94c7040fc2d1603446d2d815af0ceef5d6027c3c9d3294ee342edc815ef",
+    "sockets_m": {},
+    "source": "source/thornpad.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "split",
+      "bud"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 166,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5571,
+        0,
+        -0.5811
+      ],
+      [
+        0.58937,
+        1.10939,
+        0.5811
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lantern calyx shrub from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.14647,
+      1.10939,
+      1.1622
+    ],
+    "file": "portable/thornpad/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern calyx shrub",
+    "pivot": "ground",
+    "preview": "previews/thornpad/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0410d147c7b9502fd8b79ce593839d5b0854d09bd03e8314c990a83ffa2ef6b9",
+    "sockets_m": {},
+    "source": "source/thornpad.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "flared",
+      "flower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.necklace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68989,
+        0.0,
+        -0.33485
+      ],
+      [
+        0.7235,
+        0.53433,
+        0.33485
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rust chain creeper from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.41339,
+      0.53433,
+      0.6697
+    ],
+    "file": "portable/thornpad/necklace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rust chain creeper",
+    "pivot": "ground",
+    "preview": "previews/thornpad/necklace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6b7075838117623af3f5b43bfa619921ebf42ca4a12f3ea783fe79d062bc569",
+    "sockets_m": {},
+    "source": "source/thornpad.py#necklace",
+    "style": "stylized-low-poly",
+    "subcategory": "necklace",
+    "tags": [
+      "linked",
+      "segments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52842,
+        0,
+        -0.52179
+      ],
+      [
+        0.55762,
+        1.044,
+        0.53886
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4645,
+          0
+        ],
+        "size": [
+          0.466,
+          0.929,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corkscrew spine stem from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.08604,
+      1.044,
+      1.06065
+    ],
+    "file": "portable/thornpad/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corkscrew spine stem",
+    "pivot": "ground",
+    "preview": "previews/thornpad/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2149214bf332aef85372ec1da59c3ac1128d30d92018b2240bc76bea5364c09",
+    "sockets_m": {},
+    "source": "source/thornpad.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "spiral",
+      "bloom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.stalks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.48764,
+        0,
+        -0.43178
+      ],
+      [
+        0.50962,
+        1.223,
+        0.5303
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4495,
+          0
+        ],
+        "size": [
+          0.629,
+          0.899,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Knuckle stem cluster from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      0.99726,
+      1.223,
+      0.96208
+    ],
+    "file": "portable/thornpad/stalks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Knuckle stem cluster",
+    "pivot": "ground",
+    "preview": "previews/thornpad/stalks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc279fedc4ba89edc06d2cbd1f7554238b05bb6a0ad4f2c87e7949668ce3471f",
+    "sockets_m": {},
+    "source": "source/thornpad.py#stalks",
+    "style": "stylized-low-poly",
+    "subcategory": "stalks",
+    "tags": [
+      "lateral",
+      "spines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thornpad.stars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63968,
+        0,
+        -0.3715
+      ],
+      [
+        0.63968,
+        0.504,
+        0.3715
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hooked twin cushions from Dry Forest Thorny Succulents",
+    "dimensions_m": [
+      1.27936,
+      0.504,
+      0.743
+    ],
+    "file": "portable/thornpad/stars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hooked twin cushions",
+    "pivot": "ground",
+    "preview": "previews/thornpad/stars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e2103fe518611ae321836b6b347a3394f14e54fbe9be8c96712e68c4d5f700a",
+    "sockets_m": {},
+    "source": "source/thornpad.py#stars",
+    "style": "stylized-low-poly",
+    "subcategory": "stars",
+    "tags": [
+      "rosette"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dry forest",
+      "savanna",
+      "understory"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
