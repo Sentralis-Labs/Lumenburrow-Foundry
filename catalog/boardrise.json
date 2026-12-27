@@ -1,0 +1,1078 @@
+{
+  "boardrise.approach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.1835
+      ],
+      [
+        1.5,
+        1.82538,
+        1.1835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.375,
+          0.175,
+          0
+        ],
+        "size": [
+          0.25,
+          0.35,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.19999999999999998,
+          0
+        ],
+        "size": [
+          0.25,
+          0.39999999999999997,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.875,
+          0.22499999999999998,
+          0
+        ],
+        "size": [
+          0.25,
+          0.44999999999999996,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          0.25,
+          0
+        ],
+        "size": [
+          0.25,
+          0.5,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.375,
+          0.275,
+          0
+        ],
+        "size": [
+          0.25,
+          0.55,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.125,
+          0.3,
+          0
+        ],
+        "size": [
+          0.25,
+          0.6,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.125,
+          0.325,
+          0
+        ],
+        "size": [
+          0.25,
+          0.65,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.375,
+          0.35,
+          0
+        ],
+        "size": [
+          0.25,
+          0.7,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          0.375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.75,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.875,
+          0.4,
+          0
+        ],
+        "size": [
+          0.25,
+          0.8,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.425,
+          0
+        ],
+        "size": [
+          0.25,
+          0.85,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          1.375,
+          0.45,
+          0
+        ],
+        "size": [
+          0.25,
+          0.9,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8615,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          1.723,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sand grade ascent from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      1.82538,
+      2.367
+    ],
+    "file": "portable/boardrise/approach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sand grade ascent",
+    "pivot": "ground",
+    "preview": "previews/boardrise/approach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f122b1b6a045f2c44b2261356122085a5bd89bb46c54482e27c4f2aa8ceddc34",
+    "sockets_m": {},
+    "source": "source/boardrise.py#approach",
+    "style": "stylized-low-poly",
+    "subcategory": "approach",
+    "tags": [
+      "grade",
+      "ascent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.bypass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.818,
+        1.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          -1.129,
+          1.302,
+          -1.073
+        ],
+        "size": [
+          0.607,
+          0.824,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          1.129,
+          1.302,
+          -1.073
+        ],
+        "size": [
+          0.607,
+          0.824,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.818,
+          -1.227
+        ],
+        "size": [
+          1.649,
+          0.164,
+          0.546
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Beach spur junction from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      1.818,
+      2.663
+    ],
+    "file": "portable/boardrise/bypass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Beach spur junction",
+    "pivot": "ground",
+    "preview": "previews/boardrise/bypass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13c6b96d0e2973bbfa64095fe06d615edef23e2b2acf165571c931ade145549c",
+    "sockets_m": {},
+    "source": "source/boardrise.py#bypass",
+    "style": "stylized-low-poly",
+    "subcategory": "bypass",
+    "tags": [
+      "branch",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.descent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.099
+      ],
+      [
+        1.5,
+        1.0645,
+        1.099
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          1.375,
+          0.175,
+          0
+        ],
+        "size": [
+          0.25,
+          0.35,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.19999999999999998,
+          0
+        ],
+        "size": [
+          0.25,
+          0.39999999999999997,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.875,
+          0.22499999999999998,
+          0
+        ],
+        "size": [
+          0.25,
+          0.44999999999999996,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          0.25,
+          0
+        ],
+        "size": [
+          0.25,
+          0.5,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.375,
+          0.275,
+          0
+        ],
+        "size": [
+          0.25,
+          0.55,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0.125,
+          0.3,
+          0
+        ],
+        "size": [
+          0.25,
+          0.6,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.125,
+          0.325,
+          0
+        ],
+        "size": [
+          0.25,
+          0.65,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.375,
+          0.35,
+          0
+        ],
+        "size": [
+          0.25,
+          0.7,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          0.375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.75,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -0.875,
+          0.4,
+          0
+        ],
+        "size": [
+          0.25,
+          0.8,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.425,
+          0
+        ],
+        "size": [
+          0.25,
+          0.85,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          -1.375,
+          0.45,
+          0
+        ],
+        "size": [
+          0.25,
+          0.9,
+          1.87
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8615,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          1.723,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pile deck descent from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      1.0645,
+      2.198
+    ],
+    "file": "portable/boardrise/descent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pile deck descent",
+    "pivot": "ground",
+    "preview": "previews/boardrise/descent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7021918fd27f22154a742193d38c75eccb8f6ed2576779ff0578d57e6c82e85b",
+    "sockets_m": {},
+    "source": "source/boardrise.py#descent",
+    "style": "stylized-low-poly",
+    "subcategory": "descent",
+    "tags": [
+      "piles",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.knot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.163
+      ],
+      [
+        1.5,
+        1.71,
+        1.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8615,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          1.723,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope rail deck from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      1.71,
+      2.326
+    ],
+    "file": "portable/boardrise/knot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope rail deck",
+    "pivot": "ground",
+    "preview": "previews/boardrise/knot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3de2a72541e329cef7e3455956189542a0e811949991a167d60ad1500c5b7f1d",
+    "sockets_m": {},
+    "source": "source/boardrise.py#knot",
+    "style": "stylized-low-poly",
+    "subcategory": "knot",
+    "tags": [
+      "rope",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.pause": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.2165
+      ],
+      [
+        1.5,
+        2.045,
+        1.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.026,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          2.052,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boardwalk perch from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      2.045,
+      2.3795
+    ],
+    "file": "portable/boardrise/pause.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boardwalk perch",
+    "pivot": "ground",
+    "preview": "previews/boardrise/pause.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce8d01223e39ac8c09951743e744d5bc9c07920d99ee0da1afc2be08f4ea7c3e",
+    "sockets_m": {},
+    "source": "source/boardrise.py#pause",
+    "style": "stylized-low-poly",
+    "subcategory": "pause",
+    "tags": [
+      "bench",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.sandtrap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.163
+      ],
+      [
+        1.5,
+        1.818,
+        1.36855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8615,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          1.723,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sole brush stop from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      1.818,
+      2.53155
+    ],
+    "file": "portable/boardrise/sandtrap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sole brush stop",
+    "pivot": "ground",
+    "preview": "previews/boardrise/sandtrap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be97c83be54a38e9c35e67597e4f86b723fb316c4ba9cbaf1eb5b6e916a215d7",
+    "sockets_m": {},
+    "source": "source/boardrise.py#sandtrap",
+    "style": "stylized-low-poly",
+    "subcategory": "sandtrap",
+    "tags": [
+      "sand",
+      "cleaning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.2695
+      ],
+      [
+        1.5,
+        3.4915,
+        1.2695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.656,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          3.312,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.418,
+          0
+        ],
+        "size": [
+          2.87,
+          0.23,
+          2.161
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun slat shelter from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      3.4915,
+      2.539
+    ],
+    "file": "portable/boardrise/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun slat shelter",
+    "pivot": "ground",
+    "preview": "previews/boardrise/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dce78a9dab73ad5fdde11c4a7de667e310517d4691111ef1e585a17294a8a9be",
+    "sockets_m": {},
+    "source": "source/boardrise.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "shade",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boardrise.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.2405
+      ],
+      [
+        1.5,
+        2.913,
+        1.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          0.236,
+          1.895
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.882,
+          1.011
+        ],
+        "size": [
+          2.879,
+          1.76,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4275,
+          -1.025
+        ],
+        "size": [
+          2.891,
+          2.855,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Birdwatching blind from Elevated Dune Access",
+    "dimensions_m": [
+      3.0,
+      2.913,
+      2.4035
+    ],
+    "file": "portable/boardrise/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Birdwatching blind",
+    "pivot": "ground",
+    "preview": "previews/boardrise/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7099d9a68e241310fd74988c5ccfa9c044e6880cb8d85d203d90087a7e251b12",
+    "sockets_m": {},
+    "source": "source/boardrise.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "observation",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

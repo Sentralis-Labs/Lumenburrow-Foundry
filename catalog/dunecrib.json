@@ -1,0 +1,682 @@
+{
+  "dunecrib.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.31505,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.756,
+          0.395
+        ],
+        "size": [
+          2.709,
+          0.912,
+          0.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twig windbreak from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      1.31505,
+      3.0
+    ],
+    "file": "portable/dunecrib/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twig windbreak",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7f511d117a8316d7f11c5746ddb987643c756cc87114c41b12af3f9eb087545",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "branches",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.cells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.686,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.47050000000000003,
+          0.43
+        ],
+        "size": [
+          2.709,
+          0.341,
+          1.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Checkerboard wattles from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      0.686,
+      3.0
+    ],
+    "file": "portable/dunecrib/cells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Checkerboard wattles",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/cells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f301265a536421b97452e53e76e58afea515fc7058f4c36cfd5af24afb741c9",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#cells",
+    "style": "stylized-low-poly",
+    "subcategory": "cells",
+    "tags": [
+      "square",
+      "cells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.crest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.85985,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.567,
+          0.286
+        ],
+        "size": [
+          2.709,
+          0.534,
+          1.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raked dune thatch from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      0.85985,
+      3.0
+    ],
+    "file": "portable/dunecrib/crest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raked dune thatch",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/crest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5667acdd1bf4b30395d66de5d263b150ad78d9aa7ca87a1273f875707e2f95f5",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#crest",
+    "style": "stylized-low-poly",
+    "subcategory": "crest",
+    "tags": [
+      "buried",
+      "brush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.814,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44399999999999995,
+          0.474
+        ],
+        "size": [
+          2.709,
+          0.288,
+          1.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pinned mesh planting from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      0.814,
+      3.0
+    ],
+    "file": "portable/dunecrib/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pinned mesh planting",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc1164e8b17601c35cb3a4405cdb246543579a54646d2bf5cda1f65b22c79e69",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "net",
+      "runners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.slalom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9765,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.615,
+          0.437
+        ],
+        "size": [
+          2.709,
+          0.63,
+          1.457
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Baffled sand pen from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      0.9765,
+      3.0
+    ],
+    "file": "portable/dunecrib/slalom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baffled sand pen",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/slalom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8535e2feef78b045cdf4514c61bbb492f54eb5a51b138cd071197d9d44e240cb",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#slalom",
+    "style": "stylized-low-poly",
+    "subcategory": "slalom",
+    "tags": [
+      "permeable",
+      "walls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.042,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6555,
+          0.336
+        ],
+        "size": [
+          2.709,
+          0.711,
+          1.114
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offset fascine tiers from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      1.042,
+      3.0
+    ],
+    "file": "portable/dunecrib/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offset fascine tiers",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bca0ebf2184b6884476fe7d7a7a1dd011212a753f9299aae2b83cef35362bcf",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "staggered",
+      "bundles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 1236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.toe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.3025,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.706,
+          0.246
+        ],
+        "size": [
+          2.709,
+          0.812,
+          1.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brush pack crib from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      1.3025,
+      3.0
+    ],
+    "file": "portable/dunecrib/toe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brush pack crib",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/toe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c57d46c358288478d5ee061881d832b4e0332fcc29b458f7ebb779d9c2333b2",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#toe",
+    "style": "stylized-low-poly",
+    "subcategory": "toe",
+    "tags": [
+      "toe",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunecrib.wing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.2655,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7655000000000001,
+          0.412
+        ],
+        "size": [
+          2.709,
+          0.931,
+          1.594
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chevron sand catcher from Dune Brush Stabilizers",
+    "dimensions_m": [
+      3.0,
+      1.2655,
+      3.0
+    ],
+    "file": "portable/dunecrib/wing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chevron sand catcher",
+    "pivot": "ground",
+    "preview": "previews/dunecrib/wing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9fdbcec9656955263c0c23f9b32ff03557ddc51db9911c372c099630aeb8bf9f",
+    "sockets_m": {},
+    "source": "source/dunecrib.py#wing",
+    "style": "stylized-low-poly",
+    "subcategory": "wing",
+    "tags": [
+      "wind",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dune",
+      "coast",
+      "management",
+      "beach"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

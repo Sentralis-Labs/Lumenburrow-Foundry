@@ -444,6 +444,22 @@ ochregrass
 thornpad
 wingseed
 dryfruit
+poolmoss
+fenraft
+moorplug
+sodbank
+carrwood
+rushpatch
+reedhook
+rushbale
+sandface
+duneslack
+boardrise
+dunecrib
+saltleaf
+dunerush
+wadernest
+tidetrack
 snowlab
 galeprobe
 grainhex
@@ -1091,6 +1107,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "tidetrack": ("tidetrack.json", "0.1.0"),
+    "wadernest": ("wadernest.json", "0.1.0"),
+    "dunerush": ("dunerush.json", "0.1.0"),
+    "saltleaf": ("saltleaf.json", "0.1.0"),
+    "dunecrib": ("dunecrib.json", "0.1.0"),
+    "boardrise": ("boardrise.json", "0.1.0"),
+    "duneslack": ("duneslack.json", "0.1.0"),
+    "sandface": ("sandface.json", "0.1.0"),
+    "rushbale": ("rushbale.json", "0.1.0"),
+    "reedhook": ("reedhook.json", "0.1.0"),
+    "rushpatch": ("rushpatch.json", "0.1.0"),
+    "carrwood": ("carrwood.json", "0.1.0"),
+    "sodbank": ("sodbank.json", "0.1.0"),
+    "moorplug": ("moorplug.json", "0.1.0"),
+    "fenraft": ("fenraft.json", "0.1.0"),
+    "poolmoss": ("poolmoss.json", "0.1.0"),
     "dryfruit": ("dryfruit.json", "0.1.0"),
     "wingseed": ("wingseed.json", "0.1.0"),
     "thornpad": ("thornpad.json", "0.1.0"),
