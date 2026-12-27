@@ -1,6 +1,6 @@
 """Mechanical Science Exhibits. Geometry in meters with author Z up."""
 from math import cos, sin, tau
-from source.mesh import box, palette, pot, rod
+from source.mesh import box, loft, palette, pot, rod
 
 palette.extend("16283b 2e4660 52748a 99b3b6 eee3c0 187e82 43b3ae e7a12b ffd561 c74935 f67947 854723".split())
 title = "Mechanical Science Exhibits"
@@ -58,8 +58,13 @@ def flywheel():
     disk(0, 0, 1.031, .116, .613, 17)
     disk(0, -.319, 1.031, .063, .063, 24)
     rim = [(.637*cos(i*tau/12), -.135, 1.031+.637*sin(i*tau/12)) for i in range(12)]
+    # Shared radial end planes keep the twelve rim segments flush.
+    def section(index):
+        angle = index*tau/12
+        return [(r*cos(angle), y, 1.031+r*sin(angle))
+                for r,y in ((.567,-.201),(.707,-.201),(.707,-.069),(.567,-.069))]
     for i, point in enumerate(rim):
-        rod(rim[i-1],point,.095,25 if i else 23)
+        loft([section(i-1),section(i)],25 if i else 23)
         if i%2 == 0:
             rod((0,-.135,1.031),point,.062,26)
     disk(.637, -.248, 1.031, .039, .255, 16, 8)
