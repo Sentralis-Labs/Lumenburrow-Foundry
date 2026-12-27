@@ -1,0 +1,570 @@
+{
+  "cellcache.bulk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        1.625,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7345,
+          0
+        ],
+        "size": [
+          1.397,
+          1.469,
+          1.302
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dry ration dispenser from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      1.5,
+      1.625,
+      1.5
+    ],
+    "file": "portable/cellcache/bulk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dry ration dispenser",
+    "pivot": "ground",
+    "preview": "previews/cellcache/bulk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d254980a83f1fa0c1e7006d09c1d957faeade2f9f63923ad25db0d14bee02e32",
+    "sockets_m": {},
+    "source": "source/cellcache.py#bulk",
+    "style": "stylized-low-poly",
+    "subcategory": "bulk",
+    "tags": [
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.high": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.625
+      ],
+      [
+        1.0,
+        3.0,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3605,
+          0
+        ],
+        "size": [
+          1.91,
+          2.721,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised ration crib from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.0,
+      3.0,
+      1.125
+    ],
+    "file": "portable/cellcache/high.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised ration crib",
+    "pivot": "ground",
+    "preview": "previews/cellcache/high.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0b03da32029884ccaf35979cfec5fc3ee5b8c0100aa04dd4998301307625c3b",
+    "sockets_m": {},
+    "source": "source/cellcache.py#high",
+    "style": "stylized-low-poly",
+    "subcategory": "high",
+    "tags": [
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.ice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.25,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.572,
+          0
+        ],
+        "size": [
+          1.933,
+          1.144,
+          0.996
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cold storage chest from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.0,
+      1.25,
+      1.25
+    ],
+    "file": "portable/cellcache/ice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cold storage chest",
+    "pivot": "ground",
+    "preview": "previews/cellcache/ice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f662c8f18d24dbeb2c918097ea8bed656dde3fd1d9afb4fc96424278ed67e6e2",
+    "sockets_m": {},
+    "source": "source/cellcache.py#ice",
+    "style": "stylized-low-poly",
+    "subcategory": "ice",
+    "tags": [
+      "ice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.sack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.625
+      ],
+      [
+        1.125,
+        2.375,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0985,
+          0
+        ],
+        "size": [
+          2.004,
+          2.197,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging grain store from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.25,
+      2.375,
+      1.25
+    ],
+    "file": "portable/cellcache/sack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging grain store",
+    "pivot": "ground",
+    "preview": "previews/cellcache/sack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c7b850eb51b4f481ceada98b5457a91e7152ff558d1b2d7221c29809a9b8e92",
+    "sockets_m": {},
+    "source": "source/cellcache.py#sack",
+    "style": "stylized-low-poly",
+    "subcategory": "sack",
+    "tags": [
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.625
+      ],
+      [
+        1.0,
+        2.25,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.054,
+          0
+        ],
+        "size": [
+          1.96,
+          2.108,
+          1.141
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canned food shelves from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.0,
+      2.25,
+      1.25
+    ],
+    "file": "portable/cellcache/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canned food shelves",
+    "pivot": "ground",
+    "preview": "previews/cellcache/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd8c0f5085b8c9ed61f95614fc47ca22fb8fd4acf17d53cf77fe7331d8624109",
+    "sockets_m": {},
+    "source": "source/cellcache.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "tins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.625
+      ],
+      [
+        1.0,
+        1.5,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6435,
+          0
+        ],
+        "size": [
+          1.957,
+          1.287,
+          1.161
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strapped supply stack from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.0,
+      1.5,
+      1.25
+    ],
+    "file": "portable/cellcache/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strapped supply stack",
+    "pivot": "ground",
+    "preview": "previews/cellcache/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0a5f9f923f348c4bd5b8b357969f60113188db81a20c8e0b93beda3f694379e",
+    "sockets_m": {},
+    "source": "source/cellcache.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "pallet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.trench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -1.0
+      ],
+      [
+        1.125,
+        0.75,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3595,
+          0
+        ],
+        "size": [
+          2.171,
+          0.719,
+          1.835
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone cache trench from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      2.25,
+      0.75,
+      2.0
+    ],
+    "file": "portable/cellcache/trench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone cache trench",
+    "pivot": "ground",
+    "preview": "previews/cellcache/trench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4ffa306337ecd7f442fdcf04a43e430cd6209fad2a9e3b3cfebebd4b6b47fc2",
+    "sockets_m": {},
+    "source": "source/cellcache.py#trench",
+    "style": "stylized-low-poly",
+    "subcategory": "trench",
+    "tags": [
+      "buried"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cellcache.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.5
+      ],
+      [
+        0.875,
+        1.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          1.72,
+          1.58,
+          0.954
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired water cans from Voxel Expedition Supply Caches",
+    "dimensions_m": [
+      1.75,
+      1.75,
+      1.0
+    ],
+    "file": "portable/cellcache/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired water cans",
+    "pivot": "ground",
+    "preview": "previews/cellcache/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6788891a61308e3078eee6caa87f83c914f4cbefeaddbbac257798b6a78f2dfd",
+    "sockets_m": {},
+    "source": "source/cellcache.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "handles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "supply",
+      "camp"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
