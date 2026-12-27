@@ -1,0 +1,13 @@
+# Rail Crew and Inspection Trolleys · 0.1.0
+
+[Contact sheet](../showcase/railcrew-v0.1.0-contact-sheet.png) · [Demo](../previews/railcrew/railcrew-v0.1.0-preview.png) · [Catalog](../catalog/railcrew.json) · [Recipe](../source/railcrew.py)
+
+## Foundry Classic · Roads and transportation
+
+The patrol, mess, ladder and locker cars form a coupled service consist. Use the pump, push, sighting and floodlight trolleys individually on a separate track. Lights remain unpowered.
+
+Center on [Branchpin straight track](BRANCHPIN.md), 2.2 m beyond its start on X. Wheels run at lateral offsets ±0.6 m. Place the pivot on rail heads 0.24 m above track origin. Space vehicles 4.4 m apart. Couplers on linked vehicles meet 0.651 m above rail heads. Demonstration vehicles are shown at track elevation without track geometry. These are static assets with simplified obstacle proxies. Running gear and curve behavior are game-specific.
+
+Original CC0 GLBs use meters, +Y up, ground pivots and vertex colors. Each catalog proxy lists the local center and full dimensions. Convert recipe coordinates (X, depth, elevation) to (X, elevation, −depth) in Godot.
+
+Hosted checks cover connected parts, rail height, wheel centers and coupler alignment, Godot 4.8 stable imports, box proxies and a capsule sweep. Blender 5.3.0 renders the pieces and assembly. Roblox Studio compatibility remains untested.

@@ -1,0 +1,602 @@
+{
+  "curdcellar.alcoves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1775
+      ],
+      [
+        1.5,
+        2.6,
+        0.287
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted maturation niches from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.4645
+    ],
+    "file": "portable/curdcellar/alcoves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted maturation niches",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/alcoves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fdf4fe18d0b3ec594a4eb2a2e37e8e772823cd3240c3cf8f64ea3c31f9f906f7",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#alcoves",
+    "style": "stylized-low-poly",
+    "subcategory": "alcoves",
+    "tags": [
+      "stone",
+      "alcoves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.bays": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2625,
+        0.0,
+        -0.2365
+      ],
+      [
+        1.2625,
+        0.876,
+        0.2365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4075,
+          0
+        ],
+        "size": [
+          2.372,
+          0.815,
+          0.261
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Batch divider rail from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      2.525,
+      0.876,
+      0.473
+    ],
+    "file": "portable/curdcellar/bays.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Batch divider rail",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/bays.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30125bdc1e9653d00f699adaed2aeaec71a24e43df651a314f823464f34b52e8",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#bays",
+    "style": "stylized-low-poly",
+    "subcategory": "bays",
+    "tags": [
+      "zone",
+      "tags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.bootwell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.166,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.166,
+        0.2865,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.127,
+          0
+        ],
+        "size": [
+          2.313,
+          0.254,
+          0.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entrance brush trench from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      2.332,
+      0.2865,
+      0.571
+    ],
+    "file": "portable/curdcellar/bootwell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entrance brush trench",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/bootwell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb52a899b5b9a07cd5003c865f719b2ef51280a8b1c6d73d86ac1973023e3894",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#bootwell",
+    "style": "stylized-low-poly",
+    "subcategory": "bootwell",
+    "tags": [
+      "brush",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.cornice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2265
+      ],
+      [
+        1.5,
+        0.399,
+        0.4035
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.188,
+          0
+        ],
+        "size": [
+          3,
+          0.376,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped corbel string from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      3.0,
+      0.399,
+      0.63
+    ],
+    "file": "portable/curdcellar/cornice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped corbel string",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/cornice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e38c88b1964171913ab4375764c7617e6488a84ba8505b9f5482d6aab311a08e",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#cornice",
+    "style": "stylized-low-poly",
+    "subcategory": "cornice",
+    "tags": [
+      "vault",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.flags": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.22,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          3,
+          0.22,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cool stone flags from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      3.0,
+      0.22,
+      3.0
+    ],
+    "file": "portable/curdcellar/flags.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cool stone flags",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "924660f3b9a5523369d4d38d0b28caccc13a10e22b63d50bbb7fe0a28dbd3374",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#flags",
+    "style": "stylized-low-poly",
+    "subcategory": "flags",
+    "tags": [
+      "cellar",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.humidity": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.30716,
+        0,
+        -0.273
+      ],
+      [
+        0.30716,
+        1.66416,
+        0.273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.779,
+          0
+        ],
+        "size": [
+          0.443,
+          1.558,
+          0.341
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moisture indicator stand from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      0.61432,
+      1.66416,
+      0.546
+    ],
+    "file": "portable/curdcellar/humidity.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moisture indicator stand",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/humidity.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e45b71d94ed80097b59ed0fa0b76f99c13f02828a9fbd4d470b840b53e9527b",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#humidity",
+    "style": "stylized-low-poly",
+    "subcategory": "humidity",
+    "tags": [
+      "cellar",
+      "dial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.keystone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.186
+      ],
+      [
+        1.5,
+        2.6,
+        0.247
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.157,
+          1.073,
+          0
+        ],
+        "size": [
+          0.686,
+          2.146,
+          0.296
+        ]
+      },
+      {
+        "center": [
+          1.157,
+          1.073,
+          0
+        ],
+        "size": [
+          0.686,
+          2.146,
+          0.296
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.373,
+          0
+        ],
+        "size": [
+          3,
+          0.454,
+          0.3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue seal cellar portal from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.433
+    ],
+    "file": "portable/curdcellar/keystone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue seal cellar portal",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/keystone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f0e27dab993983b9e9568b3b2235b485775346d0d14485f0bc6080d829460fa",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#keystone",
+    "style": "stylized-low-poly",
+    "subcategory": "keystone",
+    "tags": [
+      "entry",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curdcellar.record": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1775
+      ],
+      [
+        1.5,
+        2.6,
+        0.283
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          3,
+          2.6,
+          0.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aging batch ledger wall from Stone Cheese Cellar and Aging Bays",
+    "dimensions_m": [
+      3.0,
+      2.6,
+      0.4605
+    ],
+    "file": "portable/curdcellar/record.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aging batch ledger wall",
+    "pivot": "ground",
+    "preview": "previews/curdcellar/record.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "044e1e03577b4af382330f20577dd9c415e91d359c75fd9171309968d1a8d6ed",
+    "sockets_m": {},
+    "source": "source/curdcellar.py#record",
+    "style": "stylized-low-poly",
+    "subcategory": "record",
+    "tags": [
+      "inventory",
+      "tags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm",
+      "cellar"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

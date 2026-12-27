@@ -1,0 +1,570 @@
+{
+  "canroute.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.354,
+        0.0,
+        -0.256
+      ],
+      [
+        0.354,
+        1.084,
+        0.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          0.7,
+          1.08,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Can backpack from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      0.708,
+      1.084,
+      0.512
+    ],
+    "file": "portable/canroute/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Can backpack",
+    "pivot": "ground",
+    "preview": "previews/canroute/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df5a27177d149c93f0189c895e03f098dc39c5e5805176883435529f5dd951f0",
+    "sockets_m": {},
+    "source": "source/canroute.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.pour": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6395,
+        0.0,
+        -0.463
+      ],
+      [
+        0.6185,
+        1.34995,
+        0.463
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          1.21,
+          1.24,
+          0.89
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tipping cradle from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.258,
+      1.34995,
+      0.926
+    ],
+    "file": "portable/canroute/pour.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tipping cradle",
+    "pivot": "ground",
+    "preview": "previews/canroute/pour.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67b9575239546e5cbb15ef6335299a3651b8a48f6a2180321af2e2d79fe82c28",
+    "sockets_m": {},
+    "source": "source/canroute.py#pour",
+    "style": "stylized-low-poly",
+    "subcategory": "pour",
+    "tags": [
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.ropeway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5665,
+        0.0,
+        -0.3275
+      ],
+      [
+        0.5665,
+        1.987,
+        0.3275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.955,
+          0
+        ],
+        "size": [
+          1.13,
+          1.91,
+          0.65
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable pickup basket from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.133,
+      1.987,
+      0.655
+    ],
+    "file": "portable/canroute/ropeway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable pickup basket",
+    "pivot": "ground",
+    "preview": "previews/canroute/ropeway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "261db79c5d3b49c24a2b92440bcbcb65fc8b836b79071a36e99025f2fb4d2ead",
+    "sockets_m": {},
+    "source": "source/canroute.py#ropeway",
+    "style": "stylized-low-poly",
+    "subcategory": "ropeway",
+    "tags": [
+      "sling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.sampling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6935,
+        0.0,
+        -0.405
+      ],
+      [
+        0.6935,
+        1.61,
+        0.424
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.765,
+          0
+        ],
+        "size": [
+          1.38,
+          1.53,
+          0.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Milk sampling counter from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.387,
+      1.61,
+      0.829
+    ],
+    "file": "portable/canroute/sampling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Milk sampling counter",
+    "pivot": "ground",
+    "preview": "previews/canroute/sampling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a96d27ef102ba0f93075a5583aa290956f7fb18414eea4ae06f7fd14d981de68",
+    "sockets_m": {},
+    "source": "source/canroute.py#sampling",
+    "style": "stylized-low-poly",
+    "subcategory": "sampling",
+    "tags": [
+      "vials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.607,
+        0.0,
+        -0.4285
+      ],
+      [
+        0.66336,
+        1.49236,
+        0.4285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          1.22,
+          1.39,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Receiving dial scale from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.27036,
+      1.49236,
+      0.857
+    ],
+    "file": "portable/canroute/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Receiving dial scale",
+    "pivot": "ground",
+    "preview": "previews/canroute/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85da5f4996c6ceba86fcd3e4827dae729c3f0f3f77df55a321f1941732238732",
+    "sockets_m": {},
+    "source": "source/canroute.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "weight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.skid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.855,
+        0.0,
+        -0.4565
+      ],
+      [
+        0.92692,
+        0.834,
+        0.4565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.415,
+          0
+        ],
+        "size": [
+          1.72,
+          0.83,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three can sledge from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.78192,
+      0.834,
+      0.913
+    ],
+    "file": "portable/canroute/skid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three can sledge",
+    "pivot": "ground",
+    "preview": "previews/canroute/skid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e92cf83cb08f526fa006f362abf951ff1d29756bd3305bb078c816bdde076cbf",
+    "sockets_m": {},
+    "source": "source/canroute.py#skid",
+    "style": "stylized-low-poly",
+    "subcategory": "skid",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.sorting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.991,
+        0.0,
+        -0.419
+      ],
+      [
+        0.991,
+        1.403,
+        0.419
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.67,
+          0
+        ],
+        "size": [
+          1.98,
+          1.34,
+          0.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Can roller table from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.982,
+      1.403,
+      0.838
+    ],
+    "file": "portable/canroute/sorting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Can roller table",
+    "pivot": "ground",
+    "preview": "previews/canroute/sorting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "57efa558e99cc00a16b23833d71d11d54eecdff3c39c1c3789d15788ac00097e",
+    "sockets_m": {},
+    "source": "source/canroute.py#sorting",
+    "style": "stylized-low-poly",
+    "subcategory": "sorting",
+    "tags": [
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canroute.tally": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9015,
+        0.0,
+        -0.549
+      ],
+      [
+        0.9015,
+        1.8935,
+        0.441
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.935,
+          0
+        ],
+        "size": [
+          1.65,
+          1.87,
+          0.88
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Collection tally stand from Alpine Milk Collection and Receiving",
+    "dimensions_m": [
+      1.803,
+      1.8935,
+      0.99
+    ],
+    "file": "portable/canroute/tally.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Collection tally stand",
+    "pivot": "ground",
+    "preview": "previews/canroute/tally.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "010993161c4d1807d4bd3417ce9f05b45072ea9a113d10d526d05b5db807df7b",
+    "sockets_m": {},
+    "source": "source/canroute.py#tally",
+    "style": "stylized-low-poly",
+    "subcategory": "tally",
+    "tags": [
+      "ledger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "rural"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

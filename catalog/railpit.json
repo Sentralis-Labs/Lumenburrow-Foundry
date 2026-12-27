@@ -1,0 +1,746 @@
+{
+  "railpit.access": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.93
+      ],
+      [
+        2.2,
+        1.54,
+        1.93
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          -1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.735,
+          1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          -1.947,
+          0.1565,
+          0
+        ],
+        "size": [
+          0.493,
+          0.313,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          -1.4540000000000002,
+          0.2385,
+          0
+        ],
+        "size": [
+          0.493,
+          0.477,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          -0.9610000000000001,
+          0.3205,
+          0
+        ],
+        "size": [
+          0.493,
+          0.641,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          -0.46799999999999997,
+          0.40249999999999997,
+          0
+        ],
+        "size": [
+          0.493,
+          0.8049999999999999,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          0.02499999999999991,
+          0.48450000000000004,
+          0
+        ],
+        "size": [
+          0.493,
+          0.9690000000000001,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          0.5179999999999998,
+          0.5665,
+          0
+        ],
+        "size": [
+          0.493,
+          1.133,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          1.0110000000000001,
+          0.6485,
+          0
+        ],
+        "size": [
+          0.493,
+          1.297,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          1.504,
+          0.7305,
+          0
+        ],
+        "size": [
+          0.493,
+          1.461,
+          0.9
+        ]
+      },
+      {
+        "center": [
+          1.974,
+          0.761,
+          0
+        ],
+        "size": [
+          0.452,
+          1.522,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped pit return from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      4.4,
+      1.54,
+      3.86
+    ],
+    "file": "portable/railpit/access.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped pit return",
+    "pivot": "ground",
+    "preview": "previews/railpit/access.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d815a66b225214fb0f4b1f37a20e49497f84830a75e297f3470f5f6aaa2bf02",
+    "sockets_m": {},
+    "source": "source/railpit.py#access",
+    "style": "stylized-low-poly",
+    "subcategory": "access",
+    "tags": [
+      "stair",
+      "trench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.93
+      ],
+      [
+        2.2,
+        1.54,
+        1.93
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          -1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.735,
+          1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          4.4,
+          1.54,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flush timber crossing from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      4.4,
+      1.54,
+      3.86
+    ],
+    "file": "portable/railpit/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flush timber crossing",
+    "pivot": "ground",
+    "preview": "previews/railpit/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d747f698aee24152836cfe0f52fbb11c5341b349087a279dc4e89e461c86cc98",
+    "sockets_m": {},
+    "source": "source/railpit.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "track",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 1356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.handset": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2885,
+        0.0,
+        -0.2355
+      ],
+      [
+        0.2885,
+        1.4955,
+        0.26817
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7165,
+          0
+        ],
+        "size": [
+          0.414,
+          1.433,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pit intercom post from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      0.577,
+      1.4955,
+      0.50367
+    ],
+    "file": "portable/railpit/handset.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pit intercom post",
+    "pivot": "ground",
+    "preview": "previews/railpit/handset.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07e55bd15396fdcf5b283ccf095e6cc9d2ac55309f52d7244e0f300315d25caf",
+    "sockets_m": {},
+    "source": "source/railpit.py#handset",
+    "style": "stylized-low-poly",
+    "subcategory": "handset",
+    "tags": [
+      "call",
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.jack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4645,
+        0.0,
+        -0.3065
+      ],
+      [
+        0.75661,
+        1.1265,
+        0.3065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5595,
+          0
+        ],
+        "size": [
+          0.698,
+          1.119,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Axle support jack from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      1.22111,
+      1.1265,
+      0.613
+    ],
+    "file": "portable/railpit/jack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Axle support jack",
+    "pivot": "ground",
+    "preview": "previews/railpit/jack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78b8b489a98c6a4727834728b35b4b20e686c400e66d0a8b79e0d3fa4a024e3d",
+    "sockets_m": {},
+    "source": "source/railpit.py#jack",
+    "style": "stylized-low-poly",
+    "subcategory": "jack",
+    "tags": [
+      "lift",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.lamps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9005,
+        0.0,
+        -0.166
+      ],
+      [
+        0.9005,
+        0.71252,
+        0.22705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2735,
+          0
+        ],
+        "size": [
+          1.728,
+          0.547,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low work light bank from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      1.801,
+      0.71252,
+      0.39305
+    ],
+    "file": "portable/railpit/lamps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low work light bank",
+    "pivot": "ground",
+    "preview": "previews/railpit/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41cbc9193d2fc2b6fe8bbc700175e8376928142691c9a2b93a913bea4bcb5bcf",
+    "sockets_m": {},
+    "source": "source/railpit.py#lamps",
+    "style": "stylized-low-poly",
+    "subcategory": "lamps",
+    "tags": [
+      "inspection",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.lockout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.883,
+        0.0,
+        -0.2155
+      ],
+      [
+        0.883,
+        1.311,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6325,
+          0
+        ],
+        "size": [
+          1.631,
+          1.265,
+          0.29
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Closed track warning from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      1.766,
+      1.311,
+      0.431
+    ],
+    "file": "portable/railpit/lockout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Closed track warning",
+    "pivot": "ground",
+    "preview": "previews/railpit/lockout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ac05f6e2a796fc2e6f79c4d12e13a58eb46366ac26d6f75b6aa0d087fea06c0",
+    "sockets_m": {},
+    "source": "source/railpit.py#lockout",
+    "style": "stylized-low-poly",
+    "subcategory": "lockout",
+    "tags": [
+      "barrier",
+      "safety"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.923,
+        0.0,
+        -0.145
+      ],
+      [
+        1.923,
+        1.0275,
+        0.145
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5065,
+          0
+        ],
+        "size": [
+          3.809,
+          1.013,
+          0.137
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection edge screen from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      3.846,
+      1.0275,
+      0.29
+    ],
+    "file": "portable/railpit/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection edge screen",
+    "pivot": "ground",
+    "preview": "previews/railpit/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a99e78ba693b1da9887d406c2efd705ce837ca1e88d1b3223841e9685a85bc0",
+    "sockets_m": {},
+    "source": "source/railpit.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "guard",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railpit.trench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.93
+      ],
+      [
+        2.2,
+        1.54,
+        1.93
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          -1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.735,
+          1.19
+        ],
+        "size": [
+          4.4,
+          1.47,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.091,
+          0
+        ],
+        "size": [
+          4.4,
+          0.182,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Illuminated inspection well from Rail Inspection Pits and Protected Crossings",
+    "dimensions_m": [
+      4.4,
+      1.54,
+      3.86
+    ],
+    "file": "portable/railpit/trench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Illuminated inspection well",
+    "pivot": "ground",
+    "preview": "previews/railpit/trench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d078da2f76799c4a9999f555451525fd1837535cb20150969dddb8223657f0b",
+    "sockets_m": {},
+    "source": "source/railpit.py#trench",
+    "style": "stylized-low-poly",
+    "subcategory": "trench",
+    "tags": [
+      "pit",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "railway",
+      "industrial",
+      "maintenance"
+    ],
+    "triangles": 1116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
