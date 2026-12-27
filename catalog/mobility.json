@@ -1,0 +1,532 @@
+{
+  "mobility.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.446,
+        0.0,
+        -0.146
+      ],
+      [
+        0.446,
+        0.042,
+        0.146
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sliding transfer board from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.892,
+      0.042,
+      0.292
+    ],
+    "file": "portable/mobility/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding transfer board",
+    "pivot": "ground",
+    "preview": "previews/mobility/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "708c758e44bf26f057871d8d714bb18cc0e782381e310a12ddb192685db6b646",
+    "sockets_m": {},
+    "source": "source/mobility.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.crutch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.0495,
+        0,
+        -0.18
+      ],
+      [
+        0.0495,
+        1.455,
+        0.18
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Underarm crutch from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.099,
+      1.455,
+      0.36
+    ],
+    "file": "portable/mobility/crutch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Underarm crutch",
+    "pivot": "ground",
+    "preview": "previews/mobility/crutch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc799fcf0c0e276aba1ee4daabd45a8a744964a841ada1cc0093f50bd727f3c9",
+    "sockets_m": {},
+    "source": "source/mobility.py#crutch",
+    "style": "stylized-low-poly",
+    "subcategory": "crutch",
+    "tags": [
+      "crutch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.hoist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3485,
+        -0.0,
+        -0.5645
+      ],
+      [
+        0.3485,
+        1.85546,
+        0.575
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7455,
+          0
+        ],
+        "size": [
+          0.567,
+          1.491,
+          0.758
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mobile transfer lift from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.697,
+      1.85546,
+      1.1395
+    ],
+    "file": "portable/mobility/hoist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mobile transfer lift",
+    "pivot": "ground",
+    "preview": "previews/mobility/hoist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4911f25155955b2546df56dbf6058d76c74f070f24e9b93e8ccb0a92a69492c2",
+    "sockets_m": {},
+    "source": "source/mobility.py#hoist",
+    "style": "stylized-low-poly",
+    "subcategory": "hoist",
+    "tags": [
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.quadcane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.117,
+        0,
+        -0.151
+      ],
+      [
+        0.117,
+        0.96064,
+        0.151
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Four foot cane from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.234,
+      0.96064,
+      0.302
+    ],
+    "file": "portable/mobility/quadcane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four foot cane",
+    "pivot": "ground",
+    "preview": "previews/mobility/quadcane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "311bb1dfd11cb8efd3715ea80a483b6898056586062e2ddba114e0f21abfd204",
+    "sockets_m": {},
+    "source": "source/mobility.py#quadcane",
+    "style": "stylized-low-poly",
+    "subcategory": "quadcane",
+    "tags": [
+      "cane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.rollator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27011,
+        0.0,
+        -0.365
+      ],
+      [
+        0.27011,
+        0.9545,
+        0.385
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4465,
+          0
+        ],
+        "size": [
+          0.523,
+          0.893,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket rollator from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.54022,
+      0.9545,
+      0.75
+    ],
+    "file": "portable/mobility/rollator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket rollator",
+    "pivot": "ground",
+    "preview": "previews/mobility/rollator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e433aaa73e8e6b43054d35b14a14d34c95992d17a9799d33fb7e5cda07e82ba9",
+    "sockets_m": {},
+    "source": "source/mobility.py#rollator",
+    "style": "stylized-low-poly",
+    "subcategory": "rollator",
+    "tags": [
+      "wheeled",
+      "walker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.showerseat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4425,
+        0,
+        -0.246
+      ],
+      [
+        0.434,
+        0.842,
+        0.246
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.259,
+          0
+        ],
+        "size": [
+          0.877,
+          0.518,
+          0.433
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bath transfer bench from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.8765,
+      0.842,
+      0.492
+    ],
+    "file": "portable/mobility/showerseat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bath transfer bench",
+    "pivot": "ground",
+    "preview": "previews/mobility/showerseat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "335f86bb8dea0ed694633ec0155f1d84dc7f0b4a319e75a0ba8aa9fd30bfcdc9",
+    "sockets_m": {},
+    "source": "source/mobility.py#showerseat",
+    "style": "stylized-low-poly",
+    "subcategory": "showerseat",
+    "tags": [
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.walker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.294,
+        0,
+        -0.257
+      ],
+      [
+        0.294,
+        0.88949,
+        0.257
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4335,
+          0
+        ],
+        "size": [
+          0.537,
+          0.867,
+          0.446
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding walking frame from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.588,
+      0.88949,
+      0.514
+    ],
+    "file": "portable/mobility/walker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding walking frame",
+    "pivot": "ground",
+    "preview": "previews/mobility/walker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "670cd34e8b20454c0da1d3be212e41550b852c5df6b4cb4708683b8ced56f1e8",
+    "sockets_m": {},
+    "source": "source/mobility.py#walker",
+    "style": "stylized-low-poly",
+    "subcategory": "walker",
+    "tags": [
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mobility.wheelchair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0.0,
+        -0.418
+      ],
+      [
+        0.316,
+        0.996,
+        0.441
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4345,
+          0
+        ],
+        "size": [
+          0.584,
+          0.869,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Manual wheelchair from Mobility Aids and Transfer Equipment",
+    "dimensions_m": [
+      0.632,
+      0.996,
+      0.859
+    ],
+    "file": "portable/mobility/wheelchair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Manual wheelchair",
+    "pivot": "ground",
+    "preview": "previews/mobility/wheelchair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8826e18fddff05103d92678187c7b59dec2f15f0cf4b571f68cc9dca31fa8d3d",
+    "sockets_m": {},
+    "source": "source/mobility.py#wheelchair",
+    "style": "stylized-low-poly",
+    "subcategory": "wheelchair",
+    "tags": [
+      "wheelchair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "mobility",
+      "accessibility"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

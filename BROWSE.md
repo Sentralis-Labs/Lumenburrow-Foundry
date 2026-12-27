@@ -17,10 +17,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [61](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [64](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [69](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
+| [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [52](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -1206,6 +1206,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Audiology Clinic Equipment](showcase/hearinglab-v0.1.0-contact-sheet.png) | [Models](portable/hearinglab) | [Guide](docs/HEARINGLAB.md) |
 | [Brick Sewer Tunnels](showcase/siltvault-v0.1.0-contact-sheet.png) | [Models](portable/siltvault) | [Guide](docs/SILTVAULT.md) |
 | [Car Wash Tunnel](showcase/jetlane-v0.1.0-contact-sheet.png) | [Models](portable/jetlane) | [Guide](docs/JETLANE.md) |
 | [City Emergency Transport](showcase/sirenline-v0.1.0-contact-sheet.png) | [Models](portable/sirenline) | [Guide](docs/SIRENLINE.md) |
@@ -1220,18 +1221,23 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fire Station Interior](showcase/turncall-v0.1.0-contact-sheet.png) | [Models](portable/turncall) | [Guide](docs/TURNCALL.md) |
 | [Garden Compost Station](showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](portable/rotturn) | [Guide](docs/ROTTURN.md) |
 | [Hospital Imaging Equipment](showcase/scanbay-v0.1.0-contact-sheet.png) | [Models](portable/scanbay) | [Guide](docs/SCANBAY.md) |
+| [Hospital Pharmacy Fixtures](showcase/dispensary-v0.1.0-contact-sheet.png) | [Models](portable/dispensary) | [Guide](docs/DISPENSARY.md) |
 | [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](portable/bluewing) | [Guide](docs/BLUEWING.md) |
 | [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
+| [Hydraulics and Water Exhibits](showcase/flowhall-v0.1.0-contact-sheet.png) | [Models](portable/flowhall) | [Guide](docs/FLOWHALL.md) |
 | [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) | [Models](portable/wardlinen) | [Guide](docs/WARDLINEN.md) |
 | [Manor Court Furniture](showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](portable/sealbench) | [Guide](docs/SEALBENCH.md) |
 | [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) | [Models](portable/recovery) | [Guide](docs/RECOVERY.md) |
+| [Mechanical Science Exhibits](showcase/mechhall-v0.1.0-contact-sheet.png) | [Models](portable/mechhall) | [Guide](docs/MECHHALL.md) |
 | [Medieval Choir School](showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](portable/chimehall) | [Guide](docs/CHIMEHALL.md) |
 | [Medieval Infirmary Hall](showcase/balmward-v0.1.0-contact-sheet.png) | [Models](portable/balmward) | [Guide](docs/BALMWARD.md) |
+| [Mobility Aids and Transfer Equipment](showcase/mobility-v0.1.0-contact-sheet.png) | [Models](portable/mobility) | [Guide](docs/MOBILITY.md) |
 | [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
 | [Municipal Service Yard](showcase/bayworks-v0.1.0-contact-sheet.png) | [Models](portable/bayworks) | [Guide](docs/BAYWORKS.md) |
 | [Natural History Gallery](showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](portable/stratavault) | [Guide](docs/STRATAVAULT.md) |
 | [Optician Examination Room](showcase/eyeclinic-v0.1.0-contact-sheet.png) | [Models](portable/eyeclinic) | [Guide](docs/EYECLINIC.md) |
+| [Optics and Color Science Gallery](showcase/colorhall-v0.1.0-contact-sheet.png) | [Models](portable/colorhall) | [Guide](docs/COLORHALL.md) |
 | [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
 | [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) | [Models](portable/postroom) | [Guide](docs/POSTROOM.md) |
 | [Outside Broadcast Equipment](showcase/uplinkvan-v0.1.0-contact-sheet.png) | [Models](portable/uplinkvan) | [Guide](docs/UPLINKVAN.md) |
@@ -1240,6 +1246,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](portable/dovespire) | [Guide](docs/DOVESPIRE.md) |
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
+| [Prosthetics Workshop Equipment](showcase/limbworks-v0.1.0-contact-sheet.png) | [Models](portable/limbworks) | [Guide](docs/LIMBWORKS.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
 | [Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) | [Models](portable/galeprobe) | [Guide](docs/GALEPROBE.md) |
@@ -1250,6 +1257,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
 | [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](portable/waxmark) | [Guide](docs/WAXMARK.md) |
 | [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) | [Models](portable/driftward) | [Guide](docs/DRIFTWARD.md) |
+| [Sound and Resonance Exhibits](showcase/soundhall-v0.1.0-contact-sheet.png) | [Models](portable/soundhall) | [Guide](docs/SOUNDHALL.md) |
 | [Television Newsroom Set](showcase/onair-v0.1.0-contact-sheet.png) | [Models](portable/onair) | [Guide](docs/ONAIR.md) |
 | [Town Water and Drainage Systems](showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](portable/spoutlane) | [Guide](docs/SPOUTLANE.md) |
 | [Underground Flood Controls](showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](portable/drownwell) | [Guide](docs/DROWNWELL.md) |
@@ -1306,8 +1314,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Airport Approach Lighting and Navigation](showcase/fieldlights-v0.1.0-contact-sheet.png) | [Models](portable/fieldlights) | [Guide](docs/FIELDLIGHTS.md) |
 | [Airport Baggage Handling](showcase/loopport-v0.1.0-contact-sheet.png) | [Models](portable/loopport) | [Guide](docs/LOOPPORT.md) |
 | [Airport Departure Lounge](showcase/apronlight-v0.1.0-contact-sheet.png) | [Models](portable/apronlight) | [Guide](docs/APRONLIGHT.md) |
+| [Airport Service Vehicles](showcase/apronfleet-v0.1.0-contact-sheet.png) | [Models](portable/apronfleet) | [Guide](docs/APRONFLEET.md) |
 | [Alpine Cable Cars](showcase/snowcarrier-v0.1.0-contact-sheet.png) | [Models](portable/snowcarrier) | [Guide](docs/SNOWCARRIER.md) |
 | [Bicycle Transit Station](showcase/mintlock-v0.1.0-contact-sheet.png) | [Models](portable/mintlock) | [Guide](docs/MINTLOCK.md) |
 | [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) | [Models](portable/routebell) | [Guide](docs/ROUTEBELL.md) |
@@ -1525,6 +1535,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Indoor Climbing Wall](showcase/gripstone-v0.1.0-contact-sheet.png) | [Models](portable/gripstone) | [Guide](docs/GRIPSTONE.md) |
 | [Indoor Squash Court](showcase/squashway-v0.1.0-contact-sheet.png) | [Models](portable/squashway) | [Guide](docs/SQUASHWAY.md) |
 | [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) | [Models](portable/finwax) | [Guide](docs/FINWAX.md) |
+| [Marble Run Junctions and Lifts](showcase/rollgate-v0.1.0-contact-sheet.png) | [Models](portable/rollgate) | [Guide](docs/ROLLGATE.md) |
+| [Marble Run Starts and Finishes](showcase/rollscore-v0.1.0-contact-sheet.png) | [Models](portable/rollscore) | [Guide](docs/ROLLSCORE.md) |
+| [Marble Run Trestles and Supports](showcase/rollstand-v0.1.0-contact-sheet.png) | [Models](portable/rollstand) | [Guide](docs/ROLLSTAND.md) |
 | [Mini Golf Course Obstacles](showcase/puttgate-v0.1.0-contact-sheet.png) | [Models](portable/puttgate) | [Guide](docs/PUTTGATE.md) |
 | [Modular Mini Golf Greens](showcase/puttgreen-v0.1.0-contact-sheet.png) | [Models](portable/puttgreen) | [Guide](docs/PUTTGREEN.md) |
 | [Modular Tennis Courts](showcase/bluebreak-v0.1.0-contact-sheet.png) | [Models](portable/bluebreak) | [Guide](docs/BLUEBREAK.md) |
@@ -1547,6 +1560,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Tennis Court Equipment](showcase/limecourt-v0.1.0-contact-sheet.png) | [Models](portable/limecourt) | [Guide](docs/LIMECOURT.md) |
 | [Treetop Obstacle Course](showcase/pinecourse-v0.1.0-contact-sheet.png) | [Models](portable/pinecourse) | [Guide](docs/PINECOURSE.md) |
 | [Voxel Ski Park](showcase/poleslope-v0.1.0-contact-sheet.png) | [Models](portable/poleslope) | [Guide](docs/POLESLOPE.md) |
+| [Wooden Marble Run Tracks](showcase/rollpath-v0.1.0-contact-sheet.png) | [Models](portable/rollpath) | [Guide](docs/ROLLPATH.md) |
 
 [Back to subjects](#browse-by-subject)
 

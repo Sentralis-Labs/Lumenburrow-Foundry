@@ -1,0 +1,570 @@
+{
+  "flowhall.dam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8205,
+        0.0,
+        -0.4655
+      ],
+      [
+        0.8205,
+        1.678,
+        0.4655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.684,
+          0
+        ],
+        "size": [
+          1.572,
+          1.368,
+          0.853
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spillway gate model from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.641,
+      1.678,
+      0.931
+    ],
+    "file": "portable/flowhall/dam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spillway gate model",
+    "pivot": "ground",
+    "preview": "previews/flowhall/dam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4768e263e79b603919b6d086e951de435de4557a24e319cadc314c8f4989b5b6",
+    "sockets_m": {},
+    "source": "source/flowhall.py#dam",
+    "style": "stylized-low-poly",
+    "subcategory": "dam",
+    "tags": [
+      "dam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.fountain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.702,
+        0.0,
+        -0.4535
+      ],
+      [
+        0.702,
+        1.58012,
+        0.4535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4185,
+          0
+        ],
+        "size": [
+          1.344,
+          0.837,
+          0.836
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressure jet cascade from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.404,
+      1.58012,
+      0.907
+    ],
+    "file": "portable/flowhall/fountain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressure jet cascade",
+    "pivot": "ground",
+    "preview": "previews/flowhall/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "731fa97a18e521913c8679ff11ed3d8ba0692ea4ea0702cef926b2982ea2a7bf",
+    "sockets_m": {},
+    "source": "source/flowhall.py#fountain",
+    "style": "stylized-low-poly",
+    "subcategory": "fountain",
+    "tags": [
+      "fountain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.lock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.946,
+        0.0,
+        -0.504
+      ],
+      [
+        0.946,
+        1.4735,
+        0.504
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.556,
+          0
+        ],
+        "size": [
+          1.806,
+          1.112,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal lock model from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.892,
+      1.4735,
+      1.008
+    ],
+    "file": "portable/flowhall/lock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal lock model",
+    "pivot": "ground",
+    "preview": "previews/flowhall/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "26e2f13b5beba42edcca6e75589395356c04e6f419bf45f2ed3c3ec556a19df6",
+    "sockets_m": {},
+    "source": "source/flowhall.py#lock",
+    "style": "stylized-low-poly",
+    "subcategory": "lock",
+    "tags": [
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7165,
+        0.0,
+        -0.4
+      ],
+      [
+        0.7165,
+        1.623,
+        0.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.423,
+          0
+        ],
+        "size": [
+          1.37,
+          0.846,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hydraulic force press from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.433,
+      1.623,
+      0.8
+    ],
+    "file": "portable/flowhall/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hydraulic force press",
+    "pivot": "ground",
+    "preview": "previews/flowhall/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13362a3c20273bfb2f4b921a3c6c2dd7fab62dba94811f5f8ccc98b2f041ea91",
+    "sockets_m": {},
+    "source": "source/flowhall.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "pressure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.screw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.873,
+        0.0,
+        -0.4495
+      ],
+      [
+        0.873,
+        1.82188,
+        0.4495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.422,
+          0
+        ],
+        "size": [
+          1.661,
+          0.844,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water lifting screw from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.746,
+      1.82188,
+      0.899
+    ],
+    "file": "portable/flowhall/screw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water lifting screw",
+    "pivot": "ground",
+    "preview": "previews/flowhall/screw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "534753ea57f0e678a3042076a2ffca7333b74c8c34de97e6187306f3224c487d",
+    "sockets_m": {},
+    "source": "source/flowhall.py#screw",
+    "style": "stylized-low-poly",
+    "subcategory": "screw",
+    "tags": [
+      "archimedes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.siphon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7955,
+        0.0,
+        -0.4245
+      ],
+      [
+        0.7955,
+        1.88588,
+        0.4245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.662,
+          0
+        ],
+        "size": [
+          1.529,
+          1.324,
+          0.783
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin siphon vessels from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.591,
+      1.88588,
+      0.849
+    ],
+    "file": "portable/flowhall/siphon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin siphon vessels",
+    "pivot": "ground",
+    "preview": "previews/flowhall/siphon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "627248f70864da78d731a23c567191a02dbb0d4e921623387729a6921549a336",
+    "sockets_m": {},
+    "source": "source/flowhall.py#siphon",
+    "style": "stylized-low-poly",
+    "subcategory": "siphon",
+    "tags": [
+      "siphon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.vortex": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.608,
+        0.0,
+        -0.566
+      ],
+      [
+        0.608,
+        1.371,
+        0.566
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.567,
+          0
+        ],
+        "size": [
+          1.138,
+          1.134,
+          1.066
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Whirlpool basin from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.216,
+      1.371,
+      1.132
+    ],
+    "file": "portable/flowhall/vortex.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whirlpool basin",
+    "pivot": "ground",
+    "preview": "previews/flowhall/vortex.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c35c80dcb7c6e7a47be54dbee11b06ef2125336f47baa9ef2a5b77fe6d489bc1",
+    "sockets_m": {},
+    "source": "source/flowhall.py#vortex",
+    "style": "stylized-low-poly",
+    "subcategory": "vortex",
+    "tags": [
+      "vortex"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flowhall.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.846,
+        0.0,
+        -0.453
+      ],
+      [
+        0.846,
+        1.945,
+        0.453
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.42,
+          0
+        ],
+        "size": [
+          1.63,
+          0.84,
+          0.847
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overshot water wheel from Hydraulics and Water Exhibits",
+    "dimensions_m": [
+      1.692,
+      1.945,
+      0.906
+    ],
+    "file": "portable/flowhall/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overshot water wheel",
+    "pivot": "ground",
+    "preview": "previews/flowhall/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03edfc96621274a21a9b18d6e3ffb07f3b4a567fb8a0a9de51e0b74d8ac3e85e",
+    "sockets_m": {},
+    "source": "source/flowhall.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "museum",
+      "water"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

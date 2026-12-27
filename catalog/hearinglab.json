@@ -1,0 +1,584 @@
+{
+  "hearinglab.analyzer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3115,
+        0.0,
+        -0.277
+      ],
+      [
+        0.3115,
+        1.3085,
+        0.293
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.592,
+          0
+        ],
+        "size": [
+          0.61,
+          1.184,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tympanometer cart from Audiology Clinic Equipment",
+    "dimensions_m": [
+      0.623,
+      1.3085,
+      0.57
+    ],
+    "file": "portable/hearinglab/analyzer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tympanometer cart",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/analyzer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c1be4d67adbf4411e0e7bd52b1e7fb9b7babc9161a8eac577a231026cfd21c1",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#analyzer",
+    "style": "stylized-low-poly",
+    "subcategory": "analyzer",
+    "tags": [
+      "probe",
+      "printer",
+      "drawer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.245,
+        0.0,
+        -0.2045
+      ],
+      [
+        0.245,
+        1.477,
+        0.227
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          0.443,
+          1.41,
+          0.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Owl reward light from Audiology Clinic Equipment",
+    "dimensions_m": [
+      0.49,
+      1.477,
+      0.4315
+    ],
+    "file": "portable/hearinglab/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Owl reward light",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "573b910b8067e2521002883088f9b5af5291fceae1d88b8613d928d4652712d2",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "pediatric",
+      "signal",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.81,
+        0.0,
+        -0.755
+      ],
+      [
+        0.81,
+        2.2625,
+        0.9695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          1.54,
+          2.25,
+          1.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sound isolation booth from Audiology Clinic Equipment",
+    "dimensions_m": [
+      1.62,
+      2.2625,
+      1.7245
+    ],
+    "file": "portable/hearinglab/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sound isolation booth",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec217b1a29c7b25335f7fcd564fd7bd1cbfe5483b999676457c31499abfad749",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "acoustic",
+      "enclosure",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.367,
+        0,
+        -0.356
+      ],
+      [
+        0.367,
+        1.328,
+        0.356
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5585,
+          0
+        ],
+        "size": [
+          0.646,
+          1.117,
+          0.531
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patient response chair from Audiology Clinic Equipment",
+    "dimensions_m": [
+      0.734,
+      1.328,
+      0.712
+    ],
+    "file": "portable/hearinglab/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patient response chair",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23bb94b7dd6ef3d442c284917fb35ff8206ab091fb7109c7dad0312e9fef56eb",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "button",
+      "headrest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.console": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6625,
+        0.0,
+        -0.3585
+      ],
+      [
+        0.6625,
+        1.2485,
+        0.3585
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.391,
+          0
+        ],
+        "size": [
+          1.325,
+          0.782,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two-channel audiometer desk from Audiology Clinic Equipment",
+    "dimensions_m": [
+      1.325,
+      1.2485,
+      0.717
+    ],
+    "file": "portable/hearinglab/console.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two-channel audiometer desk",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/console.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddb35d4a30a4fc5bf57a36b024f5fda10459cabc9d6fa4aa05fd7d50697e3b84",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#console",
+    "style": "stylized-low-poly",
+    "subcategory": "console",
+    "tags": [
+      "test",
+      "frequency",
+      "controls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.headset": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.209,
+        0,
+        -0.209
+      ],
+      [
+        0.209,
+        1.0995,
+        0.209
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.538,
+          0
+        ],
+        "size": [
+          0.274,
+          1.076,
+          0.233
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Headphone fitting stand from Audiology Clinic Equipment",
+    "dimensions_m": [
+      0.418,
+      1.0995,
+      0.418
+    ],
+    "file": "portable/hearinglab/headset.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Headphone fitting stand",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/headset.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0db3c1ff0322558df502471b997473ea927795a4c30040f1aae3ba6aa59bd68d",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#headset",
+    "style": "stylized-low-poly",
+    "subcategory": "headset",
+    "tags": [
+      "headset",
+      "calibration"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5915,
+        0.0,
+        -0.291
+      ],
+      [
+        0.5915,
+        1.82,
+        0.291
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          1.18,
+          1.82,
+          0.207
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Absorber panel on feet from Audiology Clinic Equipment",
+    "dimensions_m": [
+      1.183,
+      1.82,
+      0.582
+    ],
+    "file": "portable/hearinglab/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Absorber panel on feet",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fc9e5b2db37f6d4ad57bbb588e52a6861f4d9027a5bf50344c4b2abf071fea4",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "acoustic",
+      "screen",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearinglab.speaker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.226,
+        0.0,
+        -0.2125
+      ],
+      [
+        0.226,
+        1.54,
+        0.276
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          0.409,
+          1.52,
+          0.371
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Free-field speaker column from Audiology Clinic Equipment",
+    "dimensions_m": [
+      0.452,
+      1.54,
+      0.4885
+    ],
+    "file": "portable/hearinglab/speaker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Free-field speaker column",
+    "pivot": "ground",
+    "preview": "previews/hearinglab/speaker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f098b6e1c0f1ac1ae36bf8a96da931bae7a8d26325b9cc3079b32c0fd52de8bc",
+    "sockets_m": {},
+    "source": "source/hearinglab.py#speaker",
+    "style": "stylized-low-poly",
+    "subcategory": "speaker",
+    "tags": [
+      "speaker",
+      "test",
+      "tone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "hospital",
+      "audiology"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

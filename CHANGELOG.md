@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Audiology Clinic Equipment, Prosthetics Workshop Equipment, Hospital Pharmacy Fixtures, Mobility Aids and Transfer Equipment, Airport Service Vehicles, Airport Approach Lighting and Navigation, Sound and Resonance Exhibits, Hydraulics and Water Exhibits, Mechanical Science Exhibits, Optics and Color Science Gallery, Wooden Marble Run Tracks, Marble Run Junctions and Lifts, Marble Run Trestles and Supports, Marble Run Starts and Finishes with GLBs, catalogs and demonstration layouts.
+
 - Added Optician Examination Room, Dental Treatment Room, Veterinary Surgery Equipment, Physiotherapy Gym Equipment with GLBs, catalogs and demonstration layouts.
 
 - Added Realism Alpine Weather Station Modules, Realism Field Weather Instruments, Miniature Kingdom Food Sites, Miniature Kingdom Trade Sites, Miniature Kingdom River Crossings, Miniature Kingdom Mountain Sites, Stylized Coral Fan Gardens, Stylized Reef Rays and Skates, Stylized Pearl Diving Outpost, Gothic Submerged Cathedral Relics.
