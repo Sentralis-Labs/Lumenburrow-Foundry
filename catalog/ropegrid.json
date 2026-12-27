@@ -1,0 +1,810 @@
+{
+  "ropegrid.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.25
+      ],
+      [
+        1.5,
+        1.5,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -0.875
+        ],
+        "size": [
+          3,
+          1,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          0.875
+        ],
+        "size": [
+          3,
+          1,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anchor blocks from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      1.5,
+      2.5
+    ],
+    "file": "portable/ropegrid/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anchor blocks",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3723fb7d26f2bdaa8d0a778583797629ee752babdd893cbb258cad07bae16ce3",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "tension"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        3.375,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4375,
+          -0.875
+        ],
+        "size": [
+          2.5,
+          2.375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4375,
+          0.875
+        ],
+        "size": [
+          2.5,
+          2.375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.8125,
+          0
+        ],
+        "size": [
+          2.5,
+          0.125,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered crossing from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      3.375,
+      2.0
+    ],
+    "file": "portable/ropegrid/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered crossing",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "129488f1d6a05495aaf27dfc18308bf693d056a0f59ac74c1ef0d0b5c7e647e6",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        3.375,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.6875,
+          -0.875
+        ],
+        "size": [
+          0.25,
+          2.875,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.6875,
+          0.875
+        ],
+        "size": [
+          0.25,
+          2.875,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.25,
+          0
+        ],
+        "size": [
+          0.5,
+          0.125,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.1875,
+          0
+        ],
+        "size": [
+          1.25,
+          1.625,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended cargo seat from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      3.375,
+      2.0
+    ],
+    "file": "portable/ropegrid/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended cargo seat",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1caf6d46e97651910ae82b9e36b85317a2043633833b7a86d68cf8cf45033991",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.drive": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.25
+      ],
+      [
+        1.5,
+        1.75,
+        1.125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.875,
+          -0.875
+        ],
+        "size": [
+          2,
+          1.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.875,
+          0.875
+        ],
+        "size": [
+          2,
+          1.25,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable drive platform from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      1.75,
+      2.375
+    ],
+    "file": "portable/ropegrid/drive.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable drive platform",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/drive.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d53cf220f8da4e759bb66eef6faa92600ec54e601473f4e735a715816f41d0fc",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#drive",
+    "style": "stylized-low-poly",
+    "subcategory": "drive",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.25
+      ],
+      [
+        1.5,
+        3.0,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          -0.875
+        ],
+        "size": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          0.875
+        ],
+        "size": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.8125,
+          0
+        ],
+        "size": [
+          0.5,
+          0.125,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ropeway entrance from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      2.5
+    ],
+    "file": "portable/ropegrid/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ropeway entrance",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4dba5e340530b55450bcd5dc7e581e1abbca632f05644c41ca7b2f7e904db38d",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "pylon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        1.5,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9375,
+          -0.875
+        ],
+        "size": [
+          3,
+          1.375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9375,
+          0.875
+        ],
+        "size": [
+          3,
+          1.375,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Net guard bridge from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      1.5,
+      2.0
+    ],
+    "file": "portable/ropegrid/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Net guard bridge",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bef713d47090e4ab98e87a169e60b8b1f145894a8de95a3be3712c024a8acd3a",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "mesh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.sag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        1.625,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8125,
+          -0.875
+        ],
+        "size": [
+          3,
+          1.125,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8125,
+          0.875
+        ],
+        "size": [
+          3,
+          1.125,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspension footbridge from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      1.625,
+      2.0
+    ],
+    "file": "portable/ropegrid/sag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspension footbridge",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/sag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a9c543dfa5d11d8fdedadac8cef3d6d399c4bdbab8fafe3821cd392447d9f36",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#sag",
+    "style": "stylized-low-poly",
+    "subcategory": "sag",
+    "tags": [
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ropegrid.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        1.5,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.875,
+          -0.875
+        ],
+        "size": [
+          3,
+          1.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.875,
+          0.875
+        ],
+        "size": [
+          3,
+          1.25,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable support span from Voxel Cable Crossings and Ropeways",
+    "dimensions_m": [
+      3.0,
+      1.5,
+      2.0
+    ],
+    "file": "portable/ropegrid/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable support span",
+    "pivot": "ground",
+    "preview": "previews/ropegrid/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9b6c99a22e9f2b3c74a0879d8a7f22e172acd7132ee36965d4bc0cd65fb4d66",
+    "sockets_m": {},
+    "source": "source/ropegrid.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "crossing"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

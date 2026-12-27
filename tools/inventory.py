@@ -588,6 +588,22 @@ nethex
 lamphex
 cliffmill
 hexboatyard
+canalroom
+gablelock
+sillseat
+housebarge
+teacockle
+nooklamp
+reedbed
+linenlock
+surveyhut
+gridcamp
+cellcache
+ropegrid
+trailtech
+tentpack
+postridge
+boxridge
 snowlab
 galeprobe
 grainhex
@@ -1235,6 +1251,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "boxridge": ("boxridge.json", "0.1.0"),
+    "postridge": ("postridge.json", "0.1.0"),
+    "tentpack": ("tentpack.json", "0.1.0"),
+    "trailtech": ("trailtech.json", "0.1.0"),
+    "ropegrid": ("ropegrid.json", "0.1.0"),
+    "cellcache": ("cellcache.json", "0.1.0"),
+    "gridcamp": ("gridcamp.json", "0.1.0"),
+    "surveyhut": ("surveyhut.json", "0.1.0"),
+    "linenlock": ("linenlock.json", "0.1.0"),
+    "reedbed": ("reedbed.json", "0.1.0"),
+    "nooklamp": ("nooklamp.json", "0.1.0"),
+    "teacockle": ("teacockle.json", "0.1.0"),
+    "housebarge": ("housebarge.json", "0.1.0"),
+    "sillseat": ("sillseat.json", "0.1.0"),
+    "gablelock": ("gablelock.json", "0.1.0"),
+    "canalroom": ("canalroom.json", "0.1.0"),
     "hexboatyard": ("hexboatyard.json", "0.1.0"),
     "cliffmill": ("cliffmill.json", "0.1.0"),
     "lamphex": ("lamphex.json", "0.1.0"),

@@ -1,0 +1,570 @@
+{
+  "postridge.blaze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.25
+      ],
+      [
+        0.375,
+        1.75,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.875,
+          0
+        ],
+        "size": [
+          0.62,
+          1.75,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple trail blaze from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      0.75,
+      1.75,
+      0.5
+    ],
+    "file": "portable/postridge/blaze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple trail blaze",
+    "pivot": "ground",
+    "preview": "previews/postridge/blaze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c4dbfb7137098c3de085ffd3195c4ee845ea54a204e4a3017a3357e821f4fd0",
+    "sockets_m": {},
+    "source": "source/postridge.py#blaze",
+    "style": "stylized-low-poly",
+    "subcategory": "blaze",
+    "tags": [
+      "trail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.25
+      ],
+      [
+        1.0,
+        1.875,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9375,
+          0
+        ],
+        "size": [
+          1.75,
+          1.875,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trailhead route board from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      2.0,
+      1.875,
+      0.75
+    ],
+    "file": "portable/postridge/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trailhead route board",
+    "pivot": "ground",
+    "preview": "previews/postridge/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf249ae46d8b5c3326424b69fff69a1c77a792390f1f3dafc86808b56f72137c",
+    "sockets_m": {},
+    "source": "source/postridge.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "map"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.cairn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.375
+      ],
+      [
+        0.5,
+        1.625,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1,
+          1.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Summit pennant cairn from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      1.0,
+      1.625,
+      0.75
+    ],
+    "file": "portable/postridge/cairn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Summit pennant cairn",
+    "pivot": "ground",
+    "preview": "previews/postridge/cairn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0bbac2e67cf798a1edc7ef2ce02ccc5a9e5678c1d10615356ceec0fcbf1a6d0",
+    "sockets_m": {},
+    "source": "source/postridge.py#cairn",
+    "style": "stylized-low-poly",
+    "subcategory": "cairn",
+    "tags": [
+      "summit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        2.0,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.5,
+          2,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cardinal arms from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      1.5,
+      2.0,
+      1.25
+    ],
+    "file": "portable/postridge/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cardinal arms",
+    "pivot": "ground",
+    "preview": "previews/postridge/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "229c759389198cebd59b63f4a7e858f2e9d0c6f7a189f51c5e1cadc517f3f971",
+    "sockets_m": {},
+    "source": "source/postridge.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "direction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.375,
+        2.125,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.72,
+          2,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Beacon drum post from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      0.75,
+      2.125,
+      0.75
+    ],
+    "file": "portable/postridge/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Beacon drum post",
+    "pivot": "ground",
+    "preview": "previews/postridge/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3f64923a7960388bc7ae0696d434f7ffcf4e2b0f4c4f915146345c515aa0378",
+    "sockets_m": {},
+    "source": "source/postridge.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.flag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      [
+        1.125,
+        2.875,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4375,
+          0
+        ],
+        "size": [
+          0.5,
+          2.875,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peak wind flag from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      1.375,
+      2.875,
+      0.5
+    ],
+    "file": "portable/postridge/flag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peak wind flag",
+    "pivot": "ground",
+    "preview": "previews/postridge/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1ab406c676e5867580dcbbcd114041d436de05a93bc49682b782bb8da1cd1dc",
+    "sockets_m": {},
+    "source": "source/postridge.py#flag",
+    "style": "stylized-low-poly",
+    "subcategory": "flag",
+    "tags": [
+      "pennant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.25
+      ],
+      [
+        1.0,
+        2.375,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two way ridge arrows from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      2.0,
+      2.375,
+      0.625
+    ],
+    "file": "portable/postridge/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two way ridge arrows",
+    "pivot": "ground",
+    "preview": "previews/postridge/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a518416a5e6f255e83f910f5db29dd16f7a2bcd4e33194666451a85cb50e4773",
+    "sockets_m": {},
+    "source": "source/postridge.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postridge.snow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.375,
+        2.75,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          0.5,
+          2.75,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow depth staff from Voxel Ridge Route Markers",
+    "dimensions_m": [
+      0.75,
+      2.75,
+      0.75
+    ],
+    "file": "portable/postridge/snow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow depth staff",
+    "pivot": "ground",
+    "preview": "previews/postridge/snow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "460a23ca9fc423c67c501659cc00b7b1e24f2989d7b0f009e8139441444ae2aa",
+    "sockets_m": {},
+    "source": "source/postridge.py#snow",
+    "style": "stylized-low-poly",
+    "subcategory": "snow",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

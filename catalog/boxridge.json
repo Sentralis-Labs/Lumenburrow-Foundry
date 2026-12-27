@@ -1,0 +1,570 @@
+{
+  "boxridge.cook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.5
+      ],
+      [
+        0.625,
+        1.125,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Camp stove and pot from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.25,
+      1.125,
+      1.125
+    ],
+    "file": "portable/boxridge/cook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Camp stove and pot",
+    "pivot": "ground",
+    "preview": "previews/boxridge/cook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "920c4917a72d2a7ae67f84341857131cc8277ad607423edf6ab16b4e8caf28f0",
+    "sockets_m": {},
+    "source": "source/boxridge.py#cook",
+    "style": "stylized-low-poly",
+    "subcategory": "cook",
+    "tags": [
+      "meal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.filter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.375
+      ],
+      [
+        0.625,
+        1.375,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6875,
+          0
+        ],
+        "size": [
+          1.25,
+          1.375,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin canister filter from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.25,
+      1.375,
+      0.875
+    ],
+    "file": "portable/boxridge/filter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin canister filter",
+    "pivot": "ground",
+    "preview": "previews/boxridge/filter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff27f65a1a4f772c3055ce8831afd83a84bc458a536769c6faacf07aea8dfdb6",
+    "sockets_m": {},
+    "source": "source/boxridge.py#filter",
+    "style": "stylized-low-poly",
+    "subcategory": "filter",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.375,
+        1.25,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          0.75,
+          1.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Camp carry lamp from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      0.75,
+      1.25,
+      0.75
+    ],
+    "file": "portable/boxridge/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Camp carry lamp",
+    "pivot": "ground",
+    "preview": "previews/boxridge/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ea6216b4345e8124b0fcb44aab969819219e1a997a88a0e84c0bfd97471ec4d",
+    "sockets_m": {},
+    "source": "source/boxridge.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.packs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.375
+      ],
+      [
+        0.75,
+        1.0,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.25,
+          1,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired day packs from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.5,
+      1.0,
+      0.75
+    ],
+    "file": "portable/boxridge/packs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired day packs",
+    "pivot": "ground",
+    "preview": "previews/boxridge/packs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d645f5779f9924260f17841b7ba7fe0b9b53825b918ac5e5dd6113c2fbade415",
+    "sockets_m": {},
+    "source": "source/boxridge.py#packs",
+    "style": "stylized-low-poly",
+    "subcategory": "packs",
+    "tags": [
+      "hiking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.power": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.375
+      ],
+      [
+        0.625,
+        1.25,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.25,
+          1.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field power bank from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.25,
+      1.25,
+      0.75
+    ],
+    "file": "portable/boxridge/power.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field power bank",
+    "pivot": "ground",
+    "preview": "previews/boxridge/power.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88071fa9dc118ba2dbe566fe0c498452942cefbf81b060e9f3c679350a67fadf",
+    "sockets_m": {},
+    "source": "source/boxridge.py#power",
+    "style": "stylized-low-poly",
+    "subcategory": "power",
+    "tags": [
+      "energy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.375
+      ],
+      [
+        0.75,
+        0.875,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4375,
+          0
+        ],
+        "size": [
+          1.5,
+          0.875,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open field toolkit from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.5,
+      0.875,
+      0.875
+    ],
+    "file": "portable/boxridge/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open field toolkit",
+    "pivot": "ground",
+    "preview": "previews/boxridge/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "744069c8058bda38abaf21b86a47f1139d1447c08eefd5af052e933bba9e2841",
+    "sockets_m": {},
+    "source": "source/boxridge.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.375
+      ],
+      [
+        0.625,
+        0.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1.25,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strapped sleep roll from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.25,
+      0.75,
+      0.875
+    ],
+    "file": "portable/boxridge/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strapped sleep roll",
+    "pivot": "ground",
+    "preview": "previews/boxridge/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9eba5635333e843f155c5a4f03ee21098573fd27f244858456c23e90b88ee90",
+    "sockets_m": {},
+    "source": "source/boxridge.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "bedding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boxridge.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.375
+      ],
+      [
+        1.0,
+        0.875,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1.75,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loaded supply sled from Voxel Expedition Field Supplies",
+    "dimensions_m": [
+      1.875,
+      0.875,
+      0.75
+    ],
+    "file": "portable/boxridge/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loaded supply sled",
+    "pivot": "ground",
+    "preview": "previews/boxridge/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "540fbab95344203d6876f48ae7677aff0c123e4501066ab6ec3c0aa111794006",
+    "sockets_m": {},
+    "source": "source/boxridge.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "scenery"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

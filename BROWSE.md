@@ -7,13 +7,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [89](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [131](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [139](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [83](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [94](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [141](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [67](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [75](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [38](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [63](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
@@ -215,9 +215,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Courtyard Propagation Fixtures](showcase/potledge-v0.1.0-contact-sheet.png) | [Models](portable/potledge) | [Guide](docs/POTLEDGE.md) |
 | [Cozy Beekeeper Cottage Furniture](showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](portable/honeynook) | [Guide](docs/HONEYNOOK.md) |
 | [Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](portable/waxcote) | [Guide](docs/WAXCOTE.md) |
+| [Cozy Canal Bedroom Furniture](showcase/reedbed-v0.1.0-contact-sheet.png) | [Models](portable/reedbed) | [Guide](docs/REEDBED.md) |
+| [Cozy Canal Lanterns](showcase/nooklamp-v0.1.0-contact-sheet.png) | [Models](portable/nooklamp) | [Guide](docs/NOOKLAMP.md) |
+| [Cozy Canal Row House Fronts](showcase/canalroom-v0.1.0-contact-sheet.png) | [Models](portable/canalroom) | [Guide](docs/CANALROOM.md) |
+| [Cozy Canal Window Seats](showcase/sillseat-v0.1.0-contact-sheet.png) | [Models](portable/sillseat) | [Guide](docs/SILLSEAT.md) |
+| [Cozy Houseboat Cabin Furnishings](showcase/housebarge-v0.1.0-contact-sheet.png) | [Models](portable/housebarge) | [Guide](docs/HOUSEBARGE.md) |
+| [Cozy Laundry and Linen Corners](showcase/linenlock-v0.1.0-contact-sheet.png) | [Models](portable/linenlock) | [Guide](docs/LINENLOCK.md) |
 | [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](portable/thimbleton) | [Guide](docs/THIMBLETON.md) |
 | [Cozy Nordic Fishing Cabins](showcase/redstilt-v0.1.0-contact-sheet.png) | [Models](portable/redstilt) | [Guide](docs/REDSTILT.md) |
+| [Cozy Quayside Gables and Roof Windows](showcase/gablelock-v0.1.0-contact-sheet.png) | [Models](portable/gablelock) | [Guide](docs/GABLELOCK.md) |
 | [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) | [Models](portable/mossden) | [Guide](docs/MOSSDEN.md) |
+| [Cozy Waterside Tea Furniture](showcase/teacockle-v0.1.0-contact-sheet.png) | [Models](portable/teacockle) | [Guide](docs/TEACOCKLE.md) |
 | [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](portable/amberveil) | [Guide](docs/AMBERVEIL.md) |
 | [Desert Terrace Furnishings](showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](portable/sunpalm) | [Guide](docs/SUNPALM.md) |
 | [Desert Wind Tower Modules](showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](portable/siroccourt) | [Guide](docs/SIROCCOURT.md) |
@@ -1076,7 +1084,15 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
 | [Thatching Reed Storage and Loading](showcase/rushbale-v0.1.0-contact-sheet.png) | [Models](portable/rushbale) | [Guide](docs/RUSHBALE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
+| [Voxel Cable Crossings and Ropeways](showcase/ropegrid-v0.1.0-contact-sheet.png) | [Models](portable/ropegrid) | [Guide](docs/ROPEGRID.md) |
 | [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](portable/cycadvale) | [Guide](docs/CYCADVALE.md) |
+| [Voxel Expedition Base Camp Facilities](showcase/gridcamp-v0.1.0-contact-sheet.png) | [Models](portable/gridcamp) | [Guide](docs/GRIDCAMP.md) |
+| [Voxel Expedition Field Supplies](showcase/boxridge-v0.1.0-contact-sheet.png) | [Models](portable/boxridge) | [Guide](docs/BOXRIDGE.md) |
+| [Voxel Expedition Supply Caches](showcase/cellcache-v0.1.0-contact-sheet.png) | [Models](portable/cellcache) | [Guide](docs/CELLCACHE.md) |
+| [Voxel Portable Shelter Equipment](showcase/tentpack-v0.1.0-contact-sheet.png) | [Models](portable/tentpack) | [Guide](docs/TENTPACK.md) |
+| [Voxel Ridge Route Markers](showcase/postridge-v0.1.0-contact-sheet.png) | [Models](portable/postridge) | [Guide](docs/POSTRIDGE.md) |
+| [Voxel Survey Shelter Bays](showcase/surveyhut-v0.1.0-contact-sheet.png) | [Models](portable/surveyhut) | [Guide](docs/SURVEYHUT.md) |
+| [Voxel Trail Survey Instruments](showcase/trailtech-v0.1.0-contact-sheet.png) | [Models](portable/trailtech) | [Guide](docs/TRAILTECH.md) |
 | [Wind Carved Coastal Dune Faces](showcase/sandface-v0.1.0-contact-sheet.png) | [Models](portable/sandface) | [Guide](docs/SANDFACE.md) |
 | [Windfall Barriers and Hanging Limbs](showcase/windthrow-v0.1.0-contact-sheet.png) | [Models](portable/windthrow) | [Guide](docs/WINDTHROW.md) |
 | [Windthrow Root Plates and Soil Profiles](showcase/rootplate-v0.1.0-contact-sheet.png) | [Models](portable/rootplate) | [Guide](docs/ROOTPLATE.md) |

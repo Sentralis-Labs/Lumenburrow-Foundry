@@ -640,6 +640,14 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) · [Models](portable/waxcote) · [Demo](previews/waxcote/waxcote-v0.1.0-preview.png) · [Guide](docs/WAXCOTE.md)
 
+[Cozy Canal Bedroom Furniture](showcase/reedbed-v0.1.0-contact-sheet.png) · [Models](portable/reedbed) · [Demo](previews/reedbed/reedbed-v0.1.0-preview.png) · [Guide](docs/REEDBED.md)
+
+[Cozy Canal Lanterns](showcase/nooklamp-v0.1.0-contact-sheet.png) · [Models](portable/nooklamp) · [Demo](previews/nooklamp/nooklamp-v0.1.0-preview.png) · [Guide](docs/NOOKLAMP.md)
+
+[Cozy Canal Row House Fronts](showcase/canalroom-v0.1.0-contact-sheet.png) · [Models](portable/canalroom) · [Demo](previews/canalroom/canalroom-v0.1.0-preview.png) · [Guide](docs/CANALROOM.md)
+
+[Cozy Canal Window Seats](showcase/sillseat-v0.1.0-contact-sheet.png) · [Models](portable/sillseat) · [Demo](previews/sillseat/sillseat-v0.1.0-preview.png) · [Guide](docs/SILLSEAT.md)
+
 [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) · [Models](portable/purrward) · [Demo](previews/purrward/purrward-v0.1.0-preview.png) · [Guide](docs/PURRWARD.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
@@ -674,7 +682,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Hillside Grape Trellises](showcase/vinebend-v0.1.0-contact-sheet.png) · [Models](portable/vinebend) · [Demo](previews/vinebend/vinebend-v0.1.0-preview.png) · [Guide](docs/VINEBEND.md)
 
+[Cozy Houseboat Cabin Furnishings](showcase/housebarge-v0.1.0-contact-sheet.png) · [Models](portable/housebarge) · [Demo](previews/housebarge/housebarge-v0.1.0-preview.png) · [Guide](docs/HOUSEBARGE.md)
+
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
+
+[Cozy Laundry and Linen Corners](showcase/linenlock-v0.1.0-contact-sheet.png) · [Models](portable/linenlock) · [Demo](previews/linenlock/linenlock-v0.1.0-preview.png) · [Guide](docs/LINENLOCK.md)
 
 [Cozy Lily Pond Bandstand](showcase/lilygig-v0.1.0-contact-sheet.png) · [Models](portable/lilygig) · [Demo](previews/lilygig/lilygig-v0.1.0-preview.png) · [Guide](docs/LILYGIG.md)
 
@@ -694,6 +706,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) · [Models](portable/gourdglow) · [Demo](previews/gourdglow/gourdglow-v0.1.0-preview.png) · [Guide](docs/GOURDGLOW.md)
 
+[Cozy Quayside Gables and Roof Windows](showcase/gablelock-v0.1.0-contact-sheet.png) · [Models](portable/gablelock) · [Demo](previews/gablelock/gablelock-v0.1.0-preview.png) · [Guide](docs/GABLELOCK.md)
+
 [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) · [Models](portable/mossden) · [Demo](previews/mossden/mossden-v0.1.0-preview.png) · [Guide](docs/MOSSDEN.md)
 
 [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
@@ -705,6 +719,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) · [Models](portable/brookpaws) · [Demo](previews/brookpaws/brookpaws-v0.1.0-preview.png) · [Guide](docs/BROOKPAWS.md)
 
 [Cozy Squirrel Canopy](showcase/nutbridge-v0.1.0-contact-sheet.png) · [Models](portable/nutbridge) · [Demo](previews/nutbridge/nutbridge-v0.1.0-preview.png) · [Guide](docs/NUTBRIDGE.md)
+
+[Cozy Waterside Tea Furniture](showcase/teacockle-v0.1.0-contact-sheet.png) · [Models](portable/teacockle) · [Demo](previews/teacockle/teacockle-v0.1.0-preview.png) · [Guide](docs/TEACOCKLE.md)
 
 [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) · [Models](portable/moonbrew) · [Demo](previews/moonbrew/moonbrew-v0.1.0-preview.png) · [Guide](docs/MOONBREW.md)
 
@@ -3066,6 +3082,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Building Site Equipment](showcase/pouryard-v0.1.0-contact-sheet.png) · [Models](portable/pouryard) · [Demo](previews/pouryard/pouryard-v0.1.0-preview.png) · [Guide](docs/POURYARD.md)
 
+[Voxel Cable Crossings and Ropeways](showcase/ropegrid-v0.1.0-contact-sheet.png) · [Models](portable/ropegrid) · [Demo](previews/ropegrid/ropegrid-v0.1.0-preview.png) · [Guide](docs/ROPEGRID.md)
+
 [Voxel Cliff Monastery](showcase/windvow-v0.1.0-contact-sheet.png) · [Models](portable/windvow) · [Demo](previews/windvow/windvow-v0.1.0-preview.png) · [Guide](docs/WINDVOW.md)
 
 [Voxel Clock Tower Modules](showcase/tickspire-v0.1.0-contact-sheet.png) · [Models](portable/tickspire) · [Demo](previews/tickspire/tickspire-v0.1.0-preview.png) · [Guide](docs/TICKSPIRE.md)
@@ -3085,6 +3103,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) · [Models](portable/blockdino) · [Demo](previews/blockdino/blockdino-v0.1.0-preview.png) · [Guide](docs/BLOCKDINO.md)
 
 [Voxel Dojo Modules](showcase/cedarmat-v0.1.0-contact-sheet.png) · [Models](portable/cedarmat) · [Demo](previews/cedarmat/cedarmat-v0.1.0-preview.png) · [Guide](docs/CEDARMAT.md)
+
+[Voxel Expedition Base Camp Facilities](showcase/gridcamp-v0.1.0-contact-sheet.png) · [Models](portable/gridcamp) · [Demo](previews/gridcamp/gridcamp-v0.1.0-preview.png) · [Guide](docs/GRIDCAMP.md)
+
+[Voxel Expedition Field Supplies](showcase/boxridge-v0.1.0-contact-sheet.png) · [Models](portable/boxridge) · [Demo](previews/boxridge/boxridge-v0.1.0-preview.png) · [Guide](docs/BOXRIDGE.md)
+
+[Voxel Expedition Supply Caches](showcase/cellcache-v0.1.0-contact-sheet.png) · [Models](portable/cellcache) · [Demo](previews/cellcache/cellcache-v0.1.0-preview.png) · [Guide](docs/CELLCACHE.md)
 
 [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) · [Models](portable/windcrew) · [Demo](previews/windcrew/windcrew-v0.1.0-preview.png) · [Guide](docs/WINDCREW.md)
 
@@ -3114,9 +3138,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Owl Guards](showcase/hootwatch-v0.1.0-contact-sheet.png) · [Models](portable/hootwatch) · [Demo](previews/hootwatch/hootwatch-v0.1.0-preview.png) · [Guide](docs/HOOTWATCH.md)
 
+[Voxel Portable Shelter Equipment](showcase/tentpack-v0.1.0-contact-sheet.png) · [Models](portable/tentpack) · [Demo](previews/tentpack/tentpack-v0.1.0-preview.png) · [Guide](docs/TENTPACK.md)
+
 [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
 
 [Voxel Reclamation Machinery](showcase/ramworks-v0.1.0-contact-sheet.png) · [Models](portable/ramworks) · [Demo](previews/ramworks/ramworks-v0.1.0-preview.png) · [Guide](docs/RAMWORKS.md)
+
+[Voxel Ridge Route Markers](showcase/postridge-v0.1.0-contact-sheet.png) · [Models](portable/postridge) · [Demo](previews/postridge/postridge-v0.1.0-preview.png) · [Guide](docs/POSTRIDGE.md)
 
 [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) · [Models](portable/runehall) · [Demo](previews/runehall/runehall-v0.1.0-preview.png) · [Guide](docs/RUNEHALL.md)
 
@@ -3135,6 +3163,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Snow Groomers and Sleds](showcase/powdertread-v0.1.0-contact-sheet.png) · [Models](portable/powdertread) · [Demo](previews/powdertread/powdertread-v0.1.0-preview.png) · [Guide](docs/POWDERTREAD.md)
 
 [Voxel Sunken City](showcase/brinegrid-v0.1.0-contact-sheet.png) · [Models](portable/brinegrid) · [Demo](previews/brinegrid/brinegrid-v0.1.0-preview.png) · [Guide](docs/BRINEGRID.md)
+
+[Voxel Survey Shelter Bays](showcase/surveyhut-v0.1.0-contact-sheet.png) · [Models](portable/surveyhut) · [Demo](previews/surveyhut/surveyhut-v0.1.0-preview.png) · [Guide](docs/SURVEYHUT.md)
+
+[Voxel Trail Survey Instruments](showcase/trailtech-v0.1.0-contact-sheet.png) · [Models](portable/trailtech) · [Demo](previews/trailtech/trailtech-v0.1.0-preview.png) · [Guide](docs/TRAILTECH.md)
 
 [Voxel Treetop Fortress](showcase/boughfort-v0.1.0-contact-sheet.png) · [Models](portable/boughfort) · [Demo](previews/boughfort/boughfort-v0.1.0-preview.png) · [Guide](docs/BOUGHFORT.md)
 
