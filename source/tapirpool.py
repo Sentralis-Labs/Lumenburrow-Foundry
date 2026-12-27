@@ -74,7 +74,7 @@ def tapir(pose):
                 knee=x-.069
                 kz=.181
             rod((x,side*.172,z+.036),(knee,fy,kz),.141,brown,7)
-            rod((knee,fy,kz+.033),(foot,fy,top+.078),.091,17,7)
+            rod((knee,fy,kz+.033),(foot,fy,top+.104),.091,17,7)
             pot(foot+.021,fy,top,[(0,.107),(.087,.112),(.138,.072)],16,7)
             for j in (-1,1):
                 box(foot+.111,fy+j*.037,top+.036,.059,.059,.072,19)
