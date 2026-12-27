@@ -49,6 +49,9 @@ jobs:
               mesh.faces.clear()
               p=capture(fn)
               assert len(islands(p))==1,(fn.__name__,islands(p))
+              for axis in (0,1):
+                  assert abs(min(o.bounds[axis][0] for o in p)+1)<.001
+                  assert abs(max(o.bounds[axis][1] for o in p)-1)<.001
           print("Verified connected parts")
           PY
           python3 - <<'PY'
