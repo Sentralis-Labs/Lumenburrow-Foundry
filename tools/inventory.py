@@ -572,6 +572,22 @@ seedvault
 sproutdesk
 sporeglass
 herbchart
+civicrib
+hallporch
+judgebench
+oathseat
+heraldloft
+tollroom
+townseal
+ritualrail
+cliffhex
+stairhex
+sailhex
+cranehex
+nethex
+lamphex
+cliffmill
+hexboatyard
 snowlab
 galeprobe
 grainhex
@@ -1219,6 +1235,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "hexboatyard": ("hexboatyard.json", "0.1.0"),
+    "cliffmill": ("cliffmill.json", "0.1.0"),
+    "lamphex": ("lamphex.json", "0.1.0"),
+    "nethex": ("nethex.json", "0.1.0"),
+    "cranehex": ("cranehex.json", "0.1.0"),
+    "sailhex": ("sailhex.json", "0.1.0"),
+    "stairhex": ("stairhex.json", "0.1.0"),
+    "cliffhex": ("cliffhex.json", "0.1.0"),
+    "ritualrail": ("ritualrail.json", "0.1.0"),
+    "townseal": ("townseal.json", "0.1.0"),
+    "tollroom": ("tollroom.json", "0.1.0"),
+    "heraldloft": ("heraldloft.json", "0.1.0"),
+    "oathseat": ("oathseat.json", "0.1.0"),
+    "judgebench": ("judgebench.json", "0.1.0"),
+    "hallporch": ("hallporch.json", "0.1.0"),
+    "civicrib": ("civicrib.json", "0.1.0"),
     "herbchart": ("herbchart.json", "0.1.0"),
     "sporeglass": ("sporeglass.json", "0.1.0"),
     "sproutdesk": ("sproutdesk.json", "0.1.0"),

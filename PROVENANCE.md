@@ -1135,3 +1135,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Enchanted Seed Loan Desks | source/sproutdesk.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
 | Enchanted Pollen Observatories | source/sporeglass.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
 | Magical Herbarium and Botanical Diagrams | source/herbchart.py, source/mesh.py | Original AI-assisted fantasy botanical laboratory props. No third-party material. |
+| Gothic Council Ribs and Ceiling Bays | source/civicrib.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Civic Portals and Public Stair Porches | source/hallporch.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Judicial Benches and Witness Stands | source/judgebench.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Oath Chairs and Court Seating | source/oathseat.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Herald Galleries | source/heraldloft.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Civic Clockwork | source/tollroom.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Charter and Seal Ceremony Furnishings | source/townseal.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Gothic Processional Rails and Dividers | source/ritualrail.py, source/mesh.py | Original AI-assisted gothic civic halls and ceremonial furniture. No third-party material. |
+| Miniature Port Cliff Neighborhoods | source/cliffhex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Coastal Stairs and Bluff Lifts | source/stairhex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Canvas Lofts and Sailyards | source/sailhex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Harbor Cranes and Landings | source/cranehex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Fishing Yards and Markets | source/nethex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Coastal Beacons | source/lamphex.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Tide Mills and Waterfront Industry | source/cliffmill.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |
+| Miniature Shipwright Slips and Boatyards | source/hexboatyard.py, source/mesh.py | Original AI-assisted miniature cliff town harbors. No third-party material. |

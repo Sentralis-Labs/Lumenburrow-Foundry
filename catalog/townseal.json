@@ -1,0 +1,570 @@
+{
+  "townseal.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7915,
+        0.0,
+        -0.441
+      ],
+      [
+        0.7915,
+        2.36,
+        0.441
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.145,
+          0
+        ],
+        "size": [
+          1.56,
+          2.29,
+          0.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Proclamation shrine from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.583,
+      2.36,
+      0.882
+    ],
+    "file": "portable/townseal/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Proclamation shrine",
+    "pivot": "ground",
+    "preview": "previews/townseal/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "86a8c0b35aa3e3c14beb3652614a2bca72fee677842e695629e4f4e61dccdc9a",
+    "sockets_m": {},
+    "source": "source/townseal.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.casket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7415,
+        0.0,
+        -0.4195
+      ],
+      [
+        0.7415,
+        1.367,
+        0.463
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.63,
+          0
+        ],
+        "size": [
+          1.47,
+          1.26,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Charter strongbox from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.483,
+      1.367,
+      0.8825
+    ],
+    "file": "portable/townseal/casket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Charter strongbox",
+    "pivot": "ground",
+    "preview": "previews/townseal/casket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dab86cbda54dc553b43f69fa94236a5ddebb8342b3d85f081f745dc4b4605d74",
+    "sockets_m": {},
+    "source": "source/townseal.py#casket",
+    "style": "stylized-low-poly",
+    "subcategory": "casket",
+    "tags": [
+      "coffer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.hanging": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.891,
+        0.0,
+        -0.318
+      ],
+      [
+        0.891,
+        2.147,
+        0.318
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.015,
+          0
+        ],
+        "size": [
+          1.74,
+          2.03,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seal ribbon standard from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.782,
+      2.147,
+      0.636
+    ],
+    "file": "portable/townseal/hanging.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seal ribbon standard",
+    "pivot": "ground",
+    "preview": "previews/townseal/hanging.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79201547b406fcfeed8e46346f8e3fca2618af012b1ac37b1914396d0ed5fdf1",
+    "sockets_m": {},
+    "source": "source/townseal.py#hanging",
+    "style": "stylized-low-poly",
+    "subcategory": "hanging",
+    "tags": [
+      "insignia"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.regalia": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.772,
+        0,
+        -0.772
+      ],
+      [
+        0.772,
+        1.28,
+        0.772
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.63,
+          0
+        ],
+        "size": [
+          1.35,
+          1.26,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Civic mace cushion from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.544,
+      1.28,
+      1.544
+    ],
+    "file": "portable/townseal/regalia.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Civic mace cushion",
+    "pivot": "ground",
+    "preview": "previews/townseal/regalia.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7811fa4d4f5bb8df95c65d2da2577b1ec6ab2feab0ce1728c687e9618440b72e",
+    "sockets_m": {},
+    "source": "source/townseal.py#regalia",
+    "style": "stylized-low-poly",
+    "subcategory": "regalia",
+    "tags": [
+      "mace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.537,
+        0,
+        -0.537
+      ],
+      [
+        0.537,
+        1.488,
+        0.537
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          0.99,
+          1.41,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scroll muster rack from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.074,
+      1.488,
+      1.074
+    ],
+    "file": "portable/townseal/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scroll muster rack",
+    "pivot": "ground",
+    "preview": "previews/townseal/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48d08b1a833ebe4ab3db5645d9e6ed0a1503ce1d4b89e7320b1183069bd7a724",
+    "sockets_m": {},
+    "source": "source/townseal.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "ledger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.stamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.586,
+        0,
+        -0.572
+      ],
+      [
+        0.586,
+        2.05,
+        0.572
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.975,
+          0
+        ],
+        "size": [
+          1.05,
+          1.95,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Charter seal screw from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.172,
+      2.05,
+      1.144
+    ],
+    "file": "portable/townseal/stamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Charter seal screw",
+    "pivot": "ground",
+    "preview": "previews/townseal/stamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d58923c7e9cd2e45e6c1264500c3be25234fb9f052403da4bec482a908a0be0a",
+    "sockets_m": {},
+    "source": "source/townseal.py#stamp",
+    "style": "stylized-low-poly",
+    "subcategory": "stamp",
+    "tags": [
+      "press"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.wax": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.66891,
+        0,
+        -0.436
+      ],
+      [
+        0.66891,
+        1.465,
+        0.436
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.715,
+          0
+        ],
+        "size": [
+          1.09,
+          1.43,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wax melting bowl from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.33782,
+      1.465,
+      0.872
+    ],
+    "file": "portable/townseal/wax.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wax melting bowl",
+    "pivot": "ground",
+    "preview": "previews/townseal/wax.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2276fe0a47567360c0f1aea9cf460e67bd02af03afc2f4b1a060abd9538fcf9e",
+    "sockets_m": {},
+    "source": "source/townseal.py#wax",
+    "style": "stylized-low-poly",
+    "subcategory": "wax",
+    "tags": [
+      "seal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "townseal.writ": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7565,
+        0,
+        -0.661
+      ],
+      [
+        0.7565,
+        1.25652,
+        0.663
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          1.51,
+          1.24,
+          0.95
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Decree signing table from Gothic Charter and Seal Ceremony Furnishings",
+    "dimensions_m": [
+      1.513,
+      1.25652,
+      1.324
+    ],
+    "file": "portable/townseal/writ.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Decree signing table",
+    "pivot": "ground",
+    "preview": "previews/townseal/writ.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a863a350ae906e4362363adc6bf8029adc6345184a08e66886d0c725b03226ab",
+    "sockets_m": {},
+    "source": "source/townseal.py#writ",
+    "style": "stylized-low-poly",
+    "subcategory": "writ",
+    "tags": [
+      "writ"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

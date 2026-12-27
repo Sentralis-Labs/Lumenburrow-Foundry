@@ -1,0 +1,571 @@
+{
+  "oathseat.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6095,
+        0.0,
+        -0.4685
+      ],
+      [
+        0.6095,
+        2.88291,
+        0.4685
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.159,
+          0
+        ],
+        "size": [
+          1.026,
+          2.318,
+          0.784
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopied tribunal chair from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      1.219,
+      2.88291,
+      0.937
+    ],
+    "file": "portable/oathseat/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopied tribunal chair",
+    "pivot": "ground",
+    "preview": "previews/oathseat/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6804d13b3832d8a892efd4f5d110d7a3ccba806c194c3a13f21aa6bc05f2cc9",
+    "sockets_m": {},
+    "source": "source/oathseat.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.crescent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.707,
+        0.0,
+        -0.402
+      ],
+      [
+        0.707,
+        1.327,
+        0.3605
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.559,
+          0
+        ],
+        "size": [
+          1.338,
+          1.118,
+          0.671
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved hearing settle from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      1.414,
+      1.327,
+      0.7625
+    ],
+    "file": "portable/oathseat/crescent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved hearing settle",
+    "pivot": "ground",
+    "preview": "previews/oathseat/crescent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d444f6405d012f0882ee99c455f7cc67213d88d095cf9cc117c3000e61f4ab6",
+    "sockets_m": {},
+    "source": "source/oathseat.py#crescent",
+    "style": "stylized-low-poly",
+    "subcategory": "crescent",
+    "tags": [
+      "stepped"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.folding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.539,
+        0.0,
+        -0.4645
+      ],
+      [
+        0.54,
+        0.8075,
+        0.4645
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.367,
+          0
+        ],
+        "size": [
+          0.941,
+          0.734,
+          0.816
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding court seat from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      1.079,
+      0.8075,
+      0.929
+    ],
+    "file": "portable/oathseat/folding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding court seat",
+    "pivot": "ground",
+    "preview": "previews/oathseat/folding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81a2dfb9c452b2986c45baf848540d850b4a6e88a8f150784d1ed4f19b558b6d",
+    "sockets_m": {},
+    "source": "source/oathseat.py#folding",
+    "style": "stylized-low-poly",
+    "subcategory": "folding",
+    "tags": [
+      "scissor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.oath": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.517,
+        0.0,
+        -0.40806
+      ],
+      [
+        0.517,
+        2.01,
+        0.3605
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8915,
+          0
+        ],
+        "size": [
+          0.903,
+          1.783,
+          0.673
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oath chair from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      1.034,
+      2.01,
+      0.76856
+    ],
+    "file": "portable/oathseat/oath.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oath chair",
+    "pivot": "ground",
+    "preview": "previews/oathseat/oath.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6abb67b9ce222452a3968e0f6af407f8417d1cdae419ce70c926c055a11ceb1",
+    "sockets_m": {},
+    "source": "source/oathseat.py#oath",
+    "style": "stylized-low-poly",
+    "subcategory": "oath",
+    "tags": [
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.191,
+        0.0,
+        -0.379
+      ],
+      [
+        1.191,
+        1.3315,
+        0.364
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6335,
+          0
+        ],
+        "size": [
+          2.31,
+          1.267,
+          0.668
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Divided assessors bench from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      2.382,
+      1.3315,
+      0.743
+    ],
+    "file": "portable/oathseat/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Divided assessors bench",
+    "pivot": "ground",
+    "preview": "previews/oathseat/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84d3f723f805e3039b9b3e441a11448c3f88ffb47b78f57f381f0b9f44e6b4cb",
+    "sockets_m": {},
+    "source": "source/oathseat.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "three",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.pew": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.299,
+        0.0,
+        -0.3775
+      ],
+      [
+        1.299,
+        1.33,
+        0.3775
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.582,
+          0
+        ],
+        "size": [
+          2.412,
+          1.164,
+          0.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Public hearing pew from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      2.598,
+      1.33,
+      0.755
+    ],
+    "file": "portable/oathseat/pew.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Public hearing pew",
+    "pivot": "ground",
+    "preview": "previews/oathseat/pew.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "341d123fe5f31230a46bb426c2f8a6b056caf90232dbafd27963dfce51bae0d4",
+    "sockets_m": {},
+    "source": "source/oathseat.py#pew",
+    "style": "stylized-low-poly",
+    "subcategory": "pew",
+    "tags": [
+      "finials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.recorder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4215,
+        0.0,
+        -0.378
+      ],
+      [
+        0.6995,
+        1.4115,
+        0.613
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.614,
+          0
+        ],
+        "size": [
+          0.909,
+          1.228,
+          0.787
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Elevated recorder chair from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      1.121,
+      1.4115,
+      0.991
+    ],
+    "file": "portable/oathseat/recorder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Elevated recorder chair",
+    "pivot": "ground",
+    "preview": "previews/oathseat/recorder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b871058cf7bbc1963706a7514dffb86734289063cde11312d210f772189c5872",
+    "sockets_m": {},
+    "source": "source/oathseat.py#recorder",
+    "style": "stylized-low-poly",
+    "subcategory": "recorder",
+    "tags": [
+      "tablet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oathseat.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.497,
+        0,
+        -0.497
+      ],
+      [
+        0.497,
+        0.806,
+        0.497
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3955,
+          0
+        ],
+        "size": [
+          0.831,
+          0.791,
+          0.826
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Court messenger stool from Gothic Oath Chairs and Court Seating",
+    "dimensions_m": [
+      0.994,
+      0.806,
+      0.994
+    ],
+    "file": "portable/oathseat/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Court messenger stool",
+    "pivot": "ground",
+    "preview": "previews/oathseat/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc32629212242101a29b567550d8976731006de1b10e0a94cd2dae1f8304a4e5",
+    "sockets_m": {},
+    "source": "source/oathseat.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "round"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "seating"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

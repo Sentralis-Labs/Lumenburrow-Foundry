@@ -1,0 +1,572 @@
+{
+  "judgebench.boxstand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.896,
+        0.0,
+        -0.7955
+      ],
+      [
+        0.896,
+        1.2435,
+        0.86
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5835,
+          0
+        ],
+        "size": [
+          1.71,
+          1.167,
+          1.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open witness box from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      1.792,
+      1.2435,
+      1.6555
+    ],
+    "file": "portable/judgebench/boxstand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open witness box",
+    "pivot": "ground",
+    "preview": "previews/judgebench/boxstand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88f698c687c2fd37b58ed958ddb89e0134ecdbc26a6f64581ce2f6782b6eb876",
+    "sockets_m": {},
+    "source": "source/judgebench.py#boxstand",
+    "style": "stylized-low-poly",
+    "subcategory": "boxstand",
+    "tags": [
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.clerk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.234,
+        0.0,
+        -0.539
+      ],
+      [
+        1.234,
+        1.735,
+        0.5735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7435,
+          0
+        ],
+        "size": [
+          2.362,
+          1.487,
+          1.026
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Docket bench from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      2.468,
+      1.735,
+      1.1125
+    ],
+    "file": "portable/judgebench/clerk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Docket bench",
+    "pivot": "ground",
+    "preview": "previews/judgebench/clerk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cb6884f266ce9204ae3962b8c94e263b9e442750bebc5260b28ccd3ace6b743",
+    "sockets_m": {},
+    "source": "source/judgebench.py#clerk",
+    "style": "stylized-low-poly",
+    "subcategory": "clerk",
+    "tags": [
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.counsel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.234,
+        0.0,
+        -0.5295
+      ],
+      [
+        1.234,
+        1.41891,
+        0.5735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6435,
+          0
+        ],
+        "size": [
+          2.349,
+          1.287,
+          0.973
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired counsel bench from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      2.468,
+      1.41891,
+      1.103
+    ],
+    "file": "portable/judgebench/counsel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired counsel bench",
+    "pivot": "ground",
+    "preview": "previews/judgebench/counsel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "168abbd356448322797baf2965999e3b1f22b325a90b1500868c4506417c47e8",
+    "sockets_m": {},
+    "source": "source/judgebench.py#counsel",
+    "style": "stylized-low-poly",
+    "subcategory": "counsel",
+    "tags": [
+      "sloping",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.judge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.234,
+        0.0,
+        -0.5295
+      ],
+      [
+        1.234,
+        1.602,
+        0.5735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6215,
+          0
+        ],
+        "size": [
+          2.346,
+          1.243,
+          0.987
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High judicial bench from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      2.468,
+      1.602,
+      1.103
+    ],
+    "file": "portable/judgebench/judge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High judicial bench",
+    "pivot": "ground",
+    "preview": "previews/judgebench/judge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b08f6d0efbd3674b8382c4b57be7c047fa2c04046ed83f609b611778fba3936a",
+    "sockets_m": {},
+    "source": "source/judgebench.py#judge",
+    "style": "stylized-low-poly",
+    "subcategory": "judge",
+    "tags": [
+      "three",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.lectern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -0.465
+      ],
+      [
+        0.72,
+        1.2485,
+        0.465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.606,
+          0
+        ],
+        "size": [
+          1.231,
+          1.212,
+          0.883
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Declaration lectern from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      1.44,
+      1.2485,
+      0.93
+    ],
+    "file": "portable/judgebench/lectern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Declaration lectern",
+    "pivot": "ground",
+    "preview": "previews/judgebench/lectern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a37181a9af468f4c4cbc6cad587e62b8126d2079603f31e0108d0a0c64c702b9",
+    "sockets_m": {},
+    "source": "source/judgebench.py#lectern",
+    "style": "stylized-low-poly",
+    "subcategory": "lectern",
+    "tags": [
+      "columns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9772,
+        0.0,
+        -0.7955
+      ],
+      [
+        0.9772,
+        2.76202,
+        0.86
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0755,
+          0
+        ],
+        "size": [
+          1.756,
+          2.151,
+          1.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Screened testimony box from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      1.9544,
+      2.76202,
+      1.6555
+    ],
+    "file": "portable/judgebench/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Screened testimony box",
+    "pivot": "ground",
+    "preview": "previews/judgebench/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25e396b6b8911c12f51e086790853e328b5d79076f63d2d23b9df348e5516b96",
+    "sockets_m": {},
+    "source": "source/judgebench.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "privacy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.766,
+        0,
+        -0.766
+      ],
+      [
+        0.766,
+        1.163,
+        0.766
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.558,
+          0
+        ],
+        "size": [
+          1.121,
+          1.116,
+          1.124
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Octagonal witness podium from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      1.532,
+      1.163,
+      1.532
+    ],
+    "file": "portable/judgebench/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Octagonal witness podium",
+    "pivot": "ground",
+    "preview": "previews/judgebench/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ade97f2959c1d6d6c53961a9d71b4f6ec51ed2020d574ff97b5c4a2117b0e550",
+    "sockets_m": {},
+    "source": "source/judgebench.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "plinth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "judgebench.wing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.286,
+        0.0,
+        -0.8865
+      ],
+      [
+        1.286,
+        2.029,
+        0.5735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.711,
+          0
+        ],
+        "size": [
+          2.428,
+          1.422,
+          1.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tribunal return bench from Gothic Judicial Benches and Witness Stands",
+    "dimensions_m": [
+      2.572,
+      2.029,
+      1.46
+    ],
+    "file": "portable/judgebench/wing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tribunal return bench",
+    "pivot": "ground",
+    "preview": "previews/judgebench/wing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a8855d96f5089c696eb2440977e19efa206d0179e19b5707f2c7a5cf4d91529",
+    "sockets_m": {},
+    "source": "source/judgebench.py#wing",
+    "style": "stylized-low-poly",
+    "subcategory": "wing",
+    "tags": [
+      "finials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "court",
+      "tribunal"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

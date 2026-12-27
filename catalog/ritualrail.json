@@ -1,0 +1,618 @@
+{
+  "ritualrail.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        3.145,
+        0.279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.116,
+          1.19,
+          0
+        ],
+        "size": [
+          0.768,
+          2.38,
+          0.358
+        ]
+      },
+      {
+        "center": [
+          1.116,
+          1.19,
+          0
+        ],
+        "size": [
+          0.768,
+          2.38,
+          0.358
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.534,
+          0
+        ],
+        "size": [
+          1.49,
+          0.564,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five finial entrance from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      3.145,
+      0.4945
+    ],
+    "file": "portable/ritualrail/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five finial entrance",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6d36f0261a4813e93d025bddf02c204a8310cfa889050fd94366ac7835c31fe",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "court"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.hymn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        1.822,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          3,
+          1.7,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spired choir screen from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      1.822,
+      0.431
+    ],
+    "file": "portable/ritualrail/hymn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spired choir screen",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/hymn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bfe82901117010f09d66ac600887d98cbf71c38495226c7fd0bbc710ebd5631",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#hymn",
+    "style": "stylized-low-poly",
+    "subcategory": "hymn",
+    "tags": [
+      "spike"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.lamps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.221
+      ],
+      [
+        1.5,
+        1.856,
+        0.221
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.87,
+          0
+        ],
+        "size": [
+          3,
+          1.74,
+          0.33
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Votive lamp divider from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      1.856,
+      0.442
+    ],
+    "file": "portable/ritualrail/lamps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Votive lamp divider",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ac8052e965cb73518c177d22764638d33f22186338761270acf583d32a6bc3ca",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#lamps",
+    "style": "stylized-low-poly",
+    "subcategory": "lamps",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.panels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        1.563,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          3,
+          1.09,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garnet inlay balusters from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      1.563,
+      0.431
+    ],
+    "file": "portable/ritualrail/panels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garnet inlay balusters",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/panels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4155fac8092f3a5f75d9b9c437621167606d5ed6353a8e842d4bb447278666ee",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#panels",
+    "style": "stylized-low-poly",
+    "subcategory": "panels",
+    "tags": [
+      "gem"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        2.92744,
+        0.243
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.116,
+          1.19,
+          0
+        ],
+        "size": [
+          0.768,
+          2.38,
+          0.358
+        ]
+      },
+      {
+        "center": [
+          1.116,
+          1.19,
+          0
+        ],
+        "size": [
+          0.768,
+          2.38,
+          0.358
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.534,
+          0
+        ],
+        "size": [
+          1.49,
+          0.564,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pointed aisle gate from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      2.92744,
+      0.4585
+    ],
+    "file": "portable/ritualrail/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pointed aisle gate",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a442adaf41913283dad6ba08ec882b6222dba0d7d339e69b5ab13469e524b6c6",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        2.527,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.055,
+          0
+        ],
+        "size": [
+          3,
+          2.11,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin banner partition from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      2.527,
+      0.431
+    ],
+    "file": "portable/ritualrail/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin banner partition",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63105a7ce50cc079f297d7785eae374485410ecdc7bf97b3b9cc443311b78837",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.tracery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        1.563,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          3,
+          1.09,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone knot rail from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      1.563,
+      0.431
+    ],
+    "file": "portable/ritualrail/tracery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone knot rail",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/tracery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3818911b81f1a4c66c726c00efe95209d18803b1e33104a90febfce46af621dd",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#tracery",
+    "style": "stylized-low-poly",
+    "subcategory": "tracery",
+    "tags": [
+      "weave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ritualrail.velvet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2155
+      ],
+      [
+        1.5,
+        1.563,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          3,
+          1.09,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet swag barrier from Gothic Processional Rails and Dividers",
+    "dimensions_m": [
+      3.0,
+      1.563,
+      0.431
+    ],
+    "file": "portable/ritualrail/velvet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet swag barrier",
+    "pivot": "ground",
+    "preview": "previews/ritualrail/velvet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97fc429a113d15ef79c4da5fc2a9d0bd5ef392f5b0acf0db1811a36ce6c85a78",
+    "sockets_m": {},
+    "source": "source/ritualrail.py#velvet",
+    "style": "stylized-low-poly",
+    "subcategory": "velvet",
+    "tags": [
+      "cord"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "civic",
+      "scenery"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

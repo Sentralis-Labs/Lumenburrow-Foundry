@@ -1192,11 +1192,23 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Cartographer Furniture](showcase/quillchart-v0.1.0-contact-sheet.png) · [Models](portable/quillchart) · [Demo](previews/quillchart/quillchart-v0.1.0-preview.png) · [Guide](docs/QUILLCHART.md)
 
+[Gothic Charter and Seal Ceremony Furnishings](showcase/townseal-v0.1.0-contact-sheet.png) · [Models](portable/townseal) · [Demo](previews/townseal/townseal-v0.1.0-preview.png) · [Guide](docs/TOWNSEAL.md)
+
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
+
+[Gothic Civic Clockwork](showcase/tollroom-v0.1.0-contact-sheet.png) · [Models](portable/tollroom) · [Demo](previews/tollroom/tollroom-v0.1.0-preview.png) · [Guide](docs/TOLLROOM.md)
+
+[Gothic Civic Portals and Public Stair Porches](showcase/hallporch-v0.1.0-contact-sheet.png) · [Models](portable/hallporch) · [Demo](previews/hallporch/hallporch-v0.1.0-preview.png) · [Guide](docs/HALLPORCH.md)
+
+[Gothic Council Ribs and Ceiling Bays](showcase/civicrib-v0.1.0-contact-sheet.png) · [Models](portable/civicrib) · [Demo](previews/civicrib/civicrib-v0.1.0-preview.png) · [Guide](docs/CIVICRIB.md)
 
 [Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) · [Models](portable/tidevault) · [Demo](previews/tidevault/tidevault-v0.1.0-preview.png) · [Guide](docs/TIDEVAULT.md)
 
 [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) · [Tiles](portable/abbeyclay) · [Godot render](previews/abbeyclay/abbeyclay-v0.1.0-showcase.png) · [Setup](docs/ABBEYCLAY.md)
+
+[Gothic Herald Galleries](showcase/heraldloft-v0.1.0-contact-sheet.png) · [Models](portable/heraldloft) · [Demo](previews/heraldloft/heraldloft-v0.1.0-preview.png) · [Guide](docs/HERALDLOFT.md)
+
+[Gothic Judicial Benches and Witness Stands](showcase/judgebench-v0.1.0-contact-sheet.png) · [Models](portable/judgebench) · [Demo](previews/judgebench/judgebench-v0.1.0-preview.png) · [Guide](docs/JUDGEBENCH.md)
 
 [Gothic Masked Dancers](showcase/velvetstep-v0.1.0-contact-sheet.png) · [Models](portable/velvetstep) · [Demo](previews/velvetstep/velvetstep-v0.1.0-preview.png) · [Guide](docs/VELVETSTEP.md)
 
@@ -1207,6 +1219,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) · [Models](portable/nightspire) · [Demo](previews/nightspire/nightspire-v0.1.0-preview.png) · [Guide](docs/NIGHTSPIRE.md)
 
 [Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) · [Models](portable/moonpetal) · [Demo](previews/moonpetal/moonpetal-v0.1.0-preview.png) · [Guide](docs/MOONPETAL.md)
+
+[Gothic Oath Chairs and Court Seating](showcase/oathseat-v0.1.0-contact-sheet.png) · [Models](portable/oathseat) · [Demo](previews/oathseat/oathseat-v0.1.0-preview.png) · [Guide](docs/OATHSEAT.md)
+
+[Gothic Processional Rails and Dividers](showcase/ritualrail-v0.1.0-contact-sheet.png) · [Models](portable/ritualrail) · [Demo](previews/ritualrail/ritualrail-v0.1.0-preview.png) · [Guide](docs/RITUALRAIL.md)
 
 [Gothic Stained Glass Moths](showcase/glassmoth-v0.1.0-contact-sheet.png) · [Models](portable/glassmoth) · [Demo](previews/glassmoth/glassmoth-v0.1.0-preview.png) · [Guide](docs/GLASSMOTH.md)
 
@@ -1702,6 +1718,16 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) · [Sprites](portable/puttshot) · [Godot render](previews/puttshot/puttshot-v0.1.0-showcase.png) · [Setup](docs/PUTTSHOT.md)
 
+[Miniature Canvas Lofts and Sailyards](showcase/sailhex-v0.1.0-contact-sheet.png) · [Models](portable/sailhex) · [Demo](previews/sailhex/sailhex-v0.1.0-preview.png) · [Guide](docs/SAILHEX.md)
+
+[Miniature Coastal Beacons](showcase/lamphex-v0.1.0-contact-sheet.png) · [Models](portable/lamphex) · [Demo](previews/lamphex/lamphex-v0.1.0-preview.png) · [Guide](docs/LAMPHEX.md)
+
+[Miniature Coastal Stairs and Bluff Lifts](showcase/stairhex-v0.1.0-contact-sheet.png) · [Models](portable/stairhex) · [Demo](previews/stairhex/stairhex-v0.1.0-preview.png) · [Guide](docs/STAIRHEX.md)
+
+[Miniature Fishing Yards and Markets](showcase/nethex-v0.1.0-contact-sheet.png) · [Models](portable/nethex) · [Demo](previews/nethex/nethex-v0.1.0-preview.png) · [Guide](docs/NETHEX.md)
+
+[Miniature Harbor Cranes and Landings](showcase/cranehex-v0.1.0-contact-sheet.png) · [Models](portable/cranehex) · [Demo](previews/cranehex/cranehex-v0.1.0-preview.png) · [Guide](docs/CRANEHEX.md)
+
 [Miniature Hill Forts](showcase/keephex-v0.1.0-contact-sheet.png) · [Models](portable/keephex) · [Demo](previews/keephex/keephex-v0.1.0-preview.png) · [Guide](docs/KEEPHEX.md)
 
 [Miniature Kingdom Food Sites](showcase/grainhex-v0.1.0-contact-sheet.png) · [Models](portable/grainhex) · [Demo](previews/grainhex/grainhex-v0.1.0-preview.png) · [Guide](docs/GRAINHEX.md)
@@ -1711,6 +1737,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Miniature Kingdom River Crossings](showcase/riverhex-v0.1.0-contact-sheet.png) · [Models](portable/riverhex) · [Demo](previews/riverhex/riverhex-v0.1.0-preview.png) · [Guide](docs/RIVERHEX.md)
 
 [Miniature Kingdom Trade Sites](showcase/guildhex-v0.1.0-contact-sheet.png) · [Models](portable/guildhex) · [Demo](previews/guildhex/guildhex-v0.1.0-preview.png) · [Guide](docs/GUILDHEX.md)
+
+[Miniature Port Cliff Neighborhoods](showcase/cliffhex-v0.1.0-contact-sheet.png) · [Models](portable/cliffhex) · [Demo](previews/cliffhex/cliffhex-v0.1.0-preview.png) · [Guide](docs/CLIFFHEX.md)
+
+[Miniature Shipwright Slips and Boatyards](showcase/hexboatyard-v0.1.0-contact-sheet.png) · [Models](portable/hexboatyard) · [Demo](previews/hexboatyard/hexboatyard-v0.1.0-preview.png) · [Guide](docs/HEXBOATYARD.md)
+
+[Miniature Tide Mills and Waterfront Industry](showcase/cliffmill-v0.1.0-contact-sheet.png) · [Models](portable/cliffmill) · [Demo](previews/cliffmill/cliffmill-v0.1.0-preview.png) · [Guide](docs/CLIFFMILL.md)
 
 [Mining Logistics Icons](showcase/orehaul-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orehaul) · [Godot render](previews/orehaul/orehaul-v0.1.0-showcase.png) · [Setup](docs/OREHAUL.md)
 

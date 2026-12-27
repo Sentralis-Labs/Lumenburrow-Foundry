@@ -1,0 +1,578 @@
+{
+  "stairhex.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.9885,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4905,
+          0
+        ],
+        "size": [
+          1.032,
+          0.981,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended cargo bucket from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.9885,
+      1.03924
+    ],
+    "file": "portable/stairhex/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended cargo bucket",
+    "pivot": "ground",
+    "preview": "previews/stairhex/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bde6320ef8debae76fae04b701c909d44da1ba166efa53aaf2ebbd5c49af2528",
+    "sockets_m": {},
+    "source": "source/stairhex.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.7885,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.368,
+          0
+        ],
+        "size": [
+          1.032,
+          0.736,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain haul sled from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.7885,
+      1.03924
+    ],
+    "file": "portable/stairhex/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain haul sled",
+    "pivot": "ground",
+    "preview": "previews/stairhex/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "006a31ac6b5e597381b3ca2cc3e780ed848ff2e16ded7c84ed8539055a4325ea",
+    "sockets_m": {},
+    "source": "source/stairhex.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.74246,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.372,
+          0
+        ],
+        "size": [
+          1.032,
+          0.744,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin runner chute from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.74246,
+      1.03924
+    ],
+    "file": "portable/stairhex/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin runner chute",
+    "pivot": "ground",
+    "preview": "previews/stairhex/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e350795b13c06182d8be7bb8dfd57751601f42874b304cdda95a0a662eda76e3",
+    "sockets_m": {},
+    "source": "source/stairhex.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.cleft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.608,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.304,
+          0
+        ],
+        "size": [
+          1.032,
+          0.608,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cleft staircase from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.608,
+      1.03924
+    ],
+    "file": "portable/stairhex/cleft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cleft staircase",
+    "pivot": "ground",
+    "preview": "previews/stairhex/cleft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad87f1909d29b0839115606ac2fb82163f3169a088eb638b33233302bbf2c10f",
+    "sockets_m": {},
+    "source": "source/stairhex.py#cleft",
+    "style": "stylized-low-poly",
+    "subcategory": "cleft",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.elevator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.9115,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.456,
+          0
+        ],
+        "size": [
+          1.032,
+          0.912,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Red hood lift from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.9115,
+      1.03924
+    ],
+    "file": "portable/stairhex/elevator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Red hood lift",
+    "pivot": "ground",
+    "preview": "previews/stairhex/elevator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3cd88268733608cd1ad3eef20d7f9491c591879e6f7544414b401848a319907d",
+    "sockets_m": {},
+    "source": "source/stairhex.py#elevator",
+    "style": "stylized-low-poly",
+    "subcategory": "elevator",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.incline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.866,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.433,
+          0
+        ],
+        "size": [
+          1.032,
+          0.866,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined cabin from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.866,
+      1.03924
+    ],
+    "file": "portable/stairhex/incline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined cabin",
+    "pivot": "ground",
+    "preview": "previews/stairhex/incline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed2575fb343581d062404928a6ee289fadbbe0de2e05b6f5945d11824125f95d",
+    "sockets_m": {},
+    "source": "source/stairhex.py#incline",
+    "style": "stylized-low-poly",
+    "subcategory": "incline",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        1.025,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5125,
+          0
+        ],
+        "size": [
+          1.032,
+          1.025,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round ascent from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      1.025,
+      1.03924
+    ],
+    "file": "portable/stairhex/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round ascent",
+    "pivot": "ground",
+    "preview": "previews/stairhex/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9eb39e2e2a058c05436aee0aa7a538a308d8dfec84dc0387e0c92952562f250",
+    "sockets_m": {},
+    "source": "source/stairhex.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stairhex.switchback": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0,
+        -0.51962
+      ],
+      [
+        0.6,
+        0.79,
+        0.51962
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.364,
+          0
+        ],
+        "size": [
+          1.032,
+          0.728,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding terrace stairs from Miniature Coastal Stairs and Bluff Lifts",
+    "dimensions_m": [
+      1.2,
+      0.79,
+      1.03924
+    ],
+    "file": "portable/stairhex/switchback.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding terrace stairs",
+    "pivot": "ground",
+    "preview": "previews/stairhex/switchback.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5447d6e43057af0edcda39881f8f66e660e8c9ac71db30b3da12b911c4aa057c",
+    "sockets_m": {},
+    "source": "source/stairhex.py#switchback",
+    "style": "stylized-low-poly",
+    "subcategory": "switchback",
+    "tags": [
+      "coastal",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "miniature",
+      "port",
+      "bluff"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

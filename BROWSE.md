@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [89](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [123](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [131](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [83](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [82](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [57](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [68](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [76](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -228,9 +228,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](portable/vaultarch) | [Guide](docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](portable/vitriol) | [Guide](docs/VITRIOL.md) |
 | [Gothic Canal Map House](showcase/quillhouse-v0.1.0-contact-sheet.png) | [Models](portable/quillhouse) | [Guide](docs/QUILLHOUSE.md) |
+| [Gothic Charter and Seal Ceremony Furnishings](showcase/townseal-v0.1.0-contact-sheet.png) | [Models](portable/townseal) | [Guide](docs/TOWNSEAL.md) |
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
+| [Gothic Civic Clockwork](showcase/tollroom-v0.1.0-contact-sheet.png) | [Models](portable/tollroom) | [Guide](docs/TOLLROOM.md) |
+| [Gothic Civic Portals and Public Stair Porches](showcase/hallporch-v0.1.0-contact-sheet.png) | [Models](portable/hallporch) | [Guide](docs/HALLPORCH.md) |
+| [Gothic Council Ribs and Ceiling Bays](showcase/civicrib-v0.1.0-contact-sheet.png) | [Models](portable/civicrib) | [Guide](docs/CIVICRIB.md) |
 | [Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](portable/tidevault) | [Guide](docs/TIDEVAULT.md) |
+| [Gothic Herald Galleries](showcase/heraldloft-v0.1.0-contact-sheet.png) | [Models](portable/heraldloft) | [Guide](docs/HERALDLOFT.md) |
+| [Gothic Judicial Benches and Witness Stands](showcase/judgebench-v0.1.0-contact-sheet.png) | [Models](portable/judgebench) | [Guide](docs/JUDGEBENCH.md) |
 | [Gothic Masquerade Ballroom](showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](portable/masquehall) | [Guide](docs/MASQUEHALL.md) |
+| [Gothic Oath Chairs and Court Seating](showcase/oathseat-v0.1.0-contact-sheet.png) | [Models](portable/oathseat) | [Guide](docs/OATHSEAT.md) |
+| [Gothic Processional Rails and Dividers](showcase/ritualrail-v0.1.0-contact-sheet.png) | [Models](portable/ritualrail) | [Guide](docs/RITUALRAIL.md) |
 | [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
 | [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](portable/thorncourt) | [Guide](docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](portable/vaultsleep) | [Guide](docs/VAULTSLEEP.md) |
@@ -1840,7 +1848,15 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](portable/wickglass) | [Guide](docs/WICKGLASS.md) |
 | [Lobster Fishing Equipment](showcase/mooncreel-v0.1.0-contact-sheet.png) | [Models](portable/mooncreel) | [Guide](docs/MOONCREEL.md) |
 | [Marsh Cargo Landing](showcase/reedquay-v0.1.0-contact-sheet.png) | [Models](portable/reedquay) | [Guide](docs/REEDQUAY.md) |
+| [Miniature Canvas Lofts and Sailyards](showcase/sailhex-v0.1.0-contact-sheet.png) | [Models](portable/sailhex) | [Guide](docs/SAILHEX.md) |
+| [Miniature Coastal Beacons](showcase/lamphex-v0.1.0-contact-sheet.png) | [Models](portable/lamphex) | [Guide](docs/LAMPHEX.md) |
+| [Miniature Coastal Stairs and Bluff Lifts](showcase/stairhex-v0.1.0-contact-sheet.png) | [Models](portable/stairhex) | [Guide](docs/STAIRHEX.md) |
+| [Miniature Fishing Yards and Markets](showcase/nethex-v0.1.0-contact-sheet.png) | [Models](portable/nethex) | [Guide](docs/NETHEX.md) |
+| [Miniature Harbor Cranes and Landings](showcase/cranehex-v0.1.0-contact-sheet.png) | [Models](portable/cranehex) | [Guide](docs/CRANEHEX.md) |
 | [Miniature Kingdom River Crossings](showcase/riverhex-v0.1.0-contact-sheet.png) | [Models](portable/riverhex) | [Guide](docs/RIVERHEX.md) |
+| [Miniature Port Cliff Neighborhoods](showcase/cliffhex-v0.1.0-contact-sheet.png) | [Models](portable/cliffhex) | [Guide](docs/CLIFFHEX.md) |
+| [Miniature Shipwright Slips and Boatyards](showcase/hexboatyard-v0.1.0-contact-sheet.png) | [Models](portable/hexboatyard) | [Guide](docs/HEXBOATYARD.md) |
+| [Miniature Tide Mills and Waterfront Industry](showcase/cliffmill-v0.1.0-contact-sheet.png) | [Models](portable/cliffmill) | [Guide](docs/CLIFFMILL.md) |
 | [Modular Coastal Lighthouse](showcase/gullflare-v0.1.0-contact-sheet.png) | [Models](portable/gullflare) | [Guide](docs/GULLFLARE.md) |
 | [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](portable/cutgalley) | [Guide](docs/CUTGALLEY.md) |
 | [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](portable/brinecot) | [Guide](docs/BRINECOT.md) |
