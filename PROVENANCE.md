@@ -1103,3 +1103,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Reel Storage and Film Inspection | source/filmstore.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
 | Paper Conservation and Drying Fixtures | source/mendpaper.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
 | Document Packet Routing and Dispatch | source/packetline.py, source/mesh.py | Original AI-assisted municipal archive storage, preservation and media handling. No third-party material. |
+| Furniture Frame Clamping and Squaring Benches | source/framejig.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Door Rehanging and Hinge Setting Stations | source/hingevice.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Hardware Bins and Dispensers | source/partswall.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Fastener Sorting Benches | source/boltgrade.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Shoe Fitting and Sole Repair | source/solelast.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Luggage and Zipper Repair | source/zipmend.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Motor Rewinding and Service Fixtures | source/motorcare.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Shaft Alignment and Belt Repair Tools | source/shaftline.py, source/mesh.py | Original AI-assisted local workshop equipment. No third-party material. |
+| Institutional Steamers and Tilting Kettles | source/steamline.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Commercial Broilers and Roasting Stations | source/roastline.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Tray Return and Prewash | source/trayrinse.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Dish Conveyors and Dryers | source/dishbelt.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Blast Chilling and Food Holding | source/cookchill.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Bulk Food Preparation and Portioning | source/prepbank.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Food Dock Crate Exchange | source/cratepass.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |
+| Insulated Meal Dispatch Stations | source/hotroute.py, source/mesh.py | Original AI-assisted commercial kitchen service equipment. No third-party material. |

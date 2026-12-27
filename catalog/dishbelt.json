@@ -1,0 +1,570 @@
+{
+  "dishbelt.air": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.254,
+        0.0,
+        -0.741
+      ],
+      [
+        1.254,
+        2.167,
+        0.719
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0055,
+          0
+        ],
+        "size": [
+          2.408,
+          2.011,
+          1.181
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air knife bridge from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      2.508,
+      2.167,
+      1.46
+    ],
+    "file": "portable/dishbelt/air.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air knife bridge",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/air.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ebd4a08ca0d1f0ee370c9de57a74293391cbf117984b8f307ae812ca7ccaf9a",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#air",
+    "style": "stylized-low-poly",
+    "subcategory": "air",
+    "tags": [
+      "ducts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0495,
+        0.0,
+        -0.6505
+      ],
+      [
+        1.0495,
+        1.83021,
+        0.6505
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6435,
+          0
+        ],
+        "size": [
+          2.007,
+          1.287,
+          1.219
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright draining comb from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      2.099,
+      1.83021,
+      1.301
+    ],
+    "file": "portable/dishbelt/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright draining comb",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a438646be73d37b2f9515ad15f3a98d608457f90c5ab49a3b85a3ab347c3c42d",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8115,
+        0.0,
+        -0.594
+      ],
+      [
+        0.8115,
+        1.8335,
+        0.836
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.869,
+          0
+        ],
+        "size": [
+          1.531,
+          1.738,
+          1.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying blower from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      1.623,
+      1.8335,
+      1.43
+    ],
+    "file": "portable/dishbelt/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying blower",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "568bfda521f7de8ae350010f2e8f4f3af615279b1725d3c5207538ac30675ff7",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "rotor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.254,
+        0.0,
+        -0.763
+      ],
+      [
+        1.254,
+        1.83117,
+        0.771
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7105,
+          0
+        ],
+        "size": [
+          2.356,
+          1.421,
+          1.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rack stop gate from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      2.508,
+      1.83117,
+      1.534
+    ],
+    "file": "portable/dishbelt/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rack stop gate",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dadbc23da51f3a1f6047f439ef9a30294e74568a4a76046dd793e703455bde22",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "fingers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.glasses": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.754,
+        0.0,
+        -0.537
+      ],
+      [
+        0.754,
+        2.054,
+        0.537
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0055,
+          0
+        ],
+        "size": [
+          1.435,
+          2.011,
+          0.979
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inverted cup tower from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      1.508,
+      2.054,
+      1.074
+    ],
+    "file": "portable/dishbelt/glasses.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inverted cup tower",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/glasses.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5680076f02e1680016b97de82ca7f23dc8c07263dc3afd05fc12078088d9b8da",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#glasses",
+    "style": "stylized-low-poly",
+    "subcategory": "glasses",
+    "tags": [
+      "glassware"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.pegs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.254,
+        0.0,
+        -0.6045
+      ],
+      [
+        1.254,
+        1.86386,
+        0.6045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6605,
+          0
+        ],
+        "size": [
+          2.429,
+          1.321,
+          1.103
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peg conveyor from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      2.508,
+      1.86386,
+      1.209
+    ],
+    "file": "portable/dishbelt/pegs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peg conveyor",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/pegs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e21d67dabfc965f0e71dfdb3a89d3b06a1b32829ba564018426cf163b08ffe8e",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#pegs",
+    "style": "stylized-low-poly",
+    "subcategory": "pegs",
+    "tags": [
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.254,
+        0.0,
+        -0.647
+      ],
+      [
+        1.254,
+        2.269,
+        0.73
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9605,
+          0
+        ],
+        "size": [
+          2.334,
+          1.921,
+          1.144
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dishwasher tunnel from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      2.508,
+      2.269,
+      1.377
+    ],
+    "file": "portable/dishbelt/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dishwasher tunnel",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "078a62cc1165ef548654f5417994091183540d3f7b958af5956efa5e66da25b6",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "hood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dishbelt.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.948,
+        0,
+        -0.92423
+      ],
+      [
+        0.948,
+        1.252,
+        0.92423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.584,
+          0
+        ],
+        "size": [
+          1.731,
+          1.168,
+          1.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turntable rollers from Dish Conveyors and Dryers",
+    "dimensions_m": [
+      1.896,
+      1.252,
+      1.84846
+    ],
+    "file": "portable/dishbelt/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turntable rollers",
+    "pivot": "ground",
+    "preview": "previews/dishbelt/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba428bb80aba6041cc030eb685431360e81265d19f7120fbe8b723e2fca4d3ba",
+    "sockets_m": {},
+    "source": "source/dishbelt.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "radial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "conveyor",
+      "drying"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

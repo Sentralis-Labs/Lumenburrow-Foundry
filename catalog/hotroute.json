@@ -1,0 +1,570 @@
+{
+  "hotroute.cubby": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7865,
+        0.0,
+        -0.379
+      ],
+      [
+        0.7865,
+        1.986,
+        0.4065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          1.56,
+          1.97,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meal pickup cubbies from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      1.573,
+      1.986,
+      0.7855
+    ],
+    "file": "portable/hotroute/cubby.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meal pickup cubbies",
+    "pivot": "ground",
+    "preview": "previews/hotroute/cubby.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2224e818fdab0ed5fa67c9d61ad85bec1d53d3a319270518c48c94e4a4bce028",
+    "sockets_m": {},
+    "source": "source/hotroute.py#cubby",
+    "style": "stylized-low-poly",
+    "subcategory": "cubby",
+    "tags": [
+      "lockers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0.0,
+        -0.4565
+      ],
+      [
+        0.681,
+        1.566,
+        0.4565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.36,
+          1.56,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Order check portal from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      1.362,
+      1.566,
+      0.913
+    ],
+    "file": "portable/hotroute/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Order check portal",
+    "pivot": "ground",
+    "preview": "previews/hotroute/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a4f970f9268c1781281ae5e2b6e50eb73b8364db52e9ac62a4fe3b46007318a",
+    "sockets_m": {},
+    "source": "source/hotroute.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "scanner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.hotpass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0935,
+        0.0,
+        -0.4255
+      ],
+      [
+        1.0935,
+        1.8225,
+        0.405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.905,
+          0
+        ],
+        "size": [
+          2.16,
+          1.81,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heat lamp dispatch pass from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      2.187,
+      1.8225,
+      0.8305
+    ],
+    "file": "portable/hotroute/hotpass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heat lamp dispatch pass",
+    "pivot": "ground",
+    "preview": "previews/hotroute/hotpass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24c8b91d517bf88166928f498d9cb1fe38d83b666035902a55544337c005fcab",
+    "sockets_m": {},
+    "source": "source/hotroute.py#hotpass",
+    "style": "stylized-low-poly",
+    "subcategory": "hotpass",
+    "tags": [
+      "service"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.448,
+        0.0,
+        -0.379
+      ],
+      [
+        0.448,
+        1.302,
+        0.379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          0.88,
+          1.29,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable soup carrier from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      0.896,
+      1.302,
+      0.758
+    ],
+    "file": "portable/hotroute/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable soup carrier",
+    "pivot": "ground",
+    "preview": "previews/hotroute/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a203280325effe1310c4a2c4752b91a3e6f89e2c1b28aef16704c401367d094",
+    "sockets_m": {},
+    "source": "source/hotroute.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "urn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.958,
+        0.0,
+        -0.393
+      ],
+      [
+        0.958,
+        1.216,
+        0.393
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.595,
+          0
+        ],
+        "size": [
+          1.87,
+          1.19,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lid return platform from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      1.916,
+      1.216,
+      0.786
+    ],
+    "file": "portable/hotroute/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lid return platform",
+    "pivot": "ground",
+    "preview": "previews/hotroute/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc1a206047bf48a0ef6c6250ea215e8a27dd5bac5dc81f8e1128272c27f0b178",
+    "sockets_m": {},
+    "source": "source/hotroute.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.pack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3045,
+        0.0,
+        -0.326
+      ],
+      [
+        0.3045,
+        0.815,
+        0.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.6,
+          0.81,
+          0.65
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double meal backpack from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      0.609,
+      0.815,
+      0.683
+    ],
+    "file": "portable/hotroute/pack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double meal backpack",
+    "pivot": "ground",
+    "preview": "previews/hotroute/pack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b676f14d023bb0ffaec2e0e6043a24c7181ff0c7b2ab8d29c7bc1d988f622db",
+    "sockets_m": {},
+    "source": "source/hotroute.py#pack",
+    "style": "stylized-low-poly",
+    "subcategory": "pack",
+    "tags": [
+      "courier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9355,
+        0.0,
+        -0.449
+      ],
+      [
+        0.9355,
+        2.0205,
+        0.449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.005,
+          0
+        ],
+        "size": [
+          1.87,
+          2.01,
+          0.89
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route assignment board from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      1.871,
+      2.0205,
+      0.898
+    ],
+    "file": "portable/hotroute/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route assignment board",
+    "pivot": "ground",
+    "preview": "previews/hotroute/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d33f99aa5007b52509d726f117e87279b83b0863243aeb387a59fd4b068e02af",
+    "sockets_m": {},
+    "source": "source/hotroute.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "dispatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hotroute.seal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6885,
+        0.0,
+        -0.363
+      ],
+      [
+        0.77241,
+        1.74699,
+        0.363
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          1.37,
+          1.48,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meal lid sealer from Insulated Meal Dispatch Stations",
+    "dimensions_m": [
+      1.46091,
+      1.74699,
+      0.726
+    ],
+    "file": "portable/hotroute/seal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meal lid sealer",
+    "pivot": "ground",
+    "preview": "previews/hotroute/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5baae71baa13858c9bb3042d628a3046a724c4549d023aa88607095ade91490a",
+    "sockets_m": {},
+    "source": "source/hotroute.py#seal",
+    "style": "stylized-low-poly",
+    "subcategory": "seal",
+    "tags": [
+      "packing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "shop",
+      "scenery"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "solelast.heel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.331,
+        0.0,
+        -0.3485
+      ],
+      [
+        0.417,
+        1.5956,
+        0.3485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6585,
+          0
+        ],
+        "size": [
+          0.582,
+          1.317,
+          0.667
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Layered heel press from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.748,
+      1.5956,
+      0.697
+    ],
+    "file": "portable/solelast/heel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Layered heel press",
+    "pivot": "ground",
+    "preview": "previews/solelast/heel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48d264680d9c28ac3e43d6cfdff14d5ba5ecf98eeb281c00efdba32c3da0c13b",
+    "sockets_m": {},
+    "source": "source/solelast.py#heel",
+    "style": "stylized-low-poly",
+    "subcategory": "heel",
+    "tags": [
+      "repair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.lasts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.542,
+        0.0,
+        -0.333
+      ],
+      [
+        0.542,
+        1.4485,
+        0.333
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.683,
+          0
+        ],
+        "size": [
+          0.966,
+          1.366,
+          0.474
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired wooden lasts from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      1.084,
+      1.4485,
+      0.666
+    ],
+    "file": "portable/solelast/lasts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired wooden lasts",
+    "pivot": "ground",
+    "preview": "previews/solelast/lasts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6f92a191c03140ae78c11d5cc8f0cd838e7756bdd768e033c073aa788974979",
+    "sockets_m": {},
+    "source": "source/solelast.py#lasts",
+    "style": "stylized-low-poly",
+    "subcategory": "lasts",
+    "tags": [
+      "form"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.measure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4455,
+        0.0,
+        -0.2485
+      ],
+      [
+        0.4455,
+        0.2865,
+        0.2485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          0.876,
+          0.21,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding foot gauge from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.891,
+      0.2865,
+      0.497
+    ],
+    "file": "portable/solelast/measure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding foot gauge",
+    "pivot": "ground",
+    "preview": "previews/solelast/measure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b76d0dded06ca61c5abf5513aed8d69d458f77d83cc7d5aa6786939b1e62458",
+    "sockets_m": {},
+    "source": "source/solelast.py#measure",
+    "style": "stylized-low-poly",
+    "subcategory": "measure",
+    "tags": [
+      "fit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.patch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.448,
+        0.0,
+        -0.2915
+      ],
+      [
+        0.459,
+        1.719,
+        0.2915
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.768,
+          0
+        ],
+        "size": [
+          0.794,
+          1.536,
+          0.543
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long arm shoe patcher from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.907,
+      1.719,
+      0.583
+    ],
+    "file": "portable/solelast/patch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long arm shoe patcher",
+    "pivot": "ground",
+    "preview": "previews/solelast/patch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83dd627116aaa475bb3bfdc4e7dcf2254dda9a5dde44f05e91f10de36d4616d6",
+    "sockets_m": {},
+    "source": "source/solelast.py#patch",
+    "style": "stylized-low-poly",
+    "subcategory": "patch",
+    "tags": [
+      "stitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.patterns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6105,
+        0.0,
+        -0.463
+      ],
+      [
+        0.6105,
+        0.855,
+        0.463
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3695,
+          0
+        ],
+        "size": [
+          1.111,
+          0.739,
+          0.863
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked sole patterns from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      1.221,
+      0.855,
+      0.926
+    ],
+    "file": "portable/solelast/patterns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked sole patterns",
+    "pivot": "ground",
+    "preview": "previews/solelast/patterns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "331116adc0dd28db588cdc4a7c8419a231e22c5db540f5c56437d4f395915812",
+    "sockets_m": {},
+    "source": "source/solelast.py#patterns",
+    "style": "stylized-low-poly",
+    "subcategory": "patterns",
+    "tags": [
+      "leather"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3705,
+        0.0,
+        -0.3925
+      ],
+      [
+        0.3705,
+        0.64326,
+        0.6435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2565,
+          0
+        ],
+        "size": [
+          0.67,
+          0.513,
+          0.936
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoe fitting perch from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.741,
+      0.64326,
+      1.036
+    ],
+    "file": "portable/solelast/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoe fitting perch",
+    "pivot": "ground",
+    "preview": "previews/solelast/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1cb48fecd4b3deb4e25b4a92563100ce9a85e4e0446c94e458093df15ab7fd55",
+    "sockets_m": {},
+    "source": "source/solelast.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "footrest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.stretch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.421,
+        0.0,
+        -0.211
+      ],
+      [
+        0.555,
+        1.32382,
+        0.211
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5105,
+          0
+        ],
+        "size": [
+          0.739,
+          1.021,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boot stretching form from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.976,
+      1.32382,
+      0.422
+    ],
+    "file": "portable/solelast/stretch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boot stretching form",
+    "pivot": "ground",
+    "preview": "previews/solelast/stretch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abeb82c988776161aea27d02b7bef265e2051a8e8c1d2b7af949e218ca211858",
+    "sockets_m": {},
+    "source": "source/solelast.py#stretch",
+    "style": "stylized-low-poly",
+    "subcategory": "stretch",
+    "tags": [
+      "fit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solelast.trim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4875,
+        0,
+        -0.364
+      ],
+      [
+        0.503,
+        1.165,
+        0.364
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5275,
+          0
+        ],
+        "size": [
+          0.792,
+          1.055,
+          0.601
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sole edge trimmer from Shoe Fitting and Sole Repair",
+    "dimensions_m": [
+      0.9905,
+      1.165,
+      0.728
+    ],
+    "file": "portable/solelast/trim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sole edge trimmer",
+    "pivot": "ground",
+    "preview": "previews/solelast/trim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca4cd1944c34cc7367f4dd4a26fed67c22720b02a03846a14f5e3586f15ed6f9",
+    "sockets_m": {},
+    "source": "source/solelast.py#trim",
+    "style": "stylized-low-poly",
+    "subcategory": "trim",
+    "tags": [
+      "edge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cobbler",
+      "repair",
+      "leather"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

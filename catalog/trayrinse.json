@@ -1,0 +1,570 @@
+{
+  "trayrinse.compactor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6715,
+        0.0,
+        -0.62
+      ],
+      [
+        0.6715,
+        1.894,
+        1.0065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.919,
+          0
+        ],
+        "size": [
+          1.312,
+          1.838,
+          1.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scrap compactor from Tray Return and Prewash",
+    "dimensions_m": [
+      1.343,
+      1.894,
+      1.6265
+    ],
+    "file": "portable/trayrinse/compactor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scrap compactor",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/compactor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42d563870997075c331024616fcdf2fe623cb7d560b23f1fb4134cbe8cdb3d1f",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#compactor",
+    "style": "stylized-low-poly",
+    "subcategory": "compactor",
+    "tags": [
+      "access"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.flush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.036,
+        0.0,
+        -0.606
+      ],
+      [
+        1.036,
+        1.8265,
+        0.627
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.893,
+          0
+        ],
+        "size": [
+          1.988,
+          1.786,
+          1.128
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tray rinse arch from Tray Return and Prewash",
+    "dimensions_m": [
+      2.072,
+      1.8265,
+      1.233
+    ],
+    "file": "portable/trayrinse/flush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tray rinse arch",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/flush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "201fdc49031c4cbcb31a93e977026676a506bfa1ab920af79a2afa7c2cd1202c",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#flush",
+    "style": "stylized-low-poly",
+    "subcategory": "flush",
+    "tags": [
+      "nozzles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.port": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.051,
+        0.0,
+        -0.606
+      ],
+      [
+        1.051,
+        1.99,
+        0.98
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9565,
+          0
+        ],
+        "size": [
+          1.983,
+          1.913,
+          1.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tray return port from Tray Return and Prewash",
+    "dimensions_m": [
+      2.102,
+      1.99,
+      1.586
+    ],
+    "file": "portable/trayrinse/port.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tray return port",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/port.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7a83e75d76c867a2f87aedf57ec573f8730491c97d7b8b57335e1904debd1c9",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#port",
+    "style": "stylized-low-poly",
+    "subcategory": "port",
+    "tags": [
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.scrape": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.028,
+        0.0,
+        -0.606
+      ],
+      [
+        1.028,
+        1.4865,
+        0.627
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.642,
+          0
+        ],
+        "size": [
+          1.969,
+          1.284,
+          1.163
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin scrap wells from Tray Return and Prewash",
+    "dimensions_m": [
+      2.056,
+      1.4865,
+      1.233
+    ],
+    "file": "portable/trayrinse/scrape.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin scrap wells",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/scrape.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf14d6e1ec5b43bf6e15c7bc4ba2023007b09901b5ecafcd528a0cfc5bb4a0d8",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#scrape",
+    "style": "stylized-low-poly",
+    "subcategory": "scrape",
+    "tags": [
+      "scrapers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.soak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.028,
+        0.0,
+        -0.606
+      ],
+      [
+        1.028,
+        1.9334,
+        0.627
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7335,
+          0
+        ],
+        "size": [
+          1.964,
+          1.467,
+          1.127
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Utensil soak cups from Tray Return and Prewash",
+    "dimensions_m": [
+      2.056,
+      1.9334,
+      1.233
+    ],
+    "file": "portable/trayrinse/soak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Utensil soak cups",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/soak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0edd1e38cf817e8674a08ff4faa6b531c9e94705cd37ac844eeab0fb3b924579",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#soak",
+    "style": "stylized-low-poly",
+    "subcategory": "soak",
+    "tags": [
+      "cutlery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.028,
+        0.0,
+        -0.606
+      ],
+      [
+        1.028,
+        2.38799,
+        0.627
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.642,
+          0
+        ],
+        "size": [
+          1.937,
+          1.284,
+          1.156
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prewash spray station from Tray Return and Prewash",
+    "dimensions_m": [
+      2.056,
+      2.38799,
+      1.233
+    ],
+    "file": "portable/trayrinse/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prewash spray station",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b426d087e95901016c0fa2e9ea269de8f58d56459a5b911ddcae6661dc5720a",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "hose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.788,
+        0.0,
+        -0.5585
+      ],
+      [
+        0.788,
+        1.854,
+        0.5585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8895,
+          0
+        ],
+        "size": [
+          1.461,
+          1.779,
+          0.973
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Returned tray tower from Tray Return and Prewash",
+    "dimensions_m": [
+      1.576,
+      1.854,
+      1.117
+    ],
+    "file": "portable/trayrinse/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Returned tray tower",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5876d4b2da327ee75deb2a2f40df501dfd9976121549e4ba720114587bef8c08",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trayrinse.strainer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9595,
+        0.0,
+        -0.6065
+      ],
+      [
+        0.9595,
+        1.094,
+        0.6065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5185,
+          0
+        ],
+        "size": [
+          1.846,
+          1.037,
+          1.178
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prewash drain screen from Tray Return and Prewash",
+    "dimensions_m": [
+      1.919,
+      1.094,
+      1.213
+    ],
+    "file": "portable/trayrinse/strainer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prewash drain screen",
+    "pivot": "ground",
+    "preview": "previews/trayrinse/strainer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42b2c0c70bf658b3f614a9e0ea15ed50ffb90c5ad21efd39ca6a090a90d227ef",
+    "sockets_m": {},
+    "source": "source/trayrinse.py#strainer",
+    "style": "stylized-low-poly",
+    "subcategory": "strainer",
+    "tags": [
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "canteen",
+      "kitchen",
+      "prewash"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

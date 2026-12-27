@@ -1,0 +1,601 @@
+{
+  "hingevice.bolster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.492
+      ],
+      [
+        0.8,
+        1.006,
+        0.492
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          1.6,
+          0.91,
+          0.984
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Press support pedestal from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      1.6,
+      1.006,
+      0.984
+    ],
+    "file": "portable/hingevice/bolster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Press support pedestal",
+    "pivot": "ground",
+    "preview": "previews/hingevice/bolster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52d975e58022cc7e21898c531ddd18e0bd6600ce461bf4bb9a2b4e645116bac2",
+    "sockets_m": {},
+    "source": "source/hingevice.py#bolster",
+    "style": "stylized-low-poly",
+    "subcategory": "bolster",
+    "tags": [
+      "reinforced",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.knuckle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.381,
+        0.0,
+        -0.1635
+      ],
+      [
+        0.40012,
+        0.451,
+        0.1635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.178,
+          0
+        ],
+        "size": [
+          0.652,
+          0.356,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pin alignment vise from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      0.78112,
+      0.451,
+      0.327
+    ],
+    "file": "portable/hingevice/knuckle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pin alignment vise",
+    "pivot": "ground",
+    "preview": "previews/hingevice/knuckle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b9c574f7e4a24eff7c2583ef7ff4534388fd9be2d4cb877183001e21e3d9cab",
+    "sockets_m": {},
+    "source": "source/hingevice.py#knuckle",
+    "style": "stylized-low-poly",
+    "subcategory": "knuckle",
+    "tags": [
+      "hinge",
+      "jig"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.leaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.266,
+        0.0,
+        -0.226
+      ],
+      [
+        0.266,
+        0.10442,
+        0.226
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.053,
+          0
+        ],
+        "size": [
+          0.532,
+          0.106,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired hinge leaves from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      0.532,
+      0.10442,
+      0.452
+    ],
+    "file": "portable/hingevice/leaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired hinge leaves",
+    "pivot": "ground",
+    "preview": "previews/hingevice/leaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c03f95a4e877a8dbd832a1ea5ef5df2bf4ee046705c5cf7252b88200cd37c5e3",
+    "sockets_m": {},
+    "source": "source/hingevice.py#leaves",
+    "style": "stylized-low-poly",
+    "subcategory": "leaves",
+    "tags": [
+      "hardware"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3505,
+        0.0,
+        -0.214
+      ],
+      [
+        0.431,
+        0.98997,
+        0.214
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4845,
+          0
+        ],
+        "size": [
+          0.701,
+          0.969,
+          0.428
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinge pin press from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      0.7815,
+      0.98997,
+      0.428
+    ],
+    "file": "portable/hingevice/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinge pin press",
+    "pivot": "ground",
+    "preview": "previews/hingevice/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "569cb82c3cb9fa7d8d767006a4ac208483e10854e4c3267c31cf85fd3888f1b9",
+    "sockets_m": {},
+    "source": "source/hingevice.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "arbor",
+      "press"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.slab": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.492
+      ],
+      [
+        0.8,
+        3.031,
+        0.492
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          1.6,
+          0.91,
+          0.984
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.97,
+          -0.354
+        ],
+        "size": [
+          1.109,
+          2.121,
+          0.144
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paneled door support from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      1.6,
+      3.031,
+      0.984
+    ],
+    "file": "portable/hingevice/slab.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paneled door support",
+    "pivot": "ground",
+    "preview": "previews/hingevice/slab.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c935184d1d4fb8f5a0df74a04e65e7f7782378db4c5121d2e37f7d444667d053",
+    "sockets_m": {},
+    "source": "source/hingevice.py#slab",
+    "style": "stylized-low-poly",
+    "subcategory": "slab",
+    "tags": [
+      "door",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.stencil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5395,
+        0.0,
+        -0.234
+      ],
+      [
+        0.5395,
+        0.12,
+        0.234
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.062,
+          0
+        ],
+        "size": [
+          1.079,
+          0.124,
+          0.468
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinge mortise template from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      1.079,
+      0.12,
+      0.468
+    ],
+    "file": "portable/hingevice/stencil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinge mortise template",
+    "pivot": "ground",
+    "preview": "previews/hingevice/stencil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b4cda9b0914bd6d0479a81c1564e7237e06b72a87eb049adc433f4c6bf260d8",
+    "sockets_m": {},
+    "source": "source/hingevice.py#stencil",
+    "style": "stylized-low-poly",
+    "subcategory": "stencil",
+    "tags": [
+      "adjustable",
+      "guide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.tools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.492
+      ],
+      [
+        0.8,
+        1.5575,
+        0.492
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          1.6,
+          0.91,
+          0.984
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.224,
+          -0.377
+        ],
+        "size": [
+          1.328,
+          0.627,
+          0.181
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chisel rail station from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      1.6,
+      1.5575,
+      0.984
+    ],
+    "file": "portable/hingevice/tools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chisel rail station",
+    "pivot": "ground",
+    "preview": "previews/hingevice/tools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dcb9d637c42973d17e793825736625e359ae3fdcb681adaf22e5338260f0a183",
+    "sockets_m": {},
+    "source": "source/hingevice.py#tools",
+    "style": "stylized-low-poly",
+    "subcategory": "tools",
+    "tags": [
+      "wood",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hingevice.well": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.492
+      ],
+      [
+        0.8,
+        0.91,
+        0.4925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          1.6,
+          0.91,
+          0.984
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recessed hardware trough from Door Rehanging and Hinge Setting Stations",
+    "dimensions_m": [
+      1.6,
+      0.91,
+      0.9845
+    ],
+    "file": "portable/hingevice/well.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recessed hardware trough",
+    "pivot": "ground",
+    "preview": "previews/hingevice/well.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32d0ba358c5659d56b8bd63245179b433f2138cc5f75c16d10319a086dbcdd6d",
+    "sockets_m": {},
+    "source": "source/hingevice.py#well",
+    "style": "stylized-low-poly",
+    "subcategory": "well",
+    "tags": [
+      "fitting",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodworking",
+      "repair",
+      "craft"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

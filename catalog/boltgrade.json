@@ -1,0 +1,572 @@
+{
+  "boltgrade.caliper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0855,
+        0.0,
+        -0.558
+      ],
+      [
+        1.0855,
+        1.7435,
+        0.558
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.712,
+          0
+        ],
+        "size": [
+          2.083,
+          1.424,
+          1.046
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bench caliper from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.171,
+      1.7435,
+      1.116
+    ],
+    "file": "portable/boltgrade/caliper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bench caliper",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/caliper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02d9953f796c24c13cae931377a590b90a1b40614531978caf0205be165f92a1",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#caliper",
+    "style": "stylized-low-poly",
+    "subcategory": "caliper",
+    "tags": [
+      "sliding",
+      "jaw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0855,
+        0.0,
+        -0.558
+      ],
+      [
+        1.0855,
+        1.8505,
+        0.558
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8505,
+          0
+        ],
+        "size": [
+          2.101,
+          1.701,
+          1.038
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diameter gauge board from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.171,
+      1.8505,
+      1.116
+    ],
+    "file": "portable/boltgrade/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diameter gauge board",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d5ee4d880f81991eb01414164318c46f88a7b6703cf8433f9191933fb7028f8",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "hex",
+      "holes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.length": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0855,
+        0.0,
+        -0.558
+      ],
+      [
+        1.0855,
+        1.28,
+        0.558
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5995,
+          0
+        ],
+        "size": [
+          2.095,
+          1.199,
+          1.062
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolt length comb from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.171,
+      1.28,
+      1.116
+    ],
+    "file": "portable/boltgrade/length.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt length comb",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/length.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45e68f803dba6ef9bf2805d039ee53c5db6bb947fb029d970438c653624bc942",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#length",
+    "style": "stylized-low-poly",
+    "subcategory": "length",
+    "tags": [
+      "channels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.pans": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.319,
+        0,
+        -0.59156
+      ],
+      [
+        1.319,
+        1.9685,
+        0.59156
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7545,
+          0
+        ],
+        "size": [
+          2.146,
+          1.509,
+          0.786
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired batch scales from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.638,
+      1.9685,
+      1.18312
+    ],
+    "file": "portable/boltgrade/pans.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired batch scales",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/pans.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "caceaafa885414d7bffa060008e46cabc0affb03cf2e11057e282069aab2aa6f",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#pans",
+    "style": "stylized-low-poly",
+    "subcategory": "pans",
+    "tags": [
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.shaker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.978,
+        0.0,
+        -0.6445
+      ],
+      [
+        0.978,
+        1.7505,
+        0.7495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.751,
+          0
+        ],
+        "size": [
+          1.752,
+          1.502,
+          1.146
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fastener sieve stack from Fastener Sorting Benches",
+    "dimensions_m": [
+      1.956,
+      1.7505,
+      1.394
+    ],
+    "file": "portable/boltgrade/shaker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fastener sieve stack",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/shaker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6206b88ccf3fbb94940b80352ea99b005cf3787da8c3d85c88015cd7b07ea04e",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#shaker",
+    "style": "stylized-low-poly",
+    "subcategory": "shaker",
+    "tags": [
+      "screens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.sorter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.081,
+        0.0,
+        -0.6205
+      ],
+      [
+        1.081,
+        1.54318,
+        0.6205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6145,
+          0
+        ],
+        "size": [
+          2.105,
+          1.229,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diverging sorting rails from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.162,
+      1.54318,
+      1.241
+    ],
+    "file": "portable/boltgrade/sorter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diverging sorting rails",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/sorter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "336e09e6fe86abee0530f26d18849866339e9e5a568411af807bf00ddd02dd4a",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#sorter",
+    "style": "stylized-low-poly",
+    "subcategory": "sorter",
+    "tags": [
+      "bins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.846,
+        0,
+        -0.846
+      ],
+      [
+        1.109,
+        1.27508,
+        0.846
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.606,
+          0
+        ],
+        "size": [
+          1.448,
+          1.212,
+          1.472
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral feeder bowl from Fastener Sorting Benches",
+    "dimensions_m": [
+      1.955,
+      1.27508,
+      1.692
+    ],
+    "file": "portable/boltgrade/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral feeder bowl",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8da94b86af3341d548e6525e9b4912d71c8a0999b4d8e2f0f01a7ac45ce51b3b",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "track"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltgrade.thread": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0855,
+        0.0,
+        -0.57446
+      ],
+      [
+        1.0855,
+        1.962,
+        0.558
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.706,
+          0
+        ],
+        "size": [
+          2.071,
+          1.412,
+          1.071
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thread leaf comparator from Fastener Sorting Benches",
+    "dimensions_m": [
+      2.171,
+      1.962,
+      1.13246
+    ],
+    "file": "portable/boltgrade/thread.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thread leaf comparator",
+    "pivot": "ground",
+    "preview": "previews/boltgrade/thread.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2da5ed8bb6b026d52f3ff643cbe72f415bf77490bb00136b766364d1ab9a948",
+    "sockets_m": {},
+    "source": "source/boltgrade.py#thread",
+    "style": "stylized-low-poly",
+    "subcategory": "thread",
+    "tags": [
+      "fan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "grading"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

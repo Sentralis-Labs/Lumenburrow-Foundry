@@ -1,0 +1,570 @@
+{
+  "prepbank.dosing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.429,
+        0.0,
+        -0.361
+      ],
+      [
+        0.429,
+        1.719,
+        0.455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8315,
+          0
+        ],
+        "size": [
+          0.698,
+          1.663,
+          0.705
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Single dose hopper from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      0.858,
+      1.719,
+      0.816
+    ],
+    "file": "portable/prepbank/dosing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Single dose hopper",
+    "pivot": "ground",
+    "preview": "previews/prepbank/dosing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51496f2600049d7a6d9443277cc235ef7713efc2acd1eaa1f0baa52b8eaa2380",
+    "sockets_m": {},
+    "source": "source/prepbank.py#dosing",
+    "style": "stylized-low-poly",
+    "subcategory": "dosing",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.mix": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.441,
+        0.0,
+        -0.5125
+      ],
+      [
+        0.441,
+        1.6875,
+        0.551
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8065,
+          0
+        ],
+        "size": [
+          0.819,
+          1.613,
+          0.984
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planetary bowl mixer from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      0.882,
+      1.6875,
+      1.0635
+    ],
+    "file": "portable/prepbank/mix.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planetary bowl mixer",
+    "pivot": "ground",
+    "preview": "previews/prepbank/mix.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8f2fc3f43257413f298050cf142b6fab20104293df049be0dfb4a5179669875",
+    "sockets_m": {},
+    "source": "source/prepbank.py#mix",
+    "style": "stylized-low-poly",
+    "subcategory": "mix",
+    "tags": [
+      "whisk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.peel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.479,
+        0.0,
+        -0.45556
+      ],
+      [
+        0.479,
+        1.416,
+        0.751
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6195,
+          0
+        ],
+        "size": [
+          0.836,
+          1.239,
+          0.984
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Batch peeling drum from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      0.958,
+      1.416,
+      1.20656
+    ],
+    "file": "portable/prepbank/peel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Batch peeling drum",
+    "pivot": "ground",
+    "preview": "previews/prepbank/peel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9fd0907982eb26923029d4c2461ce53b206e17981224f6742f93eabee19244e9",
+    "sockets_m": {},
+    "source": "source/prepbank.py#peel",
+    "style": "stylized-low-poly",
+    "subcategory": "peel",
+    "tags": [
+      "wash"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.portions": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7165,
+        0.0,
+        -0.4335
+      ],
+      [
+        0.7165,
+        0.986,
+        0.4335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.478,
+          0
+        ],
+        "size": [
+          1.396,
+          0.956,
+          0.768
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Divided portion trays from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      1.433,
+      0.986,
+      0.867
+    ],
+    "file": "portable/prepbank/portions.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Divided portion trays",
+    "pivot": "ground",
+    "preview": "previews/prepbank/portions.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a940880594c8873ae3af16338871289915f4cb129dd54837900934cbb1c0a5f7",
+    "sockets_m": {},
+    "source": "source/prepbank.py#portions",
+    "style": "stylized-low-poly",
+    "subcategory": "portions",
+    "tags": [
+      "serve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.prep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8895,
+        0.0,
+        -0.46
+      ],
+      [
+        0.8895,
+        1.1625,
+        0.46
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5055,
+          0
+        ],
+        "size": [
+          1.63,
+          1.011,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ingredient prep deck from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      1.779,
+      1.1625,
+      0.92
+    ],
+    "file": "portable/prepbank/prep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ingredient prep deck",
+    "pivot": "ground",
+    "preview": "previews/prepbank/prep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d579dd368a30680507aeeeb00530f61d58683550eb296be04837b605222c9d9",
+    "sockets_m": {},
+    "source": "source/prepbank.py#prep",
+    "style": "stylized-low-poly",
+    "subcategory": "prep",
+    "tags": [
+      "bins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.scoops": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7095,
+        0.0,
+        -0.3235
+      ],
+      [
+        0.7095,
+        1.47,
+        0.3235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7155,
+          0
+        ],
+        "size": [
+          1.279,
+          1.431,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Graduated scoop rail from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      1.419,
+      1.47,
+      0.647
+    ],
+    "file": "portable/prepbank/scoops.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Graduated scoop rail",
+    "pivot": "ground",
+    "preview": "previews/prepbank/scoops.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d535d4c71d624f15dec9969c38548c74b74be19f9bcb76cdf582eb4c30d0f82",
+    "sockets_m": {},
+    "source": "source/prepbank.py#scoops",
+    "style": "stylized-low-poly",
+    "subcategory": "scoops",
+    "tags": [
+      "measure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.slice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6555,
+        0.0,
+        -0.3865
+      ],
+      [
+        0.6555,
+        1.58531,
+        0.3865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.649,
+          0
+        ],
+        "size": [
+          1.141,
+          1.298,
+          0.701
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guarded deli slicer from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      1.311,
+      1.58531,
+      0.773
+    ],
+    "file": "portable/prepbank/slice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guarded deli slicer",
+    "pivot": "ground",
+    "preview": "previews/prepbank/slice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2136d487ecadf01c5731e672ef6a3808ccf3e8415a5c3975e4384b56477cf3d0",
+    "sockets_m": {},
+    "source": "source/prepbank.py#slice",
+    "style": "stylized-low-poly",
+    "subcategory": "slice",
+    "tags": [
+      "portion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prepbank.topping": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5405,
+        0.0,
+        -0.3165
+      ],
+      [
+        0.5405,
+        2.045,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.989,
+          0
+        ],
+        "size": [
+          0.977,
+          1.978,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Topping dispenser from Bulk Food Preparation and Portioning",
+    "dimensions_m": [
+      1.081,
+      2.045,
+      0.6835
+    ],
+    "file": "portable/prepbank/topping.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Topping dispenser",
+    "pivot": "ground",
+    "preview": "previews/prepbank/topping.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72293773091520405b4fe4930415f368eda989a0f63282c106e4a2ff86db8a99",
+    "sockets_m": {},
+    "source": "source/prepbank.py#topping",
+    "style": "stylized-low-poly",
+    "subcategory": "topping",
+    "tags": [
+      "sauce"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "kitchen",
+      "commercial",
+      "service"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

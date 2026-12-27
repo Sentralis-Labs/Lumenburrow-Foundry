@@ -208,6 +208,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Blacksmith’s Sleeping Loft](showcase/bellowsrest-v0.1.0-contact-sheet.png) · [Models](portable/bellowsrest) · [Demo](previews/bellowsrest/bellowsrest-v0.1.0-preview.png) · [Guide](docs/BELLOWSREST.md)
 
+[Blast Chilling and Food Holding](showcase/cookchill-v0.1.0-contact-sheet.png) · [Models](portable/cookchill) · [Demo](previews/cookchill/cookchill-v0.1.0-preview.png) · [Guide](docs/COOKCHILL.md)
+
 [Bonsai Garden Sprites](showcase/pinetray-v0.1.0-contact-sheet.png) · [Sprites](portable/pinetray) · [Godot render](previews/pinetray/pinetray-v0.1.0-showcase.png) · [Setup](docs/PINETRAY.md)
 
 [Bonsai Nursery Tools](showcase/loamrest-v0.1.0-contact-sheet.png) · [Models](portable/loamrest) · [Demo](previews/loamrest/loamrest-v0.1.0-preview.png) · [Guide](docs/LOAMREST.md)
@@ -231,6 +233,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Bronze Bell Foundry](showcase/pealcast-v0.1.0-contact-sheet.png) · [Models](portable/pealcast) · [Demo](previews/pealcast/pealcast-v0.1.0-preview.png) · [Guide](docs/PEALCAST.md)
 
 [Bulk Cargo Gauges and Receiving Stations](showcase/dockscale-v0.1.0-contact-sheet.png) · [Models](portable/dockscale) · [Demo](previews/dockscale/dockscale-v0.1.0-preview.png) · [Guide](docs/DOCKSCALE.md)
+
+[Bulk Food Preparation and Portioning](showcase/prepbank-v0.1.0-contact-sheet.png) · [Models](portable/prepbank) · [Demo](previews/prepbank/prepbank-v0.1.0-preview.png) · [Guide](docs/PREPBANK.md)
 
 [Buried Mountain Refuge and Tunnel Junctions](showcase/rimevault-v0.1.0-contact-sheet.png) · [Models](portable/rimevault) · [Demo](previews/rimevault/rimevault-v0.1.0-preview.png) · [Guide](docs/RIMEVAULT.md)
 
@@ -562,6 +566,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) · [Models](portable/goldcurrent) · [Demo](previews/goldcurrent/goldcurrent-v0.1.0-preview.png) · [Guide](docs/GOLDCURRENT.md)
 
+[Commercial Broilers and Roasting Stations](showcase/roastline-v0.1.0-contact-sheet.png) · [Models](portable/roastline) · [Demo](previews/roastline/roastline-v0.1.0-preview.png) · [Guide](docs/ROASTLINE.md)
+
 [Community Garden Furniture](showcase/shareleaf-v0.1.0-contact-sheet.png) · [Models](portable/shareleaf) · [Demo](previews/shareleaf/shareleaf-v0.1.0-preview.png) · [Guide](docs/SHARELEAF.md)
 
 [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) · [Models](portable/larkflat) · [Demo](previews/larkflat/larkflat-v0.1.0-preview.png) · [Guide](docs/LARKFLAT.md)
@@ -766,6 +772,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dinosaur Safari Trail Tiles](showcase/dinospoor-v0.1.0-contact-sheet.png) · [Tiles](portable/dinospoor) · [Godot render](previews/dinospoor/dinospoor-v0.1.0-showcase.png) · [Setup](docs/DINOSPOOR.md)
 
+[Dish Conveyors and Dryers](showcase/dishbelt-v0.1.0-contact-sheet.png) · [Models](portable/dishbelt) · [Demo](previews/dishbelt/dishbelt-v0.1.0-preview.png) · [Guide](docs/DISHBELT.md)
+
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
 [Diving Bell Cargo Platform](showcase/bellquay-v0.1.0-contact-sheet.png) · [Models](portable/bellquay) · [Demo](previews/bellquay/bellquay-v0.1.0-preview.png) · [Guide](docs/BELLQUAY.md)
@@ -789,6 +797,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dojo Training Sprites](showcase/dojostar-v0.1.0-contact-sheet.png) · [Sprites](portable/dojostar) · [Godot render](previews/dojostar/dojostar-v0.1.0-showcase.png) · [Setup](docs/DOJOSTAR.md)
 
 [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
+
+[Door Rehanging and Hinge Setting Stations](showcase/hingevice-v0.1.0-contact-sheet.png) · [Models](portable/hingevice) · [Demo](previews/hingevice/hingevice-v0.1.0-preview.png) · [Guide](docs/HINGEVICE.md)
 
 [Draft Collars and Yoke Workshop](showcase/fieldyoke-v0.1.0-contact-sheet.png) · [Models](portable/fieldyoke) · [Demo](previews/fieldyoke/fieldyoke-v0.1.0-preview.png) · [Guide](docs/FIELDYOKE.md)
 
@@ -966,6 +976,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) · [Sprites](portable/hedgefield) · [Godot render](previews/hedgefield/hedgefield-v0.1.0-showcase.png) · [Setup](docs/HEDGEFIELD.md)
 
+[Fastener Sorting Benches](showcase/boltgrade-v0.1.0-contact-sheet.png) · [Models](portable/boltgrade) · [Demo](previews/boltgrade/boltgrade-v0.1.0-preview.png) · [Guide](docs/BOLTGRADE.md)
+
 [Feed Preparation and Transfer](showcase/feedfloor-v0.1.0-contact-sheet.png) · [Models](portable/feedfloor) · [Demo](previews/feedfloor/feedfloor-v0.1.0-preview.png) · [Guide](docs/FEEDFLOOR.md)
 
 [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) · [Models](portable/quillcap) · [Demo](previews/quillcap/quillcap-v0.1.0-preview.png) · [Guide](docs/QUILLCAP.md)
@@ -1044,6 +1056,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fodder Chopping and Mixing Machinery](showcase/foddercut-v0.1.0-contact-sheet.png) · [Models](portable/foddercut) · [Demo](previews/foddercut/foddercut-v0.1.0-preview.png) · [Guide](docs/FODDERCUT.md)
 
+[Food Dock Crate Exchange](showcase/cratepass-v0.1.0-contact-sheet.png) · [Models](portable/cratepass) · [Demo](previews/cratepass/cratepass-v0.1.0-preview.png) · [Guide](docs/CRATEPASS.md)
+
 [Forest Adventure Park Equipment](showcase/zipwake-v0.1.0-contact-sheet.png) · [Models](portable/zipwake) · [Demo](previews/zipwake/zipwake-v0.1.0-preview.png) · [Guide](docs/ZIPWAKE.md)
 
 [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) · [Sprites](portable/cordpine) · [Godot render](previews/cordpine/cordpine-v0.1.0-showcase.png) · [Setup](docs/CORDPINE.md)
@@ -1081,6 +1095,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) · [Models](portable/opalrime) · [Demo](previews/opalrime/opalrime-v0.1.0-preview.png) · [Guide](docs/OPALRIME.md)
 
 [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) · [Sprites](portable/clothyard) · [Godot render](previews/clothyard/clothyard-v0.1.0-showcase.png) · [Setup](docs/CLOTHYARD.md)
+
+[Furniture Frame Clamping and Squaring Benches](showcase/framejig-v0.1.0-contact-sheet.png) · [Models](portable/framejig) · [Demo](previews/framejig/framejig-v0.1.0-preview.png) · [Guide](docs/FRAMEJIG.md)
 
 ## G
 
@@ -1254,6 +1270,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) · [Sprites](portable/harborfive) · [Godot render](previews/harborfive/harborfive-v0.1.0-showcase.png) · [Setup](docs/HARBORFIVE.md)
 
+[Hardware Bins and Dispensers](showcase/partswall-v0.1.0-contact-sheet.png) · [Models](portable/partswall) · [Demo](previews/partswall/partswall-v0.1.0-preview.png) · [Guide](docs/PARTSWALL.md)
+
 [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
 
 [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) · [Sprites](portable/fangroom) · [Godot render](previews/fangroom/fangroom-v0.1.0-showcase.png) · [Setup](docs/FANGROOM.md)
@@ -1380,9 +1398,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
 
+[Institutional Steamers and Tilting Kettles](showcase/steamline-v0.1.0-contact-sheet.png) · [Models](portable/steamline) · [Demo](previews/steamline/steamline-v0.1.0-preview.png) · [Guide](docs/STEAMLINE.md)
+
 [Insulated Dairy Entrances and Cold Air Passages](showcase/coolpass-v0.1.0-contact-sheet.png) · [Models](portable/coolpass) · [Demo](previews/coolpass/coolpass-v0.1.0-preview.png) · [Guide](docs/COOLPASS.md)
 
 [Insulated Dairy Freight and Delivery](showcase/chillcart-v0.1.0-contact-sheet.png) · [Models](portable/chillcart) · [Demo](previews/chillcart/chillcart-v0.1.0-preview.png) · [Guide](docs/CHILLCART.md)
+
+[Insulated Meal Dispatch Stations](showcase/hotroute-v0.1.0-contact-sheet.png) · [Models](portable/hotroute) · [Demo](previews/hotroute/hotroute-v0.1.0-preview.png) · [Guide](docs/HOTROUTE.md)
 
 [Intertidal Access Pontoons](showcase/cavejetty-v0.1.0-contact-sheet.png) · [Models](portable/cavejetty) · [Demo](previews/cavejetty/cavejetty-v0.1.0-preview.png) · [Guide](docs/CAVEJETTY.md)
 
@@ -1477,6 +1499,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Log Decay and Wet Cavities](showcase/rotwood-v0.1.0-contact-sheet.png) · [Models](portable/rotwood) · [Demo](previews/rotwood/rotwood-v0.1.0-preview.png) · [Guide](docs/ROTWOOD.md)
 
 [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
+
+[Luggage and Zipper Repair](showcase/zipmend-v0.1.0-contact-sheet.png) · [Models](portable/zipmend) · [Demo](previews/zipmend/zipmend-v0.1.0-preview.png) · [Guide](docs/ZIPMEND.md)
 
 [Luggage Transfer and Mobility Aid Storage](showcase/transitbag-v0.1.0-contact-sheet.png) · [Models](portable/transitbag) · [Demo](previews/transitbag/transitbag-v0.1.0-preview.png) · [Guide](docs/TRANSITBAG.md)
 
@@ -1771,6 +1795,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Moth Sanctuary Effects](showcase/silkhalo-v0.1.0-contact-sheet.png) · [Sprites](portable/silkhalo) · [Godot render](previews/silkhalo/silkhalo-v0.1.0-showcase.png) · [Setup](docs/SILKHALO.md)
 
 [Moth Sanctuary Mosaic Tiles](showcase/wingpath-v0.1.0-contact-sheet.png) · [Tiles](portable/wingpath) · [Godot render](previews/wingpath/wingpath-v0.1.0-showcase.png) · [Setup](docs/WINGPATH.md)
+
+[Motor Rewinding and Service Fixtures](showcase/motorcare-v0.1.0-contact-sheet.png) · [Models](portable/motorcare) · [Demo](previews/motorcare/motorcare-v0.1.0-preview.png) · [Guide](docs/MOTORCARE.md)
 
 [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) · [Models](portable/packridge) · [Demo](previews/packridge/packridge-v0.1.0-preview.png) · [Guide](docs/PACKRIDGE.md)
 
@@ -2528,6 +2554,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
 
+[Shaft Alignment and Belt Repair Tools](showcase/shaftline-v0.1.0-contact-sheet.png) · [Models](portable/shaftline) · [Demo](previews/shaftline/shaftline-v0.1.0-preview.png) · [Guide](docs/SHAFTLINE.md)
+
 [Shared Courtyard Utilities](showcase/yardcoop-v0.1.0-contact-sheet.png) · [Models](portable/yardcoop) · [Demo](previews/yardcoop/yardcoop-v0.1.0-preview.png) · [Guide](docs/YARDCOOP.md)
 
 [Shared Vestibule Storage and Boot Care](showcase/entrybench-v0.1.0-contact-sheet.png) · [Models](portable/entrybench) · [Demo](previews/entrybench/entrybench-v0.1.0-preview.png) · [Guide](docs/ENTRYBENCH.md)
@@ -2549,6 +2577,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Shipbuilding Yard](showcase/ribshore-v0.1.0-contact-sheet.png) · [Models](portable/ribshore) · [Demo](previews/ribshore/ribshore-v0.1.0-preview.png) · [Guide](docs/RIBSHORE.md)
 
 [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) · [Models](portable/hidefair) · [Demo](previews/hidefair/hidefair-v0.1.0-preview.png) · [Guide](docs/HIDEFAIR.md)
+
+[Shoe Fitting and Sole Repair](showcase/solelast-v0.1.0-contact-sheet.png) · [Models](portable/solelast) · [Demo](previews/solelast/solelast-v0.1.0-preview.png) · [Guide](docs/SOLELAST.md)
 
 [Shoemaker’s Workshop](showcase/solewick-v0.1.0-contact-sheet.png) · [Models](portable/solewick) · [Demo](previews/solewick/solewick-v0.1.0-preview.png) · [Guide](docs/SOLEWICK.md)
 
@@ -2865,6 +2895,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Transit Island Ends and Curb Extensions](showcase/curbisle-v0.1.0-contact-sheet.png) · [Models](portable/curbisle) · [Demo](previews/curbisle/curbisle-v0.1.0-preview.png) · [Guide](docs/CURBISLE.md)
 
 [Traveling Beekeeping Equipment](showcase/heatherhaul-v0.1.0-contact-sheet.png) · [Models](portable/heatherhaul) · [Demo](previews/heatherhaul/heatherhaul-v0.1.0-preview.png) · [Guide](docs/HEATHERHAUL.md)
+
+[Tray Return and Prewash](showcase/trayrinse-v0.1.0-contact-sheet.png) · [Models](portable/trayrinse) · [Demo](previews/trayrinse/trayrinse-v0.1.0-preview.png) · [Guide](docs/TRAYRINSE.md)
 
 [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) · [Sprites](portable/cacheglow) · [Godot render](previews/cacheglow/cacheglow-v0.1.0-showcase.png) · [Setup](docs/CACHEGLOW.md)
 
