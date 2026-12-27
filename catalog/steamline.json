@@ -1,0 +1,578 @@
+{
+  "steamline.cupboards": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.5265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steam service cupboard from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.024
+    ],
+    "file": "portable/steamline/cupboards.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam service cupboard",
+    "pivot": "ground",
+    "preview": "previews/steamline/cupboards.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56fbc68b50bd08bfa2aea5d6fe2459c6b2a9b640a9aef7f7efc727bde70a20c6",
+    "sockets_m": {},
+    "source": "source/steamline.py#cupboards",
+    "style": "stylized-low-poly",
+    "subcategory": "cupboards",
+    "tags": [
+      "access",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.jacket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.559,
+        0.0,
+        -0.413
+      ],
+      [
+        0.63171,
+        0.82666,
+        0.41521
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.377,
+          0
+        ],
+        "size": [
+          1.119,
+          0.754,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tilting jacket kettle from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.19071,
+      0.82666,
+      0.82821
+    ],
+    "file": "portable/steamline/jacket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tilting jacket kettle",
+    "pivot": "ground",
+    "preview": "previews/steamline/jacket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "98f2337633356a3ae0ddfe1804ce2406a26beab88c7af76771c5f18ad7e78fac",
+    "sockets_m": {},
+    "source": "source/steamline.py#jacket",
+    "style": "stylized-low-poly",
+    "subcategory": "jacket",
+    "tags": [
+      "steam",
+      "vessel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.lance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6165,
+        0.0,
+        -0.1855
+      ],
+      [
+        0.6165,
+        0.84776,
+        0.312
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4215,
+          0
+        ],
+        "size": [
+          1.233,
+          0.843,
+          0.371
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steam lance manifold from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.233,
+      0.84776,
+      0.4975
+    ],
+    "file": "portable/steamline/lance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam lance manifold",
+    "pivot": "ground",
+    "preview": "previews/steamline/lance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bd58948537d345e2ea6909ea46a3434ef22c1ffae19b94924ec0e6acfdc9978",
+    "sockets_m": {},
+    "source": "source/steamline.py#lance",
+    "style": "stylized-low-poly",
+    "subcategory": "lance",
+    "tags": [
+      "steam",
+      "nozzles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.purge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.5405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Filter bank cabinet from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.038
+    ],
+    "file": "portable/steamline/purge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Filter bank cabinet",
+    "pivot": "ground",
+    "preview": "previews/steamline/purge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "883f6bbdc8f11aa74024eacd3bcea7dfdd29cab77718cd7bf0cf35b86c22d455",
+    "sockets_m": {},
+    "source": "source/steamline.py#purge",
+    "style": "stylized-low-poly",
+    "subcategory": "purge",
+    "tags": [
+      "steam",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.steamer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64,
+        0.0,
+        -0.4365
+      ],
+      [
+        0.64,
+        1.265,
+        0.501
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          1.22,
+          1.09,
+          0.882
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered tray steamer from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.28,
+      1.265,
+      0.9375
+    ],
+    "file": "portable/steamline/steamer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered tray steamer",
+    "pivot": "ground",
+    "preview": "previews/steamline/steamer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adde7358bc8d0a43f7a2cc9df1103b0a2501f9af5b3c9aa611e8469f6fc4d8ac",
+    "sockets_m": {},
+    "source": "source/steamline.py#steamer",
+    "style": "stylized-low-poly",
+    "subcategory": "steamer",
+    "tags": [
+      "steam",
+      "oven"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.sump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.533
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vented condensate base from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.0305
+    ],
+    "file": "portable/steamline/sump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vented condensate base",
+    "pivot": "ground",
+    "preview": "previews/steamline/sump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c1bcf73e9df64de99ed9ca22d8e9e701d111516ccf1b32e05e736d9b0166bc7",
+    "sockets_m": {},
+    "source": "source/steamline.py#sump",
+    "style": "stylized-low-poly",
+    "subcategory": "sump",
+    "tags": [
+      "steam",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.supply": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.551
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Regulator base from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.0485
+    ],
+    "file": "portable/steamline/supply.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Regulator base",
+    "pivot": "ground",
+    "preview": "previews/steamline/supply.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "290b71c23cff97cf4f48df8fdce93d6e1334b17e6347438adf6a48cc44352cb7",
+    "sockets_m": {},
+    "source": "source/steamline.py#supply",
+    "style": "stylized-low-poly",
+    "subcategory": "supply",
+    "tags": [
+      "steam",
+      "controls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamline.well": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7165,
+        0.0,
+        -0.4415
+      ],
+      [
+        0.7165,
+        0.4295,
+        0.4415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          1.433,
+          0.408,
+          0.883
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered hot well from Institutional Steamers and Tilting Kettles",
+    "dimensions_m": [
+      1.433,
+      0.4295,
+      0.883
+    ],
+    "file": "portable/steamline/well.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered hot well",
+    "pivot": "ground",
+    "preview": "previews/steamline/well.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1aa713f6ddf06d50a7e91d1f204ac5d6f30b5389869dabda6aa896b1ae7a835",
+    "sockets_m": {},
+    "source": "source/steamline.py#well",
+    "style": "stylized-low-poly",
+    "subcategory": "well",
+    "tags": [
+      "warming",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
