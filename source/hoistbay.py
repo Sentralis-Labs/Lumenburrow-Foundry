@@ -27,10 +27,10 @@ def raised():
     for i in range(4):
         box(.179+i*.358-.716,-.307,.733,.351,.102,1.075,24+i%2)
     for x in (-.519,.519):
-        box(x,-.373,.729,.083,.058,1.091,16)
-        rod((x-.107,-.357,.238),(x+.107,-.357,.238),.066,29,8)
+        box(x,-.373,.743,.083,.058,1.076,16)
+        rod((x-.107,-.357,.267),(x+.107,-.357,.267),.066,29,8)
     for z in (.349,1.132):
-        box(0,-.41,z,1.39,.072,.088,17)
+        box(0,-.392,z,1.39,.103,.088,17)
 
 
 def rollers():
@@ -139,7 +139,7 @@ items = {
     windlass: ("Hand wound lifting frame","winch drum",None,(-3,-.901,.2,0)),
     rail: ("Cross stay edge rail","gallery guard",(2.713,1.153,.152),(3,-1.362,.2,0)),
     stop: ("Roller end arrestor","freight bumper",None,(0,-1.145,.2,0)),
-    banner: ("Guild landing standard","banner marker",(1.842,2.319,.265),(-3,1.292,.2,0)),
+    banner: ("Guild landing standard","banner marker",(1.842,2.319,.265),(-3,1.382,.2,0)),
     loading: ("Freight gallery portal","lintel striped",None,(0,1.292,.2,0)),
 }
 proxies = {
