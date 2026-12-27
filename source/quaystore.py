@@ -11,6 +11,8 @@ title = "Raised River Warehouse Foundations and Flood Bays"
 
 
 def trestle():
+    for y in (-1.103,1.103):
+        box(0,y,.856,2.298,.222,.197,18)
     for s in sides:
         x = 1.164*s
         for y in (-1.103,1.103):
@@ -18,7 +20,7 @@ def trestle():
             box(x,y,.533,.281,.296,.614,17)
             for z in (.354,.743):
                 box(x,y,z,.311,.327,.09,16)
-            rod((x,y,.416),(.547*s,y,.883),.14,18)
+            rod((x,y,.416),(.547*s,y,.809),.14,18)
             rod((x,y,.399),(x,y*.386,.867),.123,18)
         box(x,0,.88,.339,2.885,.16,17)
 
