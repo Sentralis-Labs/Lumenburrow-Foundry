@@ -9,7 +9,7 @@ category = "structure"
 def leaf(x,y,z,t,l,w,h,c):
     def ring(u,v,b):
         return [(x+l*u*cos(t)-a*v*sin(t),y+l*u*sin(t)+a*v*cos(t),z+b+d)
-                for a,d in [(-1,-.008),(-1,.008),(1,.008),(1,-.008)]]
+                for a,d in [(-1,-.008),(1,-.008),(1,.008),(-1,.008)]]
     loft([ring(0,.009,0),ring(.45,w,h*.8+.044),ring(1,.005,h)],c)
 
 
@@ -103,13 +103,14 @@ def sett():
     box(0,0,.039,.823,.433,.078,18)
     for i in range(4):
         x=(i-1.5)*.191
-        pot(x,0,.067,[(0,.076),(.07,.078),(.109,.053)],20,8)
-        pot(x,0,.161,[(0,.019),(.126,.014)],23,6)
+        pot(x,0,.067,[(0,.076),(.07,.078),(.109,.053)],20,6)
+        pot(x,0,.161,[(0,.019),(.126,.014)],23,5)
         for j in (-1,1):
             leaf(x,0,.256,j*1.21,.116,.031,.056,24)
         box(x,.156,.194,.071,.018,.269,21)
 
 
+categories={"fork":"tool","slicer":"tool","basket":"food","sett":"furniture"}
 items = {
     ginger: ("Ginger planting row","shoots",(1.69,0.244,0.675),(-3.77,1.61,0,0)),
     turmeric: ("Turmeric blossom mound","broadleaf",None,(-1.21,1.61,0,0)),
