@@ -1,0 +1,584 @@
+{
+  "trashrake.cyclone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        2.597,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.291,
+          0
+        ],
+        "size": [
+          1.856,
+          2.582,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grit separator cone from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      2.597,
+      1.5
+    ],
+    "file": "portable/trashrake/cyclone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grit separator cone",
+    "pivot": "ground",
+    "preview": "previews/trashrake/cyclone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3663f7506415eccde15c6352bfd3ed1e3c7308c3b785b5ca3a79d4db297f836a",
+    "sockets_m": {},
+    "source": "source/trashrake.py#cyclone",
+    "style": "stylized-low-poly",
+    "subcategory": "cyclone",
+    "tags": [
+      "hydrocyclone",
+      "sediment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 652,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.discs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.32016,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6745,
+          0
+        ],
+        "size": [
+          1.922,
+          1.349,
+          1.217
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weed stripping rotor from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.32016,
+      1.5
+    ],
+    "file": "portable/trashrake/discs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weed stripping rotor",
+    "pivot": "ground",
+    "preview": "previews/trashrake/discs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61cc7d4bf056767f7056a737420f3ac0c6f5fcb380720abaed00631bfaf15d57",
+    "sockets_m": {},
+    "source": "source/trashrake.py#discs",
+    "style": "stylized-low-poly",
+    "subcategory": "discs",
+    "tags": [
+      "comb",
+      "plant",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.jaws": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.523,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7465,
+          0
+        ],
+        "size": [
+          1.919,
+          1.493,
+          1.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin shaft breaker from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.523,
+      1.5
+    ],
+    "file": "portable/trashrake/jaws.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin shaft breaker",
+    "pivot": "ground",
+    "preview": "previews/trashrake/jaws.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5320e5c7d0c744a0d376cb831a4b46d9ce3f74f2052cebad2632b37b4b97accd",
+    "sockets_m": {},
+    "source": "source/trashrake.py#jaws",
+    "style": "stylized-low-poly",
+    "subcategory": "jaws",
+    "tags": [
+      "teeth",
+      "shredder",
+      "debris"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 868,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        2.183,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0765,
+          0
+        ],
+        "size": [
+          1.901,
+          2.153,
+          1.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Traveling rake head from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      2.183,
+      1.5
+    ],
+    "file": "portable/trashrake/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Traveling rake head",
+    "pivot": "ground",
+    "preview": "previews/trashrake/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bac2c87d8795ec3302709d6ca1c402ca66f48febb37f19f1d381d7dad7ffa42",
+    "sockets_m": {},
+    "source": "source/trashrake.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "bar",
+      "screen",
+      "comb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.ram": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.2705,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6255,
+          0
+        ],
+        "size": [
+          1.954,
+          1.251,
+          1.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Screenings compactor from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.2705,
+      1.5
+    ],
+    "file": "portable/trashrake/ram.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Screenings compactor",
+    "pivot": "ground",
+    "preview": "previews/trashrake/ram.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "222f4f24366a823a38974aa4019d76666077acc6378f78ea41cedb4e8b6881fc",
+    "sockets_m": {},
+    "source": "source/trashrake.py#ram",
+    "style": "stylized-low-poly",
+    "subcategory": "ram",
+    "tags": [
+      "plunger",
+      "ram",
+      "waste"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.rinse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.379,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6855,
+          0
+        ],
+        "size": [
+          1.896,
+          1.371,
+          1.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spray bar wash deck from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.379,
+      1.5
+    ],
+    "file": "portable/trashrake/rinse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spray bar wash deck",
+    "pivot": "ground",
+    "preview": "previews/trashrake/rinse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa5b4d5d93254f1e7a8c92ebd4a5b1f61945cc9c6852d390307dcc9201b36826",
+    "sockets_m": {},
+    "source": "source/trashrake.py#rinse",
+    "style": "stylized-low-poly",
+    "subcategory": "rinse",
+    "tags": [
+      "nozzle",
+      "sorting",
+      "wash"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.trommel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.675,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8375,
+          0
+        ],
+        "size": [
+          1.931,
+          1.675,
+          1.253
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slotted drum screen from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.675,
+      1.5
+    ],
+    "file": "portable/trashrake/trommel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slotted drum screen",
+    "pivot": "ground",
+    "preview": "previews/trashrake/trommel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4166559e8f1647dde6a6ff338fbb2f26eb246b9854722b6c8558868ee6034ae",
+    "sockets_m": {},
+    "source": "source/trashrake.py#trommel",
+    "style": "stylized-low-poly",
+    "subcategory": "trommel",
+    "tags": [
+      "trommel",
+      "rotary",
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 1092,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trashrake.wringer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.821,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          1.891,
+          1.804,
+          1.269
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dewatering roller press from Waterworks Debris Machinery",
+    "dimensions_m": [
+      2.0,
+      1.821,
+      1.5
+    ],
+    "file": "portable/trashrake/wringer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dewatering roller press",
+    "pivot": "ground",
+    "preview": "previews/trashrake/wringer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb6026d77f465805ad8d1bbcc2268e78f034fe5b9f8e886262d2e988aec3ce67",
+    "sockets_m": {},
+    "source": "source/trashrake.py#wringer",
+    "style": "stylized-low-poly",
+    "subcategory": "wringer",
+    "tags": [
+      "compression",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "dungeon",
+      "waterworks",
+      "machinery"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

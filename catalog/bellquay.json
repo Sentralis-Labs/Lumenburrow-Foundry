@@ -1,0 +1,690 @@
+{
+  "bellquay.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.2185,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.13,
+          0
+        ],
+        "size": [
+          2,
+          0.26,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.716,
+          0.932
+        ],
+        "size": [
+          1.968,
+          0.92,
+          0.094
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced handling apron from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      2.0,
+      1.2185,
+      2.0
+    ],
+    "file": "portable/bellquay/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced handling apron",
+    "pivot": "ground",
+    "preview": "previews/bellquay/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "784991a65b4aaba6c0743fdcbfc989e9df46c3ec9087ccc686993813a346f80a",
+    "sockets_m": {},
+    "source": "source/bellquay.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "deck",
+      "walkway",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.224,
+        0.0,
+        -0.835
+      ],
+      [
+        0.224,
+        2.863,
+        0.835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.162,
+          -0.713
+        ],
+        "size": [
+          0.173,
+          2.324,
+          0.196
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.162,
+          0.713
+        ],
+        "size": [
+          0.173,
+          2.324,
+          0.196
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.312,
+          0
+        ],
+        "size": [
+          0.237,
+          0.236,
+          1.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin signal arch from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      0.448,
+      2.863,
+      1.67
+    ],
+    "file": "portable/bellquay/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin signal arch",
+    "pivot": "ground",
+    "preview": "previews/bellquay/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35728f6c676a9eeaa35c3b3572db2944ea78a6accba720245093fb37f6e0fd09",
+    "sockets_m": {},
+    "source": "source/bellquay.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "beacon",
+      "work",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.capsule": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.748,
+        0.0,
+        -0.5255
+      ],
+      [
+        0.748,
+        1.1885,
+        0.5255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5235,
+          0
+        ],
+        "size": [
+          1.42,
+          1.047,
+          0.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed freight capsule from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      1.496,
+      1.1885,
+      1.051
+    ],
+    "file": "portable/bellquay/capsule.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed freight capsule",
+    "pivot": "ground",
+    "preview": "previews/bellquay/capsule.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9dbc0812ec26459a1eb83b1a9b56896bc955a58aa18b6da6f14a08cc08ace03",
+    "sockets_m": {},
+    "source": "source/bellquay.py#capsule",
+    "style": "stylized-low-poly",
+    "subcategory": "capsule",
+    "tags": [
+      "waterproof",
+      "pallet",
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.chamber": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7405,
+        0.0,
+        -0.74
+      ],
+      [
+        0.7405,
+        2.26,
+        0.74
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0215,
+          0
+        ],
+        "size": [
+          1.382,
+          2.043,
+          1.382
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open bottom service chamber from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      1.481,
+      2.26,
+      1.48
+    ],
+    "file": "portable/bellquay/chamber.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open bottom service chamber",
+    "pivot": "ground",
+    "preview": "previews/bellquay/chamber.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaa86cb3cb1e176345f761bde47f07d3986a9786a96edd132ba121c325a71002",
+    "sockets_m": {},
+    "source": "source/bellquay.py#chamber",
+    "style": "stylized-low-poly",
+    "subcategory": "chamber",
+    "tags": [
+      "ballast",
+      "diving",
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.conveyor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.5815,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.251,
+          0
+        ],
+        "size": [
+          2,
+          0.502,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pallet receiver rollers from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      2.0,
+      0.5815,
+      2.0
+    ],
+    "file": "portable/bellquay/conveyor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pallet receiver rollers",
+    "pivot": "ground",
+    "preview": "previews/bellquay/conveyor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59ccf8fab841ad1b573715ba74c2ac637cfb4462367ba8d9d88b7266ceb1b088",
+    "sockets_m": {},
+    "source": "source/bellquay.py#conveyor",
+    "style": "stylized-low-poly",
+    "subcategory": "conveyor",
+    "tags": [
+      "loading",
+      "stop",
+      "conveyor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.gantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.931
+      ],
+      [
+        1.0,
+        3.152,
+        0.931
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.899,
+          1.493,
+          0
+        ],
+        "size": [
+          0.19,
+          2.986,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0.899,
+          1.493,
+          0
+        ],
+        "size": [
+          0.19,
+          2.986,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.008,
+          0
+        ],
+        "size": [
+          1.99,
+          0.212,
+          0.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bell suspension gantry from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      2.0,
+      3.152,
+      1.862
+    ],
+    "file": "portable/bellquay/gantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell suspension gantry",
+    "pivot": "ground",
+    "preview": "previews/bellquay/gantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17f077576751722203ffe02e860a455df8a7aa2d9ad7617fe3c06aa630651f1d",
+    "sockets_m": {},
+    "source": "source/bellquay.py#gantry",
+    "style": "stylized-low-poly",
+    "subcategory": "gantry",
+    "tags": [
+      "winch",
+      "bracing",
+      "cable"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.moonpool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.26,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.775,
+          0.13,
+          0
+        ],
+        "size": [
+          0.45,
+          0.26,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.775,
+          0.13,
+          0
+        ],
+        "size": [
+          0.45,
+          0.26,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.13,
+          -0.775
+        ],
+        "size": [
+          1.1,
+          0.26,
+          0.45
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.13,
+          0.775
+        ],
+        "size": [
+          1.1,
+          0.26,
+          0.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diving well collar from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      2.0,
+      0.26,
+      2.0
+    ],
+    "file": "portable/bellquay/moonpool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diving well collar",
+    "pivot": "ground",
+    "preview": "previews/bellquay/moonpool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef51647cb8b22452d56e42a421c0321e9934ff37f7db6b03df74a32100ce5008",
+    "sockets_m": {},
+    "source": "source/bellquay.py#moonpool",
+    "style": "stylized-low-poly",
+    "subcategory": "moonpool",
+    "tags": [
+      "moonpool",
+      "hatch",
+      "berth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellquay.turntable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.502,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.208,
+          0
+        ],
+        "size": [
+          2,
+          0.416,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indexed cargo turntable from Diving Bell Cargo Platform",
+    "dimensions_m": [
+      2.0,
+      0.502,
+      2.0
+    ],
+    "file": "portable/bellquay/turntable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indexed cargo turntable",
+    "pivot": "ground",
+    "preview": "previews/bellquay/turntable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36754015e3d03d51c83ac337d261ce21f5c3b8235923c840ef90a41cf9be7f91",
+    "sockets_m": {},
+    "source": "source/bellquay.py#turntable",
+    "style": "stylized-low-poly",
+    "subcategory": "turntable",
+    "tags": [
+      "transfer",
+      "rail",
+      "alignment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "underground",
+      "mining",
+      "waterworks",
+      "salvage"
+    ],
+    "triangles": 652,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

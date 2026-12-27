@@ -228,6 +228,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Butterfly Habitat Plants](showcase/nectarglen-v0.1.0-contact-sheet.png) · [Models](portable/nectarglen) · [Demo](previews/nectarglen/nectarglen-v0.1.0-preview.png) · [Guide](docs/NECTARGLEN.md)
 
+[Bypass Inspection Galleries](showcase/bypassbay-v0.1.0-contact-sheet.png) · [Models](portable/bypassbay) · [Demo](previews/bypassbay/bypassbay-v0.1.0-preview.png) · [Guide](docs/BYPASSBAY.md)
+
 ## C
 
 [Cacao Fermentation and Drying Yard](showcase/beanrise-v0.1.0-contact-sheet.png) · [Models](portable/beanrise) · [Demo](previews/beanrise/beanrise-v0.1.0-preview.png) · [Guide](docs/BEANRISE.md)
@@ -546,6 +548,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Models](portable/pawlkeep) · [Demo](previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Guide](docs/PAWLKEEP.md)
 
+[Counterweighted Hydraulic Linkages](showcase/leverwell-v0.1.0-contact-sheet.png) · [Models](portable/leverwell) · [Demo](previews/leverwell/leverwell-v0.1.0-preview.png) · [Guide](docs/LEVERWELL.md)
+
 [Counting House Mosaic Tiles](showcase/vaultband-v0.1.0-contact-sheet.png) · [Tiles](portable/vaultband) · [Godot render](previews/vaultband/vaultband-v0.1.0-showcase.png) · [Setup](docs/VAULTBAND.md)
 
 [Counting House Transaction Effects](showcase/tallies-v0.1.0-contact-sheet.png) · [Sprites](portable/tallies) · [Godot render](previews/tallies/tallies-v0.1.0-showcase.png) · [Setup](docs/TALLIES.md)
@@ -722,6 +726,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
+[Diving Bell Cargo Platform](showcase/bellquay-v0.1.0-contact-sheet.png) · [Models](portable/bellquay) · [Demo](previews/bellquay/bellquay-v0.1.0-preview.png) · [Guide](docs/BELLQUAY.md)
+
 [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
 
 [Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) · [Models](portable/pupdash) · [Demo](previews/pupdash/pupdash-v0.1.0-preview.png) · [Guide](docs/PUPDASH.md)
@@ -749,6 +755,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dragon Race Sprites](showcase/racedash-v0.1.0-contact-sheet.png) · [Sprites](portable/racedash) · [Godot render](previews/racedash/racedash-v0.1.0-showcase.png) · [Setup](docs/RACEDASH.md)
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
+
+[Drill Core Sample Archive](showcase/corevault-v0.1.0-contact-sheet.png) · [Models](portable/corevault) · [Demo](previews/corevault/corevault-v0.1.0-preview.png) · [Guide](docs/COREVAULT.md)
 
 [Drive-In Cinema Lane Tiles](showcase/neonlane-v0.1.0-contact-sheet.png) · [Tiles](portable/neonlane) · [Godot render](previews/neonlane/neonlane-v0.1.0-showcase.png) · [Setup](docs/NEONLANE.md)
 
@@ -1146,6 +1154,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
+[High Water Refuge Bays](showcase/refugewall-v0.1.0-contact-sheet.png) · [Models](portable/refugewall) · [Demo](previews/refugewall/refugewall-v0.1.0-preview.png) · [Guide](docs/REFUGEWALL.md)
+
 [Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) · [Models](portable/cherryslope) · [Demo](previews/cherryslope/cherryslope-v0.1.0-preview.png) · [Guide](docs/CHERRYSLOPE.md)
 
 [Highland Dry Stone Wall Tiles](showcase/drystack-v0.1.0-contact-sheet.png) · [Tiles](portable/drystack) · [Godot render](previews/drystack/drystack-v0.1.0-showcase.png) · [Setup](docs/DRYSTACK.md)
@@ -1185,6 +1195,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hot Spring Shrine and Baths](showcase/wellveil-v0.1.0-contact-sheet.png) · [Models](portable/wellveil) · [Demo](previews/wellveil/wellveil-v0.1.0-preview.png) · [Guide](docs/WELLVEIL.md)
 
 [Hotel Guest Suite Furniture](showcase/velvetkey-v0.1.0-contact-sheet.png) · [Models](portable/velvetkey) · [Demo](previews/velvetkey/velvetkey-v0.1.0-preview.png) · [Guide](docs/VELVETKEY.md)
+
+[Hydraulic Puzzle Consoles](showcase/pressurehall-v0.1.0-contact-sheet.png) · [Models](portable/pressurehall) · [Demo](previews/pressurehall/pressurehall-v0.1.0-preview.png) · [Guide](docs/PRESSUREHALL.md)
 
 [Hydraulics and Water Exhibits](showcase/flowhall-v0.1.0-contact-sheet.png) · [Models](portable/flowhall) · [Demo](previews/flowhall/flowhall-v0.1.0-preview.png) · [Guide](docs/FLOWHALL.md)
 
@@ -1468,9 +1480,19 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) · [Models](portable/campquill) · [Demo](previews/campquill/campquill-v0.1.0-preview.png) · [Guide](docs/CAMPQUILL.md)
 
+[Mine Cage Loading and Arrest Fixtures](showcase/orestop-v0.1.0-contact-sheet.png) · [Models](portable/orestop) · [Demo](previews/orestop/orestop-v0.1.0-preview.png) · [Guide](docs/ORESTOP.md)
+
 [Mine Cart Track Tiles](showcase/rootrail-v0.1.0-contact-sheet.png) · [Tiles](portable/rootrail) · [Godot render](previews/rootrail/rootrail-v0.1.0-showcase.png) · [Setup](docs/ROOTRAIL.md)
 
 [Mine Entrance and Hauling Equipment](showcase/ironvein-v0.1.0-contact-sheet.png) · [Models](portable/ironvein) · [Demo](previews/ironvein/ironvein-v0.1.0-preview.png) · [Guide](docs/IRONVEIN.md)
+
+[Mine Pumping and Settling Equipment](showcase/sumptrain-v0.1.0-contact-sheet.png) · [Models](portable/sumptrain) · [Demo](previews/sumptrain/sumptrain-v0.1.0-preview.png) · [Guide](docs/SUMPTRAIN.md)
+
+[Mine Shaft Access and Landings](showcase/shaftwalk-v0.1.0-contact-sheet.png) · [Models](portable/shaftwalk) · [Demo](previews/shaftwalk/shaftwalk-v0.1.0-preview.png) · [Guide](docs/SHAFTWALK.md)
+
+[Mine Tool Service Stations](showcase/minebench-v0.1.0-contact-sheet.png) · [Models](portable/minebench) · [Demo](previews/minebench/minebench-v0.1.0-preview.png) · [Guide](docs/MINEBENCH.md)
+
+[Mine Ventilation and Brattices](showcase/brattice-v0.1.0-contact-sheet.png) · [Models](portable/brattice) · [Demo](previews/brattice/brattice-v0.1.0-preview.png) · [Guide](docs/BRATTICE.md)
 
 [Miner Bunkroom and Washroom](showcase/coalrest-v0.1.0-contact-sheet.png) · [Models](portable/coalrest) · [Demo](previews/coalrest/coalrest-v0.1.0-preview.png) · [Guide](docs/COALREST.md)
 
@@ -1755,6 +1777,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
 
 [Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/pitpulse) · [Godot render](previews/pitpulse/pitpulse-v0.1.0-showcase.png) · [Setup](docs/PITPULSE.md)
+
+[Ore Skip Tipping Machinery](showcase/skipdrive-v0.1.0-contact-sheet.png) · [Models](portable/skipdrive) · [Demo](previews/skipdrive/skipdrive-v0.1.0-preview.png) · [Guide](docs/SKIPDRIVE.md)
 
 [Ossuary Records Room](showcase/vigilwax-v0.1.0-contact-sheet.png) · [Models](portable/vigilwax) · [Demo](previews/vigilwax/vigilwax-v0.1.0-preview.png) · [Guide](docs/VIGILWAX.md)
 
@@ -2143,6 +2167,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Roadside Rest Stop](showcase/wayside-v0.1.0-contact-sheet.png) · [Models](portable/wayside) · [Demo](previews/wayside/wayside-v0.1.0-preview.png) · [Guide](docs/WAYSIDE.md)
 
 [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) · [Models](portable/boghitch) · [Demo](previews/boghitch/boghitch-v0.1.0-preview.png) · [Guide](docs/BOGHITCH.md)
+
+[Rock Support and Convergence Monitors](showcase/rockbolt-v0.1.0-contact-sheet.png) · [Models](portable/rockbolt) · [Demo](previews/rockbolt/rockbolt-v0.1.0-preview.png) · [Guide](docs/ROCKBOLT.md)
 
 [Rocky Shore Animals](showcase/tideclaw-v0.1.0-contact-sheet.png) · [Models](portable/tideclaw) · [Demo](previews/tideclaw/tideclaw-v0.1.0-preview.png) · [Guide](docs/TIDECLAW.md)
 
@@ -2586,6 +2612,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Underground Root Cellar](showcase/bankroot-v0.1.0-contact-sheet.png) · [Models](portable/bankroot) · [Demo](previews/bankroot/bankroot-v0.1.0-preview.png) · [Guide](docs/BANKROOT.md)
 
+[Underground Settling Chambers](showcase/forebay-v0.1.0-contact-sheet.png) · [Models](portable/forebay) · [Demo](previews/forebay/forebay-v0.1.0-preview.png) · [Guide](docs/FOREBAY.md)
+
 [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) · [Models](portable/shellbarter) · [Demo](previews/shellbarter/shellbarter-v0.1.0-preview.png) · [Guide](docs/SHELLBARTER.md)
 
 [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) · [Models](portable/reefspire) · [Demo](previews/reefspire/reefspire-v0.1.0-preview.png) · [Guide](docs/REEFSPIRE.md)
@@ -2749,6 +2777,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Waterfall and River Animations](showcase/foamfall-v0.1.0-contact-sheet.png) · [Sprites](portable/foamfall) · [Godot render](previews/foamfall/foamfall-v0.1.0-showcase.png) · [Setup](docs/FOAMFALL.md)
 
 [Waterway Structures](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
+
+[Waterworks Chain Lift Equipment](showcase/chainwater-v0.1.0-contact-sheet.png) · [Models](portable/chainwater) · [Demo](previews/chainwater/chainwater-v0.1.0-preview.png) · [Guide](docs/CHAINWATER.md)
+
+[Waterworks Debris Machinery](showcase/trashrake-v0.1.0-contact-sheet.png) · [Models](portable/trashrake) · [Demo](previews/trashrake/trashrake-v0.1.0-preview.png) · [Guide](docs/TRASHRAKE.md)
 
 [Wattle and Daub Construction](showcase/hazelbend-v0.1.0-contact-sheet.png) · [Models](portable/hazelbend) · [Demo](previews/hazelbend/hazelbend-v0.1.0-preview.png) · [Guide](docs/HAZELBEND.md)
 

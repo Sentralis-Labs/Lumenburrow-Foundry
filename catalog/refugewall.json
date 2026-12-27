@@ -1,0 +1,726 @@
+{
+  "refugewall.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Evacuation light stack from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Evacuation light stack",
+    "pivot": "ground",
+    "preview": "previews/refugewall/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4cd20f1c97c06a5da51891e4df9ea59d62b5e337af2b1b2ac0891cb0d21c1bdd",
+    "sockets_m": {},
+    "source": "source/refugewall.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Emergency air reserve from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Emergency air reserve",
+    "pivot": "ground",
+    "preview": "previews/refugewall/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcc2ca5d38bc0de7a3729cf495e72bfed03356f8fe8e9c198fb116c252fcaa53",
+    "sockets_m": {},
+    "source": "source/refugewall.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "breathing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.78,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.61,
+          0.475
+        ],
+        "size": [
+          2,
+          0.22,
+          0.94
+        ]
+      },
+      {
+        "center": [
+          -0.898,
+          1.425,
+          0.46
+        ],
+        "size": [
+          0.172,
+          2.13,
+          0.91
+        ]
+      },
+      {
+        "center": [
+          0.898,
+          1.425,
+          0.46
+        ],
+        "size": [
+          0.172,
+          2.13,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered refuge entrance from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.78,
+      2.005
+    ],
+    "file": "portable/refugewall/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered refuge entrance",
+    "pivot": "ground",
+    "preview": "previews/refugewall/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c63089eb393554d5095bee7b58365805b4b256dca21fa80a49aeeef35da15cf",
+    "sockets_m": {},
+    "source": "source/refugewall.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Escape rung alcove from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Escape rung alcove",
+    "pivot": "ground",
+    "preview": "previews/refugewall/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b644ef77f79da10c4ed953ed807be08cf11e586098caea3132c982a9865c378",
+    "sockets_m": {},
+    "source": "source/refugewall.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "ascent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dry kit cupboard from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dry kit cupboard",
+    "pivot": "ground",
+    "preview": "previews/refugewall/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe16c862364ca9213ad99b62770b78a8be7ec93809b7528899cca2bea253fb69",
+    "sockets_m": {},
+    "source": "source/refugewall.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "supplies"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.mooring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      },
+      {
+        "center": [
+          -0.877,
+          0.784,
+          0.583
+        ],
+        "size": [
+          0.224,
+          0.848,
+          0.321
+        ]
+      },
+      {
+        "center": [
+          0.877,
+          0.784,
+          0.583
+        ],
+        "size": [
+          0.224,
+          0.848,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue boat tie up from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/mooring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue boat tie up",
+    "pivot": "ground",
+    "preview": "previews/refugewall/mooring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ac41253e73b9a706247a288c7d9c1cb0013ac01eb1ecb98106164bcf41d661b",
+    "sockets_m": {},
+    "source": "source/refugewall.py#mooring",
+    "style": "stylized-low-poly",
+    "subcategory": "mooring",
+    "tags": [
+      "docking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue sling berth from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue sling berth",
+    "pivot": "ground",
+    "preview": "previews/refugewall/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "28ee7299a8ac7deb7f8f6c9a79df9ed8c5e58a6ae43a40abdba7a4c3284b093e",
+    "sockets_m": {},
+    "source": "source/refugewall.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "hammock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "refugewall.stretcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.735,
+        1.005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2,
+          0.36,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.546,
+          -0.53
+        ],
+        "size": [
+          2,
+          2.372,
+          0.94
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright rescue litter from High Water Refuge Bays",
+    "dimensions_m": [
+      2.0,
+      2.735,
+      2.005
+    ],
+    "file": "portable/refugewall/stretcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright rescue litter",
+    "pivot": "ground",
+    "preview": "previews/refugewall/stretcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e659518412751ddac9f8f116bb491700f67f3a6b8897719f4a3056b22fdfce3",
+    "sockets_m": {},
+    "source": "source/refugewall.py#stretcher",
+    "style": "stylized-low-poly",
+    "subcategory": "stretcher",
+    "tags": [
+      "medical"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "waterworks",
+      "underground"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

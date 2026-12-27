@@ -1,0 +1,578 @@
+{
+  "sumptrain.cyclone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5295
+      ],
+      [
+        0.8375,
+        2.22408,
+        0.5295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.076,
+          0
+        ],
+        "size": [
+          1.631,
+          2.152,
+          0.971
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cyclone grit separator from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.8375,
+      2.22408,
+      1.059
+    ],
+    "file": "portable/sumptrain/cyclone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cyclone grit separator",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/cyclone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a37203554302a265b503f7508bd467f08390a4bf2d2423d36d5d805b2cc4f0ab",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#cyclone",
+    "style": "stylized-low-poly",
+    "subcategory": "cyclone",
+    "tags": [
+      "cone",
+      "discharge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.dosing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.663,
+        0.0,
+        -0.4685
+      ],
+      [
+        0.663,
+        1.873,
+        0.4685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.272,
+          1.79,
+          0.891
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slurry dosing mixer from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.326,
+      1.873,
+      0.937
+    ],
+    "file": "portable/sumptrain/dosing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slurry dosing mixer",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/dosing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc6f3d2d16251011c404e8930d3704b76dfd1094f95ffe106735ff74c7863149",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#dosing",
+    "style": "stylized-low-poly",
+    "subcategory": "dosing",
+    "tags": [
+      "agitator",
+      "feed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.pickup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9395,
+        0.0,
+        -0.6015
+      ],
+      [
+        1.0,
+        1.24136,
+        0.6015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5435,
+          0
+        ],
+        "size": [
+          1.782,
+          1.087,
+          1.066
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caged sump suction foot from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.9395,
+      1.24136,
+      1.203
+    ],
+    "file": "portable/sumptrain/pickup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caged sump suction foot",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/pickup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b919625588a2e09c31c3899f59782565c0c16f1e472e74ff3a0124bde745ae7",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#pickup",
+    "style": "stylized-low-poly",
+    "subcategory": "pickup",
+    "tags": [
+      "strainer",
+      "pickup"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.plates": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.848,
+        0.0,
+        -0.5085
+      ],
+      [
+        0.848,
+        1.461,
+        0.6825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6415,
+          0
+        ],
+        "size": [
+          1.57,
+          1.283,
+          0.959
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined settling plates from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.696,
+      1.461,
+      1.191
+    ],
+    "file": "portable/sumptrain/plates.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined settling plates",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/plates.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07b0e9381d8f5a0fbf99d19d38d53879c592cf0e8ebbfa6f9b6cef54e127e7c5",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#plates",
+    "style": "stylized-low-poly",
+    "subcategory": "plates",
+    "tags": [
+      "lamella",
+      "clarifier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8685,
+        0.0,
+        -0.5315
+      ],
+      [
+        0.923,
+        1.243,
+        0.5315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.587,
+          0
+        ],
+        "size": [
+          1.713,
+          1.174,
+          0.978
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mine sludge filter press from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.7915,
+      1.243,
+      1.063
+    ],
+    "file": "portable/sumptrain/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mine sludge filter press",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a0f121ee190bfe418c64336527c78a055794be8ed76de311a47d16c3b135510",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "filter",
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.primer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.459
+      ],
+      [
+        1.0,
+        1.542,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7415,
+          0
+        ],
+        "size": [
+          1.712,
+          1.483,
+          0.793
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired priming cylinders from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      2.0,
+      1.542,
+      0.918
+    ],
+    "file": "portable/sumptrain/primer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired priming cylinders",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/primer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0a8439b0d357eceb048f9165b5bf66ac567db37b5eca59344d28af39bae5ab8",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#primer",
+    "style": "stylized-low-poly",
+    "subcategory": "primer",
+    "tags": [
+      "priming",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9085,
+        0,
+        -0.889
+      ],
+      [
+        0.9085,
+        1.15,
+        0.889
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.443,
+          0
+        ],
+        "size": [
+          1.732,
+          0.886,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotary sediment rake from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      1.817,
+      1.15,
+      1.778
+    ],
+    "file": "portable/sumptrain/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotary sediment rake",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "076cf2d8ff89c45e3915de5d1af4f8dec5d40b1986f4fc09de8f3928da9c9021",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "thickener",
+      "scraper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sumptrain.volute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.659
+      ],
+      [
+        1.0,
+        1.398,
+        0.659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6545,
+          0
+        ],
+        "size": [
+          1.771,
+          1.309,
+          1.215
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Volute pump skid from Mine Pumping and Settling Equipment",
+    "dimensions_m": [
+      2.0,
+      1.398,
+      1.318
+    ],
+    "file": "portable/sumptrain/volute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Volute pump skid",
+    "pivot": "ground",
+    "preview": "previews/sumptrain/volute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea61a10c1f36a44a971e9ee9972d474da44a5b1735730ed6c0cc67cb349b1bce",
+    "sockets_m": {},
+    "source": "source/sumptrain.py#volute",
+    "style": "stylized-low-poly",
+    "subcategory": "volute",
+    "tags": [
+      "centrifugal",
+      "motor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mining",
+      "underground",
+      "dewatering"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

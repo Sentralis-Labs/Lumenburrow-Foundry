@@ -164,6 +164,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Amethyst Cave Formations](../../showcase/violetfault-v0.1.0-contact-sheet.png) | [Models](../../portable/violetfault) | [Guide](../../docs/VIOLETFAULT.md) |
 | [Amethyst Mine and Sorting Station](../../showcase/violetcut-v0.1.0-contact-sheet.png) | [Models](../../portable/violetcut) | [Guide](../../docs/VIOLETCUT.md) |
 | [Basalt Cavern Formations](../../showcase/riftmouth-v0.1.0-contact-sheet.png) | [Models](../../portable/riftmouth) | [Guide](../../docs/RIFTMOUTH.md) |
+| [Bypass Inspection Galleries](../../showcase/bypassbay-v0.1.0-contact-sheet.png) | [Models](../../portable/bypassbay) | [Guide](../../docs/BYPASSBAY.md) |
 | [Calcite Cave Habitats](../../showcase/pearlfen-v0.1.0-contact-sheet.png) | [Models](../../portable/pearlfen) | [Guide](../../docs/PEARLFEN.md) |
 | [Cave Descent Equipment](../../showcase/plumbdeep-v0.1.0-contact-sheet.png) | [Models](../../portable/plumbdeep) | [Guide](../../docs/PLUMBDEEP.md) |
 | [Cave Fungi and Spore Plants](../../showcase/mycelune-v0.1.0-contact-sheet.png) | [Models](../../portable/mycelune) | [Guide](../../docs/MYCELUNE.md) |
@@ -172,24 +173,39 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Cave Rope Walkway](../../showcase/veinspan-v0.1.0-contact-sheet.png) | [Models](../../portable/veinspan) | [Guide](../../docs/VEINSPAN.md) |
 | [Cave Survey Equipment](../../showcase/surveyorn-v0.1.0-contact-sheet.png) | [Models](../../portable/surveyorn) | [Guide](../../docs/SURVEYORN.md) |
 | [Cave Vegetation](../../showcase/glimmerdeep-v0.1.0-contact-sheet.png) | [Models](../../portable/glimmerdeep) | [Guide](../../docs/GLIMMERDEEP.md) |
+| [Counterweighted Hydraulic Linkages](../../showcase/leverwell-v0.1.0-contact-sheet.png) | [Models](../../portable/leverwell) | [Guide](../../docs/LEVERWELL.md) |
 | [Crystal Shelves and Cave Roots](../../showcase/prismhush-v0.1.0-contact-sheet.png) | [Models](../../portable/prismhush) | [Guide](../../docs/PRISMHUSH.md) |
+| [Diving Bell Cargo Platform](../../showcase/bellquay-v0.1.0-contact-sheet.png) | [Models](../../portable/bellquay) | [Guide](../../docs/BELLQUAY.md) |
+| [Drill Core Sample Archive](../../showcase/corevault-v0.1.0-contact-sheet.png) | [Models](../../portable/corevault) | [Guide](../../docs/COREVAULT.md) |
 | [Dungeon Masonry and Minerals](../../showcase/vaultdeep-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultdeep) | [Guide](../../docs/VAULTDEEP.md) |
 | [Fossil Beds and Amber](../../showcase/relicshale-v0.1.0-contact-sheet.png) | [Models](../../portable/relicshale) | [Guide](../../docs/RELICSHALE.md) |
 | [Fossil Excavation Camp](../../showcase/stratacamp-v0.1.0-contact-sheet.png) | [Models](../../portable/stratacamp) | [Guide](../../docs/STRATACAMP.md) |
 | [Geothermal Cave Formations](../../showcase/mistpipe-v0.1.0-contact-sheet.png) | [Models](../../portable/mistpipe) | [Guide](../../docs/MISTPIPE.md) |
 | [Geothermal Power Machinery](../../showcase/heatworn-v0.1.0-contact-sheet.png) | [Models](../../portable/heatworn) | [Guide](../../docs/HEATWORN.md) |
 | [Gypsum Cave Crystals](../../showcase/gypslight-v0.1.0-contact-sheet.png) | [Models](../../portable/gypslight) | [Guide](../../docs/GYPSLIGHT.md) |
+| [High Water Refuge Bays](../../showcase/refugewall-v0.1.0-contact-sheet.png) | [Models](../../portable/refugewall) | [Guide](../../docs/REFUGEWALL.md) |
 | [Hot Spring Shrine and Baths](../../showcase/wellveil-v0.1.0-contact-sheet.png) | [Models](../../portable/wellveil) | [Guide](../../docs/WELLVEIL.md) |
+| [Hydraulic Puzzle Consoles](../../showcase/pressurehall-v0.1.0-contact-sheet.png) | [Models](../../portable/pressurehall) | [Guide](../../docs/PRESSUREHALL.md) |
 | [Ice Cave Crossing](../../showcase/driftice-v0.1.0-contact-sheet.png) | [Models](../../portable/driftice) | [Guide](../../docs/DRIFTICE.md) |
 | [Limestone Cave Roost](../../showcase/batspire-v0.1.0-contact-sheet.png) | [Models](../../portable/batspire) | [Guide](../../docs/BATSPIRE.md) |
 | [Marble Quarry Equipment](../../showcase/veinrise-v0.1.0-contact-sheet.png) | [Models](../../portable/veinrise) | [Guide](../../docs/VEINRISE.md) |
+| [Mine Cage Loading and Arrest Fixtures](../../showcase/orestop-v0.1.0-contact-sheet.png) | [Models](../../portable/orestop) | [Guide](../../docs/ORESTOP.md) |
 | [Mine Entrance and Hauling Equipment](../../showcase/ironvein-v0.1.0-contact-sheet.png) | [Models](../../portable/ironvein) | [Guide](../../docs/IRONVEIN.md) |
+| [Mine Pumping and Settling Equipment](../../showcase/sumptrain-v0.1.0-contact-sheet.png) | [Models](../../portable/sumptrain) | [Guide](../../docs/SUMPTRAIN.md) |
+| [Mine Shaft Access and Landings](../../showcase/shaftwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/shaftwalk) | [Guide](../../docs/SHAFTWALK.md) |
+| [Mine Tool Service Stations](../../showcase/minebench-v0.1.0-contact-sheet.png) | [Models](../../portable/minebench) | [Guide](../../docs/MINEBENCH.md) |
+| [Mine Ventilation and Brattices](../../showcase/brattice-v0.1.0-contact-sheet.png) | [Models](../../portable/brattice) | [Guide](../../docs/BRATTICE.md) |
 | [Miner Bunkroom and Washroom](../../showcase/coalrest-v0.1.0-contact-sheet.png) | [Models](../../portable/coalrest) | [Guide](../../docs/COALREST.md) |
 | [Mineral Cave Formations](../../showcase/veinfall-v0.1.0-contact-sheet.png) | [Models](../../portable/veinfall) | [Guide](../../docs/VEINFALL.md) |
+| [Ore Skip Tipping Machinery](../../showcase/skipdrive-v0.1.0-contact-sheet.png) | [Models](../../portable/skipdrive) | [Guide](../../docs/SKIPDRIVE.md) |
 | [Painted Cave Entrance and Mineral Reliefs](../../showcase/russetwall-v0.1.0-contact-sheet.png) | [Models](../../portable/russetwall) | [Guide](../../docs/RUSSETWALL.md) |
+| [Rock Support and Convergence Monitors](../../showcase/rockbolt-v0.1.0-contact-sheet.png) | [Models](../../portable/rockbolt) | [Guide](../../docs/ROCKBOLT.md) |
 | [Salt Cave Mine](../../showcase/brinehollow-v0.1.0-contact-sheet.png) | [Models](../../portable/brinehollow) | [Guide](../../docs/BRINEHOLLOW.md) |
 | [Terraced Hot Spring Pools](../../showcase/miststep-v0.1.0-contact-sheet.png) | [Models](../../portable/miststep) | [Guide](../../docs/MISTSTEP.md) |
+| [Underground Settling Chambers](../../showcase/forebay-v0.1.0-contact-sheet.png) | [Models](../../portable/forebay) | [Guide](../../docs/FOREBAY.md) |
 | [Volcanic Lava Tunnel](../../showcase/cinderthroat-v0.1.0-contact-sheet.png) | [Models](../../portable/cinderthroat) | [Guide](../../docs/CINDERTHROAT.md) |
+| [Waterworks Chain Lift Equipment](../../showcase/chainwater-v0.1.0-contact-sheet.png) | [Models](../../portable/chainwater) | [Guide](../../docs/CHAINWATER.md) |
+| [Waterworks Debris Machinery](../../showcase/trashrake-v0.1.0-contact-sheet.png) | [Models](../../portable/trashrake) | [Guide](../../docs/TRASHRAKE.md) |
 
 [Back to top](#classic)
 
