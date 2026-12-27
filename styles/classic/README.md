@@ -57,12 +57,15 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Caravanserai Guest Furnishings](../../showcase/courtguest-v0.1.0-contact-sheet.png) | [Models](../../portable/courtguest) | [Guide](../../docs/COURTGUEST.md) |
 | [Cedar Bathhouse Furniture](../../showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](../../portable/mistlinen) | [Guide](../../docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](../../showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](../../portable/larkflat) | [Guide](../../docs/LARKFLAT.md) |
+| [Convertible Porches and Screens](../../showcase/porchfold-v0.1.0-contact-sheet.png) | [Models](../../portable/porchfold) | [Guide](../../docs/PORCHFOLD.md) |
 | [Cottage Furniture and Hearth](../../showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](../../portable/oakrest) | [Guide](../../docs/OAKREST.md) |
 | [Courtyard Drains and Rain Chains](../../showcase/gutterstone-v0.1.0-contact-sheet.png) | [Models](../../portable/gutterstone) | [Guide](../../docs/GUTTERSTONE.md) |
+| [Courtyard Propagation Fixtures](../../showcase/potledge-v0.1.0-contact-sheet.png) | [Models](../../portable/potledge) | [Guide](../../docs/POTLEDGE.md) |
 | [Desert Salon Pavilion](../../showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](../../portable/amberveil) | [Guide](../../docs/AMBERVEIL.md) |
 | [Desert Terrace Furnishings](../../showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](../../portable/sunpalm) | [Guide](../../docs/SUNPALM.md) |
 | [Desert Wind Tower Modules](../../showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](../../portable/siroccourt) | [Guide](../../docs/SIROCCOURT.md) |
 | [Embroidered Manor Seating](../../showcase/rosehall-v0.1.0-contact-sheet.png) | [Models](../../portable/rosehall) | [Guide](../../docs/ROSEHALL.md) |
+| [Garden Apartment Entries and Split Level Courts](../../showcase/courtstep-v0.1.0-contact-sheet.png) | [Models](../../portable/courtstep) | [Guide](../../docs/COURTSTEP.md) |
 | [Garden Tea Pavilion](../../showcase/petalcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/petalcourt) | [Guide](../../docs/PETALCOURT.md) |
 | [Giant’s Hillside Cottage](../../showcase/mossheel-v0.1.0-contact-sheet.png) | [Models](../../portable/mossheel) | [Guide](../../docs/MOSSHEEL.md) |
 | [Gothic Church Walls and Windows](../../showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](../../portable/ogeefall) | [Guide](../../docs/OGEEFALL.md) |
@@ -109,6 +112,9 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Porch and Door Fittings](../../showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](../../portable/rowanstep) | [Guide](../../docs/ROWANSTEP.md) |
 | [Romanesque Cloister Modules](../../showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](../../portable/dawnclose) | [Guide](../../docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](../../showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](../../portable/dayvault) | [Guide](../../docs/DAYVAULT.md) |
+| [Seasonal Courtyard Sun Shades](../../showcase/shadecloth-v0.1.0-contact-sheet.png) | [Models](../../portable/shadecloth) | [Guide](../../docs/SHADECLOTH.md) |
+| [Shared Courtyard Utilities](../../showcase/yardcoop-v0.1.0-contact-sheet.png) | [Models](../../portable/yardcoop) | [Guide](../../docs/YARDCOOP.md) |
+| [Shared Vestibule Storage and Boot Care](../../showcase/entrybench-v0.1.0-contact-sheet.png) | [Models](../../portable/entrybench) | [Guide](../../docs/ENTRYBENCH.md) |
 | [Shopping Mall Concourse](../../showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](../../portable/mallbay) | [Guide](../../docs/MALLBAY.md) |
 | [Snowy Sauna Cabin](../../showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](../../portable/emberbirch) | [Guide](../../docs/EMBERBIRCH.md) |
 | [Stone Shrine Courtyard](../../showcase/solstice-v0.1.0-contact-sheet.png) | [Models](../../portable/solstice) | [Guide](../../docs/SOLSTICE.md) |
@@ -119,8 +125,10 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Timber Shop Service Counters](../../showcase/hatchbay-v0.1.0-contact-sheet.png) | [Models](../../portable/hatchbay) | [Guide](../../docs/HATCHBAY.md) |
 | [Town Paving and Curbs](../../showcase/roundsett-v0.1.0-contact-sheet.png) | [Models](../../portable/roundsett) | [Guide](../../docs/ROUNDSETT.md) |
 | [Townhouse Heirlooms and Furniture](../../showcase/eaveskeep-v0.1.0-contact-sheet.png) | [Models](../../portable/eaveskeep) | [Guide](../../docs/EAVESKEEP.md) |
+| [Townhouse Upper Courts and Garden Galleries](../../showcase/courtwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/courtwalk) | [Guide](../../docs/COURTWALK.md) |
 | [Turf Roof Cottage Exterior](../../showcase/rootbank-v0.1.0-contact-sheet.png) | [Models](../../portable/rootbank) | [Guide](../../docs/ROOTBANK.md) |
 | [Turf Roof Longhouse](../../showcase/hearthpine-v0.1.0-contact-sheet.png) | [Models](../../portable/hearthpine) | [Guide](../../docs/HEARTHPINE.md) |
+| [Winter Garden Enclosures](../../showcase/glassporch-v0.1.0-contact-sheet.png) | [Models](../../portable/glassporch) | [Guide](../../docs/GLASSPORCH.md) |
 | [Winter Lodge Furnishings](../../showcase/frosthearth-v0.1.0-contact-sheet.png) | [Models](../../portable/frosthearth) | [Guide](../../docs/FROSTHEARTH.md) |
 | [Winter Observatory Instruments](../../showcase/sleetstar-v0.1.0-contact-sheet.png) | [Models](../../portable/sleetstar) | [Guide](../../docs/SLEETSTAR.md) |
 | [Woven Rugs and Floor Coverings](../../showcase/madderweft-v0.1.0-contact-sheet.png) | [Models](../../portable/madderweft) | [Guide](../../docs/MADDERWEFT.md) |
@@ -550,7 +558,14 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Courtyard Koi Pond](../../showcase/cinnapool-v0.1.0-contact-sheet.png) | [Models](../../portable/cinnapool) | [Guide](../../docs/CINNAPOOL.md) |
 | [Cypress Swamp Plants](../../showcase/kneewater-v0.1.0-contact-sheet.png) | [Models](../../portable/kneewater) | [Guide](../../docs/KNEEWATER.md) |
 | [Desert Shrubs and Flowers](../../showcase/dustbloom-v0.1.0-contact-sheet.png) | [Models](../../portable/dustbloom) | [Guide](../../docs/DUSTBLOOM.md) |
+| [Dry Deciduous Thickets](../../showcase/sunthicket-v0.1.0-contact-sheet.png) | [Models](../../portable/sunthicket) | [Guide](../../docs/SUNTHICKET.md) |
+| [Dry Forest Grasses and Sedges](../../showcase/ochregrass-v0.1.0-contact-sheet.png) | [Models](../../portable/ochregrass) | [Guide](../../docs/OCHREGRASS.md) |
+| [Dry Forest Pods and Capsules](../../showcase/dryfruit-v0.1.0-contact-sheet.png) | [Models](../../portable/dryfruit) | [Guide](../../docs/DRYFRUIT.md) |
+| [Dry Forest Seeds and Burs](../../showcase/wingseed-v0.1.0-contact-sheet.png) | [Models](../../portable/wingseed) | [Guide](../../docs/WINGSEED.md) |
+| [Dry Forest Thorny Succulents](../../showcase/thornpad-v0.1.0-contact-sheet.png) | [Models](../../portable/thornpad) | [Guide](../../docs/THORNPAD.md) |
 | [Dry Grassland Plants](../../showcase/sunbark-v0.1.0-contact-sheet.png) | [Models](../../portable/sunbark) | [Guide](../../docs/SUNBARK.md) |
+| [Dry Woodland Root Arches and Erosion Pedestals](../../showcase/dryroots-v0.1.0-contact-sheet.png) | [Models](../../portable/dryroots) | [Guide](../../docs/DRYROOTS.md) |
+| [Dry Woodland Umbrella Trees and Spreading Crowns](../../showcase/drycrown-v0.1.0-contact-sheet.png) | [Models](../../portable/drycrown) | [Guide](../../docs/DRYCROWN.md) |
 | [Fantasy Herb Garden](../../showcase/violetwell-v0.1.0-contact-sheet.png) | [Models](../../portable/violetwell) | [Guide](../../docs/VIOLETWELL.md) |
 | [Flowering Wisteria Trees](../../showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](../../portable/vinebell) | [Guide](../../docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](../../showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/leafcourt) | [Guide](../../docs/LEAFCOURT.md) |
@@ -576,6 +591,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Terracotta Garden Props](../../showcase/rosebank-v0.1.0-contact-sheet.png) | [Models](../../portable/rosebank) | [Guide](../../docs/ROSEBANK.md) |
 | [Volcanic Plants and Fungi](../../showcase/scoriawake-v0.1.0-contact-sheet.png) | [Models](../../portable/scoriawake) | [Guide](../../docs/SCORIAWAKE.md) |
 | [Woodland Trees and Foliage](../../showcase/greenhollow-v0.1.0-contact-sheet.png) | [Models](../../portable/greenhollow) | [Guide](../../docs/GREENHOLLOW.md) |
+| [Woody Climbers on Deadwood](../../showcase/dryvine-v0.1.0-contact-sheet.png) | [Models](../../portable/dryvine) | [Guide](../../docs/DRYVINE.md) |
 
 [Back to top](#classic)
 

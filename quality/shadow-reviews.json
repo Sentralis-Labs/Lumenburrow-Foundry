@@ -42,6 +42,7 @@
     "driftice.span": "1766bd56dc657c7241a46d5ee2b93445f2294af200078dc79b5632288a3c38e3",
     "drycod.scale": "fd6f88dbfe9010d8f9c9dbf47ad6d1f9bf706cf941f8f29db9d8d4fe346fd03d",
     "drycod.smoke": "4000c1f94213c6f5f4314455733eebba7141043692a21d69510f0181efe8debe",
+    "drycrown.veil": "665018ba0e928efc47aec9fc5bfeaf06639abe000e93e84d32ab40ce4bfe86b6",
     "dustbloom.agave": "9190f24c3dc332d97d86944f2d0df8cf1728eec84bbd333098677b94c0a5ce46",
     "embercopse.mound": "16c7fe5dd8e3ae22290152d65f6dbcc9b346b01b0ac86b28cd671b68f6f07e6d",
     "farmflock.goose": "5e963ebb221d071c0e075d64212d7353fa678de3ca667f286a8531d99985a658",
@@ -61,6 +62,8 @@
     "frostseat.fountain": "c4509ab192be657de5c22b31459d2d8c51da31aba447592e4c9e2b3d38055c95",
     "garbrow.collar": "ffca7184206ad3c03abfc258793b74cc13a09c7ae310faba965681b7bab30786",
     "giltstripe.wagon": "ba87acd17cc58cdb2dd980ab3c70fb3682a089db24c82e475c46c4d0aa353470",
+    "glassporch.lantern": "5c7314ffb5739403fb8b09bee7727b47c96b3440d1a043e3ab3f250357503855",
+    "glassporch.vent": "7bb161ca6bb6f4a2f0a5bdbd711804be5d84f91fbb6f81dea3788cec50ee21cf",
     "glimmerdeep.colony": "58cdcf9d063f374528383d07a4241c52f0517fe6349aa5ecade8749f2ac9e520",
     "graftshop.clamp": "cccaf1c67af2a244dfe3d2c28a54baba52ecdf261b5abe8795b7c17e2e0097f2",
     "gumjoey.koala": "42e9da770a747c11d4cfa0e7ac1101b01487c7f4355da53942c65287af46bc6a",
@@ -93,6 +96,8 @@
     "peepbank.spawn": "412a87bb4e7361b6abfe0e30077456fd78528310c239b47f33594167edf07157",
     "pennypop.stage": "0f5df53b386038d2fe797c48f3e3ddc718f708f4d2c90e09e0cc1f0c975dd72d",
     "pincurl.thimble": "fbdf7c02dce84f5a98b36508bed16c68fc2cfa44c1320c3811d7ed7e614b9f2e",
+    "potledge.pocket": "67ae9009825e23eeacbb036c977e40929788600852ec2e9468d375e54a8fce5f",
+    "potledge.runner": "3195bdb67794a1b154399e578121b3179df6d7c8063ab851ca1f25f446076dc5",
     "powdertread.bob": "d6f5cc34bf2e76ca82671b2e9681bfa2500a26f25d518cde142c255aecc4a9f2",
     "prismhush.raft": "20e3901c26bf5f19aefef71773419344bca4215e72d3badbbef8e6a6f748f650",
     "quiltden.press": "131e68bc804fcc8a542830cd34ec91c13a2df30a3521b2d5b64700ce409145e8",
@@ -121,6 +126,7 @@
     "steamrim.shelf": "8f66264131204466058661728d74f27c93af41e3ba9cbd7f4d839c878f148627",
     "sunbark.aloe": "29d138cda4b9200cfdd8320f6fe5583c8b7fdef04a2908485c7c474bff96fec1",
     "sunperch.cloud": "7a66c01520e3562121b8688fc40b72451d2affcf547f3f7fd94b848e017d60b4",
+    "sunthicket.hollow": "98e1452e17275fece34dac13291afa55a0e5dbc7200a2384db7d871704c3e2a0",
     "sunvale.bush": "60173cd1d8feac1daf32b9d18add27d1cb1502d63b97bb6966d95944454bd279",
     "tickmantel.torsion": "2af0302d26f69f23112f544fcfbe40764d4417ba548a5a544829302f36ffd594",
     "tidemark.arch": "d4c6473359fc67328c4a6bfb132f646f1ac362502823cd5b102e875de21199bb",
@@ -620,6 +626,36 @@
         "driftguard.comb"
       ],
       "decision": "Inspected full-size comb render. Every capped post, both horizontal rails and both snow ridges end inside the frame. Cast shadow alone touches the right margin."
+    },
+    {
+      "inspection_run": 52056755097,
+      "ids": [
+        "potledge.pocket",
+        "potledge.runner"
+      ],
+      "decision": "Reviewed both full size PNGs. The pocket wall and all nine pockets, runner crossbar, pots and complete bases are visible. Only the cast ground shadows reach the right image edge."
+    },
+    {
+      "inspection_run": 52057504890,
+      "ids": [
+        "glassporch.lantern",
+        "glassporch.vent"
+      ],
+      "decision": "Inspected both full size previews. Clerestory and roof, projecting vent, mullions and both complete floor panels have visible margins. Only the rear wall shadows cross the right edge."
+    },
+    {
+      "inspection_run": 52057610483,
+      "ids": [
+        "sunthicket.hollow"
+      ],
+      "decision": "All four leaf crowns and the trunk have visible margins. Only the upper branch shadows touch the right edge."
+    },
+    {
+      "inspection_run": 52058213445,
+      "ids": [
+        "drycrown.veil"
+      ],
+      "decision": "The full canopy, hanging leaf clusters and trunk are framed. Only the cast shadow reaches the right edge."
     }
   ]
 }

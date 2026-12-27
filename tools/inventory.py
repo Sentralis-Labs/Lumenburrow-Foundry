@@ -428,6 +428,22 @@ talusworks
 driftguard
 meltarch
 ridgecache
+courtstep
+courtwalk
+porchfold
+glassporch
+entrybench
+yardcoop
+potledge
+shadecloth
+drycrown
+dryroots
+sunthicket
+dryvine
+ochregrass
+thornpad
+wingseed
+dryfruit
 snowlab
 galeprobe
 grainhex
@@ -1075,6 +1091,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "dryfruit": ("dryfruit.json", "0.1.0"),
+    "wingseed": ("wingseed.json", "0.1.0"),
+    "thornpad": ("thornpad.json", "0.1.0"),
+    "ochregrass": ("ochregrass.json", "0.1.0"),
+    "dryvine": ("dryvine.json", "0.1.0"),
+    "sunthicket": ("sunthicket.json", "0.1.0"),
+    "dryroots": ("dryroots.json", "0.1.0"),
+    "drycrown": ("drycrown.json", "0.1.0"),
+    "shadecloth": ("shadecloth.json", "0.1.0"),
+    "potledge": ("potledge.json", "0.1.0"),
+    "yardcoop": ("yardcoop.json", "0.1.0"),
+    "entrybench": ("entrybench.json", "0.1.0"),
+    "glassporch": ("glassporch.json", "0.1.0"),
+    "porchfold": ("porchfold.json", "0.1.0"),
+    "courtwalk": ("courtwalk.json", "0.1.0"),
+    "courtstep": ("courtstep.json", "0.1.0"),
     "ridgecache": ("ridgecache.json", "0.1.0"),
     "meltarch": ("meltarch.json", "0.1.0"),
     "driftguard": ("driftguard.json", "0.1.0"),

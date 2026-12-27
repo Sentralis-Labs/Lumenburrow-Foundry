@@ -552,6 +552,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Construction Site Sprites](showcase/pourcrew-v0.1.0-contact-sheet.png) · [Sprites](portable/pourcrew) · [Godot render](previews/pourcrew/pourcrew-v0.1.0-showcase.png) · [Setup](docs/POURCREW.md)
 
+[Convertible Porches and Screens](showcase/porchfold-v0.1.0-contact-sheet.png) · [Models](portable/porchfold) · [Demo](previews/porchfold/porchfold-v0.1.0-preview.png) · [Guide](docs/PORCHFOLD.md)
+
 [Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) · [Sprites](portable/hooptap) · [Godot render](previews/hooptap/hooptap-v0.1.0-showcase.png) · [Setup](docs/HOOPTAP.md)
 
 [Coppice Craft Sprites](showcase/hurdles-v0.1.0-contact-sheet.png) · [Sprites](portable/hurdles) · [Godot render](previews/hurdles/hurdles-v0.1.0-showcase.png) · [Setup](docs/HURDLES.md)
@@ -581,6 +583,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Courtyard Koi Pond](showcase/cinnapool-v0.1.0-contact-sheet.png) · [Models](portable/cinnapool) · [Demo](previews/cinnapool/cinnapool-v0.1.0-preview.png) · [Guide](docs/CINNAPOOL.md)
 
 [Courtyard Laundry Equipment](showcase/linenwake-v0.1.0-contact-sheet.png) · [Models](portable/linenwake) · [Demo](previews/linenwake/linenwake-v0.1.0-preview.png) · [Guide](docs/LINENWAKE.md)
+
+[Courtyard Propagation Fixtures](showcase/potledge-v0.1.0-contact-sheet.png) · [Models](portable/potledge) · [Demo](previews/potledge/potledge-v0.1.0-preview.png) · [Guide](docs/POTLEDGE.md)
 
 [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) · [Models](portable/bellreach) · [Demo](previews/bellreach/bellreach-v0.1.0-preview.png) · [Guide](docs/BELLREACH.md)
 
@@ -788,9 +792,23 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dry Cleaning Equipment](showcase/pressbay-v0.1.0-contact-sheet.png) · [Models](portable/pressbay) · [Demo](previews/pressbay/pressbay-v0.1.0-preview.png) · [Guide](docs/PRESSBAY.md)
 
+[Dry Deciduous Thickets](showcase/sunthicket-v0.1.0-contact-sheet.png) · [Models](portable/sunthicket) · [Demo](previews/sunthicket/sunthicket-v0.1.0-preview.png) · [Guide](docs/SUNTHICKET.md)
+
 [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) · [Models](portable/keelpit) · [Demo](previews/keelpit/keelpit-v0.1.0-preview.png) · [Guide](docs/KEELPIT.md)
 
+[Dry Forest Grasses and Sedges](showcase/ochregrass-v0.1.0-contact-sheet.png) · [Models](portable/ochregrass) · [Demo](previews/ochregrass/ochregrass-v0.1.0-preview.png) · [Guide](docs/OCHREGRASS.md)
+
+[Dry Forest Pods and Capsules](showcase/dryfruit-v0.1.0-contact-sheet.png) · [Models](portable/dryfruit) · [Demo](previews/dryfruit/dryfruit-v0.1.0-preview.png) · [Guide](docs/DRYFRUIT.md)
+
+[Dry Forest Seeds and Burs](showcase/wingseed-v0.1.0-contact-sheet.png) · [Models](portable/wingseed) · [Demo](previews/wingseed/wingseed-v0.1.0-preview.png) · [Guide](docs/WINGSEED.md)
+
+[Dry Forest Thorny Succulents](showcase/thornpad-v0.1.0-contact-sheet.png) · [Models](portable/thornpad) · [Demo](previews/thornpad/thornpad-v0.1.0-preview.png) · [Guide](docs/THORNPAD.md)
+
 [Dry Grassland Plants](showcase/sunbark-v0.1.0-contact-sheet.png) · [Models](portable/sunbark) · [Demo](previews/sunbark/sunbark-v0.1.0-preview.png) · [Guide](docs/SUNBARK.md)
+
+[Dry Woodland Root Arches and Erosion Pedestals](showcase/dryroots-v0.1.0-contact-sheet.png) · [Models](portable/dryroots) · [Demo](previews/dryroots/dryroots-v0.1.0-preview.png) · [Guide](docs/DRYROOTS.md)
+
+[Dry Woodland Umbrella Trees and Spreading Crowns](showcase/drycrown-v0.1.0-contact-sheet.png) · [Models](portable/drycrown) · [Demo](previews/drycrown/drycrown-v0.1.0-preview.png) · [Guide](docs/DRYCROWN.md)
 
 [Duck Pond Farm](showcase/reednest-v0.1.0-contact-sheet.png) · [Models](portable/reednest) · [Demo](previews/reednest/reednest-v0.1.0-preview.png) · [Guide](docs/REEDNEST.md)
 
@@ -1005,6 +1023,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 ## G
 
 [Gaoler Station Furnishings](showcase/gaolpost-v0.1.0-contact-sheet.png) · [Models](portable/gaolpost) · [Demo](previews/gaolpost/gaolpost-v0.1.0-preview.png) · [Guide](docs/GAOLPOST.md)
+
+[Garden Apartment Entries and Split Level Courts](showcase/courtstep-v0.1.0-contact-sheet.png) · [Models](portable/courtstep) · [Demo](previews/courtstep/courtstep-v0.1.0-preview.png) · [Guide](docs/COURTSTEP.md)
 
 [Garden Compost Station](showcase/rotturn-v0.1.0-contact-sheet.png) · [Models](portable/rotturn) · [Demo](previews/rotturn/rotturn-v0.1.0-preview.png) · [Guide](docs/ROTTURN.md)
 
@@ -2352,9 +2372,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) · [Models](portable/tidestrip) · [Demo](previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Guide](docs/TIDESTRIP.md)
 
+[Seasonal Courtyard Sun Shades](showcase/shadecloth-v0.1.0-contact-sheet.png) · [Models](portable/shadecloth) · [Demo](previews/shadecloth/shadecloth-v0.1.0-preview.png) · [Guide](docs/SHADECLOTH.md)
+
 [Sesame Sheaves and Seed Collection](showcase/sesameyard-v0.1.0-contact-sheet.png) · [Models](portable/sesameyard) · [Demo](previews/sesameyard/sesameyard-v0.1.0-preview.png) · [Guide](docs/SESAMEYARD.md)
 
 [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
+
+[Shared Courtyard Utilities](showcase/yardcoop-v0.1.0-contact-sheet.png) · [Models](portable/yardcoop) · [Demo](previews/yardcoop/yardcoop-v0.1.0-preview.png) · [Guide](docs/YARDCOOP.md)
+
+[Shared Vestibule Storage and Boot Care](showcase/entrybench-v0.1.0-contact-sheet.png) · [Models](portable/entrybench) · [Demo](previews/entrybench/entrybench-v0.1.0-preview.png) · [Guide](docs/ENTRYBENCH.md)
 
 [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
 
@@ -2650,6 +2676,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Townhouse Heirlooms and Furniture](showcase/eaveskeep-v0.1.0-contact-sheet.png) · [Models](portable/eaveskeep) · [Demo](previews/eaveskeep/eaveskeep-v0.1.0-preview.png) · [Guide](docs/EAVESKEEP.md)
 
+[Townhouse Upper Courts and Garden Galleries](showcase/courtwalk-v0.1.0-contact-sheet.png) · [Models](portable/courtwalk) · [Demo](previews/courtwalk/courtwalk-v0.1.0-preview.png) · [Guide](docs/COURTWALK.md)
+
 [Trained Orchard Trees](showcase/fruitforms-v0.1.0-contact-sheet.png) · [Models](portable/fruitforms) · [Demo](previews/fruitforms/fruitforms-v0.1.0-preview.png) · [Guide](docs/FRUITFORMS.md)
 
 [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) · [Models](portable/tractionhill) · [Demo](previews/tractionhill/tractionhill-v0.1.0-preview.png) · [Guide](docs/TRACTIONHILL.md)
@@ -2898,6 +2926,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Winter Garden and Pickling Sprites](showcase/frostjar-v0.1.0-contact-sheet.png) · [Sprites](portable/frostjar) · [Godot render](previews/frostjar/frostjar-v0.1.0-showcase.png) · [Setup](docs/FROSTJAR.md)
 
+[Winter Garden Enclosures](showcase/glassporch-v0.1.0-contact-sheet.png) · [Models](portable/glassporch) · [Demo](previews/glassporch/glassporch-v0.1.0-preview.png) · [Guide](docs/GLASSPORCH.md)
+
 [Winter Horse Stable](showcase/pinehalter-v0.1.0-contact-sheet.png) · [Models](portable/pinehalter) · [Demo](previews/pinehalter/pinehalter-v0.1.0-preview.png) · [Guide](docs/PINEHALTER.md)
 
 [Winter Lodge Furnishings](showcase/frosthearth-v0.1.0-contact-sheet.png) · [Models](portable/frosthearth) · [Demo](previews/frosthearth/frosthearth-v0.1.0-preview.png) · [Guide](docs/FROSTHEARTH.md)
@@ -2947,6 +2977,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Woodland Stream Crossing](showcase/runwood-v0.1.0-contact-sheet.png) · [Models](portable/runwood) · [Demo](previews/runwood/runwood-v0.1.0-preview.png) · [Guide](docs/RUNWOOD.md)
 
 [Woodland Trees and Foliage](showcase/greenhollow-v0.1.0-contact-sheet.png) · [Models](portable/greenhollow) · [Demo](previews/greenhollow/greenhollow-v0.1.0-preview.png) · [Guide](docs/GREENHOLLOW.md)
+
+[Woody Climbers on Deadwood](showcase/dryvine-v0.1.0-contact-sheet.png) · [Models](portable/dryvine) · [Demo](previews/dryvine/dryvine-v0.1.0-preview.png) · [Guide](docs/DRYVINE.md)
 
 [Wool Barge and Canal Dock](showcase/lockmere-v0.1.0-contact-sheet.png) · [Models](portable/lockmere) · [Demo](previews/lockmere/lockmere-v0.1.0-preview.png) · [Guide](docs/LOCKMERE.md)
 

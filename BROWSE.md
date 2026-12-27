@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [87](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [115](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [123](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -16,7 +16,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Landscapes and trails](#landscapes-and-trails) | [51](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [57](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [77](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
@@ -207,8 +207,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) | [Models](portable/deskfang) | [Guide](docs/DESKFANG.md) |
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
+| [Convertible Porches and Screens](showcase/porchfold-v0.1.0-contact-sheet.png) | [Models](portable/porchfold) | [Guide](docs/PORCHFOLD.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
 | [Courtyard Drains and Rain Chains](showcase/gutterstone-v0.1.0-contact-sheet.png) | [Models](portable/gutterstone) | [Guide](docs/GUTTERSTONE.md) |
+| [Courtyard Propagation Fixtures](showcase/potledge-v0.1.0-contact-sheet.png) | [Models](portable/potledge) | [Guide](docs/POTLEDGE.md) |
 | [Cozy Beekeeper Cottage Furniture](showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](portable/honeynook) | [Guide](docs/HONEYNOOK.md) |
 | [Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](portable/waxcote) | [Guide](docs/WAXCOTE.md) |
 | [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](portable/thimbleton) | [Guide](docs/THIMBLETON.md) |
@@ -218,6 +220,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Desert Terrace Furnishings](showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](portable/sunpalm) | [Guide](docs/SUNPALM.md) |
 | [Desert Wind Tower Modules](showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](portable/siroccourt) | [Guide](docs/SIROCCOURT.md) |
 | [Embroidered Manor Seating](showcase/rosehall-v0.1.0-contact-sheet.png) | [Models](portable/rosehall) | [Guide](docs/ROSEHALL.md) |
+| [Garden Apartment Entries and Split Level Courts](showcase/courtstep-v0.1.0-contact-sheet.png) | [Models](portable/courtstep) | [Guide](docs/COURTSTEP.md) |
 | [Garden Tea Pavilion](showcase/petalcourt-v0.1.0-contact-sheet.png) | [Models](portable/petalcourt) | [Guide](docs/PETALCOURT.md) |
 | [Giant’s Hillside Cottage](showcase/mossheel-v0.1.0-contact-sheet.png) | [Models](portable/mossheel) | [Guide](docs/MOSSHEEL.md) |
 | [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](portable/vaultarch) | [Guide](docs/VAULTARCH.md) |
@@ -286,6 +289,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) | [Models](portable/hangarbay) | [Guide](docs/HANGARBAY.md) |
 | [Romanesque Cloister Modules](showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](portable/dawnclose) | [Guide](docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](portable/dayvault) | [Guide](docs/DAYVAULT.md) |
+| [Seasonal Courtyard Sun Shades](showcase/shadecloth-v0.1.0-contact-sheet.png) | [Models](portable/shadecloth) | [Guide](docs/SHADECLOTH.md) |
+| [Shared Courtyard Utilities](showcase/yardcoop-v0.1.0-contact-sheet.png) | [Models](portable/yardcoop) | [Guide](docs/YARDCOOP.md) |
+| [Shared Vestibule Storage and Boot Care](showcase/entrybench-v0.1.0-contact-sheet.png) | [Models](portable/entrybench) | [Guide](docs/ENTRYBENCH.md) |
 | [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](portable/mallbay) | [Guide](docs/MALLBAY.md) |
 | [Snowy Sauna Cabin](showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](portable/emberbirch) | [Guide](docs/EMBERBIRCH.md) |
 | [Stone Shrine Courtyard](showcase/solstice-v0.1.0-contact-sheet.png) | [Models](portable/solstice) | [Guide](docs/SOLSTICE.md) |
@@ -296,12 +302,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Timber Shop Service Counters](showcase/hatchbay-v0.1.0-contact-sheet.png) | [Models](portable/hatchbay) | [Guide](docs/HATCHBAY.md) |
 | [Town Paving and Curbs](showcase/roundsett-v0.1.0-contact-sheet.png) | [Models](portable/roundsett) | [Guide](docs/ROUNDSETT.md) |
 | [Townhouse Heirlooms and Furniture](showcase/eaveskeep-v0.1.0-contact-sheet.png) | [Models](portable/eaveskeep) | [Guide](docs/EAVESKEEP.md) |
+| [Townhouse Upper Courts and Garden Galleries](showcase/courtwalk-v0.1.0-contact-sheet.png) | [Models](portable/courtwalk) | [Guide](docs/COURTWALK.md) |
 | [Turf Roof Cottage Exterior](showcase/rootbank-v0.1.0-contact-sheet.png) | [Models](portable/rootbank) | [Guide](docs/ROOTBANK.md) |
 | [Turf Roof Longhouse](showcase/hearthpine-v0.1.0-contact-sheet.png) | [Models](portable/hearthpine) | [Guide](docs/HEARTHPINE.md) |
 | [Voxel Cliff Monastery](showcase/windvow-v0.1.0-contact-sheet.png) | [Models](portable/windvow) | [Guide](docs/WINDVOW.md) |
 | [Voxel Clock Tower Modules](showcase/tickspire-v0.1.0-contact-sheet.png) | [Models](portable/tickspire) | [Guide](docs/TICKSPIRE.md) |
 | [Voxel Dojo Modules](showcase/cedarmat-v0.1.0-contact-sheet.png) | [Models](portable/cedarmat) | [Guide](docs/CEDARMAT.md) |
 | [Voxel Sky Harbor](showcase/windquay-v0.1.0-contact-sheet.png) | [Models](portable/windquay) | [Guide](docs/WINDQUAY.md) |
+| [Winter Garden Enclosures](showcase/glassporch-v0.1.0-contact-sheet.png) | [Models](portable/glassporch) | [Guide](docs/GLASSPORCH.md) |
 | [Winter Lodge Furnishings](showcase/frosthearth-v0.1.0-contact-sheet.png) | [Models](portable/frosthearth) | [Guide](docs/FROSTHEARTH.md) |
 | [Winter Observatory Instruments](showcase/sleetstar-v0.1.0-contact-sheet.png) | [Models](portable/sleetstar) | [Guide](docs/SLEETSTAR.md) |
 | [Woven Rugs and Floor Coverings](showcase/madderweft-v0.1.0-contact-sheet.png) | [Models](portable/madderweft) | [Guide](docs/MADDERWEFT.md) |
@@ -1189,7 +1197,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Squirrel Canopy](showcase/nutbridge-v0.1.0-contact-sheet.png) | [Models](portable/nutbridge) | [Guide](docs/NUTBRIDGE.md) |
 | [Cypress Swamp Plants](showcase/kneewater-v0.1.0-contact-sheet.png) | [Models](portable/kneewater) | [Guide](docs/KNEEWATER.md) |
 | [Desert Shrubs and Flowers](showcase/dustbloom-v0.1.0-contact-sheet.png) | [Models](portable/dustbloom) | [Guide](docs/DUSTBLOOM.md) |
+| [Dry Deciduous Thickets](showcase/sunthicket-v0.1.0-contact-sheet.png) | [Models](portable/sunthicket) | [Guide](docs/SUNTHICKET.md) |
+| [Dry Forest Grasses and Sedges](showcase/ochregrass-v0.1.0-contact-sheet.png) | [Models](portable/ochregrass) | [Guide](docs/OCHREGRASS.md) |
+| [Dry Forest Pods and Capsules](showcase/dryfruit-v0.1.0-contact-sheet.png) | [Models](portable/dryfruit) | [Guide](docs/DRYFRUIT.md) |
+| [Dry Forest Seeds and Burs](showcase/wingseed-v0.1.0-contact-sheet.png) | [Models](portable/wingseed) | [Guide](docs/WINGSEED.md) |
+| [Dry Forest Thorny Succulents](showcase/thornpad-v0.1.0-contact-sheet.png) | [Models](portable/thornpad) | [Guide](docs/THORNPAD.md) |
 | [Dry Grassland Plants](showcase/sunbark-v0.1.0-contact-sheet.png) | [Models](portable/sunbark) | [Guide](docs/SUNBARK.md) |
+| [Dry Woodland Root Arches and Erosion Pedestals](showcase/dryroots-v0.1.0-contact-sheet.png) | [Models](portable/dryroots) | [Guide](docs/DRYROOTS.md) |
+| [Dry Woodland Umbrella Trees and Spreading Crowns](showcase/drycrown-v0.1.0-contact-sheet.png) | [Models](portable/drycrown) | [Guide](docs/DRYCROWN.md) |
 | [Fantasy Herb Garden](showcase/violetwell-v0.1.0-contact-sheet.png) | [Models](portable/violetwell) | [Guide](docs/VIOLETWELL.md) |
 | [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](portable/vinebell) | [Guide](docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](portable/leafcourt) | [Guide](docs/LEAFCOURT.md) |
@@ -1221,6 +1236,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Trained Orchard Trees](showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](portable/fruitforms) | [Guide](docs/FRUITFORMS.md) |
 | [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) | [Models](portable/scoriawake) | [Guide](docs/SCORIAWAKE.md) |
 | [Woodland Trees and Foliage](showcase/greenhollow-v0.1.0-contact-sheet.png) | [Models](portable/greenhollow) | [Guide](docs/GREENHOLLOW.md) |
+| [Woody Climbers on Deadwood](showcase/dryvine-v0.1.0-contact-sheet.png) | [Models](portable/dryvine) | [Guide](docs/DRYVINE.md) |
 
 [Back to subjects](#browse-by-subject)
 
