@@ -1,0 +1,27 @@
+name: Review cast shadows
+on:
+  push:
+    branches: ['batch/pharmacy-proof']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            quality
+            previews/dispensary
+      - run: |
+          python3 -m pip install --only-binary=:all: --no-deps Pillow==11.3.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          from quality.visual import inspect, open_image
+          for p in Path('previews').glob('*/*.png'):
+              if 'preview' in p.name: continue
+              print('VIEW',p,sha256(p.read_bytes()).hexdigest(),inspect(open_image(p),sand_floor=True))
+          PY
