@@ -1,0 +1,578 @@
+{
+  "colorhall.filters": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80717,
+        0,
+        -0.356
+      ],
+      [
+        0.80717,
+        1.85117,
+        0.374
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.887,
+          0
+        ],
+        "size": [
+          1.489,
+          1.774,
+          0.413
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Color filter fan from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.61434,
+      1.85117,
+      0.73
+    ],
+    "file": "portable/colorhall/filters.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Color filter fan",
+    "pivot": "ground",
+    "preview": "previews/colorhall/filters.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2135e6b424f53ada4b03bb12e933aa747218600f2ebf254969d1f4108c83967c",
+    "sockets_m": {},
+    "source": "source/colorhall.py#filters",
+    "style": "stylized-low-poly",
+    "subcategory": "filters",
+    "tags": [
+      "subtractive",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.kaleidoscope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4485,
+        0.0,
+        -0.601
+      ],
+      [
+        0.4485,
+        1.55319,
+        0.563
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.737,
+          0
+        ],
+        "size": [
+          0.793,
+          1.474,
+          1.048
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mirror kaleidoscope from Optics and Color Science Gallery",
+    "dimensions_m": [
+      0.897,
+      1.55319,
+      1.164
+    ],
+    "file": "portable/colorhall/kaleidoscope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mirror kaleidoscope",
+    "pivot": "ground",
+    "preview": "previews/colorhall/kaleidoscope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30372f4985275a0d13119b9f37188ad2953539a028ac0e8bdfd9877a29d9e0b7",
+    "sockets_m": {},
+    "source": "source/colorhall.py#kaleidoscope",
+    "style": "stylized-low-poly",
+    "subcategory": "kaleidoscope",
+    "tags": [
+      "symmetry",
+      "pattern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.moire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.657,
+        0.0,
+        -0.319
+      ],
+      [
+        0.657,
+        1.753,
+        0.319
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.859,
+          0
+        ],
+        "size": [
+          1.274,
+          1.718,
+          0.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding moire grating from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.314,
+      1.753,
+      0.638
+    ],
+    "file": "portable/colorhall/moire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding moire grating",
+    "pivot": "ground",
+    "preview": "previews/colorhall/moire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68e47c8aba275bfa52ca19dd53666536e687b52adea2def81aaf3982eaaacc2a",
+    "sockets_m": {},
+    "source": "source/colorhall.py#moire",
+    "style": "stylized-low-poly",
+    "subcategory": "moire",
+    "tags": [
+      "overlap",
+      "pattern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.periscope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.388,
+        0,
+        -0.491
+      ],
+      [
+        0.388,
+        2.424,
+        0.498
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.196,
+          0
+        ],
+        "size": [
+          0.378,
+          2.392,
+          0.466
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lookout periscope from Optics and Color Science Gallery",
+    "dimensions_m": [
+      0.776,
+      2.424,
+      0.989
+    ],
+    "file": "portable/colorhall/periscope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lookout periscope",
+    "pivot": "ground",
+    "preview": "previews/colorhall/periscope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1cb50a312d28087ea9930556dfaeedce85a13ddfa940a5da1a20b320af1d330b",
+    "sockets_m": {},
+    "source": "source/colorhall.py#periscope",
+    "style": "stylized-low-poly",
+    "subcategory": "periscope",
+    "tags": [
+      "mirror",
+      "handles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.919,
+        0.0,
+        -0.248
+      ],
+      [
+        0.919,
+        1.6955,
+        0.248
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8325,
+          0
+        ],
+        "size": [
+          1.812,
+          1.665,
+          0.459
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prism spectrum lightbox from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.838,
+      1.6955,
+      0.496
+    ],
+    "file": "portable/colorhall/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prism spectrum lightbox",
+    "pivot": "ground",
+    "preview": "previews/colorhall/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c1e1a5c56ac42b02b6e24c0fb2183a35ce312d14bd739fc45b820a556634742b",
+    "sockets_m": {},
+    "source": "source/colorhall.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "dispersion",
+      "rainbow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.reflector": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.719,
+        0.0,
+        -0.2675
+      ],
+      [
+        0.689,
+        1.90387,
+        0.2675
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9065,
+          0
+        ],
+        "size": [
+          1.378,
+          1.813,
+          0.475
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parabolic ray tracer from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.408,
+      1.90387,
+      0.535
+    ],
+    "file": "portable/colorhall/reflector.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parabolic ray tracer",
+    "pivot": "ground",
+    "preview": "previews/colorhall/reflector.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c21ab8179d9c29c1238fb8fcea5c3d415d53c0b206cc29705c42f308d9f4c42",
+    "sockets_m": {},
+    "source": "source/colorhall.py#reflector",
+    "style": "stylized-low-poly",
+    "subcategory": "reflector",
+    "tags": [
+      "focus",
+      "reflection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.shadowbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7165,
+        0.0,
+        -0.3995
+      ],
+      [
+        0.7165,
+        1.787,
+        0.41658
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.856,
+          0
+        ],
+        "size": [
+          1.392,
+          1.712,
+          0.751
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Colored shadow theater from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.433,
+      1.787,
+      0.81608
+    ],
+    "file": "portable/colorhall/shadowbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Colored shadow theater",
+    "pivot": "ground",
+    "preview": "previews/colorhall/shadowbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fadbad82cde8746f11629b1f3ce7b295398b6c6dcd893f191709eaa364a20ddc",
+    "sockets_m": {},
+    "source": "source/colorhall.py#shadowbox",
+    "style": "stylized-low-poly",
+    "subcategory": "shadowbox",
+    "tags": [
+      "additive",
+      "lighting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "colorhall.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.57437,
+        0,
+        -0.457
+      ],
+      [
+        0.57437,
+        1.75837,
+        0.397
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.858,
+          0
+        ],
+        "size": [
+          1.104,
+          1.716,
+          0.472
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand crank color wheel from Optics and Color Science Gallery",
+    "dimensions_m": [
+      1.14874,
+      1.75837,
+      0.854
+    ],
+    "file": "portable/colorhall/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand crank color wheel",
+    "pivot": "ground",
+    "preview": "previews/colorhall/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a228a96d29220defa0443ecd0150df8c458c4bb187970523ac70258a5dcc940",
+    "sockets_m": {},
+    "source": "source/colorhall.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "spectrum",
+      "rotation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "science",
+      "museum",
+      "optics"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
