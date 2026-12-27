@@ -11,11 +11,11 @@ title="Magical Plant Growth Alcoves"
 
 
 def jewel(x,y,z,r,c):
-    pot(x,y,z-r,[(0,.12*r),(.78*r,r),(1.26*r,.93*r),(2*r,.09*r)],c,6)
+    pot(x,y,z-r,[(0,.12*r),(r,r),(2*r,.09*r)],c,5)
 
 
 def leaf(a,b,c):
-    rod(a,b,.099,c,5)
+    rod(a,b,.114,c,4)
     jewel(*b,.118,c)
 
 
