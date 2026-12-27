@@ -41,7 +41,7 @@ def roller():
     track()
     for i in range(12):
         x = (i-5.5)*.246
-        rod((x,-.854,.078),(x,.854,.078),.106,18 if i%2 else 19,8)
+        rod((x,-.854,.092),(x,.854,.092),.09,18 if i%2 else 19,8)
 
 
 def transfer():
