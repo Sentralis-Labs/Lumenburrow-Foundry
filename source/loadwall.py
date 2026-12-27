@@ -132,7 +132,7 @@ items = {
     belt: ("Utility belt board","pouches",None,(-0.6,1.59,0,0)),
     checklist: ("Equipment issue board","record",None,(0.6,1.59,0,0)),
     radios: ("Handset charge wall","comms",None,(1.8,1.59,0,0)),
-    staging: ("Lit staging counter","prep",None,(-1.8,-1.59,0,0)),
+    staging: ("Lit prep desk","prep",None,(-1.8,-1.59,0,0)),
     brace: ("Protective pad rack","padding",None,(-0.6,-1.59,0,0)),
     bottles: ("Hydration bottle wall","flask",None,(0.6,-1.59,0,0)),
     wipe: ("Kit cleaning panel","towels",None,(1.8,-1.59,0,0)),
