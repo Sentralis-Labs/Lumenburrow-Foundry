@@ -1,0 +1,570 @@
+{
+  "tollroom.crank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4395,
+        0,
+        -0.429
+      ],
+      [
+        0.4395,
+        1.494,
+        0.551
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6345,
+          0
+        ],
+        "size": [
+          0.711,
+          1.269,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winding stand from Gothic Civic Clockwork",
+    "dimensions_m": [
+      0.879,
+      1.494,
+      0.98
+    ],
+    "file": "portable/tollroom/crank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winding stand",
+    "pivot": "ground",
+    "preview": "previews/tollroom/crank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bde18087c8dd4394aeaa062c82d703ca60e15065fcaddf8f0bcbef5e43d03cd",
+    "sockets_m": {},
+    "source": "source/tollroom.py#crank",
+    "style": "stylized-low-poly",
+    "subcategory": "crank",
+    "tags": [
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.escapement": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6565,
+        0.0,
+        -0.3105
+      ],
+      [
+        0.6565,
+        2.1045,
+        0.3105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9095,
+          0
+        ],
+        "size": [
+          1.101,
+          1.819,
+          0.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anchor escapement from Gothic Civic Clockwork",
+    "dimensions_m": [
+      1.313,
+      2.1045,
+      0.621
+    ],
+    "file": "portable/tollroom/escapement.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anchor escapement",
+    "pivot": "ground",
+    "preview": "previews/tollroom/escapement.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de5d7ff5a3bf1dc29d31745318b7b73406ab17c7f4ac6cc9a173f825b2890870",
+    "sockets_m": {},
+    "source": "source/tollroom.py#escapement",
+    "style": "stylized-low-poly",
+    "subcategory": "escapement",
+    "tags": [
+      "gear"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.face": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93592,
+        0.0,
+        -0.2655
+      ],
+      [
+        0.93592,
+        2.11192,
+        0.316
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.927,
+          0
+        ],
+        "size": [
+          1.729,
+          1.854,
+          0.499
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guild hour dial from Gothic Civic Clockwork",
+    "dimensions_m": [
+      1.87184,
+      2.11192,
+      0.5815
+    ],
+    "file": "portable/tollroom/face.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guild hour dial",
+    "pivot": "ground",
+    "preview": "previews/tollroom/face.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5c10f3bdba69eca19ee2b4214732bd65ceb57618e02c16ff5d78bece889aece",
+    "sockets_m": {},
+    "source": "source/tollroom.py#face",
+    "style": "stylized-low-poly",
+    "subcategory": "face",
+    "tags": [
+      "clock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.peal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2955,
+        0.0,
+        -0.3905
+      ],
+      [
+        1.2955,
+        2.58179,
+        0.3905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.121,
+          0
+        ],
+        "size": [
+          2.238,
+          2.242,
+          0.622
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three bell peal from Gothic Civic Clockwork",
+    "dimensions_m": [
+      2.591,
+      2.58179,
+      0.781
+    ],
+    "file": "portable/tollroom/peal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three bell peal",
+    "pivot": "ground",
+    "preview": "previews/tollroom/peal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6d659449b66de635c4100e6c125e013e4a4a95efa6c78846166af7206851517",
+    "sockets_m": {},
+    "source": "source/tollroom.py#peal",
+    "style": "stylized-low-poly",
+    "subcategory": "peal",
+    "tags": [
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.pendulum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4955,
+        0.0,
+        -0.282
+      ],
+      [
+        0.4955,
+        2.98485,
+        0.282
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1995,
+          0
+        ],
+        "size": [
+          0.869,
+          2.399,
+          0.419
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pendulum case from Gothic Civic Clockwork",
+    "dimensions_m": [
+      0.991,
+      2.98485,
+      0.564
+    ],
+    "file": "portable/tollroom/pendulum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pendulum case",
+    "pivot": "ground",
+    "preview": "previews/tollroom/pendulum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4af9919a81c1c93ebaa354ea254e6e454c17d84289008d38ed8087834c3b78e1",
+    "sockets_m": {},
+    "source": "source/tollroom.py#pendulum",
+    "style": "stylized-low-poly",
+    "subcategory": "pendulum",
+    "tags": [
+      "swing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.shaft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.19,
+        0.0,
+        -0.49069
+      ],
+      [
+        1.19,
+        1.38825,
+        0.57868
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5555,
+          0
+        ],
+        "size": [
+          1.78,
+          1.111,
+          0.7
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dial transfer shaft from Gothic Civic Clockwork",
+    "dimensions_m": [
+      2.38,
+      1.38825,
+      1.06937
+    ],
+    "file": "portable/tollroom/shaft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dial transfer shaft",
+    "pivot": "ground",
+    "preview": "previews/tollroom/shaft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0fa9fb335eabda7c1961ff53808b6c54bc2d8867a7eec287955ebedb21b4794b",
+    "sockets_m": {},
+    "source": "source/tollroom.py#shaft",
+    "style": "stylized-low-poly",
+    "subcategory": "shaft",
+    "tags": [
+      "axle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.strike": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.761,
+        0.0,
+        -0.305
+      ],
+      [
+        0.761,
+        1.541,
+        0.305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.368,
+          1.25,
+          0.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quarter strike hammers from Gothic Civic Clockwork",
+    "dimensions_m": [
+      1.522,
+      1.541,
+      0.61
+    ],
+    "file": "portable/tollroom/strike.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quarter strike hammers",
+    "pivot": "ground",
+    "preview": "previews/tollroom/strike.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fd697d51feb4362784659e07f7f50bc54a90c9565083bff0568b35586903542",
+    "sockets_m": {},
+    "source": "source/tollroom.py#strike",
+    "style": "stylized-low-poly",
+    "subcategory": "strike",
+    "tags": [
+      "chime"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollroom.weights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.817,
+        0.0,
+        -0.366
+      ],
+      [
+        0.817,
+        2.5825,
+        0.366
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2615,
+          0
+        ],
+        "size": [
+          1.427,
+          2.523,
+          0.502
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clock weight drop from Gothic Civic Clockwork",
+    "dimensions_m": [
+      1.634,
+      2.5825,
+      0.732
+    ],
+    "file": "portable/tollroom/weights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clock weight drop",
+    "pivot": "ground",
+    "preview": "previews/tollroom/weights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8a0fda30380a4c609c791ca96bc3612ee4e5311180d60f01a76c7687a16c0db",
+    "sockets_m": {},
+    "source": "source/tollroom.py#weights",
+    "style": "stylized-low-poly",
+    "subcategory": "weights",
+    "tags": [
+      "drive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "town",
+      "herald"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
