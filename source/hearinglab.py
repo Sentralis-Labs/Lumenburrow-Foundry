@@ -139,7 +139,7 @@ def beacon():
 
 
 items = {
-    booth: ("Sound isolation booth", "acoustic enclosure window", (1.54,2.25,1.49), (-2.31,1.49,0,0)),
+    booth: ("Sound isolation booth", "acoustic enclosure window", (1.54,2.25,1.49), (-2.31,1.64,0,0)),
     screen: ("Absorber panel on feet", "acoustic screen divider", (1.18,1.82,.207), (-.67,1.73,0,0)),
     console: ("Two-channel audiometer desk", "test frequency controls", (1.325,.782,.717), (.842,1.259,0,0)),
     speaker: ("Free-field speaker column", "speaker test tone", (.409,1.52,.371), (2.278,1.359,0,-21)),
