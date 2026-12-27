@@ -1,0 +1,575 @@
+{
+  "roastline.drawers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.5625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.99
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grease collection drawers from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.06
+    ],
+    "file": "portable/roastline/drawers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grease collection drawers",
+    "pivot": "ground",
+    "preview": "previews/roastline/drawers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7ea55e7624dd358162971fd1e7e4e1385becae37a9d24ecdc91f509da4a151a",
+    "sockets_m": {},
+    "source": "source/roastline.py#drawers",
+    "style": "stylized-low-poly",
+    "subcategory": "drawers",
+    "tags": [
+      "drip",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.fuel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.533
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Burner intake base from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.0305
+    ],
+    "file": "portable/roastline/fuel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Burner intake base",
+    "pivot": "ground",
+    "preview": "previews/roastline/fuel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df9726bad7a2a0aa0ebb2d6979e14bfa22dd6178b873cc05a5fb5a95e6d15af8",
+    "sockets_m": {},
+    "source": "source/roastline.py#fuel",
+    "style": "stylized-low-poly",
+    "subcategory": "fuel",
+    "tags": [
+      "vent",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.grill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.566,
+        0.0,
+        -0.38776
+      ],
+      [
+        0.566,
+        0.68,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          1.132,
+          0.68,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised contact grill from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.132,
+      0.68,
+      0.75826
+    ],
+    "file": "portable/roastline/grill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised contact grill",
+    "pivot": "ground",
+    "preview": "previews/roastline/grill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "755b89bcbe24a7d2609288dc68221900540e9bf3026625d097298d1d418375bf",
+    "sockets_m": {},
+    "source": "source/roastline.py#grill",
+    "style": "stylized-low-poly",
+    "subcategory": "grill",
+    "tags": [
+      "ridges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.lamps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.699,
+        0.0,
+        -0.3435
+      ],
+      [
+        0.699,
+        1.0655,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.534,
+          0
+        ],
+        "size": [
+          1.398,
+          1.068,
+          0.687
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carving station lamps from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.398,
+      1.0655,
+      0.687
+    ],
+    "file": "portable/roastline/lamps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carving station lamps",
+    "pivot": "ground",
+    "preview": "previews/roastline/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d470e9569f737ec818d30dbf4c0077cbb082365087d70b9785f9a08f6de9506e",
+    "sockets_m": {},
+    "source": "source/roastline.py#lamps",
+    "style": "stylized-low-poly",
+    "subcategory": "lamps",
+    "tags": [
+      "heated",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.5745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Windowed roasting chamber from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.072
+    ],
+    "file": "portable/roastline/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windowed roasting chamber",
+    "pivot": "ground",
+    "preview": "previews/roastline/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b83471ce1776e4e572ea1d98442809d345061c220343bc548b39c8e6a177d44b",
+    "sockets_m": {},
+    "source": "source/roastline.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "oven"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.salamander": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6245,
+        0.0,
+        -0.399
+      ],
+      [
+        0.6245,
+        0.9905,
+        0.451
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4955,
+          0
+        ],
+        "size": [
+          1.249,
+          0.991,
+          0.798
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead radiant broiler from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.249,
+      0.9905,
+      0.85
+    ],
+    "file": "portable/roastline/salamander.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead radiant broiler",
+    "pivot": "ground",
+    "preview": "previews/roastline/salamander.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18eb4a4d1daa4cb85d0a3d4a5970f508368c0073104b1aaf23ca8f2c9846a86a",
+    "sockets_m": {},
+    "source": "source/roastline.py#salamander",
+    "style": "stylized-low-poly",
+    "subcategory": "salamander",
+    "tags": [
+      "salamander"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.spit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6985,
+        0.0,
+        -0.3635
+      ],
+      [
+        0.6985,
+        1.185,
+        0.3635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5925,
+          0
+        ],
+        "size": [
+          1.397,
+          1.185,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple fork rotisserie from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.397,
+      1.185,
+      0.727
+    ],
+    "file": "portable/roastline/spit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple fork rotisserie",
+    "pivot": "ground",
+    "preview": "previews/roastline/spit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad5e9a4d9e428d0f7d2beaa2613be2161cf26a3d08bdbc6ad065312a170fc72f",
+    "sockets_m": {},
+    "source": "source/roastline.py#spit",
+    "style": "stylized-low-poly",
+    "subcategory": "spit",
+    "tags": [
+      "roasting",
+      "spit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roastline.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.4975
+      ],
+      [
+        0.8,
+        0.92,
+        0.55
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.6,
+          0.92,
+          0.995
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plate warmer compartments from Commercial Broilers and Roasting Stations",
+    "dimensions_m": [
+      1.6,
+      0.92,
+      1.0475
+    ],
+    "file": "portable/roastline/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plate warmer compartments",
+    "pivot": "ground",
+    "preview": "previews/roastline/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd3987301307144573d72d68c8dfb31cc401f1ffa84ac733cc727d4e56654c46",
+    "sockets_m": {},
+    "source": "source/roastline.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "hot",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "commercial",
+      "kitchen",
+      "catering"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
