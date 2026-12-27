@@ -1,0 +1,620 @@
+{
+  "gablelock.crest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.377,
+        0,
+        -0.2065
+      ],
+      [
+        0.377,
+        0.7214,
+        0.2065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.366,
+          0
+        ],
+        "size": [
+          0.754,
+          0.732,
+          0.413
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round eave badge from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      0.754,
+      0.7214,
+      0.413
+    ],
+    "file": "portable/gablelock/crest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round eave badge",
+    "pivot": "ground",
+    "preview": "previews/gablelock/crest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5290c203c03b481bf30dabab60223c62041d701e25e6b3d559ea57a85a5a2e77",
+    "sockets_m": {},
+    "source": "source/gablelock.py#crest",
+    "style": "stylized-low-poly",
+    "subcategory": "crest",
+    "tags": [
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.457
+      ],
+      [
+        1.5,
+        3.0,
+        1.457
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.272,
+          1.413,
+          -1.106
+        ],
+        "size": [
+          0.268,
+          2.826,
+          0.34
+        ]
+      },
+      {
+        "center": [
+          -1.272,
+          1.413,
+          1.168
+        ],
+        "size": [
+          0.268,
+          2.826,
+          0.34
+        ]
+      },
+      {
+        "center": [
+          1.272,
+          1.413,
+          -1.106
+        ],
+        "size": [
+          0.268,
+          2.826,
+          0.34
+        ]
+      },
+      {
+        "center": [
+          1.272,
+          1.413,
+          1.168
+        ],
+        "size": [
+          0.268,
+          2.826,
+          0.34
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.91,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          2.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhang support from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      2.914
+    ],
+    "file": "portable/gablelock/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhang support",
+    "pivot": "ground",
+    "preview": "previews/gablelock/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20dad8b4fb3d95f438a3b27df8001998843a5063d29ff430fdd99d988f2995ce",
+    "sockets_m": {},
+    "source": "source/gablelock.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "roof",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.gull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52302,
+        0,
+        -0.212
+      ],
+      [
+        0.52302,
+        0.88258,
+        0.212
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4415,
+          0
+        ],
+        "size": [
+          0.756,
+          0.883,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gull vane from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      1.04604,
+      0.88258,
+      0.424
+    ],
+    "file": "portable/gablelock/gull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gull vane",
+    "pivot": "ground",
+    "preview": "previews/gablelock/gull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c870613bf1d75d131f8f3ae9cc4cab6268e332a545374dbe907d0884083ded03",
+    "sockets_m": {},
+    "source": "source/gablelock.py#gull",
+    "style": "stylized-low-poly",
+    "subcategory": "gull",
+    "tags": [
+      "weathervane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 124,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.paving": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.16,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Checkerboard quay from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      3.0,
+      0.16,
+      3.0
+    ],
+    "file": "portable/gablelock/paving.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Checkerboard quay",
+    "pivot": "ground",
+    "preview": "previews/gablelock/paving.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "057b44d5f1c8986ec5029a891e661f5d59ede4a7b58cc8bd073ddc989357e725",
+    "sockets_m": {},
+    "source": "source/gablelock.py#paving",
+    "style": "stylized-low-poly",
+    "subcategory": "paving",
+    "tags": [
+      "tile",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.511
+      ],
+      [
+        1.5,
+        1.467,
+        1.501
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7335,
+          0
+        ],
+        "size": [
+          3,
+          1.467,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed sail slopes from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      3.0,
+      1.467,
+      3.012
+    ],
+    "file": "portable/gablelock/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed sail slopes",
+    "pivot": "ground",
+    "preview": "previews/gablelock/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b57adef970d1ccd308b9a6ad9454dd02ab09dfd1301e4638d8dcc9a2ceca4c57",
+    "sockets_m": {},
+    "source": "source/gablelock.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "skylights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.334,
+        0,
+        -0.2855
+      ],
+      [
+        0.334,
+        1.033,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5165,
+          0
+        ],
+        "size": [
+          0.668,
+          1.033,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired chimney pots from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      0.668,
+      1.033,
+      0.571
+    ],
+    "file": "portable/gablelock/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired chimney pots",
+    "pivot": "ground",
+    "preview": "previews/gablelock/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85d388cf689d1db9899b40e25a1d04b75173284b0562a3d6a40e53822e760248",
+    "sockets_m": {},
+    "source": "source/gablelock.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.stepped": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.511
+      ],
+      [
+        1.5,
+        1.571,
+        1.617
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.782,
+          0
+        ],
+        "size": [
+          3,
+          1.564,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped canal gable from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      3.0,
+      1.571,
+      3.128
+    ],
+    "file": "portable/gablelock/stepped.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped canal gable",
+    "pivot": "ground",
+    "preview": "previews/gablelock/stepped.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb9400fad3fc174f52c081ba5ce9849bd4867f9f0408ddb363323479e2db9d99",
+    "sockets_m": {},
+    "source": "source/gablelock.py#stepped",
+    "style": "stylized-low-poly",
+    "subcategory": "stepped",
+    "tags": [
+      "attic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gablelock.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.511
+      ],
+      [
+        1.5,
+        1.467,
+        1.5775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7335,
+          0
+        ],
+        "size": [
+          3,
+          1.467,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin dormers from Cozy Quayside Gables and Roof Windows",
+    "dimensions_m": [
+      3.0,
+      1.467,
+      3.0885
+    ],
+    "file": "portable/gablelock/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin dormers",
+    "pivot": "ground",
+    "preview": "previews/gablelock/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e22ee654b652189c8ccf02a6045030db14c5a2db611ff25ae5814a298f1508e9",
+    "sockets_m": {},
+    "source": "source/gablelock.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "dormer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "canal",
+      "housing"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
