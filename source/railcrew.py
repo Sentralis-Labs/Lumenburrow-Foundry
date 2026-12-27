@@ -21,7 +21,7 @@ def running(half,axle,linked=False):
         box(0,y,.636,2*half,.068,.103,29)
     if linked:
         for s in (-1,1):
-            box(s*(half+2.168)/2,0,.651,2.254-half,.216,.117,19)
+            box(s*(half+2.168)/2,0,.651,2.2-half,.216,.117,19)
             box(s*2.117,0,.651,.166,.342,.174,16)
 
 
