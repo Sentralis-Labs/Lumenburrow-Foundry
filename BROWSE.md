@@ -11,13 +11,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [78](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [86](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [43](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [69](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [77](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
@@ -622,11 +622,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Airship Boarding Tower](showcase/bellmoor-v0.1.0-contact-sheet.png) | [Models](portable/bellmoor) | [Guide](docs/BELLMOOR.md) |
 | [Ant Nest Tunnels and Nursery](showcase/sapburrow-v0.1.0-contact-sheet.png) | [Models](portable/sapburrow) | [Guide](docs/SAPBURROW.md) |
+| [Archive Light Path Puzzles](showcase/mirrorverse-v0.1.0-contact-sheet.png) | [Models](portable/mirrorverse) | [Guide](docs/MIRRORVERSE.md) |
 | [Basalt Dungeon Bridge and Floors](showcase/nightspan-v0.1.0-contact-sheet.png) | [Models](portable/nightspan) | [Guide](docs/NIGHTSPAN.md) |
 | [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) | [Models](portable/sapstitch) | [Guide](docs/SAPSTITCH.md) |
 | [Caravan Living Equipment](showcase/hearthstrap-v0.1.0-contact-sheet.png) | [Models](portable/hearthstrap) | [Guide](docs/HEARTHSTRAP.md) |
 | [Cartoon Phoenix Sanctuary](showcase/sunperch-v0.1.0-contact-sheet.png) | [Models](portable/sunperch) | [Guide](docs/SUNPERCH.md) |
 | [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) | [Models](portable/vesperkey) | [Guide](docs/VESPERKEY.md) |
+| [Chained Communal Reading Bays](showcase/chainfolio-v0.1.0-contact-sheet.png) | [Models](portable/chainfolio) | [Guide](docs/CHAINFOLIO.md) |
 | [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) | [Models](portable/tickwatch) | [Guide](docs/TICKWATCH.md) |
 | [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
 | [Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) | [Models](portable/capnook) | [Guide](docs/CAPNOOK.md) |
@@ -634,6 +636,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) | [Models](portable/budhome) | [Guide](docs/BUDHOME.md) |
 | [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) | [Models](portable/moonbrew) | [Guide](docs/MOONBREW.md) |
 | [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) | [Models](portable/rayvault) | [Guide](docs/RAYVAULT.md) |
+| [Dungeon Oath Seal Stations](showcase/oathpress-v0.1.0-contact-sheet.png) | [Models](portable/oathpress) | [Guide](docs/OATHPRESS.md) |
 | [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](portable/gloamleaf) | [Guide](docs/GLOAMLEAF.md) |
 | [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) | [Models](portable/underspill) | [Guide](docs/UNDERSPILL.md) |
 | [Dwarven Furnace Gallery](showcase/hammerdeep-v0.1.0-contact-sheet.png) | [Models](portable/hammerdeep) | [Guide](docs/HAMMERDEEP.md) |
@@ -662,8 +665,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Vampire Furnishings](showcase/nightvelvet-v0.1.0-contact-sheet.png) | [Models](portable/nightvelvet) | [Guide](docs/NIGHTVELVET.md) |
 | [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) | [Models](portable/galeperch) | [Guide](docs/GALEPERCH.md) |
 | [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) | [Models](portable/crookguest) | [Guide](docs/CROOKGUEST.md) |
+| [Ink Flow Combination Puzzles](showcase/inklock-v0.1.0-contact-sheet.png) | [Models](portable/inklock) | [Guide](docs/INKLOCK.md) |
 | [Kiln Spirit Characters](showcase/claykin-v0.1.0-contact-sheet.png) | [Models](portable/claykin) | [Guide](docs/CLAYKIN.md) |
 | [Kiln Spirit Workshop](showcase/ashvault-v0.1.0-contact-sheet.png) | [Models](portable/ashvault) | [Guide](docs/ASHVAULT.md) |
+| [Library Folio Transport](showcase/pagehoist-v0.1.0-contact-sheet.png) | [Models](portable/pagehoist) | [Guide](docs/PAGEHOIST.md) |
 | [Living Furniture Mimics](showcase/bitewood-v0.1.0-contact-sheet.png) | [Models](portable/bitewood) | [Guide](docs/BITEWOOD.md) |
 | [Magic Mirrors and Portal](showcase/lumeniris-v0.1.0-contact-sheet.png) | [Models](portable/lumeniris) | [Guide](docs/LUMENIRIS.md) |
 | [Magical Storm Plants](showcase/voltpetal-v0.1.0-contact-sheet.png) | [Models](portable/voltpetal) | [Guide](docs/VOLTPETAL.md) |
@@ -677,9 +682,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mushroom Garden Tools](showcase/sporevale-v0.1.0-contact-sheet.png) | [Models](portable/sporevale) | [Guide](docs/SPOREVALE.md) |
 | [Musical Dungeon Mechanisms](showcase/chordsink-v0.1.0-contact-sheet.png) | [Models](portable/chordsink) | [Guide](docs/CHORDSINK.md) |
 | [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) | [Models](portable/sunglyph) | [Guide](docs/SUNGLYPH.md) |
+| [Restricted Vault Stacks and Access](showcase/vaultstacks-v0.1.0-contact-sheet.png) | [Models](portable/vaultstacks) | [Guide](docs/VAULTSTACKS.md) |
 | [River Shrine Puzzle](showcase/eelward-v0.1.0-contact-sheet.png) | [Models](portable/eelward) | [Guide](docs/EELWARD.md) |
+| [Rotating Manuscript Comparators](showcase/codexwheel-v0.1.0-contact-sheet.png) | [Models](portable/codexwheel) | [Guide](docs/CODEXWHEEL.md) |
 | [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) | [Models](portable/mossrein) | [Guide](docs/MOSSREIN.md) |
 | [Sound Cave Creatures](showcase/pingkin-v0.1.0-contact-sheet.png) | [Models](portable/pingkin) | [Guide](docs/PINGKIN.md) |
+| [Speaking Archive Index](showcase/echoindex-v0.1.0-contact-sheet.png) | [Models](portable/echoindex) | [Guide](docs/ECHOINDEX.md) |
 | [Stylized Wind Sculptures](showcase/chordkite-v0.1.0-contact-sheet.png) | [Models](portable/chordkite) | [Guide](docs/CHORDKITE.md) |
 | [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](portable/flarelock) | [Guide](docs/FLARELOCK.md) |
 | [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](portable/shellbarter) | [Guide](docs/SHELLBARTER.md) |
@@ -1265,6 +1273,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](portable/bluewing) | [Guide](docs/BLUEWING.md) |
 | [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
 | [Hydraulics and Water Exhibits](showcase/flowhall-v0.1.0-contact-sheet.png) | [Models](portable/flowhall) | [Guide](docs/FLOWHALL.md) |
+| [Infirmary Heating and Bed Warmers](showcase/wardheat-v0.1.0-contact-sheet.png) | [Models](portable/wardheat) | [Guide](docs/WARDHEAT.md) |
+| [Infirmary Herb Grinding Equipment](showcase/herbmill-v0.1.0-contact-sheet.png) | [Models](portable/herbmill) | [Guide](docs/HERBMILL.md) |
+| [Infirmary Laundry and Drying Fixtures](showcase/linenboil-v0.1.0-contact-sheet.png) | [Models](portable/linenboil) | [Guide](docs/LINENBOIL.md) |
+| [Infirmary Meal Service](showcase/wardsupper-v0.1.0-contact-sheet.png) | [Models](portable/wardsupper) | [Guide](docs/WARDSUPPER.md) |
+| [Infirmary Quiet Rooms and Isolation Bays](showcase/wardhush-v0.1.0-contact-sheet.png) | [Models](portable/wardhush) | [Guide](docs/WARDHUSH.md) |
+| [Infirmary Visitor Entrance and Transfer Hatches](showcase/wardpass-v0.1.0-contact-sheet.png) | [Models](portable/wardpass) | [Guide](docs/WARDPASS.md) |
 | [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) | [Models](portable/wardlinen) | [Guide](docs/WARDLINEN.md) |
 | [Manor Court Furniture](showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](portable/sealbench) | [Guide](docs/SEALBENCH.md) |
 | [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) | [Models](portable/recovery) | [Guide](docs/RECOVERY.md) |
@@ -1273,6 +1287,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Infirmary Hall](showcase/balmward-v0.1.0-contact-sheet.png) | [Models](portable/balmward) | [Guide](docs/BALMWARD.md) |
 | [Mobility Aids and Transfer Equipment](showcase/mobility-v0.1.0-contact-sheet.png) | [Models](portable/mobility) | [Guide](docs/MOBILITY.md) |
 | [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
+| [Mountain Rescue Carriers and Rests](showcase/hilllitter-v0.1.0-contact-sheet.png) | [Models](portable/hilllitter) | [Guide](docs/HILLLITTER.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
 | [Municipal Service Yard](showcase/bayworks-v0.1.0-contact-sheet.png) | [Models](portable/bayworks) | [Guide](docs/BAYWORKS.md) |
 | [Natural History Gallery](showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](portable/stratavault) | [Guide](docs/STRATAVAULT.md) |
@@ -1294,6 +1309,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](portable/sunstation) | [Guide](docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |
 | [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |
+| [Salve and Lozenge Shop Fixtures](showcase/balmworks-v0.1.0-contact-sheet.png) | [Models](portable/balmworks) | [Guide](docs/BALMWORKS.md) |
 | [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
 | [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](portable/waxmark) | [Guide](docs/WAXMARK.md) |
 | [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) | [Models](portable/driftward) | [Guide](docs/DRIFTWARD.md) |

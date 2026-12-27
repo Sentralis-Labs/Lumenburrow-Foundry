@@ -1,0 +1,579 @@
+{
+  "hilllitter.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5615,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.5615,
+        1.21431,
+        0.365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.592,
+          0
+        ],
+        "size": [
+          1.104,
+          1.184,
+          0.659
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porter forearm rest from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      1.123,
+      1.21431,
+      0.7115
+    ],
+    "file": "portable/hilllitter/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porter forearm rest",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "194c65db8ca0db2e66f72af93bb87de900c67653bb6f499600169afc505d6262",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "brace",
+      "footbar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.346,
+        0.0,
+        -0.376
+      ],
+      [
+        1.346,
+        1.561,
+        0.451
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.662,
+          0
+        ],
+        "size": [
+          1.025,
+          1.324,
+          0.726
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoulder sedan from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      2.692,
+      1.561,
+      0.827
+    ],
+    "file": "portable/hilllitter/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoulder sedan",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5083d7d64fcf3e59ad5a600fd9c950a5a58434eca4be9bb09f61305c445749f4",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "sedan",
+      "poles",
+      "travel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.hoist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.973,
+        0.0,
+        -0.4865
+      ],
+      [
+        0.8135,
+        2.23598,
+        0.4865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.079,
+          0
+        ],
+        "size": [
+          1.623,
+          2.158,
+          0.923
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sling transfer frame from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      1.7865,
+      2.23598,
+      0.973
+    ],
+    "file": "portable/hilllitter/hoist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sling transfer frame",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/hoist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9eb6ba2ad8f4acf4ad381e6e07d3cc6a1a9bbac9aee5f023eb686b3127a2f7df",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#hoist",
+    "style": "stylized-low-poly",
+    "subcategory": "hoist",
+    "tags": [
+      "rope",
+      "winch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.litterwheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.372,
+        0.0,
+        -0.444
+      ],
+      [
+        1.372,
+        1.27479,
+        0.444
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.596,
+          0
+        ],
+        "size": [
+          1.856,
+          1.192,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Single wheel litter from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      2.744,
+      1.27479,
+      0.888
+    ],
+    "file": "portable/hilllitter/litterwheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Single wheel litter",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/litterwheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b96eb159812ca545194d0dba93fc3528430681f1018f49e7bbe98042a3951b8a",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#litterwheel",
+    "style": "stylized-low-poly",
+    "subcategory": "litterwheel",
+    "tags": [
+      "sling",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.panniers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.573,
+        0.0,
+        -0.713
+      ],
+      [
+        0.573,
+        1.224,
+        0.713
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.581,
+          0
+        ],
+        "size": [
+          1.119,
+          1.162,
+          1.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired saddle seats from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      1.146,
+      1.224,
+      1.426
+    ],
+    "file": "portable/hilllitter/panniers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired saddle seats",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/panniers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20b1a3d6bdbf48e7aa80276f27c64ea8ab991f3da3ad4cbae520c7bd39098803",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#panniers",
+    "style": "stylized-low-poly",
+    "subcategory": "panniers",
+    "tags": [
+      "mount",
+      "pannier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.197,
+        0.0,
+        -0.413
+      ],
+      [
+        1.228,
+        1.784,
+        0.413
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8735,
+          0
+        ],
+        "size": [
+          1.927,
+          1.747,
+          0.732
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carrying pole rack from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      2.425,
+      1.784,
+      0.826
+    ],
+    "file": "portable/hilllitter/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carrying pole rack",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "922d1d74561609caef3205fee224ac68237862ec357ad5d438c9b3c17d8204b7",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "handles",
+      "reserve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.254,
+        0.0,
+        -0.697
+      ],
+      [
+        1.254,
+        2.1392,
+        0.697
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9295,
+          0
+        ],
+        "size": [
+          2.29,
+          1.859,
+          1.089
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered litter rest from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      2.508,
+      2.1392,
+      1.394
+    ],
+    "file": "portable/hilllitter/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered litter rest",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "879acb5a64504d10b4b35f9629fc3d22815bb091902caff0c2f9f1de14be08d1",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "shade",
+      "landing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hilllitter.trestle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.822,
+        0.0,
+        -0.544
+      ],
+      [
+        0.822,
+        0.9245,
+        0.544
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.434,
+          0
+        ],
+        "size": [
+          1.579,
+          0.868,
+          0.923
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding litter trestles from Mountain Rescue Carriers and Rests",
+    "dimensions_m": [
+      1.644,
+      0.9245,
+      1.088
+    ],
+    "file": "portable/hilllitter/trestle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding litter trestles",
+    "pivot": "ground",
+    "preview": "previews/hilllitter/trestle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfa438d6ef1da86f4e05c2a067b2a325c6d2242901c564cccf2b74fb40641a5a",
+    "sockets_m": {},
+    "source": "source/hilllitter.py#trestle",
+    "style": "stylized-low-poly",
+    "subcategory": "trestle",
+    "tags": [
+      "support",
+      "rests"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

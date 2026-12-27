@@ -396,6 +396,22 @@ grottohome
 tidewinch
 seaecho
 wrackline
+chainfolio
+vaultstacks
+pagehoist
+inklock
+mirrorverse
+codexwheel
+oathpress
+echoindex
+wardpass
+wardhush
+hilllitter
+wardheat
+linenboil
+balmworks
+herbmill
+wardsupper
 snowlab
 galeprobe
 grainhex
@@ -1043,6 +1059,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "wardsupper": ("wardsupper.json", "0.1.0"),
+    "herbmill": ("herbmill.json", "0.1.0"),
+    "balmworks": ("balmworks.json", "0.1.0"),
+    "linenboil": ("linenboil.json", "0.1.0"),
+    "wardheat": ("wardheat.json", "0.1.0"),
+    "hilllitter": ("hilllitter.json", "0.1.0"),
+    "wardhush": ("wardhush.json", "0.1.0"),
+    "wardpass": ("wardpass.json", "0.1.0"),
+    "echoindex": ("echoindex.json", "0.1.0"),
+    "oathpress": ("oathpress.json", "0.1.0"),
+    "codexwheel": ("codexwheel.json", "0.1.0"),
+    "mirrorverse": ("mirrorverse.json", "0.1.0"),
+    "inklock": ("inklock.json", "0.1.0"),
+    "pagehoist": ("pagehoist.json", "0.1.0"),
+    "vaultstacks": ("vaultstacks.json", "0.1.0"),
+    "chainfolio": ("chainfolio.json", "0.1.0"),
     "wrackline": ("wrackline.json", "0.1.0"),
     "seaecho": ("seaecho.json", "0.1.0"),
     "tidewinch": ("tidewinch.json", "0.1.0"),
