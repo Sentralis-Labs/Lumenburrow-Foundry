@@ -1,0 +1,570 @@
+{
+  "cheesemart.baskets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5965,
+        0.0,
+        -0.4445
+      ],
+      [
+        0.5965,
+        1.656,
+        0.4445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7035,
+          0
+        ],
+        "size": [
+          1.124,
+          1.407,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding basket stall from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      1.193,
+      1.656,
+      0.889
+    ],
+    "file": "portable/cheesemart/baskets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding basket stall",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/baskets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e86e88f6b6d0c20d686379b87bfe08e0730e4f9a040b8b3d3551596bd6b35fae",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#baskets",
+    "style": "stylized-low-poly",
+    "subcategory": "baskets",
+    "tags": [
+      "gifts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.115,
+        0.0,
+        -0.612
+      ],
+      [
+        1.115,
+        2.46037,
+        0.7545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5205,
+          0
+        ],
+        "size": [
+          1.91,
+          1.041,
+          0.901
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped wheel stall from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      2.23,
+      2.46037,
+      1.3665
+    ],
+    "file": "portable/cheesemart/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped wheel stall",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22040afc2a391d9e3636750286649ad2eeb61b124cab78bc87b71aa7b8730851",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.orders": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.618,
+        0.0,
+        -0.3265
+      ],
+      [
+        0.618,
+        1.605,
+        0.3265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.763,
+          0
+        ],
+        "size": [
+          1.137,
+          1.526,
+          0.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Market order pegs from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      1.236,
+      1.605,
+      0.653
+    ],
+    "file": "portable/cheesemart/orders.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Market order pegs",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/orders.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd3d85d74c4c22e47851e61f133af4fa7c79b214e3ca67840d5e50c8a50936fa",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#orders",
+    "style": "stylized-low-poly",
+    "subcategory": "orders",
+    "tags": [
+      "tags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.prize": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.463,
+        0,
+        -0.447
+      ],
+      [
+        0.463,
+        1.5,
+        0.508
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6825,
+          0
+        ],
+        "size": [
+          0.853,
+          1.365,
+          0.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prize cheese plinth from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      0.926,
+      1.5,
+      0.955
+    ],
+    "file": "portable/cheesemart/prize.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prize cheese plinth",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/prize.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3de5e8343ad6f48491b9e9c4258b0cd6e503266dae83d467fc262f90db04a4ba",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#prize",
+    "style": "stylized-low-poly",
+    "subcategory": "prize",
+    "tags": [
+      "ribbon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.sampler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.626,
+        0,
+        -0.626
+      ],
+      [
+        0.626,
+        1.237,
+        0.626
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.449,
+          0
+        ],
+        "size": [
+          1.016,
+          0.898,
+          1.014
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tasting picks stand from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      1.252,
+      1.237,
+      1.252
+    ],
+    "file": "portable/cheesemart/sampler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tasting picks stand",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/sampler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52fbe929ce09ddf79c24107d84987867f39c08f1e51590076220ab48c3a2c59a",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#sampler",
+    "style": "stylized-low-poly",
+    "subcategory": "sampler",
+    "tags": [
+      "sample"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7305,
+        0.0,
+        -0.3585
+      ],
+      [
+        0.7305,
+        2.2505,
+        0.3585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          1.013,
+          1.97,
+          0.546
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging cheese round from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      1.461,
+      2.2505,
+      0.717
+    ],
+    "file": "portable/cheesemart/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging cheese round",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "792fedbf0ffc2e9f6fc6c58c7c9e268aeecb130c628e3e24b43ac7e2a6fd4513",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.till": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.471,
+        0.0,
+        -0.3805
+      ],
+      [
+        0.471,
+        1.253,
+        0.67
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.565,
+          0
+        ],
+        "size": [
+          0.828,
+          1.13,
+          0.871
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open coin till from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      0.942,
+      1.253,
+      1.0505
+    ],
+    "file": "portable/cheesemart/till.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open coin till",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/till.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3dc322f584e6659f701adcb505cba5efcb20bef4bc25a7de5c736a2fe3b6ac15",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#till",
+    "style": "stylized-low-poly",
+    "subcategory": "till",
+    "tags": [
+      "payment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cheesemart.wedges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6085,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.6085,
+        1.461,
+        0.3345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5915,
+          0
+        ],
+        "size": [
+          1.116,
+          1.183,
+          0.584
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wedge fan display from Mountain Dairy Market Fixtures",
+    "dimensions_m": [
+      1.217,
+      1.461,
+      0.669
+    ],
+    "file": "portable/cheesemart/wedges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wedge fan display",
+    "pivot": "ground",
+    "preview": "previews/cheesemart/wedges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d13eb4534a00d048a8ba13ad0950f2cb750c4efb14d65e415ceb96da0a84ebb8",
+    "sockets_m": {},
+    "source": "source/cheesemart.py#wedges",
+    "style": "stylized-low-poly",
+    "subcategory": "wedges",
+    "tags": [
+      "portion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "dairy",
+      "cheese"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
