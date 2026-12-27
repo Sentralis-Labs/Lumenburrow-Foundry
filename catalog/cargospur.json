@@ -1,0 +1,646 @@
+{
+  "cargospur.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.31,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          -0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Magnetic brake bed from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      3.0,
+      0.31,
+      3.0
+    ],
+    "file": "portable/cargospur/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Magnetic brake bed",
+    "pivot": "ground",
+    "preview": "previews/cargospur/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80506e7bc2cbedfd0309cbb010f31962f611810b8f33e1f3cff973aa62d56e1d",
+    "sockets_m": {},
+    "source": "source/cargospur.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "track"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.dock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4305,
+        0.0,
+        -0.1585
+      ],
+      [
+        0.4305,
+        0.816,
+        0.1605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.408,
+          0
+        ],
+        "size": [
+          0.861,
+          0.816,
+          0.317
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Induction pickup from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      0.861,
+      0.816,
+      0.319
+    ],
+    "file": "portable/cargospur/dock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Induction pickup",
+    "pivot": "ground",
+    "preview": "previews/cargospur/dock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bddfaa56dc9049219089b6829bbe22f22b7167a1b870fc416e2d5bc3d555e681",
+    "sockets_m": {},
+    "source": "source/cargospur.py#dock",
+    "style": "stylized-low-poly",
+    "subcategory": "dock",
+    "tags": [
+      "energy",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2645,
+        0.0,
+        -0.1705
+      ],
+      [
+        0.2645,
+        1.79,
+        0.1795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          0.529,
+          1.79,
+          0.341
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked dispatch signal from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      0.529,
+      1.79,
+      0.35
+    ],
+    "file": "portable/cargospur/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked dispatch signal",
+    "pivot": "ground",
+    "preview": "previews/cargospur/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8817ba4dcf6644f33cdfbdccb2158b2d2547d65c5672e825a438ee2a178ec513",
+    "sockets_m": {},
+    "source": "source/cargospur.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.31,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          -0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roller approach track from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      3.0,
+      0.31,
+      3.0
+    ],
+    "file": "portable/cargospur/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roller approach track",
+    "pivot": "ground",
+    "preview": "previews/cargospur/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dcaedb0a572c1c71e57873b4bdc28e622d02983b7b6ad446bb0091dc2a0ae771",
+    "sockets_m": {},
+    "source": "source/cargospur.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "siding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.shoe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.692,
+        0.0,
+        -0.1455
+      ],
+      [
+        0.692,
+        1.1695,
+        0.1455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.584,
+          0
+        ],
+        "size": [
+          1.384,
+          1.168,
+          0.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Progressive cargo wedge from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      1.384,
+      1.1695,
+      0.291
+    ],
+    "file": "portable/cargospur/shoe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Progressive cargo wedge",
+    "pivot": "ground",
+    "preview": "previews/cargospur/shoe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc7ab595c96a2f13ba8a1ecf0e670766afdafd42075f73a4aec5388315d01852",
+    "sockets_m": {},
+    "source": "source/cargospur.py#shoe",
+    "style": "stylized-low-poly",
+    "subcategory": "shoe",
+    "tags": [
+      "load",
+      "restraint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.556,
+        0.0,
+        -0.1455
+      ],
+      [
+        0.556,
+        0.5895,
+        0.1635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2945,
+          0
+        ],
+        "size": [
+          1.112,
+          0.589,
+          0.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired stop shoes from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      1.112,
+      0.5895,
+      0.309
+    ],
+    "file": "portable/cargospur/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired stop shoes",
+    "pivot": "ground",
+    "preview": "previews/cargospur/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "26a82ac182e9b3eaa7fa83d61a97dc7e5ae1d233bd90f01af4ae149558d518e5",
+    "sockets_m": {},
+    "source": "source/cargospur.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "restraint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.transfer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.31,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          -0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.245,
+          0.97
+        ],
+        "size": [
+          3,
+          0.13,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transfer belt deck from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      3.0,
+      0.31,
+      3.0
+    ],
+    "file": "portable/cargospur/transfer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transfer belt deck",
+    "pivot": "ground",
+    "preview": "previews/cargospur/transfer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30e6f09cd27b784abedb5798ec1d875e094bec4bbae7a97d4f5d06eed53a8a46",
+    "sockets_m": {},
+    "source": "source/cargospur.py#transfer",
+    "style": "stylized-low-poly",
+    "subcategory": "transfer",
+    "tags": [
+      "freight",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cargospur.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.661,
+        0.0,
+        -0.161
+      ],
+      [
+        0.661,
+        0.44526,
+        0.161
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2245,
+          0
+        ],
+        "size": [
+          1.322,
+          0.449,
+          0.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pull drum stand from Retro Orbital Freight Siding and Transfer Rails",
+    "dimensions_m": [
+      1.322,
+      0.44526,
+      0.322
+    ],
+    "file": "portable/cargospur/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pull drum stand",
+    "pivot": "ground",
+    "preview": "previews/cargospur/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e7933f8fc78518998c71f18ef1564485c202073aa60776e784b61002a90d09c",
+    "sockets_m": {},
+    "source": "source/cargospur.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "transfer",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "transport",
+      "orbital"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

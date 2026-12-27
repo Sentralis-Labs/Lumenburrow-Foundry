@@ -45,13 +45,21 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Blossom Courtyard](../../showcase/petalwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/petalwalk) | [Guide](../../docs/PETALWALK.md) |
+| [Painted Caravan Courtyard Stations](../../showcase/bluecaravan-v0.1.0-contact-sheet.png) | [Models](../../portable/bluecaravan) | [Guide](../../docs/BLUECARAVAN.md) |
+| [Painted Caravan Tack Alcoves](../../showcase/saddlerest-v0.1.0-contact-sheet.png) | [Models](../../portable/saddlerest) | [Guide](../../docs/SADDLEREST.md) |
 | [Painted Coaching Inn Stable](../../showcase/bridlearch-v0.1.0-contact-sheet.png) | [Models](../../portable/bridlearch) | [Guide](../../docs/BRIDLEARCH.md) |
+| [Painted Felt Room Furnishings](../../showcase/feltroom-v0.1.0-contact-sheet.png) | [Models](../../portable/feltroom) | [Guide](../../docs/FELTROOM.md) |
+| [Painted Guest Tents and Windbreaks](../../showcase/windtent-v0.1.0-contact-sheet.png) | [Models](../../portable/windtent) | [Guide](../../docs/WINDTENT.md) |
+| [Painted Inn Awnings and Textiles](../../showcase/inncloth-v0.1.0-contact-sheet.png) | [Models](../../portable/inncloth) | [Guide](../../docs/INNCLOTH.md) |
 | [Painted Medieval Counting House](../../showcase/goldbay-v0.1.0-contact-sheet.png) | [Models](../../portable/goldbay) | [Guide](../../docs/GOLDBAY.md) |
 | [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](../../showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhall) | [Guide](../../docs/QUILLHALL.md) |
+| [Painted Solar Roofs and Smoke Caps](../../showcase/sunroof-v0.1.0-contact-sheet.png) | [Models](../../portable/sunroof) | [Guide](../../docs/SUNROOF.md) |
+| [Painted Steppe Meeting House Bays](../../showcase/steppehall-v0.1.0-contact-sheet.png) | [Models](../../portable/steppehall) | [Guide](../../docs/STEPPEHALL.md) |
 | [Painted Treetop Outposts](../../showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](../../portable/perchpost) | [Guide](../../docs/PERCHPOST.md) |
 | [Painted Tudor Bookshop Modules](../../showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](../../portable/foliofront) | [Guide](../../docs/FOLIOFRONT.md) |
+| [Painted Wayside Inn Furniture](../../showcase/wheatinn-v0.1.0-contact-sheet.png) | [Models](../../portable/wheatinn) | [Guide](../../docs/WHEATINN.md) |
 
 ## Fantasy and magic
 

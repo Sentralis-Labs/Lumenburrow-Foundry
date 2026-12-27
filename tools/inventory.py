@@ -604,6 +604,22 @@ trailtech
 tentpack
 postridge
 boxridge
+steppehall
+sunroof
+feltroom
+windtent
+inncloth
+saddlerest
+bluecaravan
+wheatinn
+orbitalbay
+cargospur
+moontruck
+roverlift
+moonport
+capsulecar
+probetug
+relaycrane
 snowlab
 galeprobe
 grainhex
@@ -1251,6 +1267,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "relaycrane": ("relaycrane.json", "0.1.0"),
+    "probetug": ("probetug.json", "0.1.0"),
+    "capsulecar": ("capsulecar.json", "0.1.0"),
+    "moonport": ("moonport.json", "0.1.0"),
+    "roverlift": ("roverlift.json", "0.1.0"),
+    "moontruck": ("moontruck.json", "0.1.0"),
+    "cargospur": ("cargospur.json", "0.1.0"),
+    "orbitalbay": ("orbitalbay.json", "0.1.0"),
+    "wheatinn": ("wheatinn.json", "0.1.0"),
+    "bluecaravan": ("bluecaravan.json", "0.1.0"),
+    "saddlerest": ("saddlerest.json", "0.1.0"),
+    "inncloth": ("inncloth.json", "0.1.0"),
+    "windtent": ("windtent.json", "0.1.0"),
+    "feltroom": ("feltroom.json", "0.1.0"),
+    "sunroof": ("sunroof.json", "0.1.0"),
+    "steppehall": ("steppehall.json", "0.1.0"),
     "boxridge": ("boxridge.json", "0.1.0"),
     "postridge": ("postridge.json", "0.1.0"),
     "tentpack": ("tentpack.json", "0.1.0"),

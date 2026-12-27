@@ -1167,3 +1167,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Portable Shelter Equipment | source/tentpack.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
 | Voxel Ridge Route Markers | source/postridge.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
 | Voxel Expedition Field Supplies | source/boxridge.py, source/mesh.py | Original AI-assisted voxel expedition depots and field equipment. No third-party material. |
+| Painted Steppe Meeting House Bays | source/steppehall.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Solar Roofs and Smoke Caps | source/sunroof.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Felt Room Furnishings | source/feltroom.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Guest Tents and Windbreaks | source/windtent.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Inn Awnings and Textiles | source/inncloth.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Caravan Tack Alcoves | source/saddlerest.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Caravan Courtyard Stations | source/bluecaravan.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Painted Wayside Inn Furniture | source/wheatinn.py, source/mesh.py | Original AI-assisted painted steppe villages and caravan rest sites. No third-party material. |
+| Retro Outpost Freight and Sample Bays | source/orbitalbay.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Orbital Freight Siding and Transfer Rails | source/cargospur.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Moon Freight Trucks | source/moontruck.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Rover Loading Lifts | source/roverlift.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Lunar Freight Signals | source/moonport.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Sample Capsule Carriers | source/capsulecar.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Orbital Cargo Inspection Drones | source/probetug.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |
+| Retro Orbital Container Grapples | source/relaycrane.py, source/mesh.py | Original AI-assisted retro science outposts and orbital cargo handling. No third-party material. |

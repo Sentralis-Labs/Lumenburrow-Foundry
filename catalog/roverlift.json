@@ -1,0 +1,570 @@
+{
+  "roverlift.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        2.4405,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.138,
+          0
+        ],
+        "size": [
+          2.47,
+          2.276,
+          1.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Traveling sling gantry from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      2.4405,
+      1.755
+    ],
+    "file": "portable/roverlift/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Traveling sling gantry",
+    "pivot": "ground",
+    "preview": "previews/roverlift/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "539465b0f62ced6d96adf128981602c585b5dafb3cdfaf5883d1474ffa4f5622",
+    "sockets_m": {},
+    "source": "source/roverlift.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "crossbar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        2.2605,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.068,
+          0
+        ],
+        "size": [
+          2.433,
+          2.136,
+          1.616
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guide cage elevator from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      2.2605,
+      1.755
+    ],
+    "file": "portable/roverlift/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guide cage elevator",
+    "pivot": "ground",
+    "preview": "previews/roverlift/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1cd4bc7ba03c72fdc30af9e805e0ea78caae8dc0e25ec69bbdae6c2d3f871a3",
+    "sockets_m": {},
+    "source": "source/roverlift.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        1.022,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4535,
+          0
+        ],
+        "size": [
+          2.45,
+          0.907,
+          1.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Axle roller cradle from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      1.022,
+      1.755
+    ],
+    "file": "portable/roverlift/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Axle roller cradle",
+    "pivot": "ground",
+    "preview": "previews/roverlift/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1af23f95dddeb4418114c810f75d7ccf3a8d2f1b21191ff6019465accca1241c",
+    "sockets_m": {},
+    "source": "source/roverlift.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "supports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.forks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        2.1035,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.691,
+          0
+        ],
+        "size": [
+          2.477,
+          1.382,
+          1.572
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight fork mast from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      2.1035,
+      1.755
+    ],
+    "file": "portable/roverlift/forks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight fork mast",
+    "pivot": "ground",
+    "preview": "previews/roverlift/forks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a735fe2c66814c50e48560f4cae6ef92c966bf2b505b43af69a3cfa3c901638",
+    "sockets_m": {},
+    "source": "source/roverlift.py#forks",
+    "style": "stylized-low-poly",
+    "subcategory": "forks",
+    "tags": [
+      "tines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.piston": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        1.6155,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.778,
+          0
+        ],
+        "size": [
+          2.483,
+          1.556,
+          1.603
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Piston loading table from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      1.6155,
+      1.755
+    ],
+    "file": "portable/roverlift/piston.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Piston loading table",
+    "pivot": "ground",
+    "preview": "previews/roverlift/piston.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55c9a3b9bbb5f2e6c0c1ca80b97eaa564382e70a864bca9be67c85b744049c5d",
+    "sockets_m": {},
+    "source": "source/roverlift.py#piston",
+    "style": "stylized-low-poly",
+    "subcategory": "piston",
+    "tags": [
+      "column"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.scissor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        1.3995,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6635,
+          0
+        ],
+        "size": [
+          2.484,
+          1.327,
+          1.606
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scissor bay lift from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      1.3995,
+      1.755
+    ],
+    "file": "portable/roverlift/scissor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scissor bay lift",
+    "pivot": "ground",
+    "preview": "previews/roverlift/scissor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cdb3bc9ea53b5a4462bfc96ea577a60a80b0031c020d2f3e8992e515f125da53",
+    "sockets_m": {},
+    "source": "source/roverlift.py#scissor",
+    "style": "stylized-low-poly",
+    "subcategory": "scissor",
+    "tags": [
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.spin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        1.0015,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.48,
+          0
+        ],
+        "size": [
+          2.491,
+          0.96,
+          1.653
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indexing rover turntable from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      1.0015,
+      1.755
+    ],
+    "file": "portable/roverlift/spin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indexing rover turntable",
+    "pivot": "ground",
+    "preview": "previews/roverlift/spin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff2121bb44356f96e7d289586050708e59e12101efbde078b9baeaeb3c147b80",
+    "sockets_m": {},
+    "source": "source/roverlift.py#spin",
+    "style": "stylized-low-poly",
+    "subcategory": "spin",
+    "tags": [
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roverlift.tilting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.292,
+        0.0,
+        -0.8775
+      ],
+      [
+        1.292,
+        1.33501,
+        0.8775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4935,
+          0
+        ],
+        "size": [
+          2.483,
+          0.987,
+          1.621
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined load stand from Retro Rover Loading Lifts",
+    "dimensions_m": [
+      2.584,
+      1.33501,
+      1.755
+    ],
+    "file": "portable/roverlift/tilting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined load stand",
+    "pivot": "ground",
+    "preview": "previews/roverlift/tilting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd4cf38cbb2af602b24edf3b8665449e7337cda3013cb042a9de7728146a01a4",
+    "sockets_m": {},
+    "source": "source/roverlift.py#tilting",
+    "style": "stylized-low-poly",
+    "subcategory": "tilting",
+    "tags": [
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "loading"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

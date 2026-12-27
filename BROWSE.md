@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [89](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [139](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [147](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [83](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -18,7 +18,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [38](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [63](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [93](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [82](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [90](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [57](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [76](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
@@ -290,14 +290,22 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Ossuary Vaults and Sculptures](showcase/marrowarch-v0.1.0-contact-sheet.png) | [Models](portable/marrowarch) | [Guide](docs/MARROWARCH.md) |
 | [Outdoor Hearth Kitchen](showcase/kettleacre-v0.1.0-contact-sheet.png) | [Models](portable/kettleacre) | [Guide](docs/KETTLEACRE.md) |
 | [Painted Blossom Courtyard](showcase/petalwalk-v0.1.0-contact-sheet.png) | [Models](portable/petalwalk) | [Guide](docs/PETALWALK.md) |
+| [Painted Caravan Courtyard Stations](showcase/bluecaravan-v0.1.0-contact-sheet.png) | [Models](portable/bluecaravan) | [Guide](docs/BLUECARAVAN.md) |
+| [Painted Caravan Tack Alcoves](showcase/saddlerest-v0.1.0-contact-sheet.png) | [Models](portable/saddlerest) | [Guide](docs/SADDLEREST.md) |
 | [Painted Coaching Inn Stable](showcase/bridlearch-v0.1.0-contact-sheet.png) | [Models](portable/bridlearch) | [Guide](docs/BRIDLEARCH.md) |
+| [Painted Felt Room Furnishings](showcase/feltroom-v0.1.0-contact-sheet.png) | [Models](portable/feltroom) | [Guide](docs/FELTROOM.md) |
+| [Painted Guest Tents and Windbreaks](showcase/windtent-v0.1.0-contact-sheet.png) | [Models](portable/windtent) | [Guide](docs/WINDTENT.md) |
+| [Painted Inn Awnings and Textiles](showcase/inncloth-v0.1.0-contact-sheet.png) | [Models](portable/inncloth) | [Guide](docs/INNCLOTH.md) |
 | [Painted Medieval Counting House](showcase/goldbay-v0.1.0-contact-sheet.png) | [Models](portable/goldbay) | [Guide](docs/GOLDBAY.md) |
 | [Painted Minstrel Gallery](showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](portable/songaisle) | [Guide](docs/SONGAISLE.md) |
 | [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) | [Models](portable/sunbull) | [Guide](docs/SUNBULL.md) |
 | [Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](portable/plumegate) | [Guide](docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](portable/quillhall) | [Guide](docs/QUILLHALL.md) |
+| [Painted Solar Roofs and Smoke Caps](showcase/sunroof-v0.1.0-contact-sheet.png) | [Models](portable/sunroof) | [Guide](docs/SUNROOF.md) |
+| [Painted Steppe Meeting House Bays](showcase/steppehall-v0.1.0-contact-sheet.png) | [Models](portable/steppehall) | [Guide](docs/STEPPEHALL.md) |
 | [Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](portable/perchpost) | [Guide](docs/PERCHPOST.md) |
 | [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](portable/foliofront) | [Guide](docs/FOLIOFRONT.md) |
+| [Painted Wayside Inn Furniture](showcase/wheatinn-v0.1.0-contact-sheet.png) | [Models](portable/wheatinn) | [Guide](docs/WHEATINN.md) |
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
 | [Plaster Room Niches and Beam Sockets](showcase/plasterbay-v0.1.0-contact-sheet.png) | [Models](portable/plasterbay) | [Guide](docs/PLASTERBAY.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
@@ -1564,9 +1572,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) | [Models](portable/railshift) | [Guide](docs/RAILSHIFT.md) |
 | [Retro Floatplane Fleet](showcase/winglake-v0.1.0-contact-sheet.png) | [Models](portable/winglake) | [Guide](docs/WINGLAKE.md) |
 | [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) | [Models](portable/ironstep) | [Guide](docs/IRONSTEP.md) |
+| [Retro Lunar Freight Signals](showcase/moonport-v0.1.0-contact-sheet.png) | [Models](portable/moonport) | [Guide](docs/MOONPORT.md) |
 | [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](portable/moonbuggy) | [Guide](docs/MOONBUGGY.md) |
+| [Retro Moon Freight Trucks](showcase/moontruck-v0.1.0-contact-sheet.png) | [Models](portable/moontruck) | [Guide](docs/MOONTRUCK.md) |
+| [Retro Orbital Cargo Inspection Drones](showcase/probetug-v0.1.0-contact-sheet.png) | [Models](portable/probetug) | [Guide](docs/PROBETUG.md) |
+| [Retro Orbital Container Grapples](showcase/relaycrane-v0.1.0-contact-sheet.png) | [Models](portable/relaycrane) | [Guide](docs/RELAYCRANE.md) |
+| [Retro Orbital Freight Siding and Transfer Rails](showcase/cargospur-v0.1.0-contact-sheet.png) | [Models](portable/cargospur) | [Guide](docs/CARGOSPUR.md) |
 | [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](portable/orbitfleet) | [Guide](docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](portable/orbitgate) | [Guide](docs/ORBITGATE.md) |
+| [Retro Outpost Freight and Sample Bays](showcase/orbitalbay-v0.1.0-contact-sheet.png) | [Models](portable/orbitalbay) | [Guide](docs/ORBITALBAY.md) |
+| [Retro Rover Loading Lifts](showcase/roverlift-v0.1.0-contact-sheet.png) | [Models](portable/roverlift) | [Guide](docs/ROVERLIFT.md) |
+| [Retro Sample Capsule Carriers](showcase/capsulecar-v0.1.0-contact-sheet.png) | [Models](portable/capsulecar) | [Guide](docs/CAPSULECAR.md) |
 | [Retro Seaplane Terminal](showcase/floatport-v0.1.0-contact-sheet.png) | [Models](portable/floatport) | [Guide](docs/FLOATPORT.md) |
 | [Retro Solar Utility Fleet](showcase/sunconvoy-v0.1.0-contact-sheet.png) | [Models](portable/sunconvoy) | [Guide](docs/SUNCONVOY.md) |
 | [Retro Street Railway Modules](showcase/tramway-v0.1.0-contact-sheet.png) | [Models](portable/tramway) | [Guide](docs/TRAMWAY.md) |

@@ -1,0 +1,620 @@
+{
+  "sunroof.arcade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.475
+      ],
+      [
+        1.5,
+        2.4,
+        1.475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.246,
+          1.104,
+          -1.224
+        ],
+        "size": [
+          0.421,
+          2.208,
+          0.416
+        ]
+      },
+      {
+        "center": [
+          -1.246,
+          1.104,
+          1.224
+        ],
+        "size": [
+          0.421,
+          2.208,
+          0.416
+        ]
+      },
+      {
+        "center": [
+          1.246,
+          1.104,
+          -1.224
+        ],
+        "size": [
+          0.421,
+          2.208,
+          0.416
+        ]
+      },
+      {
+        "center": [
+          1.246,
+          1.104,
+          1.224
+        ],
+        "size": [
+          0.421,
+          2.208,
+          0.416
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.298,
+          0
+        ],
+        "size": [
+          3,
+          0.204,
+          2.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Azure band arcade from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      2.95
+    ],
+    "file": "portable/sunroof/arcade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Azure band arcade",
+    "pivot": "ground",
+    "preview": "previews/sunroof/arcade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "850dc14be7111f762b722c4708634c6e6213b1fcf0fdc44bb8253c4c11922d69",
+    "sockets_m": {},
+    "source": "source/sunroof.py#arcade",
+    "style": "stylized-low-poly",
+    "subcategory": "arcade",
+    "tags": [
+      "columns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0,
+        -0.30053
+      ],
+      [
+        0.316,
+        0.924,
+        0.30053
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.462,
+          0
+        ],
+        "size": [
+          0.632,
+          0.924,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ochre bell cap from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      0.632,
+      0.924,
+      0.60106
+    ],
+    "file": "portable/sunroof/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ochre bell cap",
+    "pivot": "ground",
+    "preview": "previews/sunroof/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3e254801b88feb0ef229713555147dc565785786c44ce7d564fd8ecde7cb21b",
+    "sockets_m": {},
+    "source": "source/sunroof.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "smoke",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 124,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.cup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.323,
+        0,
+        -0.323
+      ],
+      [
+        0.323,
+        0.573,
+        0.323
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2865,
+          0
+        ],
+        "size": [
+          0.646,
+          0.573,
+          0.646
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open cup cap from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      0.646,
+      0.573,
+      0.646
+    ],
+    "file": "portable/sunroof/cup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open cup cap",
+    "pivot": "ground",
+    "preview": "previews/sunroof/cup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd50e3ec1dd7e6228feb4907bb0a28976cf570001a823a120d38c6922e3299f4",
+    "sockets_m": {},
+    "source": "source/sunroof.py#cup",
+    "style": "stylized-low-poly",
+    "subcategory": "cup",
+    "tags": [
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.341,
+        1.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6705,
+          0
+        ],
+        "size": [
+          3,
+          1.341,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunburst dome from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      3.0,
+      1.341,
+      3.002
+    ],
+    "file": "portable/sunroof/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunburst dome",
+    "pivot": "ground",
+    "preview": "previews/sunroof/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53a29a028e19bb741226fa93986f5331ba4c420ca0489c7597c5ce4404ce2bde",
+    "sockets_m": {},
+    "source": "source/sunroof.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.12,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Checker clay patio from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      3.0,
+      0.12,
+      3.0
+    ],
+    "file": "portable/sunroof/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Checker clay patio",
+    "pivot": "ground",
+    "preview": "previews/sunroof/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef62e49f43e0236640f3b80b20d557c59503624c3f9de5dde4686704f916bf0d",
+    "sockets_m": {},
+    "source": "source/sunroof.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "paving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.3795,
+        1.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.69,
+          0
+        ],
+        "size": [
+          3,
+          1.38,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Medallion wind hood from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      3.0,
+      1.3795,
+      3.002
+    ],
+    "file": "portable/sunroof/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Medallion wind hood",
+    "pivot": "ground",
+    "preview": "previews/sunroof/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ac26c445845a8dcb941c5607d87a20c5804fc6eea80e6d646114a6f6d8de5d86",
+    "sockets_m": {},
+    "source": "source/sunroof.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.horns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.536,
+        0.0,
+        -0.2535
+      ],
+      [
+        0.536,
+        0.693,
+        0.2535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3465,
+          0
+        ],
+        "size": [
+          0.978,
+          0.693,
+          0.507
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired horn outlets from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      1.072,
+      0.693,
+      0.507
+    ],
+    "file": "portable/sunroof/horns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired horn outlets",
+    "pivot": "ground",
+    "preview": "previews/sunroof/horns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1305d0cbbd161a92b8a91b48ac97c1403603daefb65b0069ae87b019283aa163",
+    "sockets_m": {},
+    "source": "source/sunroof.py#horns",
+    "style": "stylized-low-poly",
+    "subcategory": "horns",
+    "tags": [
+      "caps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunroof.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.555,
+        1.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7775,
+          0
+        ],
+        "size": [
+          3,
+          1.555,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vent lantern roof from Painted Solar Roofs and Smoke Caps",
+    "dimensions_m": [
+      3.0,
+      1.555,
+      3.002
+    ],
+    "file": "portable/sunroof/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vent lantern roof",
+    "pivot": "ground",
+    "preview": "previews/sunroof/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f8a63cd8c850dac63f5dd8512586f85c771d597ac0801f195e9efeefddbb290b",
+    "sockets_m": {},
+    "source": "source/sunroof.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "smoke",
+      "outlet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "saddlerest.blankets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.916,
+        0.0,
+        -0.455
+      ],
+      [
+        0.916,
+        1.6785,
+        0.5345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.84,
+          0
+        ],
+        "size": [
+          1.83,
+          1.68,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolled pad niche from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.832,
+      1.6785,
+      0.9895
+    ],
+    "file": "portable/saddlerest/blankets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolled pad niche",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/blankets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8ebf30d79ee59dccec408abf31c3a8e4e50f182db54401ac6199747e036f063",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#blankets",
+    "style": "stylized-low-poly",
+    "subcategory": "blankets",
+    "tags": [
+      "pad",
+      "roll"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 1144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.bridles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7905,
+        0.0,
+        -0.246
+      ],
+      [
+        0.7905,
+        1.805,
+        0.246
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.905,
+          0
+        ],
+        "size": [
+          1.58,
+          1.81,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridle recess from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.581,
+      1.805,
+      0.492
+    ],
+    "file": "portable/saddlerest/bridles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridle recess",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/bridles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce46c1559c9a485558aac59d7f5042171d4715894f8e57242c75e1fdaed0f297",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#bridles",
+    "style": "stylized-low-poly",
+    "subcategory": "bridles",
+    "tags": [
+      "bridle",
+      "bit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.feed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.655,
+        0.0,
+        -0.3675
+      ],
+      [
+        0.655,
+        0.994,
+        0.4435
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.485,
+          0
+        ],
+        "size": [
+          1.31,
+          0.97,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Travel ration pots from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.31,
+      0.994,
+      0.811
+    ],
+    "file": "portable/saddlerest/feed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Travel ration pots",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b3f8001f60bd841d2193cc28b1d63be6d42f71c176b72495fe2499bcafaf142",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#feed",
+    "style": "stylized-low-poly",
+    "subcategory": "feed",
+    "tags": [
+      "fodder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.irons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.656,
+        0,
+        -0.32043
+      ],
+      [
+        0.656,
+        1.22,
+        0.32043
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.61,
+          0
+        ],
+        "size": [
+          1.27,
+          1.22,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stirrup iron stand from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.312,
+      1.22,
+      0.64086
+    ],
+    "file": "portable/saddlerest/irons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stirrup iron stand",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/irons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07e560973a708df877573a044d8440629eddd96f1e7c5392befe776be398aa65",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#irons",
+    "style": "stylized-low-poly",
+    "subcategory": "irons",
+    "tags": [
+      "stirrups"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.mount": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5505,
+        0.0,
+        -0.39
+      ],
+      [
+        0.7774,
+        1.393,
+        0.4475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7,
+          0
+        ],
+        "size": [
+          1.5,
+          1.4,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mounting steps and handrail from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.3279,
+      1.393,
+      0.8375
+    ],
+    "file": "portable/saddlerest/mount.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mounting steps and handrail",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/mount.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a13ee0f12a7787c074713eeaba558c75f6ed11a8ff6b696a081f5ac5ffa9123e",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#mount",
+    "style": "stylized-low-poly",
+    "subcategory": "mount",
+    "tags": [
+      "mounting",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.panniers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7615,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.7615,
+        1.365,
+        0.3765
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.68,
+          0
+        ],
+        "size": [
+          1.49,
+          1.36,
+          0.7
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended caravan panniers from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.523,
+      1.365,
+      0.723
+    ],
+    "file": "portable/saddlerest/panniers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended caravan panniers",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/panniers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eee83adedddacc82eb01eca2710503c291375a249f49309b54ad535856bdf560",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#panniers",
+    "style": "stylized-low-poly",
+    "subcategory": "panniers",
+    "tags": [
+      "pannier",
+      "bags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4805,
+        0.0,
+        -0.306
+      ],
+      [
+        0.4805,
+        1.1155,
+        0.3885
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.56,
+          0
+        ],
+        "size": [
+          0.96,
+          1.12,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thread and buckle coffer from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      0.961,
+      1.1155,
+      0.6945
+    ],
+    "file": "portable/saddlerest/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thread and buckle coffer",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0f65b69f66fb0b464cbaf7acced379219350fe527e63978f3099763fe4f4e05",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "repair",
+      "thread"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saddlerest.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.721,
+        0.0,
+        -0.455
+      ],
+      [
+        0.721,
+        2.1385,
+        0.5345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.07,
+          0
+        ],
+        "size": [
+          1.44,
+          2.14,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Saddle horn alcove from Painted Caravan Tack Alcoves",
+    "dimensions_m": [
+      1.442,
+      2.1385,
+      0.9895
+    ],
+    "file": "portable/saddlerest/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Saddle horn alcove",
+    "pivot": "ground",
+    "preview": "previews/saddlerest/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51f67a5548eea9b388158c3315826ea2bc494b10cfd86906ba3d94c00fa0c3ec",
+    "sockets_m": {},
+    "source": "source/saddlerest.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "alcove",
+      "saddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "inn",
+      "caravan"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
