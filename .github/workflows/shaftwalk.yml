@@ -85,7 +85,7 @@ jobs:
               for p in pieces:
                   x,y,z = p.bounds
                   if x[1] > -2.34 and x[0] < 2.34:
-                      assert y[0] >= .644 or y[1] <= .044 or z[1] <= 2.60001 or z[0] >= 4.7, p.bounds
+                      assert y[0] >= .66 or y[1] <= .06 or z[1] <= 2.60001 or z[0] >= 4.7, p.bounds
                   if x[1] > -1.41:
                       assert y[0] >= .275 or y[1] <= -.275 or z[0] >= 2.08, p.bounds
           print("Verified seven contacts and clear passages above and beneath landings")
