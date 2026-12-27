@@ -1,0 +1,594 @@
+{
+  "surveyhut.battery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.25
+      ],
+      [
+        0.5,
+        1.75,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1,
+          0.75,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radio battery bank from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      1.0,
+      1.75,
+      0.625
+    ],
+    "file": "portable/surveyhut/battery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radio battery bank",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/battery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46fb3f2e96768991f040c3af2f0d6217f9298677480ec7c239a5358dc7cd34ad",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#battery",
+    "style": "stylized-low-poly",
+    "subcategory": "battery",
+    "tags": [
+      "power"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped weather hood from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      3.0,
+      0.5,
+      0.75
+    ],
+    "file": "portable/surveyhut/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped weather hood",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a51e61aee14c23739f38233ed9e512adc3a3cfe5e90d5c6ca7d15f9403aa9b8",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped survey floor from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/surveyhut/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped survey floor",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f74dcb6c090ffdedf721c52c1ac5e37ea2c1b38fe168a78bd67c508412f06df",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.lobby": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        2.5,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.125,
+          1.125,
+          0
+        ],
+        "size": [
+          0.75,
+          2.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.125,
+          0
+        ],
+        "size": [
+          0.75,
+          2.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.375,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Storm entrance from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      3.0,
+      2.5,
+      0.5
+    ],
+    "file": "portable/surveyhut/lobby.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Storm entrance",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/lobby.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e010ae4ad4683ab6c50499b8ed315ec25c5f985521795006e9de091ef5f1e6b1",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#lobby",
+    "style": "stylized-low-poly",
+    "subcategory": "lobby",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.samples": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        2.5,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          3,
+          2.5,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample cubby wall from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      3.0,
+      2.5,
+      0.5
+    ],
+    "file": "portable/surveyhut/samples.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample cubby wall",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/samples.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19e079c3e4fd9d920368ddbf1951a46f4b95f86b17a885b4b4c96dba07dc37c5",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#samples",
+    "style": "stylized-low-poly",
+    "subcategory": "samples",
+    "tags": [
+      "samples"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.scraper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.25
+      ],
+      [
+        0.75,
+        0.25,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          1.5,
+          0.25,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boot scraper grid from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      1.5,
+      0.25,
+      0.5
+    ],
+    "file": "portable/surveyhut/scraper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boot scraper grid",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/scraper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c48657c882f00b8ee233dfc88a976541ab6e169df1f31a6cd58662f8a31dc623",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#scraper",
+    "style": "stylized-low-poly",
+    "subcategory": "scraper",
+    "tags": [
+      "mat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.375
+      ],
+      [
+        0.875,
+        0.75,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1.75,
+          0.75,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block observation seat from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      1.75,
+      0.75,
+      0.625
+    ],
+    "file": "portable/surveyhut/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block observation seat",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "569015bd4dd6ac328bfb45678821d8fd61f34bddbf48b54970748e41a9da5464",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyhut.slot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        2.5,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          3,
+          2.5,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation slit bay from Voxel Survey Shelter Bays",
+    "dimensions_m": [
+      3.0,
+      2.5,
+      0.625
+    ],
+    "file": "portable/surveyhut/slot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation slit bay",
+    "pivot": "ground",
+    "preview": "previews/surveyhut/slot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7bb7782d35711b5f1bbc3cfe33495ba8c971f41e3df558a60169734e0afdbbd",
+    "sockets_m": {},
+    "source": "source/surveyhut.py#slot",
+    "style": "stylized-low-poly",
+    "subcategory": "slot",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "expedition",
+      "camp"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
