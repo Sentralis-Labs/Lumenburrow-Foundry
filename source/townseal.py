@@ -3,7 +3,7 @@ from source.collision import box as proxy
 
 palette.extend("161421 252239 373449 4b485b 666273 908690 c7b8ae eaddbf 44354a 5c303d 922d49 ca3f55 ee9361 eaca8f 174448 26706b 54bca6 173052 37467c 6873b7 8d659f".split())
 theme = ["gothic","civic","scenery"]
-category = "structure"
+category = "furniture"
 
 
 title = "Gothic Charter and Seal Ceremony Furnishings"
@@ -71,8 +71,8 @@ def roll():
     for i in range(7):
         x=(i-3)*.129
         h=.51+.183*(i%3)
-        pot(x,0,.608,[(0,.062),(h,.062)],23,8)
-        pot(x,0,h+.543,[(0,.067),(.069,.067)],29,8)
+        pot(x,0,.608,[(0,.062),(h,.062)],23,6)
+        pot(x,0,h+.543,[(0,.067),(.069,.067)],29,6)
     box(0,0,.811,.927,.297,.379,24)
     crest(0,-.131,.867,.194)
 
