@@ -472,6 +472,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) · [Models](portable/deepfare) · [Demo](previews/deepfare/deepfare-v0.1.0-preview.png) · [Guide](docs/DEEPFARE.md)
 
+[Cliff Supply Cable and Landing](showcase/tidewinch-v0.1.0-contact-sheet.png) · [Models](portable/tidewinch) · [Demo](previews/tidewinch/tidewinch-v0.1.0-preview.png) · [Guide](docs/TIDEWINCH.md)
+
 [Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) · [Models](portable/briarwalk) · [Demo](previews/briarwalk/briarwalk-v0.1.0-preview.png) · [Guide](docs/BRIARWALK.md)
 
 [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
@@ -1154,6 +1156,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
+[High Tide Cave Debris](showcase/wrackline-v0.1.0-contact-sheet.png) · [Models](portable/wrackline) · [Demo](previews/wrackline/wrackline-v0.1.0-preview.png) · [Guide](docs/WRACKLINE.md)
+
 [High Water Refuge Bays](showcase/refugewall-v0.1.0-contact-sheet.png) · [Models](portable/refugewall) · [Demo](previews/refugewall/refugewall-v0.1.0-preview.png) · [Guide](docs/REFUGEWALL.md)
 
 [Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) · [Models](portable/cherryslope) · [Demo](previews/cherryslope/cherryslope-v0.1.0-preview.png) · [Guide](docs/CHERRYSLOPE.md)
@@ -1241,6 +1245,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
 
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
+
+[Intertidal Access Pontoons](showcase/cavejetty-v0.1.0-contact-sheet.png) · [Models](portable/cavejetty) · [Demo](previews/cavejetty/cavejetty-v0.1.0-preview.png) · [Guide](docs/CAVEJETTY.md)
 
 ## J
 
@@ -2272,6 +2278,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Scriptorium Mosaic Tiles](showcase/quillpath-v0.1.0-contact-sheet.png) · [Tiles](portable/quillpath) · [Godot render](previews/quillpath/quillpath-v0.1.0-showcase.png) · [Setup](docs/QUILLPATH.md)
 
+[Sea Cave Acoustic Survey](showcase/seaecho-v0.1.0-contact-sheet.png) · [Models](portable/seaecho) · [Demo](previews/seaecho/seaecho-v0.1.0-preview.png) · [Guide](docs/SEAECHO.md)
+
+[Sea Cave Bivouac Fixtures](showcase/grottohome-v0.1.0-contact-sheet.png) · [Models](portable/grottohome) · [Demo](previews/grottohome/grottohome-v0.1.0-preview.png) · [Guide](docs/GROTTOHOME.md)
+
+[Sea Cave Blowholes and Skylights](showcase/blowarch-v0.1.0-contact-sheet.png) · [Models](portable/blowarch) · [Demo](previews/blowarch/blowarch-v0.1.0-preview.png) · [Guide](docs/BLOWARCH.md)
+
 [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) · [Sprites](portable/surfwalk) · [Godot render](previews/surfwalk/surfwalk-v0.1.0-showcase.png) · [Setup](docs/SURFWALK.md)
 
 [Seaplane Flight Signals](showcase/skytaxi-v0.1.0-contact-sheet.png) · [Sprites](portable/skytaxi) · [Godot render](previews/skytaxi/skytaxi-v0.1.0-showcase.png) · [Setup](docs/SKYTAXI.md)
@@ -2548,6 +2560,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Tidal Restoration Nursery](showcase/propbank-v0.1.0-contact-sheet.png) · [Models](portable/propbank) · [Demo](previews/propbank/propbank-v0.1.0-preview.png) · [Guide](docs/PROPBANK.md)
 
+[Tidal Sandstone Walkways](showcase/brineshelf-v0.1.0-contact-sheet.png) · [Models](portable/brineshelf) · [Demo](previews/brineshelf/brineshelf-v0.1.0-preview.png) · [Guide](docs/BRINESHELF.md)
+
 [Tide Pool Playground Sprites](showcase/saltstar-v0.1.0-contact-sheet.png) · [Sprites](portable/saltstar) · [Godot render](previews/saltstar/saltstar-v0.1.0-showcase.png) · [Setup](docs/SALTSTAR.md)
 
 [Tide Pool Wildlife Sprites](showcase/tidebrim-v0.1.0-contact-sheet.png) · [Sprites](portable/tidebrim) · [Godot render](previews/tidebrim/tidebrim-v0.1.0-showcase.png) · [Setup](docs/TIDEBRIM.md)
@@ -2783,6 +2797,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Waterworks Debris Machinery](showcase/trashrake-v0.1.0-contact-sheet.png) · [Models](portable/trashrake) · [Demo](previews/trashrake/trashrake-v0.1.0-preview.png) · [Guide](docs/TRASHRAKE.md)
 
 [Wattle and Daub Construction](showcase/hazelbend-v0.1.0-contact-sheet.png) · [Models](portable/hazelbend) · [Demo](previews/hazelbend/hazelbend-v0.1.0-preview.png) · [Guide](docs/HAZELBEND.md)
+
+[Wave-Cut Cave Passages](showcase/wavecut-v0.1.0-contact-sheet.png) · [Models](portable/wavecut) · [Demo](previews/wavecut/wavecut-v0.1.0-preview.png) · [Guide](docs/WAVECUT.md)
 
 [Weaving Room Equipment](showcase/weftwood-v0.1.0-contact-sheet.png) · [Models](portable/weftwood) · [Demo](previews/weftwood/weftwood-v0.1.0-preview.png) · [Guide](docs/WEFTWOOD.md)
 

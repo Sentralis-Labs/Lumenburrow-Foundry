@@ -951,3 +951,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rock Support and Convergence Monitors | source/rockbolt.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
 | Mine Pumping and Settling Equipment | source/sumptrain.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
 | Drill Core Sample Archive | source/corevault.py, source/mesh.py | Original AI-assisted mine access and depot equipment. No third-party material. |
+| Wave-Cut Cave Passages | source/wavecut.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Sea Cave Blowholes and Skylights | source/blowarch.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Tidal Sandstone Walkways | source/brineshelf.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Intertidal Access Pontoons | source/cavejetty.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Sea Cave Bivouac Fixtures | source/grottohome.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Cliff Supply Cable and Landing | source/tidewinch.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| Sea Cave Acoustic Survey | source/seaecho.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |
+| High Tide Cave Debris | source/wrackline.py, source/mesh.py | Original AI-assisted sea cave expedition scenery. No third-party material. |

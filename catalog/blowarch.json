@@ -1,0 +1,868 @@
+{
+  "blowarch.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        4.1,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -0.552,
+          1.44,
+          -1.334
+        ],
+        "size": [
+          1.176,
+          2.88,
+          1.006
+        ]
+      },
+      {
+        "center": [
+          1.284,
+          0.919,
+          -1.351
+        ],
+        "size": [
+          1.209,
+          1.838,
+          0.971
+        ]
+      },
+      {
+        "center": [
+          -0.552,
+          1.44,
+          1.334
+        ],
+        "size": [
+          1.176,
+          2.88,
+          1.006
+        ]
+      },
+      {
+        "center": [
+          1.284,
+          0.919,
+          1.351
+        ],
+        "size": [
+          1.209,
+          1.838,
+          0.971
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tapered sun flue from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      4.1,
+      3.877
+    ],
+    "file": "portable/blowarch/chimney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tapered sun flue",
+    "pivot": "ground",
+    "preview": "previews/blowarch/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "520171953f2def471e6e4ea21f675f3a95ca674ea6d34d8da39e9769c76a1f49",
+    "sockets_m": {},
+    "source": "source/blowarch.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "chimney",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        3.812,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -1.104,
+          1.444,
+          -1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          1.104,
+          1.444,
+          -1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          -1.104,
+          1.444,
+          1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          1.104,
+          1.444,
+          1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crowned daylight well from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      3.812,
+      3.877
+    ],
+    "file": "portable/blowarch/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crowned daylight well",
+    "pivot": "ground",
+    "preview": "previews/blowarch/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "295c81fe0df17c42f3f01988b2b4c2fb3541a72e934f8ff4378c30d1a42dfb17",
+    "sockets_m": {},
+    "source": "source/blowarch.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "oculus",
+      "vault"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.fissure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        2.2682,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.659,
+          -1.294
+        ],
+        "size": [
+          3.701,
+          1.318,
+          1.093
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.48,
+          1.292
+        ],
+        "size": [
+          3.777,
+          0.96,
+          0.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtain fissure from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      2.2682,
+      3.877
+    ],
+    "file": "portable/blowarch/fissure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtain fissure",
+    "pivot": "ground",
+    "preview": "previews/blowarch/fissure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "242488ef2b332d522f9e0cb34874f2dfa2f306a28fb60420748f304f994e934b",
+    "sockets_m": {},
+    "source": "source/blowarch.py#fissure",
+    "style": "stylized-low-poly",
+    "subcategory": "fissure",
+    "tags": [
+      "water",
+      "spray",
+      "crack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.jets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        2.62378,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -1.249,
+          0.667,
+          1.324
+        ],
+        "size": [
+          1.214,
+          1.334,
+          1.157
+        ]
+      },
+      {
+        "center": [
+          1.249,
+          0.667,
+          1.324
+        ],
+        "size": [
+          1.214,
+          1.334,
+          1.157
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.666,
+          -1.324
+        ],
+        "size": [
+          1.211,
+          1.332,
+          1.162
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staggered spray vents from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      2.62378,
+      3.877
+    ],
+    "file": "portable/blowarch/jets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staggered spray vents",
+    "pivot": "ground",
+    "preview": "previews/blowarch/jets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc16b1940ac27e4bd344c680447d394290c8a4afd2359a6a80d40500302a0826",
+    "sockets_m": {},
+    "source": "source/blowarch.py#jets",
+    "style": "stylized-low-poly",
+    "subcategory": "jets",
+    "tags": [
+      "water",
+      "jets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        2.006,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -0.651,
+          0.531,
+          -1.352
+        ],
+        "size": [
+          2.321,
+          1.062,
+          1.147
+        ]
+      },
+      {
+        "center": [
+          1.178,
+          0.983,
+          -1.374
+        ],
+        "size": [
+          1.439,
+          1.966,
+          1.043
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foaming vent basin from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      2.006,
+      3.877
+    ],
+    "file": "portable/blowarch/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foaming vent basin",
+    "pivot": "ground",
+    "preview": "previews/blowarch/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5ee591e230e4d33fa5ab39a1681af52822cea4b6fd8cc35c28a13e19c0eedaf",
+    "sockets_m": {},
+    "source": "source/blowarch.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "whirlpool",
+      "foam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        3.7734,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -1.041,
+          1.445,
+          -1.343
+        ],
+        "size": [
+          1.17,
+          2.89,
+          0.993
+        ]
+      },
+      {
+        "center": [
+          1.041,
+          1.445,
+          -1.343
+        ],
+        "size": [
+          1.17,
+          2.89,
+          0.993
+        ]
+      },
+      {
+        "center": [
+          -1.107,
+          1.449,
+          1.306
+        ],
+        "size": [
+          1.182,
+          2.898,
+          0.988
+        ]
+      },
+      {
+        "center": [
+          0.72,
+          0.609,
+          1.312
+        ],
+        "size": [
+          1.928,
+          1.218,
+          1.018
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken aperture from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      3.7734,
+      3.877
+    ],
+    "file": "portable/blowarch/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken aperture",
+    "pivot": "ground",
+    "preview": "previews/blowarch/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e28b2deb11694398236b493605757472b877c3408f0fb12473ca93bc4dd41fd1",
+    "sockets_m": {},
+    "source": "source/blowarch.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "open",
+      "chamber",
+      "rubble"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.throat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        3.10605,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.719,
+          -1.357
+        ],
+        "size": [
+          2.342,
+          1.438,
+          1.133
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Surging blowhole from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      3.10605,
+      3.877
+    ],
+    "file": "portable/blowarch/throat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Surging blowhole",
+    "pivot": "ground",
+    "preview": "previews/blowarch/throat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d3dc25a901090a78093237a54465653717ca8ac870f2c5a779fed0ad74160b4",
+    "sockets_m": {},
+    "source": "source/blowarch.py#throat",
+    "style": "stylized-low-poly",
+    "subcategory": "throat",
+    "tags": [
+      "spray",
+      "jet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blowarch.twins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.9385
+      ],
+      [
+        2.0,
+        3.717,
+        1.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.64
+        ]
+      },
+      {
+        "center": [
+          -1.104,
+          1.444,
+          -1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          1.104,
+          1.444,
+          -1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          -1.104,
+          1.444,
+          1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      },
+      {
+        "center": [
+          1.104,
+          1.444,
+          1.35
+        ],
+        "size": [
+          1.216,
+          2.888,
+          1.053
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin eye vault from Sea Cave Blowholes and Skylights",
+    "dimensions_m": [
+      4.0,
+      3.717,
+      3.877
+    ],
+    "file": "portable/blowarch/twins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin eye vault",
+    "pivot": "ground",
+    "preview": "previews/blowarch/twins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb8c514c3136925e5556d9500589111896825bf7a4ab235b21ce70105457dd6a",
+    "sockets_m": {},
+    "source": "source/blowarch.py#twins",
+    "style": "stylized-low-poly",
+    "subcategory": "twins",
+    "tags": [
+      "split",
+      "skylight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "sandstone",
+      "cavern"
+    ],
+    "triangles": 1200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "tidewinch.buffer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0425,
+        0.0,
+        -0.7755
+      ],
+      [
+        1.0425,
+        0.953,
+        0.7755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2,
+          0
+        ],
+        "size": [
+          2.069,
+          0.4,
+          1.529
+        ]
+      },
+      {
+        "center": [
+          0.84,
+          0.678,
+          0
+        ],
+        "size": [
+          0.18,
+          0.508,
+          1.437
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lower roller stop wharf from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      2.085,
+      0.953,
+      1.551
+    ],
+    "file": "portable/tidewinch/buffer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lower roller stop wharf",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/buffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a70b66cf2b59e89b37424ed63387af0168b71cc0e1cdf0b3a37f58695986009",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#buffer",
+    "style": "stylized-low-poly",
+    "subcategory": "buffer",
+    "tags": [
+      "landing",
+      "bumper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.79,
+        0.0,
+        -0.3015
+      ],
+      [
+        1.79,
+        0.868,
+        0.3015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.401,
+          0
+        ],
+        "size": [
+          0.334,
+          0.306,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inclined shuttle and twin lines from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      3.58,
+      0.868,
+      0.603
+    ],
+    "file": "portable/tidewinch/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inclined shuttle and twin lines",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f3f63ef6e9c45e3078bf6a7238591c0cccb176250fb7c07ba8e76b5fe76c038",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "cable",
+      "trolley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.capstan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86465,
+        0.0,
+        -0.86465
+      ],
+      [
+        0.86465,
+        1.114,
+        0.86465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.532,
+          0
+        ],
+        "size": [
+          0.899,
+          1.064,
+          0.922
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four bar hauling capstan from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      1.7293,
+      1.114,
+      1.7293
+    ],
+    "file": "portable/tidewinch/capstan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four bar hauling capstan",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/capstan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0368602f8bea7481498e1572c5ab09901d2cdce187f786ef5b5ab24583b767f7",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#capstan",
+    "style": "stylized-low-poly",
+    "subcategory": "capstan",
+    "tags": [
+      "rope",
+      "capstan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.horns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.609,
+        0.0,
+        -0.633
+      ],
+      [
+        0.609,
+        2.37,
+        0.633
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.097,
+          0
+        ],
+        "size": [
+          0.651,
+          2.194,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin horn cable terminal from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      1.218,
+      2.37,
+      1.266
+    ],
+    "file": "portable/tidewinch/horns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin horn cable terminal",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/horns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27d0170e188f56cbf9013780210c26811d357b4d23208cd20b1810cff9dfc658",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#horns",
+    "style": "stylized-low-poly",
+    "subcategory": "horns",
+    "tags": [
+      "terminal",
+      "supports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.082,
+        0,
+        -0.784
+      ],
+      [
+        1.0595,
+        1.2,
+        0.784
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          1.898,
+          1.2,
+          1.436
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High cable sandstone seat from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      2.1415,
+      1.2,
+      1.568
+    ],
+    "file": "portable/tidewinch/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High cable sandstone seat",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "778b698cdece8853a8ed85b8d8015c1a22b2ae2969553c10f2ff385f0742af87",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "cliff",
+      "rock",
+      "bearing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.semaphore": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.727,
+        0.0,
+        -0.3155
+      ],
+      [
+        0.727,
+        2.359,
+        0.3155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9885,
+          0
+        ],
+        "size": [
+          0.654,
+          1.977,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Haul release semaphore from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      1.454,
+      2.359,
+      0.631
+    ],
+    "file": "portable/tidewinch/semaphore.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Haul release semaphore",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/semaphore.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cef37dfdb5c186d619fe39dde837a393f1f12097596745a9b437f5d8f278642",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#semaphore",
+    "style": "stylized-low-poly",
+    "subcategory": "semaphore",
+    "tags": [
+      "flag",
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.842,
+        0.0,
+        -0.434
+      ],
+      [
+        1.449,
+        0.6335,
+        0.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.293,
+          0
+        ],
+        "size": [
+          1.678,
+          0.586,
+          0.798
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shore drag sled from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      2.291,
+      0.6335,
+      0.86
+    ],
+    "file": "portable/tidewinch/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shore drag sled",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89d0de702ffd8f1c78892ef4117e879f9bfc0f4e16e1976b474a64e73d3e57f5",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "runner",
+      "haulage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidewinch.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.558,
+        0.0,
+        -0.428
+      ],
+      [
+        0.558,
+        1.54,
+        0.428
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4245,
+          0
+        ],
+        "size": [
+          1.041,
+          0.849,
+          0.794
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canvas supply sling from Cliff Supply Cable and Landing",
+    "dimensions_m": [
+      1.116,
+      1.54,
+      0.856
+    ],
+    "file": "portable/tidewinch/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canvas supply sling",
+    "pivot": "ground",
+    "preview": "previews/tidewinch/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a1351fae3adfac75872c5364235c0a11a0b5a28a5d8407506855fd99a811e88",
+    "sockets_m": {},
+    "source": "source/tidewinch.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "cargo",
+      "rolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "supply",
+      "cable",
+      "expedition"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
