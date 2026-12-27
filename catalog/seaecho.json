@@ -1,0 +1,570 @@
+{
+  "seaecho.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.509,
+        0,
+        -0.529
+      ],
+      [
+        0.509,
+        2.257,
+        0.355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.13,
+          0
+        ],
+        "size": [
+          1.02,
+          2.26,
+          1.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reference tuning fork from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.018,
+      2.257,
+      0.884
+    ],
+    "file": "portable/seaecho/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reference tuning fork",
+    "pivot": "ground",
+    "preview": "previews/seaecho/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bca6fd1f7666b19f3d9043186b955ca6f41b71ce2a0cd8407b931000eaff8132",
+    "sockets_m": {},
+    "source": "source/seaecho.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "frequency"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.listener": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.59838,
+        0.0,
+        -0.3515
+      ],
+      [
+        0.59838,
+        1.339,
+        0.3515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.67,
+          0
+        ],
+        "size": [
+          1.14,
+          1.34,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stereo pickup stand from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.19676,
+      1.339,
+      0.703
+    ],
+    "file": "portable/seaecho/listener.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stereo pickup stand",
+    "pivot": "ground",
+    "preview": "previews/seaecho/listener.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df6820b23af9d4eb11ee8c6b89c2f7e83f4330b75a07e6fc69a79e759dcdac23",
+    "sockets_m": {},
+    "source": "source/seaecho.py#listener",
+    "style": "stylized-low-poly",
+    "subcategory": "listener",
+    "tags": [
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.plate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6155,
+        0,
+        -0.529
+      ],
+      [
+        0.6155,
+        2.1885,
+        0.355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.095,
+          0
+        ],
+        "size": [
+          1.23,
+          2.19,
+          1.03
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Echo return plate from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.231,
+      2.1885,
+      0.884
+    ],
+    "file": "portable/seaecho/plate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Echo return plate",
+    "pivot": "ground",
+    "preview": "previews/seaecho/plate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "332ddbb04adb914eb90197d93b5d2a167a100e668407d18302fb57e239a3ef04",
+    "sockets_m": {},
+    "source": "source/seaecho.py#plate",
+    "style": "stylized-low-poly",
+    "subcategory": "plate",
+    "tags": [
+      "reflector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.recorder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6635,
+        0.0,
+        -0.409
+      ],
+      [
+        0.6635,
+        0.92862,
+        0.409
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          1.33,
+          0.94,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wave trace recorder from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.327,
+      0.92862,
+      0.818
+    ],
+    "file": "portable/seaecho/recorder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wave trace recorder",
+    "pivot": "ground",
+    "preview": "previews/seaecho/recorder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42103e8edb6c03e793d229eca2764edce2312aecec74244466aac2d2fb264612",
+    "sockets_m": {},
+    "source": "source/seaecho.py#recorder",
+    "style": "stylized-low-poly",
+    "subcategory": "recorder",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0.0,
+        -0.4035
+      ],
+      [
+        0.623,
+        1.067,
+        0.4035
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.535,
+          0
+        ],
+        "size": [
+          1.25,
+          1.07,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hydrophone spool from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.246,
+      1.067,
+      0.807
+    ],
+    "file": "portable/seaecho/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hydrophone spool",
+    "pivot": "ground",
+    "preview": "previews/seaecho/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a10b1bcece983f03cf76368e2df5c5283877ff9dd5fbea56886a6335956fe8bf",
+    "sockets_m": {},
+    "source": "source/seaecho.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "probe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.striker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.706,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.706,
+        1.695,
+        0.37
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.845,
+          0
+        ],
+        "size": [
+          1.41,
+          1.69,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey impulse gong from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.412,
+      1.695,
+      0.7045
+    ],
+    "file": "portable/seaecho/striker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey impulse gong",
+    "pivot": "ground",
+    "preview": "previews/seaecho/striker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "798dabfa34da4a053433c1d38dcff094c2385c718cbc7c3a6e6507fdf70a4c59",
+    "sockets_m": {},
+    "source": "source/seaecho.py#striker",
+    "style": "stylized-low-poly",
+    "subcategory": "striker",
+    "tags": [
+      "impact"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.trumpet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.509,
+        0,
+        -0.564
+      ],
+      [
+        0.509,
+        1.83134,
+        0.509
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.925,
+          0
+        ],
+        "size": [
+          1.01,
+          1.85,
+          1.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Listening horn from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.018,
+      1.83134,
+      1.073
+    ],
+    "file": "portable/seaecho/trumpet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Listening horn",
+    "pivot": "ground",
+    "preview": "previews/seaecho/trumpet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "486a2a98dfd70b8cd4c9a8012e7bf80ac49730a83e2672711d7b94522ba28c93",
+    "sockets_m": {},
+    "source": "source/seaecho.py#trumpet",
+    "style": "stylized-low-poly",
+    "subcategory": "trumpet",
+    "tags": [
+      "acoustic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "seaecho.tubes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.627,
+        0.0,
+        -0.32
+      ],
+      [
+        0.627,
+        1.823,
+        0.32
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          1.25,
+          1.82,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resonance pipe bank from Sea Cave Acoustic Survey",
+    "dimensions_m": [
+      1.254,
+      1.823,
+      0.64
+    ],
+    "file": "portable/seaecho/tubes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resonance pipe bank",
+    "pivot": "ground",
+    "preview": "previews/seaecho/tubes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15488f67c555273cf770afef14e601cf9757bcb142db05b1f3d8a3ddda9f1f4f",
+    "sockets_m": {},
+    "source": "source/seaecho.py#tubes",
+    "style": "stylized-low-poly",
+    "subcategory": "tubes",
+    "tags": [
+      "pitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "expedition",
+      "caves"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

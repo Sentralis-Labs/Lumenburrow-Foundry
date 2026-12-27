@@ -9,7 +9,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Animals and characters](#animals-and-characters) | [87](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [115](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [49](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
+| [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [78](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
@@ -416,6 +416,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cave Rope Walkway](showcase/veinspan-v0.1.0-contact-sheet.png) | [Models](portable/veinspan) | [Guide](docs/VEINSPAN.md) |
 | [Cave Survey Equipment](showcase/surveyorn-v0.1.0-contact-sheet.png) | [Models](portable/surveyorn) | [Guide](docs/SURVEYORN.md) |
 | [Cave Vegetation](showcase/glimmerdeep-v0.1.0-contact-sheet.png) | [Models](portable/glimmerdeep) | [Guide](docs/GLIMMERDEEP.md) |
+| [Cliff Supply Cable and Landing](showcase/tidewinch-v0.1.0-contact-sheet.png) | [Models](portable/tidewinch) | [Guide](docs/TIDEWINCH.md) |
 | [Counterweighted Hydraulic Linkages](showcase/leverwell-v0.1.0-contact-sheet.png) | [Models](portable/leverwell) | [Guide](docs/LEVERWELL.md) |
 | [Crystal Shelves and Cave Roots](showcase/prismhush-v0.1.0-contact-sheet.png) | [Models](portable/prismhush) | [Guide](docs/PRISMHUSH.md) |
 | [Diving Bell Cargo Platform](showcase/bellquay-v0.1.0-contact-sheet.png) | [Models](portable/bellquay) | [Guide](docs/BELLQUAY.md) |
@@ -426,10 +427,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Geothermal Cave Formations](showcase/mistpipe-v0.1.0-contact-sheet.png) | [Models](portable/mistpipe) | [Guide](docs/MISTPIPE.md) |
 | [Geothermal Power Machinery](showcase/heatworn-v0.1.0-contact-sheet.png) | [Models](portable/heatworn) | [Guide](docs/HEATWORN.md) |
 | [Gypsum Cave Crystals](showcase/gypslight-v0.1.0-contact-sheet.png) | [Models](portable/gypslight) | [Guide](docs/GYPSLIGHT.md) |
+| [High Tide Cave Debris](showcase/wrackline-v0.1.0-contact-sheet.png) | [Models](portable/wrackline) | [Guide](docs/WRACKLINE.md) |
 | [High Water Refuge Bays](showcase/refugewall-v0.1.0-contact-sheet.png) | [Models](portable/refugewall) | [Guide](docs/REFUGEWALL.md) |
 | [Hot Spring Shrine and Baths](showcase/wellveil-v0.1.0-contact-sheet.png) | [Models](portable/wellveil) | [Guide](docs/WELLVEIL.md) |
 | [Hydraulic Puzzle Consoles](showcase/pressurehall-v0.1.0-contact-sheet.png) | [Models](portable/pressurehall) | [Guide](docs/PRESSUREHALL.md) |
 | [Ice Cave Crossing](showcase/driftice-v0.1.0-contact-sheet.png) | [Models](portable/driftice) | [Guide](docs/DRIFTICE.md) |
+| [Intertidal Access Pontoons](showcase/cavejetty-v0.1.0-contact-sheet.png) | [Models](portable/cavejetty) | [Guide](docs/CAVEJETTY.md) |
 | [Limestone Cave Roost](showcase/batspire-v0.1.0-contact-sheet.png) | [Models](portable/batspire) | [Guide](docs/BATSPIRE.md) |
 | [Marble Quarry Equipment](showcase/veinrise-v0.1.0-contact-sheet.png) | [Models](portable/veinrise) | [Guide](docs/VEINRISE.md) |
 | [Mine Cage Loading and Arrest Fixtures](showcase/orestop-v0.1.0-contact-sheet.png) | [Models](portable/orestop) | [Guide](docs/ORESTOP.md) |
@@ -444,14 +447,19 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) | [Models](portable/russetwall) | [Guide](docs/RUSSETWALL.md) |
 | [Rock Support and Convergence Monitors](showcase/rockbolt-v0.1.0-contact-sheet.png) | [Models](portable/rockbolt) | [Guide](docs/ROCKBOLT.md) |
 | [Salt Cave Mine](showcase/brinehollow-v0.1.0-contact-sheet.png) | [Models](portable/brinehollow) | [Guide](docs/BRINEHOLLOW.md) |
+| [Sea Cave Acoustic Survey](showcase/seaecho-v0.1.0-contact-sheet.png) | [Models](portable/seaecho) | [Guide](docs/SEAECHO.md) |
+| [Sea Cave Bivouac Fixtures](showcase/grottohome-v0.1.0-contact-sheet.png) | [Models](portable/grottohome) | [Guide](docs/GROTTOHOME.md) |
+| [Sea Cave Blowholes and Skylights](showcase/blowarch-v0.1.0-contact-sheet.png) | [Models](portable/blowarch) | [Guide](docs/BLOWARCH.md) |
 | [Stylized Hydrothermal Vent Field](showcase/blacksmoke-v0.1.0-contact-sheet.png) | [Models](portable/blacksmoke) | [Guide](docs/BLACKSMOKE.md) |
 | [Terraced Hot Spring Pools](showcase/miststep-v0.1.0-contact-sheet.png) | [Models](portable/miststep) | [Guide](docs/MISTSTEP.md) |
+| [Tidal Sandstone Walkways](showcase/brineshelf-v0.1.0-contact-sheet.png) | [Models](portable/brineshelf) | [Guide](docs/BRINESHELF.md) |
 | [Underground Settling Chambers](showcase/forebay-v0.1.0-contact-sheet.png) | [Models](portable/forebay) | [Guide](docs/FOREBAY.md) |
 | [Volcanic Lava Tunnel](showcase/cinderthroat-v0.1.0-contact-sheet.png) | [Models](portable/cinderthroat) | [Guide](docs/CINDERTHROAT.md) |
 | [Voxel Golem Foundry](showcase/runekeep-v0.1.0-contact-sheet.png) | [Models](portable/runekeep) | [Guide](docs/RUNEKEEP.md) |
 | [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) | [Models](portable/cutbank) | [Guide](docs/CUTBANK.md) |
 | [Waterworks Chain Lift Equipment](showcase/chainwater-v0.1.0-contact-sheet.png) | [Models](portable/chainwater) | [Guide](docs/CHAINWATER.md) |
 | [Waterworks Debris Machinery](showcase/trashrake-v0.1.0-contact-sheet.png) | [Models](portable/trashrake) | [Guide](docs/TRASHRAKE.md) |
+| [Wave-Cut Cave Passages](showcase/wavecut-v0.1.0-contact-sheet.png) | [Models](portable/wavecut) | [Guide](docs/WAVECUT.md) |
 
 [Back to subjects](#browse-by-subject)
 

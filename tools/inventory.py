@@ -388,6 +388,14 @@ minebench
 rockbolt
 sumptrain
 corevault
+wavecut
+blowarch
+brineshelf
+cavejetty
+grottohome
+tidewinch
+seaecho
+wrackline
 snowlab
 galeprobe
 grainhex
@@ -1035,6 +1043,14 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "wrackline": ("wrackline.json", "0.1.0"),
+    "seaecho": ("seaecho.json", "0.1.0"),
+    "tidewinch": ("tidewinch.json", "0.1.0"),
+    "grottohome": ("grottohome.json", "0.1.0"),
+    "cavejetty": ("cavejetty.json", "0.1.0"),
+    "brineshelf": ("brineshelf.json", "0.1.0"),
+    "blowarch": ("blowarch.json", "0.1.0"),
+    "wavecut": ("wavecut.json", "0.1.0"),
     "corevault": ("corevault.json", "0.1.0"),
     "sumptrain": ("sumptrain.json", "0.1.0"),
     "rockbolt": ("rockbolt.json", "0.1.0"),

@@ -1,0 +1,698 @@
+{
+  "brineshelf.fins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.61166
+      ],
+      [
+        2,
+        2.424,
+        1.18086
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0.061,
+          1.056,
+          -1.119
+        ],
+        "size": [
+          2.631,
+          2.112,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaning blade wall from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      2.424,
+      2.79252
+    ],
+    "file": "portable/brineshelf/fins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaning blade wall",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/fins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2807715ba056c731f36fcc937a335335b763bc45321bc0c46e0d5e96de7bcbc",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#fins",
+    "style": "stylized-low-poly",
+    "subcategory": "fins",
+    "tags": [
+      "fins",
+      "sandstone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -2.0
+      ],
+      [
+        2,
+        1.182,
+        1.22483
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -1.35
+        ],
+        "size": [
+          1.4,
+          0.72,
+          1.3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch shelf junction from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      1.182,
+      3.22483
+    ],
+    "file": "portable/brineshelf/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch shelf junction",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ce03c0ae5de80672193aca9bcc6d4a61edbf8ef3b19b56dc1f8ea43d02292cc",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "connection",
+      "spur"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.hollows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.91695
+      ],
+      [
+        2,
+        2.203,
+        1.171
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.027,
+          -1.251
+        ],
+        "size": [
+          3.368,
+          2.054,
+          1.021
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honeycomb notch shelf from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      2.203,
+      3.08795
+    ],
+    "file": "portable/brineshelf/hollows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honeycomb notch shelf",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/hollows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e3ab2c783e9df37b93726497a57b0059ce29cfc799f46e7b64d08a05918f852",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#hollows",
+    "style": "stylized-low-poly",
+    "subcategory": "hollows",
+    "tags": [
+      "erosion",
+      "pockets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 954,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.inlet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.934
+      ],
+      [
+        2,
+        0.959,
+        1.916
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Surge inlet span from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      0.959,
+      3.85
+    ],
+    "file": "portable/brineshelf/inlet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Surge inlet span",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/inlet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24871dd4f73623d91ecf0402659e33c580daa38b764584e468f847fcc2c7abaa",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#inlet",
+    "style": "stylized-low-poly",
+    "subcategory": "inlet",
+    "tags": [
+      "channel",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 726,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -0.828
+      ],
+      [
+        2,
+        1.49,
+        1.931
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          -0.173,
+          0.36,
+          1.09
+        ],
+        "size": [
+          2.185,
+          0.72,
+          0.78
+        ]
+      },
+      {
+        "center": [
+          -0.993,
+          1.087,
+          1.032
+        ],
+        "size": [
+          0.393,
+          0.736,
+          0.389
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cairn lookout point from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      1.49,
+      2.759
+    ],
+    "file": "portable/brineshelf/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cairn lookout point",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "601ba85323892d24383aeaa15060054faa26a2ad7a7404fbeaea6f7e3a10e573",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "promontory",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 570,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.ribbed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.323
+      ],
+      [
+        2,
+        1.061,
+        1.25986
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed reef causeway from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      1.061,
+      2.58286
+    ],
+    "file": "portable/brineshelf/ribbed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed reef causeway",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/ribbed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f7f96c3e9d99fb3d1e9a5b6c3e369779c64483dc7dab182a507b3efb35fba96",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#ribbed",
+    "style": "stylized-low-poly",
+    "subcategory": "ribbed",
+    "tags": [
+      "parallel",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 1406,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.seep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.77362
+      ],
+      [
+        2,
+        1.982,
+        1.094
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          -0.294,
+          0.963,
+          -1.226
+        ],
+        "size": [
+          2.306,
+          1.926,
+          1.023
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mineral seep ledge from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      1.982,
+      2.86762
+    ],
+    "file": "portable/brineshelf/seep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mineral seep ledge",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/seep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a028eca183f5006560af7e46df133cd8862cd32ba61343f9caf192c1fac8a756",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#seep",
+    "style": "stylized-low-poly",
+    "subcategory": "seep",
+    "tags": [
+      "freshwater",
+      "trickle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brineshelf.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.77636
+      ],
+      [
+        2,
+        1.221,
+        1.968
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          4,
+          0.72,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          0.844
+        ],
+        "size": [
+          1.4,
+          0.72,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27,
+          1.149
+        ],
+        "size": [
+          1.36,
+          0.54,
+          0.323
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18000000000000002,
+          1.472
+        ],
+        "size": [
+          1.36,
+          0.36000000000000004,
+          0.323
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09000000000000002,
+          1.795
+        ],
+        "size": [
+          1.36,
+          0.18000000000000005,
+          0.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low tide descent from Tidal Sandstone Walkways",
+    "dimensions_m": [
+      4,
+      1.221,
+      3.74436
+    ],
+    "file": "portable/brineshelf/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low tide descent",
+    "pivot": "ground",
+    "preview": "previews/brineshelf/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d80b2cb2128dfea00e7f1ad6a96c9eff9a2119d7ef0024e48193fb122c2afcf",
+    "sockets_m": {},
+    "source": "source/brineshelf.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "water",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tidal",
+      "sea cave",
+      "sandstone"
+    ],
+    "triangles": 402,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
