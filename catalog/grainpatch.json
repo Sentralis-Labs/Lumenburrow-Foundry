@@ -1,0 +1,578 @@
+{
+  "grainpatch.barley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.22188,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long awned barley from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.22188,
+      0.934
+    ],
+    "file": "portable/grainpatch/barley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long awned barley",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/barley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a8d0377921e5c4fbdde50cd9715cdd476b7438775f99946eb8c11d069eeba50",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#barley",
+    "style": "stylized-low-poly",
+    "subcategory": "barley",
+    "tags": [
+      "beard",
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.foxtail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.12177,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foxtail millet tassels from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.12177,
+      0.934
+    ],
+    "file": "portable/grainpatch/foxtail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foxtail millet tassels",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/foxtail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84f61c30b0a7c749c5b2c5f93f3a2d84fe518621a6a751ffa1542c1387a92251",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#foxtail",
+    "style": "stylized-low-poly",
+    "subcategory": "foxtail",
+    "tags": [
+      "hooked",
+      "ear"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.millet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.45761,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl millet candles from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.45761,
+      0.934
+    ],
+    "file": "portable/grainpatch/millet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl millet candles",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/millet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6f4e13a82e8ae0e09622b76677426fd1ac590e9e7a0e4abc54ea81ed1cb1733d",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#millet",
+    "style": "stylized-low-poly",
+    "subcategory": "millet",
+    "tags": [
+      "club",
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.oats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.25031,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging oat panicles from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.25031,
+      0.934
+    ],
+    "file": "portable/grainpatch/oats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging oat panicles",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/oats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c07896c68fa043b45af9f3d7873757710cd5702740960e4a251a1a9229d163a0",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#oats",
+    "style": "stylized-low-poly",
+    "subcategory": "oats",
+    "tags": [
+      "branched",
+      "seeds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.rye": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.69433,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tall rye stand from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.69433,
+      0.934
+    ],
+    "file": "portable/grainpatch/rye.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tall rye stand",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/rye.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ea38744dfb6c04842b4c22d174969bc90282ce1768ed9b2d4427a3c620f0952",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#rye",
+    "style": "stylized-low-poly",
+    "subcategory": "rye",
+    "tags": [
+      "slender",
+      "ears"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.spelt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.59465,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jointed spelt spikes from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.59465,
+      0.934
+    ],
+    "file": "portable/grainpatch/spelt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jointed spelt spikes",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/spelt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5624a0ba42c354a1959a07d272aa7b175d7574017173b42609543d580a82292f",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#spelt",
+    "style": "stylized-low-poly",
+    "subcategory": "spelt",
+    "tags": [
+      "grain",
+      "florets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.teff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        0.96777,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Teff seed spray from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      0.96777,
+      0.934
+    ],
+    "file": "portable/grainpatch/teff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Teff seed spray",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/teff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b4a33c1ffb7603d2e8c3947673738ff934131798ce4efd3f5ca3df03b6ec855",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#teff",
+    "style": "stylized-low-poly",
+    "subcategory": "teff",
+    "tags": [
+      "branching",
+      "grains"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grainpatch.wheat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.467
+      ],
+      [
+        0.56,
+        1.16148,
+        0.467
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.067,
+          0
+        ],
+        "size": [
+          1.12,
+          0.134,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plump wheat heads from Small Grain Stands and Seed Heads",
+    "dimensions_m": [
+      1.12,
+      1.16148,
+      0.934
+    ],
+    "file": "portable/grainpatch/wheat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plump wheat heads",
+    "pivot": "ground",
+    "preview": "previews/grainpatch/wheat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72403418952707a8fc979c3e3f16a149b8eb601eeb34ef7ea389e1349d2dbb57",
+    "sockets_m": {},
+    "source": "source/grainpatch.py#wheat",
+    "style": "stylized-low-poly",
+    "subcategory": "wheat",
+    "tags": [
+      "kernel",
+      "spike"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "grain",
+      "farm",
+      "harvest"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
