@@ -1,0 +1,570 @@
+{
+  "switchframe.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.886,
+        0.0,
+        -0.41176
+      ],
+      [
+        0.886,
+        1.49238,
+        0.4655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6655,
+          0
+        ],
+        "size": [
+          1.771,
+          1.331,
+          0.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seven lever frame from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.772,
+      1.49238,
+      0.87726
+    ],
+    "file": "portable/switchframe/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seven lever frame",
+    "pivot": "ground",
+    "preview": "previews/switchframe/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b280b5cfef18859de74215c192b8bf1fce2c67e67d492ab2919de6dad7071a2",
+    "sockets_m": {},
+    "source": "source/switchframe.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "points"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.junction": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.979,
+        0.0,
+        -0.367
+      ],
+      [
+        0.979,
+        2.12,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0155,
+          0
+        ],
+        "size": [
+          1.825,
+          2.031,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Junction route diagram from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.958,
+      2.12,
+      0.734
+    ],
+    "file": "portable/switchframe/junction.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Junction route diagram",
+    "pivot": "ground",
+    "preview": "previews/switchframe/junction.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c99f8786fa70d989b6062755b39f431fb51a8d43abea74c44712dab7cc45573",
+    "sockets_m": {},
+    "source": "source/switchframe.py#junction",
+    "style": "stylized-low-poly",
+    "subcategory": "junction",
+    "tags": [
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.lock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8355,
+        0.0,
+        -0.466
+      ],
+      [
+        0.9255,
+        1.0,
+        0.5345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4565,
+          0
+        ],
+        "size": [
+          1.581,
+          0.913,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mechanical interlocking bed from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.761,
+      1.0,
+      1.0005
+    ],
+    "file": "portable/switchframe/lock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mechanical interlocking bed",
+    "pivot": "ground",
+    "preview": "previews/switchframe/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6ee136585355e17a6eb588a5e575bd0d77fdc101be1ed395f5ecfb0b2259682",
+    "sockets_m": {},
+    "source": "source/switchframe.py#lock",
+    "style": "stylized-low-poly",
+    "subcategory": "lock",
+    "tags": [
+      "tappets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.needles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5155,
+        0.0,
+        -0.238
+      ],
+      [
+        0.5155,
+        1.6015,
+        0.304
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7605,
+          0
+        ],
+        "size": [
+          0.863,
+          1.521,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin block needles from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.031,
+      1.6015,
+      0.542
+    ],
+    "file": "portable/switchframe/needles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin block needles",
+    "pivot": "ground",
+    "preview": "previews/switchframe/needles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5adadfce4094afbe9910f2cc31bf97f67952c70ccb3920ee487b98c3c9eecc29",
+    "sockets_m": {},
+    "source": "source/switchframe.py#needles",
+    "style": "stylized-low-poly",
+    "subcategory": "needles",
+    "tags": [
+      "indicator"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.quadrant": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.515,
+        0.0,
+        -0.5065
+      ],
+      [
+        0.515,
+        0.86448,
+        0.5065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4185,
+          0
+        ],
+        "size": [
+          1.026,
+          0.837,
+          1.011
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable corner quadrant from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.03,
+      0.86448,
+      1.013
+    ],
+    "file": "portable/switchframe/quadrant.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable corner quadrant",
+    "pivot": "ground",
+    "preview": "previews/switchframe/quadrant.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e89acf8101d1829593023af7cd65dcea1ed2b47d89e0e1ed85b5dc79d952407a",
+    "sockets_m": {},
+    "source": "source/switchframe.py#quadrant",
+    "style": "stylized-low-poly",
+    "subcategory": "quadrant",
+    "tags": [
+      "pulley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.register": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5835,
+        0.0,
+        -0.3615
+      ],
+      [
+        0.5835,
+        1.22,
+        0.3615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.596,
+          0
+        ],
+        "size": [
+          0.987,
+          1.192,
+          0.698
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Train register lectern from Signal Levers and Route Boards",
+    "dimensions_m": [
+      1.167,
+      1.22,
+      0.723
+    ],
+    "file": "portable/switchframe/register.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Train register lectern",
+    "pivot": "ground",
+    "preview": "previews/switchframe/register.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bc8c42a893828f3929ee8a06dba7a3b7753691ef3996a0e9267fb088fe3aee2",
+    "sockets_m": {},
+    "source": "source/switchframe.py#register",
+    "style": "stylized-low-poly",
+    "subcategory": "register",
+    "tags": [
+      "book"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.selector": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.383,
+        0,
+        -0.383
+      ],
+      [
+        0.383,
+        1.53446,
+        0.471
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6555,
+          0
+        ],
+        "size": [
+          0.673,
+          1.311,
+          0.626
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three position selector from Signal Levers and Route Boards",
+    "dimensions_m": [
+      0.766,
+      1.53446,
+      0.854
+    ],
+    "file": "portable/switchframe/selector.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three position selector",
+    "pivot": "ground",
+    "preview": "previews/switchframe/selector.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "28072672f04f3cc19d28cb5a8f1bb2243fb90ba12d2a804bee00f623f996d8ba",
+    "sockets_m": {},
+    "source": "source/switchframe.py#selector",
+    "style": "stylized-low-poly",
+    "subcategory": "selector",
+    "tags": [
+      "control"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "switchframe.tapper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.415,
+        0.0,
+        -0.389
+      ],
+      [
+        0.415,
+        1.433,
+        0.335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          0.641,
+          1.274,
+          0.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block bell tapper from Signal Levers and Route Boards",
+    "dimensions_m": [
+      0.83,
+      1.433,
+      0.724
+    ],
+    "file": "portable/switchframe/tapper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block bell tapper",
+    "pivot": "ground",
+    "preview": "previews/switchframe/tapper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebd4d3da47948d2dc38e133111ec4b74f2279ee110fff77b9edefd9dee350e09",
+    "sockets_m": {},
+    "source": "source/switchframe.py#tapper",
+    "style": "stylized-low-poly",
+    "subcategory": "tapper",
+    "tags": [
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rail",
+      "signal",
+      "cabin"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
