@@ -1,0 +1,579 @@
+{
+  "wardheat.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6875,
+        0.0,
+        -0.3955
+      ],
+      [
+        0.6875,
+        0.51526,
+        0.3955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.239,
+          0
+        ],
+        "size": [
+          1.327,
+          0.478,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arched linen cradle from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.375,
+      0.51526,
+      0.791
+    ],
+    "file": "portable/wardheat/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arched linen cradle",
+    "pivot": "ground",
+    "preview": "previews/wardheat/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1436c44fbf9bd57deb15d56e30599499feb5590bf8b266c04b50b14588569b24",
+    "sockets_m": {},
+    "source": "source/wardheat.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "bed",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.carousel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51303,
+        0,
+        -0.54536
+      ],
+      [
+        0.56312,
+        1.958,
+        0.54536
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9065,
+          0
+        ],
+        "size": [
+          1.018,
+          1.813,
+          1.024
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blanket warming carousel from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.07615,
+      1.958,
+      1.09072
+    ],
+    "file": "portable/wardheat/carousel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blanket warming carousel",
+    "pivot": "ground",
+    "preview": "previews/wardheat/carousel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b41215ffe77fb912e268fd1c6d5314543449dcac89a4fdb7fcf0cc2586b83dff",
+    "sockets_m": {},
+    "source": "source/wardheat.py#carousel",
+    "style": "stylized-low-poly",
+    "subcategory": "carousel",
+    "tags": [
+      "linen",
+      "hanging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.flask": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.536,
+        0.0,
+        -0.2675
+      ],
+      [
+        0.536,
+        0.79112,
+        0.2675
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3545,
+          0
+        ],
+        "size": [
+          1.021,
+          0.709,
+          0.502
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stoneware warmer carrier from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.072,
+      0.79112,
+      0.535
+    ],
+    "file": "portable/wardheat/flask.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stoneware warmer carrier",
+    "pivot": "ground",
+    "preview": "previews/wardheat/flask.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "704fadaebd8d312d4c83776c636df0a2d9e27a220c83d371ec23ab98ccfb05d5",
+    "sockets_m": {},
+    "source": "source/wardheat.py#flask",
+    "style": "stylized-low-poly",
+    "subcategory": "flask",
+    "tags": [
+      "felt",
+      "flask"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.jacket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.563,
+        0,
+        -0.53544
+      ],
+      [
+        0.563,
+        2.257,
+        0.586
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.105,
+          0
+        ],
+        "size": [
+          1.081,
+          2.21,
+          1.057
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plaster heat jacket from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.126,
+      2.257,
+      1.12144
+    ],
+    "file": "portable/wardheat/jacket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plaster heat jacket",
+    "pivot": "ground",
+    "preview": "previews/wardheat/jacket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6109e37c8a85a2991bf4bb2b7050a0756ef32d2d26485dcc85d5f32853b624e2",
+    "sockets_m": {},
+    "source": "source/wardheat.py#jacket",
+    "style": "stylized-low-poly",
+    "subcategory": "jacket",
+    "tags": [
+      "tile",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.kiln": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.711,
+        0.0,
+        -0.483
+      ],
+      [
+        0.711,
+        1.4055,
+        0.483
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6465,
+          0
+        ],
+        "size": [
+          1.376,
+          1.293,
+          0.922
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Soapstone warming niche from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.422,
+      1.4055,
+      0.966
+    ],
+    "file": "portable/wardheat/kiln.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Soapstone warming niche",
+    "pivot": "ground",
+    "preview": "previews/wardheat/kiln.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cf381b8543498d9b5aa49882567a3cb8b7e934e7ad28816226874bee462588d",
+    "sockets_m": {},
+    "source": "source/wardheat.py#kiln",
+    "style": "stylized-low-poly",
+    "subcategory": "kiln",
+    "tags": [
+      "blocks",
+      "recess"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.pans": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.712,
+        0.0,
+        -0.2965
+      ],
+      [
+        0.712,
+        1.7665,
+        0.2965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8585,
+          0
+        ],
+        "size": [
+          1.316,
+          1.717,
+          0.472
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Perforated warming pans from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.424,
+      1.7665,
+      0.593
+    ],
+    "file": "portable/wardheat/pans.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Perforated warming pans",
+    "pivot": "ground",
+    "preview": "previews/wardheat/pans.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2f552a03b7ff42c12da6e70f853259e46271ff5a4f0e2e4e378b6a130b75630",
+    "sockets_m": {},
+    "source": "source/wardheat.py#pans",
+    "style": "stylized-low-poly",
+    "subcategory": "pans",
+    "tags": [
+      "rack",
+      "brass",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.shield": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.789,
+        0.0,
+        -0.355
+      ],
+      [
+        0.789,
+        1.643,
+        0.355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.765,
+          0
+        ],
+        "size": [
+          1.473,
+          1.53,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pleated heat reflector from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.578,
+      1.643,
+      0.71
+    ],
+    "file": "portable/wardheat/shield.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pleated heat reflector",
+    "pivot": "ground",
+    "preview": "previews/wardheat/shield.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2b1636d1d3cebdd84ed8eda392ce465e10ad1257be09837e494056cedff8aaa",
+    "sockets_m": {},
+    "source": "source/wardheat.py#shield",
+    "style": "stylized-low-poly",
+    "subcategory": "shield",
+    "tags": [
+      "brass",
+      "shield"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardheat.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.629,
+        0.0,
+        -0.439
+      ],
+      [
+        0.82566,
+        1.07366,
+        0.463
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.478,
+          0
+        ],
+        "size": [
+          1.255,
+          0.956,
+          0.786
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered ember trolley from Infirmary Heating and Bed Warmers",
+    "dimensions_m": [
+      1.45466,
+      1.07366,
+      0.902
+    ],
+    "file": "portable/wardheat/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered ember trolley",
+    "pivot": "ground",
+    "preview": "previews/wardheat/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f44b643d3715491c7ab14ca333937b644d4878d80360db01185d7b43a87546fc",
+    "sockets_m": {},
+    "source": "source/wardheat.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "transport",
+      "warming"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
