@@ -20,7 +20,7 @@ def bend(points,r,c,n=6):
 title = "Retro Sample Capsule Carriers"
 
 def wheel(x,y,r):
-    rod((x,y-.109,r),(x,y+.109,r),r/cos(pi/10),D,10)
+    rod((x,y-.109,r),(x,y+.109,r),r,D,10)
     for i in sides:
         rod((x,y+i*.104,r),(x,y+i*.137,r),r*.583,T,8)
         rod((x,y+i*.131,r),(x,y+i*.152,r),r*.276,W,6)
