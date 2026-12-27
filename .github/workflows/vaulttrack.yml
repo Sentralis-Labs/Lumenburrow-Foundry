@@ -1,0 +1,114 @@
+name: Archive Carriage Tracks and Shelf Drives
+on:
+  push:
+    branches: ['batch/vaulttrack']
+  pull_request:
+    paths: ['source/vaulttrack.py','source/mesh.py','source/collision.py','portable/vaulttrack/**','catalog/vaulttrack.json','previews/vaulttrack/**','tools/collection.py','tools/render*.py','engines/godot/collection.gd','.github/workflows/vaulttrack.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            engines/godot
+            source
+            tools
+            quality
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.collection vaulttrack build
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --connect-timeout 15 --max-time 90 --retry 2 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          timeout 90 "$RUNNER_TEMP/$engine" --headless --path engines/godot --script collection.gd -- "$GITHUB_WORKSPACE/build/vaulttrack" 2>&1 | tee build/engine.log
+          grep -q 'boxes and approach clearance' build/engine.log
+          if grep -q 'ERROR:' build/engine.log; then exit 1; fi
+      - name: Render modular scene and contact sheet in Blender 5.3.0
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 1 --connect-timeout 15 --max-time 115 --retry-max-time 110 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_collection.py -- vaulttrack
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection vaulttrack finish
+          (cd build/vaulttrack && sha256sum -c SHA256SUMS)
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          from source import vaulttrack as g, mesh
+          from quality.geometry import capture, Part, separation
+          from quality.trace_library import islands
+          from quality.visual import inspect, open_image
+
+          placed = {}
+          for fn, (_, _, _, locations) in g.items.items():
+              slug = fn.__name__
+              mesh.faces.clear()
+              local = capture(fn)
+              assert abs(min(a.bounds[2][0] for a in local)) < 1e-6, slug
+              assert len(islands(local)) == 1, (slug, islands(local))
+              assert max(abs(q[0]) for a in local for q in a.points) <= 2.000001
+              assert max(abs(q[1]) for a in local for q in a.points) <= 2.000001
+              path = Path("build/vaulttrack/public") / (slug+".png")
+              result = inspect(open_image(path),sand_floor=True)
+              print("REVIEW",slug,result["issue"] or "clear",sha256(path.read_bytes()).hexdigest())
+              assert result["issue"] in ("","boundary")
+              for x,y,z,yaw in locations if isinstance(locations,list) else [locations]:
+                  assert yaw == 0
+                  placed[x,slug] = [Part(a.name, [[(u+x,v+y,w+z) for u,v,w in face]
+                                                 for face in a.faces]) for a in local]
+          def join(a,b):
+              gap = min(separation(p,q,.00001) for p in placed[a] for q in placed[b])
+              assert abs(gap)<.00001,(a,b,gap)
+          cells = list(placed)
+          for i in range(1,4):
+              join(cells[i-1],cells[i])
+          for pieces in placed.values():
+              for p in pieces:
+                  x,y,z = p.bounds
+                  assert y[0] >= .7 or y[1] <= -.7, p.bounds
+                  assert x[0] >= x[1]-1.6000100000000002
+          print("Verified 3 joins and a clear 1.4 m service aisle")
+          PY
+      - name: Transfer reviewed payloads to the development branch author
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PY'
+          import base64, pathlib
+          root = pathlib.Path('build/vaulttrack')
+          files = {root/'vaulttrack.json': 'catalog/vaulttrack.json'}
+          for path in (root/'package/portable/vaulttrack').glob('*.glb'):
+              files[path] = 'portable/vaulttrack/' + path.name
+          for path in (root/'public').glob('*.png'):
+              files[path] = ('showcase/' if 'contact-sheet' in path.name else 'previews/vaulttrack/') + path.name
+          for path,dest in files.items():
+              data = base64.b64encode(path.read_bytes()).decode()
+              for i in range(0,len(data),4000):
+                  print('VLT',dest,i,len(data),data[i:i+4000])
+          PY
+      - name: Compare committed catalog and GLBs
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 foundry.py pack vaulttrack.detector vaulttrack.rack --out build/selected-vaulttrack
+          cmp build/vaulttrack/vaulttrack.json catalog/vaulttrack.json
+          diff -qr build/vaulttrack/package/portable/vaulttrack portable/vaulttrack
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: vaulttrack-v0.1.0-${{ github.run_id }}
+          path: build/vaulttrack/
+          retention-days: 3
+          if-no-files-found: error
