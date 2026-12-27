@@ -1,0 +1,546 @@
+{
+  "carrwood.berry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89068,
+        0,
+        -0.92664
+      ],
+      [
+        0.95116,
+        1.511,
+        0.92664
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.564,
+          0
+        ],
+        "size": [
+          0.994,
+          1.128,
+          0.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper berry thicket from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      1.84184,
+      1.511,
+      1.85328
+    ],
+    "file": "portable/carrwood/berry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper berry thicket",
+    "pivot": "ground",
+    "preview": "previews/carrwood/berry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d28f2a2af58377384a7635525fadf3ecc67fbe2147f166a4750a7ef0c0d1c23e",
+    "sockets_m": {},
+    "source": "source/carrwood.py#berry",
+    "style": "stylized-low-poly",
+    "subcategory": "berry",
+    "tags": [
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.catkins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.95099,
+        0,
+        -0.45162
+      ],
+      [
+        1.052,
+        1.816,
+        0.72369
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bare catkin sprays from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      2.00299,
+      1.816,
+      1.17531
+    ],
+    "file": "portable/carrwood/catkins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bare catkin sprays",
+    "pivot": "ground",
+    "preview": "previews/carrwood/catkins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbaf490399d97666aa40f62a4497ab5a239789a0319e55ec996057db328c342c",
+    "sockets_m": {},
+    "source": "source/carrwood.py#catkins",
+    "style": "stylized-low-poly",
+    "subcategory": "catkins",
+    "tags": [
+      "winter",
+      "willow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.fall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25117,
+        0,
+        -0.56294
+      ],
+      [
+        1.15909,
+        1.803,
+        0.605
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2925,
+          0
+        ],
+        "size": [
+          2.228,
+          0.585,
+          0.674
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sprouting fallen trunk from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      2.41026,
+      1.803,
+      1.16794
+    ],
+    "file": "portable/carrwood/fall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sprouting fallen trunk",
+    "pivot": "ground",
+    "preview": "previews/carrwood/fall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d000fd77772c98fa1d45751797819470ea48da96ce73608c6943e55e3858d21",
+    "sockets_m": {},
+    "source": "source/carrwood.py#fall",
+    "style": "stylized-low-poly",
+    "subcategory": "fall",
+    "tags": [
+      "nurse",
+      "log"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.gale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93492,
+        0,
+        -0.93954
+      ],
+      [
+        0.94946,
+        1.1997,
+        0.93954
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sweet gale spread from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      1.88438,
+      1.1997,
+      1.87908
+    ],
+    "file": "portable/carrwood/gale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sweet gale spread",
+    "pivot": "ground",
+    "preview": "previews/carrwood/gale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53b3a139a057b0fb473b0056ae3e29d842de606a0de099c67cd9535e878d1810",
+    "sockets_m": {},
+    "source": "source/carrwood.py#gale",
+    "style": "stylized-low-poly",
+    "subcategory": "gale",
+    "tags": [
+      "shrub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.knee": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80833,
+        0,
+        -1.15458
+      ],
+      [
+        1.359,
+        3.593,
+        0.82258
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.943,
+          0
+        ],
+        "size": [
+          0.73,
+          1.886,
+          0.751
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Knee root tree from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      2.16733,
+      3.593,
+      1.97716
+    ],
+    "file": "portable/carrwood/knee.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Knee root tree",
+    "pivot": "ground",
+    "preview": "previews/carrwood/knee.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68b455d2648cab3ba20227cbb28103791837ca076418a59f81c34e42e66dff10",
+    "sockets_m": {},
+    "source": "source/carrwood.py#knee",
+    "style": "stylized-low-poly",
+    "subcategory": "knee",
+    "tags": [
+      "crooked"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.pollard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93308,
+        0,
+        -0.91951
+      ],
+      [
+        0.944,
+        3.37,
+        0.94127
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7125,
+          0
+        ],
+        "size": [
+          0.598,
+          1.425,
+          0.597
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pollard willow shoots from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      1.87708,
+      3.37,
+      1.86078
+    ],
+    "file": "portable/carrwood/pollard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pollard willow shoots",
+    "pivot": "ground",
+    "preview": "previews/carrwood/pollard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9dae9b6b196de6e3ccb23f32c0627319b3c5b41d315badd17282d471f4d31444",
+    "sockets_m": {},
+    "source": "source/carrwood.py#pollard",
+    "style": "stylized-low-poly",
+    "subcategory": "pollard",
+    "tags": [
+      "regrowth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 286,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.snag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80738,
+        0,
+        -0.25461
+      ],
+      [
+        0.48906,
+        2.346,
+        0.4094
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1605,
+          0
+        ],
+        "size": [
+          0.426,
+          2.321,
+          0.417
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bracket birch snag from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      1.29644,
+      2.346,
+      0.66401
+    ],
+    "file": "portable/carrwood/snag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bracket birch snag",
+    "pivot": "ground",
+    "preview": "previews/carrwood/snag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "676ad86e610b66d612ad8aa2d8662ab45abe9241227a52c06e87d62f08d6be83",
+    "sockets_m": {},
+    "source": "source/carrwood.py#snag",
+    "style": "stylized-low-poly",
+    "subcategory": "snag",
+    "tags": [
+      "fungus"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "carrwood.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.05282,
+        0,
+        -0.99239
+      ],
+      [
+        1.155,
+        2.833,
+        1.12887
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6435,
+          0
+        ],
+        "size": [
+          0.887,
+          1.287,
+          0.873
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alder coppice stool from Fen Carr Shrubs and Wet Woodland",
+    "dimensions_m": [
+      2.20782,
+      2.833,
+      2.12126
+    ],
+    "file": "portable/carrwood/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alder coppice stool",
+    "pivot": "ground",
+    "preview": "previews/carrwood/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6853cfc9519d711606d505797f22053cf285bb268b739db925ba031c2f5c4374",
+    "sockets_m": {},
+    "source": "source/carrwood.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "sprouting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fen",
+      "wetland",
+      "peat"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
