@@ -25,13 +25,14 @@ jobs:
           for fn in g.items:
               mesh.faces.clear()
               p=capture(fn)
+              print(fn.__name__,len(p),"parts")
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert all(not a.defects for a in p),fn.__name__
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
               if fn==g.apron:
                   assert all(a.bounds[0][0]>.197 or a.bounds[0][1]<-.197 or a.bounds[1][1]<-.266 for a in p)
               if fn==g.standard:
-                  assert all(max(max(abs(q[0]),abs(q[1])) for q in a.points)<.19 or a.bounds[2][0]>.557 for a in p)
+                  assert all(max(max(abs(q[0]),abs(q[1])) for q in a.points)<.19 or a.bounds[2][0]>.6 for a in p)
           assert g.items[g.apron][-1]==g.items[g.standard][-1]
           print("Verified eight connected assemblies, harvest lane and fitted catch apron")
           PY
