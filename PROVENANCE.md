@@ -1071,3 +1071,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Signal Levers and Route Boards | source/switchframe.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
 | Rail Alignment and Survey Instruments | source/railgauge.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
 | Rail Wheel Shop and Axle Service | source/wheelbench.py, source/mesh.py | Original AI-assisted rail maintenance equipment. No third-party material. |
+| Harbor Launch Ramps and Dock Approaches | source/slipbase.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Shoreline Haul Out Rails and Hull Supports | source/launchpad.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Harbor Tenders and Workboats | source/tugquay.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Port Service Skiffs | source/portskiff.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Floating Repair Workshops | source/floatshop.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Hull Maintenance Pontoons | source/hullpatch.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Shore Power and Dock Utilities | source/dockpower.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Floating Harbor Containment Barriers | source/quayboom.py, source/mesh.py | Original AI-assisted harbor service equipment. No third-party material. |
+| Theater Trapdoors and Lift Platforms | source/trapdeck.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Fly Loft Guides and Counterweight Racks | source/flyloft.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Scenery Trucks and Revolves | source/scenewagon.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Scenic Flats and Carpentry | source/flatshop.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Prompt Corner and Stage Management | source/promptdesk.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Cue Lights and Backstage Communications | source/cuebox.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Touring Instrument and Stage Cases | source/roadcase.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |
+| Scenic Cloth and Backdrop Painting | source/dropcloth.py, source/mesh.py | Original AI-assisted stage and touring fixtures. No third-party material. |

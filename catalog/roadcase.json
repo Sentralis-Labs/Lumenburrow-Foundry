@@ -1,0 +1,570 @@
+{
+  "roadcase.baton": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4075,
+        0.0,
+        -0.30436
+      ],
+      [
+        0.4075,
+        0.788,
+        0.3265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.39,
+          0
+        ],
+        "size": [
+          0.79,
+          0.78,
+          0.59
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Accessory tray case from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      0.815,
+      0.788,
+      0.63086
+    ],
+    "file": "portable/roadcase/baton.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Accessory tray case",
+    "pivot": "ground",
+    "preview": "previews/roadcase/baton.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a8f948cc36cac136fd255adfab2d02f039e3c19430fd54b69a83bdabb465151d",
+    "sockets_m": {},
+    "source": "source/roadcase.py#baton",
+    "style": "stylized-low-poly",
+    "subcategory": "baton",
+    "tags": [
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68579,
+        0.0,
+        -0.428
+      ],
+      [
+        0.68579,
+        1.4975,
+        0.437
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          0
+        ],
+        "size": [
+          1.36,
+          1.47,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open cable trunk from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      1.37158,
+      1.4975,
+      0.865
+    ],
+    "file": "portable/roadcase/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open cable trunk",
+    "pivot": "ground",
+    "preview": "previews/roadcase/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "709a2d9409af801c91ea2396ac19476edd081644cab46d5e770e68349fec7eec",
+    "sockets_m": {},
+    "source": "source/roadcase.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "coil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.drums": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.489,
+        0,
+        -0.489
+      ],
+      [
+        0.489,
+        0.776,
+        0.5235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.38,
+          0
+        ],
+        "size": [
+          0.96,
+          0.76,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bass drum travel tub from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      0.978,
+      0.776,
+      1.0125
+    ],
+    "file": "portable/roadcase/drums.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bass drum travel tub",
+    "pivot": "ground",
+    "preview": "previews/roadcase/drums.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db330974e6a18219896d68f253f467b503ab8c4ef1672bcc76acfcbbda789add",
+    "sockets_m": {},
+    "source": "source/roadcase.py#drums",
+    "style": "stylized-low-poly",
+    "subcategory": "drums",
+    "tags": [
+      "percussion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.harp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.628,
+        0.0,
+        -0.226
+      ],
+      [
+        0.628,
+        1.92,
+        0.254
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.81,
+          0
+        ],
+        "size": [
+          1.17,
+          1.62,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harp wedge case from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      1.256,
+      1.92,
+      0.48
+    ],
+    "file": "portable/roadcase/harp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harp wedge case",
+    "pivot": "ground",
+    "preview": "previews/roadcase/harp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8c01c59d7ea224fad447321d1f661b06cd17a2c4846d2bd3981fb1cb7199e8f",
+    "sockets_m": {},
+    "source": "source/roadcase.py#harp",
+    "style": "stylized-low-poly",
+    "subcategory": "harp",
+    "tags": [
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.keys": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86156,
+        0.0,
+        -0.277
+      ],
+      [
+        0.86156,
+        0.2945,
+        0.293
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.145,
+          0
+        ],
+        "size": [
+          1.69,
+          0.29,
+          0.53
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keyboard flight case from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      1.72312,
+      0.2945,
+      0.57
+    ],
+    "file": "portable/roadcase/keys.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keyboard flight case",
+    "pivot": "ground",
+    "preview": "previews/roadcase/keys.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ff7c698b0952d239b66298581025bd3c94c8257d91e3d224a67aa6f23e6b3fa",
+    "sockets_m": {},
+    "source": "source/roadcase.py#keys",
+    "style": "stylized-low-poly",
+    "subcategory": "keys",
+    "tags": [
+      "piano"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.pole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4885,
+        0.0,
+        -0.346
+      ],
+      [
+        0.4885,
+        1.655,
+        0.346
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          0.96,
+          1.64,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stand tube carrier from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      0.977,
+      1.655,
+      0.692
+    ],
+    "file": "portable/roadcase/pole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stand tube carrier",
+    "pivot": "ground",
+    "preview": "previews/roadcase/pole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1527055c415f8c4148d9597149f4cd7c0735392bd0f50a8db2b5d922389e9326",
+    "sockets_m": {},
+    "source": "source/roadcase.py#pole",
+    "style": "stylized-low-poly",
+    "subcategory": "pole",
+    "tags": [
+      "rigging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45702,
+        0.0,
+        -0.40221
+      ],
+      [
+        0.45702,
+        1.383,
+        0.4475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.685,
+          0
+        ],
+        "size": [
+          0.91,
+          1.37,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling effects rack from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      0.91404,
+      1.383,
+      0.84971
+    ],
+    "file": "portable/roadcase/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling effects rack",
+    "pivot": "ground",
+    "preview": "previews/roadcase/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3bcd5abb5e93cd1d9d1cb190c24895f7356a92786c3ceba09721fdcbc703aa2",
+    "sockets_m": {},
+    "source": "source/roadcase.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "electronics"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadcase.strings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32051,
+        0.0,
+        -0.1695
+      ],
+      [
+        0.32051,
+        1.612,
+        0.1745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.785,
+          0
+        ],
+        "size": [
+          0.53,
+          1.57,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bowed string hard case from Touring Instrument and Stage Cases",
+    "dimensions_m": [
+      0.64102,
+      1.612,
+      0.344
+    ],
+    "file": "portable/roadcase/strings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bowed string hard case",
+    "pivot": "ground",
+    "preview": "previews/roadcase/strings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bbc87c82866bcb2c7aa73197ccdaf6cd4c5174f8dc8079b5ace64e671dc95bc5",
+    "sockets_m": {},
+    "source": "source/roadcase.py#strings",
+    "style": "stylized-low-poly",
+    "subcategory": "strings",
+    "tags": [
+      "bow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "theater",
+      "service"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

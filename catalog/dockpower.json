@@ -1,0 +1,606 @@
+{
+  "dockpower.arm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4735,
+        0.0,
+        -0.417
+      ],
+      [
+        0.955,
+        1.8195,
+        0.417
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.071,
+          0
+        ],
+        "size": [
+          0.947,
+          0.142,
+          0.834
+        ]
+      },
+      {
+        "center": [
+          -0.246,
+          0.94,
+          0
+        ],
+        "size": [
+          0.28,
+          1.63,
+          0.27
+        ]
+      },
+      {
+        "center": [
+          0.282,
+          1.746,
+          0
+        ],
+        "size": [
+          1.346,
+          0.147,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0.857,
+          1.182,
+          0
+        ],
+        "size": [
+          0.145,
+          1.015,
+          0.145
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service cable davit from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      1.4285,
+      1.8195,
+      0.834
+    ],
+    "file": "portable/dockpower/arm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service cable davit",
+    "pivot": "ground",
+    "preview": "previews/dockpower/arm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f5d1ea2c16097bc6b45a10b76906de9ee13e75a7648b28245feb1affe76e4df",
+    "sockets_m": {},
+    "source": "source/dockpower.py#arm",
+    "style": "stylized-low-poly",
+    "subcategory": "arm",
+    "tags": [
+      "hanger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3755,
+        0.0,
+        -0.3445
+      ],
+      [
+        0.3755,
+        1.7765,
+        0.3445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          0.7,
+          1.76,
+          0.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berth status beacon from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      0.751,
+      1.7765,
+      0.689
+    ],
+    "file": "portable/dockpower/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berth status beacon",
+    "pivot": "ground",
+    "preview": "previews/dockpower/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b37cc21045a35b7c2080167fcaf36976a1ad0635b45a944692e19e3183e867ee",
+    "sockets_m": {},
+    "source": "source/dockpower.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.branch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4707,
+        0.0,
+        -0.336
+      ],
+      [
+        0.4707,
+        0.973,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.475,
+          0
+        ],
+        "size": [
+          0.85,
+          0.95,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water service fork from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      0.9414,
+      0.973,
+      0.672
+    ],
+    "file": "portable/dockpower/branch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water service fork",
+    "pivot": "ground",
+    "preview": "previews/dockpower/branch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "223b26e5419a5fc48d6824036f7ab047ed30402e2c571506753995f996dd84fa",
+    "sockets_m": {},
+    "source": "source/dockpower.py#branch",
+    "style": "stylized-low-poly",
+    "subcategory": "branch",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.meter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7085,
+        0.0,
+        -0.297
+      ],
+      [
+        0.7085,
+        1.5695,
+        0.2975
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.39,
+          1.56,
+          0.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berth meter bank from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      1.417,
+      1.5695,
+      0.5945
+    ],
+    "file": "portable/dockpower/meter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berth meter bank",
+    "pivot": "ground",
+    "preview": "previews/dockpower/meter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f84c16ef8eac3f2769907f11e1a9043c5ff28f294a597606e7934bbcc824a43",
+    "sockets_m": {},
+    "source": "source/dockpower.py#meter",
+    "style": "stylized-low-poly",
+    "subcategory": "meter",
+    "tags": [
+      "meter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.pedestal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.342,
+        0.0,
+        -0.271
+      ],
+      [
+        0.342,
+        1.3345,
+        0.271
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.655,
+          0
+        ],
+        "size": [
+          0.64,
+          1.31,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berth outlet pillar from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      0.684,
+      1.3345,
+      0.542
+    ],
+    "file": "portable/dockpower/pedestal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berth outlet pillar",
+    "pivot": "ground",
+    "preview": "previews/dockpower/pedestal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c34d84b70e26a234606a0777b3dfa9989f8c36ef87a31eefb1adb394d58ffaa2",
+    "sockets_m": {},
+    "source": "source/dockpower.py#pedestal",
+    "style": "stylized-low-poly",
+    "subcategory": "pedestal",
+    "tags": [
+      "electric"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.657,
+        0.0,
+        -0.459
+      ],
+      [
+        0.657,
+        1.025,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.3,
+          1,
+          0.89
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pump out pedestal from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      1.314,
+      1.025,
+      0.918
+    ],
+    "file": "portable/dockpower/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pump out pedestal",
+    "pivot": "ground",
+    "preview": "previews/dockpower/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5843a3a2e3bf8b655eaba198799ce9f61481839ef05d265ca365418f05830bb8",
+    "sockets_m": {},
+    "source": "source/dockpower.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "suction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.614,
+        0.0,
+        -0.44529
+      ],
+      [
+        0.614,
+        1.09629,
+        0.44529
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.545,
+          0
+        ],
+        "size": [
+          1.22,
+          1.09,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quay cable drum from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      1.228,
+      1.09629,
+      0.89058
+    ],
+    "file": "portable/dockpower/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quay cable drum",
+    "pivot": "ground",
+    "preview": "previews/dockpower/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68d25c104017076c7ef2b3c1a427d753eb0cf992ca71f1b885b8bf84e37314d3",
+    "sockets_m": {},
+    "source": "source/dockpower.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dockpower.trench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0595,
+        0.0,
+        -0.3835
+      ],
+      [
+        1.0595,
+        0.25,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          2.11,
+          0.24,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable trench guard from Shore Power and Dock Utilities",
+    "dimensions_m": [
+      2.119,
+      0.25,
+      0.767
+    ],
+    "file": "portable/dockpower/trench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable trench guard",
+    "pivot": "ground",
+    "preview": "previews/dockpower/trench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c244219dc7bda00dc5ee98c72a1257365685f9f66829d4c9c4233016c752728",
+    "sockets_m": {},
+    "source": "source/dockpower.py#trench",
+    "style": "stylized-low-poly",
+    "subcategory": "trench",
+    "tags": [
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "harbor",
+      "service"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

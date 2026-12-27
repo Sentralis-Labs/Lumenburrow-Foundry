@@ -1,0 +1,578 @@
+{
+  "tugquay.diver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.937,
+        0,
+        -0.986
+      ],
+      [
+        1.937,
+        2.24297,
+        0.986
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7165,
+          0
+        ],
+        "size": [
+          3.526,
+          1.433,
+          1.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diver recovery launch from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.874,
+      2.24297,
+      1.972
+    ],
+    "file": "portable/tugquay/diver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diver recovery launch",
+    "pivot": "ground",
+    "preview": "previews/tugquay/diver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30f2e43a68bdbfe8b31ed0c3064db8e91b074eeced3b96ca9184341cbf8c382f",
+    "sockets_m": {},
+    "source": "source/tugquay.py#diver",
+    "style": "stylized-low-poly",
+    "subcategory": "diver",
+    "tags": [
+      "davit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.lighter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.916,
+        0,
+        -1.004
+      ],
+      [
+        1.916,
+        1.5525,
+        1.004
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7115,
+          0
+        ],
+        "size": [
+          3.711,
+          1.423,
+          1.902
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Supply lighter from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.832,
+      1.5525,
+      2.008
+    ],
+    "file": "portable/tugquay/lighter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Supply lighter",
+    "pivot": "ground",
+    "preview": "previews/tugquay/lighter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52c7e9f8841a0117a5373e0271b1cc248fa917fb487de047e0f193c00f731bd2",
+    "sockets_m": {},
+    "source": "source/tugquay.py#lighter",
+    "style": "stylized-low-poly",
+    "subcategory": "lighter",
+    "tags": [
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.pilot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.952,
+        0,
+        -0.826
+      ],
+      [
+        1.952,
+        2.488,
+        0.826
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8635,
+          0
+        ],
+        "size": [
+          3.573,
+          1.727,
+          1.509
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pilot tender from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.904,
+      2.488,
+      1.652
+    ],
+    "file": "portable/tugquay/pilot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pilot tender",
+    "pivot": "ground",
+    "preview": "previews/tugquay/pilot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07b4461065bf54a9aaf6b6b3106433476b211cb074b999164888f31ad9a4ef26",
+    "sockets_m": {},
+    "source": "source/tugquay.py#pilot",
+    "style": "stylized-low-poly",
+    "subcategory": "pilot",
+    "tags": [
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.826,
+        0,
+        -0.911
+      ],
+      [
+        1.826,
+        2.036,
+        0.911
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.815,
+          0
+        ],
+        "size": [
+          3.518,
+          1.63,
+          1.669
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fire monitor launch from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.652,
+      2.036,
+      1.822
+    ],
+    "file": "portable/tugquay/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fire monitor launch",
+    "pivot": "ground",
+    "preview": "previews/tugquay/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c545bff46d00dfb34013436ed937fc0122b61f5bd6124aa84bf032e0612a7be9",
+    "sockets_m": {},
+    "source": "source/tugquay.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "pump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.push": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.794,
+        0,
+        -1.047
+      ],
+      [
+        1.941,
+        2.121,
+        1.047
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9215,
+          0
+        ],
+        "size": [
+          3.476,
+          1.843,
+          1.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Knee bow pusher from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.735,
+      2.121,
+      2.094
+    ],
+    "file": "portable/tugquay/push.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Knee bow pusher",
+    "pivot": "ground",
+    "preview": "previews/tugquay/push.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "631e0e2d2401078bc14148f6f7eda8139bdb2ae96b8de3992ccc2c8ce684a4c1",
+    "sockets_m": {},
+    "source": "source/tugquay.py#push",
+    "style": "stylized-low-poly",
+    "subcategory": "push",
+    "tags": [
+      "barge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.893,
+        0,
+        -0.949
+      ],
+      [
+        1.893,
+        2.543,
+        0.949
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9365,
+          0
+        ],
+        "size": [
+          3.479,
+          1.873,
+          1.761
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sounding launch from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.786,
+      2.543,
+      1.898
+    ],
+    "file": "portable/tugquay/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sounding launch",
+    "pivot": "ground",
+    "preview": "previews/tugquay/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48a2a0645b6e6c03236561582561d47cb0d2ad591692162c2cf7f9442cf5052b",
+    "sockets_m": {},
+    "source": "source/tugquay.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "sensor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.892,
+        0,
+        -0.967
+      ],
+      [
+        1.981,
+        2.178,
+        0.967
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.874,
+          0
+        ],
+        "size": [
+          3.718,
+          1.748,
+          1.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin stack tug from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.873,
+      2.178,
+      1.934
+    ],
+    "file": "portable/tugquay/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin stack tug",
+    "pivot": "ground",
+    "preview": "previews/tugquay/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54969de4f9ae6386cc9fb0104dbf84ac3f6048000b3b231b31ff32812db0dd54",
+    "sockets_m": {},
+    "source": "source/tugquay.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "bollard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tugquay.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.788,
+        0,
+        -0.894
+      ],
+      [
+        1.788,
+        1.918,
+        0.894
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.811,
+          0
+        ],
+        "size": [
+          3.348,
+          1.622,
+          1.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hauling tender from Harbor Tenders and Workboats",
+    "dimensions_m": [
+      3.576,
+      1.918,
+      1.788
+    ],
+    "file": "portable/tugquay/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hauling tender",
+    "pivot": "ground",
+    "preview": "previews/tugquay/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4deadd6f85550808beaaa7e5914cf705aeb086133d8c1aab16c8d76cc1e58607",
+    "sockets_m": {},
+    "source": "source/tugquay.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "workboat",
+      "port",
+      "coast"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

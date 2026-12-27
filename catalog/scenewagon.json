@@ -1,0 +1,714 @@
+{
+  "scenewagon.backdrop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.4625,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.1215,
+          -1.119
+        ],
+        "size": [
+          2.732,
+          2.443,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling backdrop frame from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      3.4625,
+      3.0
+    ],
+    "file": "portable/scenewagon/backdrop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling backdrop frame",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/backdrop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50810fcf8b2766f628110814fbd6f7ab84ba0fd38c99f736da0b793451fb48a3",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#backdrop",
+    "style": "stylized-low-poly",
+    "subcategory": "backdrop",
+    "tags": [
+      "flat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.711,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.247,
+          2.173,
+          -1.019
+        ],
+        "size": [
+          0.389,
+          2.516,
+          0.372
+        ]
+      },
+      {
+        "center": [
+          1.247,
+          2.173,
+          -1.019
+        ],
+        "size": [
+          0.389,
+          2.516,
+          0.372
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.517,
+          -1.019
+        ],
+        "size": [
+          2.913,
+          0.396,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Proscenium truck from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      3.711,
+      3.0
+    ],
+    "file": "portable/scenewagon/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Proscenium truck",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b50826f824812d68a3f2c15e15165d790efc2d8d4fd89096f1433555ef691025",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.half": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.901,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.873,
+          -1.119
+        ],
+        "size": [
+          2.732,
+          1.946,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved scene wall from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      2.901,
+      3.0
+    ],
+    "file": "portable/scenewagon/half.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved scene wall",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/half.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19ae284ec1ccaa3f3fd15fdea028a51a588aa7dd5a3e5adf03c2ae3f6bb1ab4a",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#half",
+    "style": "stylized-low-poly",
+    "subcategory": "half",
+    "tags": [
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.336,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.072,
+          -1.119
+        ],
+        "size": [
+          2.732,
+          2.344,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prism scene change from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      3.336,
+      3.0
+    ],
+    "file": "portable/scenewagon/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prism scene change",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fc1e8a84e9fce707516149bcbd9420b3944aafacbedc53cc774ca5e3ee3bb4c",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "triangles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.revolve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.915,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indexed revolve from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      0.915,
+      3.0
+    ],
+    "file": "portable/scenewagon/revolve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indexed revolve",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/revolve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "349c3edab8ece55cbebe32247d0849ebb536b0b2a857802e237aa0f2898e612a",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#revolve",
+    "style": "stylized-low-poly",
+    "subcategory": "revolve",
+    "tags": [
+      "markers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.rostrum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.0755,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4729999999999999,
+          -1.119
+        ],
+        "size": [
+          2.732,
+          1.146,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered rostrum truck from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      2.0755,
+      3.0
+    ],
+    "file": "portable/scenewagon/rostrum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered rostrum truck",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/rostrum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7fa615b2300288da81366d6458dd439afc3ba660b7dc977e30314e7ff6be325",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#rostrum",
+    "style": "stylized-low-poly",
+    "subcategory": "rostrum",
+    "tags": [
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.7065,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.213,
+          -1.188
+        ],
+        "size": [
+          2.32,
+          2.599,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.213,
+          1.188
+        ],
+        "size": [
+          2.32,
+          2.599,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.591,
+          0
+        ],
+        "size": [
+          2.864,
+          0.194,
+          2.608
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Revolving scaffold from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      3.7065,
+      3.0
+    ],
+    "file": "portable/scenewagon/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Revolving scaffold",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd19c6302370a0b9f947eb498ba600fbeb41512f1217d2f4b25f95e3c2061786",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scenewagon.wings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.052,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.961,
+          1.983,
+          -1.096
+        ],
+        "size": [
+          0.817,
+          2.162,
+          0.244
+        ]
+      },
+      {
+        "center": [
+          0.961,
+          1.983,
+          -1.096
+        ],
+        "size": [
+          0.817,
+          2.162,
+          0.244
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtain wing truck from Scenery Trucks and Revolves",
+    "dimensions_m": [
+      3.0,
+      3.052,
+      3.0
+    ],
+    "file": "portable/scenewagon/wings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtain wing truck",
+    "pivot": "ground",
+    "preview": "previews/scenewagon/wings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "091f1a6ea9cf6e7d0317780fe8023d914d46249dce342641abe456e90a6a585a",
+    "sockets_m": {},
+    "source": "source/scenewagon.py#wings",
+    "style": "stylized-low-poly",
+    "subcategory": "wings",
+    "tags": [
+      "drape"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theater",
+      "stage",
+      "scenery"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

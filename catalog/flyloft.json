@@ -1,0 +1,576 @@
+{
+  "flyloft.arbor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.193
+      ],
+      [
+        1.5,
+        3.25,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.625,
+          0
+        ],
+        "size": [
+          3,
+          3.25,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loaded arbor tracks from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      3.0,
+      3.25,
+      0.386
+    ],
+    "file": "portable/flyloft/arbor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loaded arbor tracks",
+    "pivot": "ground",
+    "preview": "previews/flyloft/arbor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0976d81a2ebdc2537e72e2b7753265d3868c4c79c0067af59be8f7a635beed1",
+    "sockets_m": {},
+    "source": "source/flyloft.py#arbor",
+    "style": "stylized-low-poly",
+    "subcategory": "arbor",
+    "tags": [
+      "sliding",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fly floor from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      3.0
+    ],
+    "file": "portable/flyloft/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fly floor",
+    "pivot": "ground",
+    "preview": "previews/flyloft/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b40bb06900b0fc70e32f0b0d235b55ccca4f51b0d4cb8d622689d3f9796966fd",
+    "sockets_m": {},
+    "source": "source/flyloft.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.diagonal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.193
+      ],
+      [
+        1.5,
+        3.25,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.625,
+          0
+        ],
+        "size": [
+          3,
+          3.25,
+          0.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced end frame from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      3.0,
+      3.25,
+      0.386
+    ],
+    "file": "portable/flyloft/diagonal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced end frame",
+    "pivot": "ground",
+    "preview": "previews/flyloft/diagonal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "753a6d76044a6afe9163ae8bbc9750bb14ed39d60e8c9e646614edaccb48c714",
+    "sockets_m": {},
+    "source": "source/flyloft.py#diagonal",
+    "style": "stylized-low-poly",
+    "subcategory": "diagonal",
+    "tags": [
+      "rack",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.guides": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.193
+      ],
+      [
+        1.5,
+        3.25,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.625,
+          0
+        ],
+        "size": [
+          3,
+          3.25,
+          0.37
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nine line rope bank from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      3.0,
+      3.25,
+      0.386
+    ],
+    "file": "portable/flyloft/guides.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nine line rope bank",
+    "pivot": "ground",
+    "preview": "previews/flyloft/guides.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46e051672eff7f69ec1271ba2381abadf88b80fb79e62446735fb959ea9c656d",
+    "sockets_m": {},
+    "source": "source/flyloft.py#guides",
+    "style": "stylized-low-poly",
+    "subcategory": "guides",
+    "tags": [
+      "rope",
+      "guides"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.locks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.906,
+        0.0,
+        -0.1385
+      ],
+      [
+        0.906,
+        1.1645,
+        0.2335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5755,
+          0
+        ],
+        "size": [
+          1.812,
+          1.151,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope lock levers from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      1.812,
+      1.1645,
+      0.372
+    ],
+    "file": "portable/flyloft/locks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope lock levers",
+    "pivot": "ground",
+    "preview": "previews/flyloft/locks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1270a6ac09916720567a31133515d2614cb5c16adea6583f8bbd21785b8e18b1",
+    "sockets_m": {},
+    "source": "source/flyloft.py#locks",
+    "style": "stylized-low-poly",
+    "subcategory": "locks",
+    "tags": [
+      "lock",
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.loftbar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.209
+      ],
+      [
+        1.5,
+        0.58581,
+        0.209
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2965,
+          0
+        ],
+        "size": [
+          3,
+          0.593,
+          0.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead sheave bank from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      3.0,
+      0.58581,
+      0.418
+    ],
+    "file": "portable/flyloft/loftbar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead sheave bank",
+    "pivot": "ground",
+    "preview": "previews/flyloft/loftbar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56f76d4ceba3939f25be79aca27baa1d71a8018185bb9393b856442b31473b86",
+    "sockets_m": {},
+    "source": "source/flyloft.py#loftbar",
+    "style": "stylized-low-poly",
+    "subcategory": "loftbar",
+    "tags": [
+      "pulleys"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.pile": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5515,
+        0.0,
+        -0.156
+      ],
+      [
+        0.5515,
+        0.876,
+        0.1645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.438,
+          0
+        ],
+        "size": [
+          1.103,
+          0.876,
+          0.312
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reserve weight stack from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      1.103,
+      0.876,
+      0.3205
+    ],
+    "file": "portable/flyloft/pile.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reserve weight stack",
+    "pivot": "ground",
+    "preview": "previews/flyloft/pile.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e383ea611312acb364a1f885b435f2f7aa90eebaeff52ca56f57c40405b7c798",
+    "sockets_m": {},
+    "source": "source/flyloft.py#pile",
+    "style": "stylized-low-poly",
+    "subcategory": "pile",
+    "tags": [
+      "iron",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flyloft.pinrail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.036,
+        0.0,
+        -0.1415
+      ],
+      [
+        1.036,
+        1.092,
+        0.1415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.546,
+          0
+        ],
+        "size": [
+          2.072,
+          1.092,
+          0.283
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Belaying pins from Fly Loft Guides and Counterweight Racks",
+    "dimensions_m": [
+      2.072,
+      1.092,
+      0.283
+    ],
+    "file": "portable/flyloft/pinrail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Belaying pins",
+    "pivot": "ground",
+    "preview": "previews/flyloft/pinrail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4cddd44fb9286ed598e11da7d765e08ef58d5077c7a98c316e7c27e5822e76dc",
+    "sockets_m": {},
+    "source": "source/flyloft.py#pinrail",
+    "style": "stylized-low-poly",
+    "subcategory": "pinrail",
+    "tags": [
+      "rope",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

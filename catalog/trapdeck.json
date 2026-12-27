@@ -1,0 +1,622 @@
+{
+  "trapdeck.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52537,
+        0.0,
+        -0.22432
+      ],
+      [
+        0.52537,
+        0.7285,
+        0.22432
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3645,
+          0
+        ],
+        "size": [
+          1,
+          0.729,
+          0.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pleated lift skirt from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      1.05074,
+      0.7285,
+      0.44864
+    ],
+    "file": "portable/trapdeck/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pleated lift skirt",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01e39b5cccf8151103dac1ee68f641e78fc11e97dc009511ae952c6141512c21",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "concertina"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.915,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired trap leaves from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      3.0,
+      0.915,
+      3.0
+    ],
+    "file": "portable/trapdeck/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired trap leaves",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee37d7cd1802ed262452a9d834188f31e3dfbd9078be8b809b07305b0b405ef4",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "floor",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scissor platform from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      3.0
+    ],
+    "file": "portable/trapdeck/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scissor platform",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42a72de532bae92a71666ea3008c9ab633ca5e15762ded5851f568914fec9651",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "stage",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.limit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.311,
+        0.0,
+        -0.1745
+      ],
+      [
+        0.311,
+        0.89337,
+        0.1745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.622,
+          0.81,
+          0.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin travel stops from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      0.622,
+      0.89337,
+      0.349
+    ],
+    "file": "portable/trapdeck/limit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin travel stops",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/limit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "325dc033879f14d902d99d06abed0800e07941f2c9382b4ed4754b7eff046dd2",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#limit",
+    "style": "stylized-low-poly",
+    "subcategory": "limit",
+    "tags": [
+      "limit",
+      "switch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8685,
+        0.0,
+        -0.057
+      ],
+      [
+        0.8685,
+        0.6455,
+        0.057
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3225,
+          0
+        ],
+        "size": [
+          1.737,
+          0.645,
+          0.117
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised slot flap from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      1.737,
+      0.6455,
+      0.114
+    ],
+    "file": "portable/trapdeck/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised slot flap",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "755a8c3716d729a5646cf6e3b05e8c9e3142b96f8c4c473f78032aef9233c300",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.pedal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.31,
+        0.0,
+        -0.2155
+      ],
+      [
+        0.31,
+        0.248,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.124,
+          0
+        ],
+        "size": [
+          0.62,
+          0.248,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired release pedals from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      0.62,
+      0.248,
+      0.431
+    ],
+    "file": "portable/trapdeck/pedal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired release pedals",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/pedal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6217f8da7a081574a35655e4fc2e71519d903a90afc3ba4dfa81ac999a4d59b5",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#pedal",
+    "style": "stylized-low-poly",
+    "subcategory": "pedal",
+    "tags": [
+      "switch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1455,
+        0.0,
+        -0.1215
+      ],
+      [
+        1.1455,
+        1.088,
+        0.1215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5425,
+          0
+        ],
+        "size": [
+          2.17,
+          1.085,
+          0.242
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Removable trap guard from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      2.291,
+      1.088,
+      0.243
+    ],
+    "file": "portable/trapdeck/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Removable trap guard",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2541e68dfa08b0c6d8fb422847e1049d62545916090ff01ac63210236475376",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trapdeck.slot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0.34
+        ],
+        "size": [
+          3,
+          0.9,
+          2.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.45,
+          -1.397
+        ],
+        "size": [
+          3,
+          0.9,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.064,
+          -1.057
+        ],
+        "size": [
+          1.72,
+          0.128,
+          0.474
+        ]
+      },
+      {
+        "center": [
+          -1.18,
+          0.45,
+          -1.057
+        ],
+        "size": [
+          0.64,
+          0.9,
+          0.474
+        ]
+      },
+      {
+        "center": [
+          1.18,
+          0.45,
+          -1.057
+        ],
+        "size": [
+          0.64,
+          0.9,
+          0.474
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open slot deck from Theater Trapdoors and Lift Platforms",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      3.0
+    ],
+    "file": "portable/trapdeck/slot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open slot deck",
+    "pivot": "ground",
+    "preview": "previews/trapdeck/slot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "492a68139b205b822add4451a5f377c6bef60eb9a0955b924cee669e55bf3a8c",
+    "sockets_m": {},
+    "source": "source/trapdeck.py#slot",
+    "style": "stylized-low-poly",
+    "subcategory": "slot",
+    "tags": [
+      "scenery",
+      "cut"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "theatre",
+      "stage",
+      "backstage"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

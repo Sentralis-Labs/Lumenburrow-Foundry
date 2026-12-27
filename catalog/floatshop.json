@@ -1,0 +1,726 @@
+{
+  "floatshop.anvil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        1.8755,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3530000000000002,
+          -1.101
+        ],
+        "size": [
+          2.398,
+          1.106,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marine anvil float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      1.8755,
+      2.995
+    ],
+    "file": "portable/floatshop/anvil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marine anvil float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/anvil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1ed065b5d3fb8f98344decedcaf7c1879b5c42c30c693ff0d80208bf7b7fa17",
+    "sockets_m": {},
+    "source": "source/floatshop.py#anvil",
+    "style": "stylized-low-poly",
+    "subcategory": "anvil",
+    "tags": [
+      "forge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.bender": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        1.971,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3825,
+          -1.101
+        ],
+        "size": [
+          2.732,
+          1.165,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pipe bending float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      1.971,
+      2.995
+    ],
+    "file": "portable/floatshop/bender.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pipe bending float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/bender.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30c79d36775c88f0a2661447aee468ef6ef3e0173bc14f46b46bbc48d04f37f2",
+    "sockets_m": {},
+    "source": "source/floatshop.py#bender",
+    "style": "stylized-low-poly",
+    "subcategory": "bender",
+    "tags": [
+      "tube"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.drawers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        2.313,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5505,
+          -1.101
+        ],
+        "size": [
+          1.95,
+          1.501,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spares locker float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      2.313,
+      2.995
+    ],
+    "file": "portable/floatshop/drawers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spares locker float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/drawers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ee819c22e581aeee2d9e25c2dabea42cc4af2d10d15d601707f772437c68c0a",
+    "sockets_m": {},
+    "source": "source/floatshop.py#drawers",
+    "style": "stylized-low-poly",
+    "subcategory": "drawers",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.hose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        2.15254,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5065,
+          -1.101
+        ],
+        "size": [
+          3.151,
+          1.413,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hose service float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      2.15254,
+      2.995
+    ],
+    "file": "portable/floatshop/hose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hose service float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/hose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7b4cc4e2816d6f7541c61274497e823a8e5a432c16990cb712ad6344c579871",
+    "sockets_m": {},
+    "source": "source/floatshop.py#hose",
+    "style": "stylized-low-poly",
+    "subcategory": "hose",
+    "tags": [
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.saw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        2.192,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4945,
+          -1.101
+        ],
+        "size": [
+          2.2,
+          1.389,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plank saw float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      2.192,
+      2.995
+    ],
+    "file": "portable/floatshop/saw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank saw float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/saw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42cff483ca3c09ed83277d17a7a4c647313dea9ccdf0ce4876a7f0bdc497e77b",
+    "sockets_m": {},
+    "source": "source/floatshop.py#saw",
+    "style": "stylized-low-poly",
+    "subcategory": "saw",
+    "tags": [
+      "cutting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.shed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        3.2325,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.174,
+          -1.125
+        ],
+        "size": [
+          2.895,
+          0.749,
+          0.618
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.124,
+          0
+        ],
+        "size": [
+          3.177,
+          0.202,
+          2.809
+        ]
+      },
+      {
+        "center": [
+          -1.39,
+          1.917,
+          -1.107
+        ],
+        "size": [
+          0.113,
+          2.241,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          -1.39,
+          1.917,
+          1.107
+        ],
+        "size": [
+          0.113,
+          2.241,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          1.39,
+          1.917,
+          -1.107
+        ],
+        "size": [
+          0.113,
+          2.241,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          1.39,
+          1.917,
+          1.107
+        ],
+        "size": [
+          0.113,
+          2.241,
+          0.134
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered tool float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      3.2325,
+      2.995
+    ],
+    "file": "portable/floatshop/shed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered tool float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/shed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0d8f3c3a2a1868645cef2cd2613383bc6cab4b03f77e7274c2f58d20352351c",
+    "sockets_m": {},
+    "source": "source/floatshop.py#shed",
+    "style": "stylized-low-poly",
+    "subcategory": "shed",
+    "tags": [
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.spar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        1.724,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2670000000000001,
+          -1.101
+        ],
+        "size": [
+          3.52,
+          0.934,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spar trestle float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      1.724,
+      2.995
+    ],
+    "file": "portable/floatshop/spar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spar trestle float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/spar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bd8b13de926fcc15123976f0cca3acb4133609e1767cbbbb5274b606598d904",
+    "sockets_m": {},
+    "source": "source/floatshop.py#spar",
+    "style": "stylized-low-poly",
+    "subcategory": "spar",
+    "tags": [
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatshop.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -1.4975
+      ],
+      [
+        2.0,
+        1.91782,
+        1.4975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          4,
+          0.8,
+          1.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3635000000000002,
+          -1.101
+        ],
+        "size": [
+          1.884,
+          1.127,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain winding float from Floating Repair Workshops",
+    "dimensions_m": [
+      4.0,
+      1.91782,
+      2.995
+    ],
+    "file": "portable/floatshop/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain winding float",
+    "pivot": "ground",
+    "preview": "previews/floatshop/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9a5897b5cc71c393eceba18025e220f13bd1820bfa5a96f60fe5a6713a1be78",
+    "sockets_m": {},
+    "source": "source/floatshop.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "harbor",
+      "shipyard",
+      "marine"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
