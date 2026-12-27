@@ -1,0 +1,583 @@
+{
+  "rindcare.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.636,
+        0.0,
+        -0.315
+      ],
+      [
+        0.636,
+        1.204,
+        0.315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.571,
+          0
+        ],
+        "size": [
+          1.237,
+          1.142,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rind brush holder from Cheese Rind Care",
+    "dimensions_m": [
+      1.272,
+      1.204,
+      0.63
+    ],
+    "file": "portable/rindcare/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rind brush holder",
+    "pivot": "ground",
+    "preview": "previews/rindcare/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b76a3cde5e7579715ac0ff14f7a94025d4e422e8cc7262c8c20d1d87041b5c3",
+    "sockets_m": {},
+    "source": "source/rindcare.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "bristles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.cloth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8815,
+        0.0,
+        -0.376
+      ],
+      [
+        0.8815,
+        1.615,
+        0.376
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.762,
+          0
+        ],
+        "size": [
+          1.618,
+          1.524,
+          0.607
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rind cloth airer from Cheese Rind Care",
+    "dimensions_m": [
+      1.763,
+      1.615,
+      0.752
+    ],
+    "file": "portable/rindcare/cloth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rind cloth airer",
+    "pivot": "ground",
+    "preview": "previews/rindcare/cloth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd04fcce88d8365185666b3037669cd566eb453be2b888e1dd7dfa8f466c8825",
+    "sockets_m": {},
+    "source": "source/rindcare.py#cloth",
+    "style": "stylized-low-poly",
+    "subcategory": "cloth",
+    "tags": [
+      "brush",
+      "cloths"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -0.456
+      ],
+      [
+        0.72,
+        1.614,
+        0.456
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.776,
+          0
+        ],
+        "size": [
+          1.373,
+          1.552,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dust extraction hood from Cheese Rind Care",
+    "dimensions_m": [
+      1.44,
+      1.614,
+      0.912
+    ],
+    "file": "portable/rindcare/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dust extraction hood",
+    "pivot": "ground",
+    "preview": "previews/rindcare/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c729990aff0aa6c19662a5a42b1d9845a442c988f43ca7d932fe42c5256a0ae3",
+    "sockets_m": {},
+    "source": "source/rindcare.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "cover",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61496,
+        0,
+        -0.54971
+      ],
+      [
+        0.578,
+        1.70626,
+        0.54971
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.774,
+          0
+        ],
+        "size": [
+          0.961,
+          1.548,
+          0.932
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection lamp post from Cheese Rind Care",
+    "dimensions_m": [
+      1.19296,
+      1.70626,
+      1.09942
+    ],
+    "file": "portable/rindcare/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection lamp post",
+    "pivot": "ground",
+    "preview": "previews/rindcare/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13e94653f2b21b67a828871433840fb58e51892f5aa18c95397866e65bf670e5",
+    "sockets_m": {},
+    "source": "source/rindcare.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "rind",
+      "checker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.oil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.593,
+        0.0,
+        -0.3105
+      ],
+      [
+        0.593,
+        0.94458,
+        0.3105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3965,
+          0
+        ],
+        "size": [
+          1.121,
+          0.793,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rind oil cruets from Cheese Rind Care",
+    "dimensions_m": [
+      1.186,
+      0.94458,
+      0.621
+    ],
+    "file": "portable/rindcare/oil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rind oil cruets",
+    "pivot": "ground",
+    "preview": "previews/rindcare/oil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c7155a52b022fe5f37d6a749928d72d936f5595b17de9e84091e0b384544e5e",
+    "sockets_m": {},
+    "source": "source/rindcare.py#oil",
+    "style": "stylized-low-poly",
+    "subcategory": "oil",
+    "tags": [
+      "oil",
+      "bottles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 342,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.483,
+        0,
+        -0.473
+      ],
+      [
+        0.483,
+        1.339,
+        0.5405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.613,
+          0
+        ],
+        "size": [
+          0.841,
+          1.226,
+          0.752
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Footed salt funnel from Cheese Rind Care",
+    "dimensions_m": [
+      0.966,
+      1.339,
+      1.0135
+    ],
+    "file": "portable/rindcare/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Footed salt funnel",
+    "pivot": "ground",
+    "preview": "previews/rindcare/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cd0f2c7d28c8eee44cd2ca881fe0a9027c03c93afa21d0f80ceb505cec84ca0",
+    "sockets_m": {},
+    "source": "source/rindcare.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "seasoning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.scraper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5545,
+        0.0,
+        -0.45
+      ],
+      [
+        0.758,
+        1.05775,
+        0.463
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          1.097,
+          0.99,
+          0.863
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift arm rind scraper from Cheese Rind Care",
+    "dimensions_m": [
+      1.3125,
+      1.05775,
+      0.913
+    ],
+    "file": "portable/rindcare/scraper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift arm rind scraper",
+    "pivot": "ground",
+    "preview": "previews/rindcare/scraper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c321471eed87627b1d3dd54e6867289549e837e860ef51e16771caec8fa1c38",
+    "sockets_m": {},
+    "source": "source/rindcare.py#scraper",
+    "style": "stylized-low-poly",
+    "subcategory": "scraper",
+    "tags": [
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rindcare.wand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.35961,
+        0,
+        -0.37314
+      ],
+      [
+        0.391,
+        1.473,
+        0.37314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.674,
+          0
+        ],
+        "size": [
+          0.578,
+          1.348,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Felt dauber stand from Cheese Rind Care",
+    "dimensions_m": [
+      0.75061,
+      1.473,
+      0.74628
+    ],
+    "file": "portable/rindcare/wand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Felt dauber stand",
+    "pivot": "ground",
+    "preview": "previews/rindcare/wand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aac141bf90b625b932b8f5cb70212902bb48c6852709db7daac646f8c8c02367",
+    "sockets_m": {},
+    "source": "source/rindcare.py#wand",
+    "style": "stylized-low-poly",
+    "subcategory": "wand",
+    "tags": [
+      "rind",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "dairy",
+      "alpine",
+      "cheese"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
